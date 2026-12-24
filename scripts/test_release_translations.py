@@ -99,6 +99,37 @@ class TwoVolumeRelease(unittest.TestCase):
                 self.assertEqual(len(notes), len(set(notes)), 'ambiguous note definitions')
                 self.assertEqual(len(anchors), len(set(anchors)), 'ambiguous explicit destinations')
                 self.assertTrue(any('modeling-guide' in name for name in readings))
+                # Each volume carries the live Chapter 8 and Appendix B, not a module's pinned copy.
+                prefix = 'translations/ru/' if lang == 'ru' else ''
+                for source in [f'{prefix}chapters/08-the-equation.md', f'{prefix}appendices/b-model-toolkit.md']:
+                    self.assertIn(source, config['book']['chapters'][2]['chapters'])
+                    # A stale copy staged under the current name must fail too.
+                    live = (repo / source).read_text().split('---\n', 2)[2].lstrip()
+                    staged = (stage / source).read_text().split('\n\n', 1)[1]
+                    self.assertEqual(live, re.sub(r'\[\^volume-\d+-', '[^', staged))
+                    for image in re.findall(r'!\[[^\]]*\]\(([^)]+)\)', (stage / source).read_text()):
+                        target = stage / image[1:] if image.startswith('/') else (stage / source).parent / image
+                        self.assertTrue(target.is_file(), image)
+                self.assertFalse(any(name.endswith(('08-the-equation.ru.md', 'b-model-toolkit.ru.md'))
+                                     for name in readings))
+                # The volume note maps titles cited by exercises to headings that exist now.
+                live = (stage / f'{prefix}chapters/08-the-equation.md').read_text()
+                headings = re.findall(r'^## (.+?)(?: \{.*)?$', live, re.MULTILINE)
+                note = (stage / 'index.md').read_text()
+                cited = ({'Conservation: the only law you need': 'Conservation: the framework for the model'}
+                         if lang == 'en' else {
+                             'Сохранение: единственный необходимый закон': 'Сохранение вещества: основа модели',
+                             'Conservation: the only law you need': 'Сохранение вещества: основа модели',
+                             'What moves: transport': 'Что движется: перенос',
+                             'What reacts: rate expressions': 'Что реагирует: выражения для скоростей',
+                             'Let the water move': 'Пусть вода движется',
+                             'What we sacrificed': 'Чем мы пожертвовали',
+                             'Профиль поровой воды, теперь с объяснением': 'Профиль поровой воды: объяснение'})
+                for old, new in cited.items():
+                    self.assertIn(old, combined)
+                    self.assertIn(old, note)
+                    self.assertIn(new, headings)
+                    self.assertIn(new, note)
                 self.assertEqual(sum('optional-observed-data/' in name for name in readings), 2)
 
 
