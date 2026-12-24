@@ -38,13 +38,13 @@ Three terms. Each one does exactly one job. Here $\hat{C}$ is in mol per cubic m
 
 **The left side** ($\partial \hat{C} / \partial t$) is the rate of accumulation. If the concentration in the slab is increasing, this term is positive. If it is decreasing, this term is negative. At steady state -- when the profile is not changing with time -- this term is zero.
 
-**The first term on the right** ($-\partial F / \partial x$) compares what enters with what leaves. $F$ is the flux: the amount of the species passing through a unit area per unit time. If more flows into the slab from above than flows out below, concentration increases. If more leaves than enters, it decreases. The mathematical name is the negative divergence of flux. The minus sign and the derivative perform the comparison for us.
+**The first term on the right** ($-\partial F / \partial x$) compares what enters with what leaves. $F$ is the flux: the amount of the species passing through a unit area per unit time. With no reactions, the slab gains material when more flows in from above than flows out below, and loses it when more leaves than enters. The mathematical name is the negative divergence of flux. The minus sign and the derivative perform the comparison for us.
 
 **The second term** ($\sum R_i$) is the sum of all reactions that produce or consume the species. A reaction that produces the species contributes a positive $R_i$. A reaction that consumes it contributes a negative $R_i$. If there are multiple reactions acting on the same species -- which there always are -- you add them all up.
 
 That is the entire equation. It says: the rate of change equals what comes in minus what goes out, plus what is produced minus what is consumed. It is an accounting identity, nothing more, nothing less.
 
-A steady oxygen concentration can coexist with continuing reactions. When supply minus export matches consumption, the slab keeps the same oxygen inventory.
+Suppose more oxygen enters the slab from above than leaves below. Must its inventory grow? Only if reactions use up less than the difference. When they use exactly that much, the inventory holds steady while oxygen keeps arriving and reacting.
 
 The ledger is in place. Now we need to find out how material crosses the slab and what happens to it inside.
 
@@ -248,11 +248,11 @@ These are real limitations, and we state them here so that the equation earns no
 
 ## Takeaway
 
-- The conservation equation $\partial \hat{C} / \partial t = -\partial F / \partial x + \sum R_i$ is the single equation on which all reaction-transport models rest. It says: accumulation = transport + reaction.
+- The conservation equation $\partial \hat{C} / \partial t = -\partial F / \partial x + \sum R_i$ is the single equation on which all reaction-transport models rest. It says: accumulation = net inflow per unit volume + net reaction.
 - Transport has two components: molecular diffusion (Fick's law, $F \propto -D \, \partial C / \partial x$) and advection ($F \propto u \cdot C$). The diffusion timescale $\tau \sim L^2/D$ must be compared with consumption and the actual boundary and flow conditions.
 - Reaction terms combine Michaelis-Menten kinetics (supply limitation), dual-Monod kinetics (donor + acceptor limitation), and the thermodynamic factor $F_T$ (limitation by a specified coupled driving force).
 - Coupling between species arises naturally: shared reaction terms link the equations for oxygen, sulfate, methane, iron, and all other species into a system that must be solved simultaneously.
-- The conservation law carries across scales: the same accounting principle -- accumulation equals flux plus reaction -- applies whether the system is a sediment pore, an aquifer, or the global ocean. The transport operators and closure terms change, but the framework is portable.
+- The conservation law carries across scales: the same accounting principle -- accumulation equals net inflow plus net reaction -- applies whether the system is a sediment pore, an aquifer, or the global ocean. The transport operators and closure terms change, but the framework is portable.
 - The model assumes steady-state biology, effective rate constants, continuum averaging, and one-dimensionality. These assumptions define the current frontier; relaxing them is the work of the next generation of models.
 
 Continue with the oxygen exercises and worked answers in the separate [Modeling volume](https://pycckuu.github.io/the-book/modeling-en.pdf). Try each exercise before reading its solution.

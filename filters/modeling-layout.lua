@@ -17,11 +17,17 @@ function Table(tbl)
   end
 end
 
+-- Long balances whose comma-separated parts need one row each in PDF.
+local split_balances = {'\\Xi_+=', '\\frac{dM}{dt}=', 'M^{n+1}-M^n=', '(u-D_Lr_-)a+'}
+
 function Math(math)
-  if FORMAT:match('latex') and math.mathtype == 'DisplayMath'
-      and math.text:match('^%s*\\Xi_%+=') then
-    local text = math.text:gsub(',\\quad%s*', ',\\\\\n'):gsub('^%s+', ''):gsub('%s+$', '')
-    math.text = '\\begin{gathered}\n' .. text .. '\n\\end{gathered}'
-    return math
+  if not FORMAT:match('latex') or math.mathtype ~= 'DisplayMath' then return nil end
+  local text = math.text:gsub('^%s+', ''):gsub('%s+$', '')
+  for _, start in ipairs(split_balances) do
+    if text:sub(1, #start) == start then
+      text = text:gsub(',%s*\\qquad%s*', ',\\\\\n'):gsub(',%s*\\quad%s*', ',\\\\\n')
+      math.text = '\\begin{gathered}\n' .. text .. '\n\\end{gathered}'
+      return math
+    end
   end
 end
