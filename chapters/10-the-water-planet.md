@@ -50,7 +50,13 @@ RTMs become powerful diagnostic tools at this point. Given a measured porewater 
 
 The pulse experiment in Chapter 8 gives a small example of this inference problem. A lower outlet peak can reflect spreading; reduced export can reflect transformation or material still stored inside. Before crediting microbes with purification, we must match the measured quantity to the model and account for what remains in the system.
 
-The separate Modeling volume lets you test that distinction with known transport and feed conditions. In groundwater, both must be established from observations. Even a well-estimated loss rate leaves the products and their safety to be investigated.
+From the moment the pulse starts, collect the water leaving Chapter 8's meter-long column. At the mean flow velocity, water crosses that meter in 100,000 seconds. Close the bottle at that moment. Every reaction is switched off, yet the bottle holds only 47.9 percent of the dose. Where is the rest?
+
+The other 52.1 percent is still in the column. Keep collecting to 600,000 seconds and nearly the whole dose comes out. The column looked like a purifier because we closed the bottle too early.
+
+Now repeat the experiment with the reaction on. After 100,000 seconds, 24.7 percent has left, 21.4 percent remains inside, and 53.9 percent of the parent substance has been consumed. What did it become, and is that safe?
+
+We chose the column's flow and feed ourselves, and the separate Modeling volume lets you follow each amount through time. In groundwater, both must be established from observations.
 
 The transport description needs evidence too. Gouze and colleagues' pore-scale simulations show how microstructure and velocity distributions can delay the onset of behavior described by a constant dispersion coefficient.[^ad_gouze_ch10] The result motivates a practical question: on the distances and timescales we observe, is that coefficient an adequate approximation?
 
@@ -142,9 +148,11 @@ Canada provides one setting for these questions, alongside the many other region
 
 The scientific tools to address these challenges exist. RTMs can test hypotheses about contaminant fate and, once calibrated and checked against site data, forecast it under stated assumptions. Microbial ecology can identify the organisms doing the work. Geochemistry can characterize the reactions. Isotope proxies can track the sources.
 
-Return to Lake Erie. River loading is only part of the ledger: the cited balance also implies an in-lake contribution, which may include sediment release, shoreline erosion and resuspension. Before predicting the response to reduced river inputs, we would need to state which boundary we are balancing, what enters and leaves it, and how much phosphorus remains stored. We could then ask how the water-quality response would differ if the internal contributions persisted or changed. That is a concrete integration problem, not a forecast supplied by this book. Its answer would need the actual lake observations and a test against data not used to fit it.
+Return to Lake Erie. Draw a boundary around the water of two lakes, St. Clair and Erie. From 2003 to 2016, an average of about 11,700 metric tons of phosphorus a year crossed it from outside. The balance closes only if processes within the lakes added about 3,800 tons a year more.[^bocaniov2023]
 
-For Lake Erie, the mass balance already changes the question: reducing river inputs cannot be evaluated without the other phosphorus sources and storage. Predicting the response requires a model of those exchanges and a test against lake observations. That is the chain from the conservation framework to a water-management decision; the balance identifies what a forecast must explain, rather than supplying the forecast itself.
+Now move the boundary to take in the bottom mud. Phosphorus stirred up from the bed no longer counts as an arrival; it was inside all along. Phosphorus from an eroding shoreline still does. The lake has not changed, only the question we put to it. A plan to cut river loads needs the first boundary to see what else feeds the water, and the second to ask how long the mud can keep supplying it.
+
+The balance tells a forecast what it has to explain. It does not supply the forecast. That takes a model of the exchange between mud and water, and a test against lake observations that were not used to fit it.
 
 ## The 4.5-billion-year operating manual
 
