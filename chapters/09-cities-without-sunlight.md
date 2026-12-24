@@ -150,7 +150,11 @@ Return, for a moment, to the Mponeng fracture. A particular water sample, 2.8 ki
 
 *Desulforudis audaxviator* gives the Chapter 1 distinction a field setting: favorable reaction energetics, encoded metabolic capabilities, and slow inferred population turnover occur together.[^lin2006][^chivian2008] The chemistry explains how life can obtain energy without sunlight. Establishing which process limits the rate requires substrate fluxes, active biomass and maintenance costs measured on compatible scales.
 
-The rate laws from Chapter 8 and the growth-yield balance above tell us how to pose the next quantitative questions. How fast can the population grow on a measured hydrogen flux? How much of the reaction energy can it conserve? Which part of that supply pays for maintenance, and which supports new biomass?
+Recall the four hydrogen molecules on the left of the sulfate equation in Chapter 1's hydrogen sidebar. How many moles of hydrogen does sulfate reduction use each second in a liter of fracture water? Divide by four to get moles of sulfate per second. Multiply by the joules available per mole of sulfate, and the answer comes out in joules per second: watts.
+
+The reaction can be generous and the power tiny. A stock is not a supply.
+
+Now divide that power among the cells doing the work. If half as many cells do the same work, each has on average twice as much to live on. How much of it can a cell conserve, how much goes on staying alive, and what is left for growth?
 
 These are answerable questions. The models exist. The parameters are being measured. And the answers, when they come, will tell us something profound not just about life in the deep Earth, but about life anywhere that chemistry and thermodynamics permit it -- including, perhaps, the subsurface oceans of Europa or the ancient aquifers of Mars.
 
