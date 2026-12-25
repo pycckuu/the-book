@@ -13,7 +13,7 @@
 .language-switch:hover, .language-switch:focus-visible { background: #1d6699; color: #fff; }
 
 /* Front page: the promise and the first step come before the cover on a phone. */
-.quarto-title .description, #title-block-header .description { display: none; }
+#title-block-header .description { display: none; }
 .front { display: grid; gap: 1.5rem 2rem; margin: 1rem 0 3rem; }
 .front p { margin: 0; }
 .front .btn-primary { --bs-btn-bg: #1d6699; --bs-btn-border-color: #1d6699; }

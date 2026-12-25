@@ -96,11 +96,10 @@ def write(ax, x, y, text, px, color=INK, **kw):
 
 
 def fit(ax, x, y, text, px, width, **kw):
-    """Text no wider than `width`; returns the size used."""
+    """Text no wider than `width`."""
     t = write(ax, x, y, text, px, **kw)
     wide = t.get_window_extent(ax.figure.canvas.get_renderer()).width
     t.set_fontsize(px * .72 * min(1, width / wide))
-    return px * min(1, width / wide)
 
 
 def cover(lang):
