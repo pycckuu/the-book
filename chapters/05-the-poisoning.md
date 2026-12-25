@@ -140,7 +140,7 @@ For oxygen-sensitive anaerobes, the change could be lethal: damaged enzymes and 
 
 Anoxic habitats remained available in sediments and other places where oxygen supply could not keep up with consumption. Modern anaerobes still occupy such habitats, including waterlogged soils and, much later in life's history, animal guts. Their distribution shows how anoxic refuges work. It does not establish that particular living lineages were expelled from the surface at the GOE and remained confined ever since.
 
-The rise of oxygen unfolded over a long interval. Its consequences are still unfolding. What follows is not the full story, but a tour of important aftershocks: how life uses the poison as an electron acceptor, how it copes with chemical incompatibilities, how captured cyanobacteria became the engines of plants, and how oxygen helped sustain demanding ways of life.
+The rise of oxygen unfolded over a long interval. Its consequences are still unfolding. What follows is not the full story, but a tour of important aftershocks: how life uses the poison as an electron acceptor, how it copes with chemical incompatibilities, and how oxygen helped sustain demanding ways of life. How captured cyanobacteria became the engines of plants is a story for Chapter 7.[^endosymbiosis]
 
 ## The invention of respiration
 
@@ -196,10 +196,6 @@ The gene-expression patterns were varied, not one binary program: different ferm
 
 The measurements support temporal separation in this setting. They do not show that every individual cell follows the same schedule. Time is a compartment too.
 
-## Photosynthesis in a new host
-
-Cyanobacterial photosynthesis later became part of eukaryotic cells through endosymbiosis. The image of plants as houses for cyanobacteria points toward that history, although chloroplasts are integrated organelles.[^markov_houses][^endosymbiosis] Chapter 7 follows how the partners became one cellular system. Here, we will stay with the biochemical problem oxygen creates for nitrogen fixation.
-
 ## The nitrogen bargain
 
 The oxygen problem also helps explain one of the important symbioses in the living world, one that still shapes human civilization. It does not by itself date the origin of that partnership.
@@ -239,7 +235,6 @@ Modern Earth contains both oxygenated and anoxic environments, separated by grad
 - Cyanobacteria learned to split water, accessing an abundant electron donor and releasing oxygen. Its spread threatened oxygen-sensitive metabolisms, but a global census of ancient losses and refuges is unavailable.
 - Photosynthesis and respiration share components in modern cyanobacteria. That overlap helps explain their chemistry; it does not establish which process evolved first.
 - Nitrogenase needs protection from oxygen. Some cyanobacteria separate nitrogen fixation from oxygen production in space or time; measured schedules depend on the organisms and conditions. Root nodules balance that protection with oxygen supply for respiration.
-- Plants and many algae house plastids with cyanobacterial ancestry. These organelles still split water, but their machinery is integrated with the host cell rather than independent of it.
 - Aerobic oxidation can conserve more ATP than fermentation of the same substrate under specified conditions. Oxygen helped support demanding ways of life; a universal ATP multiplier or energetic necessity for complexity is a stronger claim.
 - The rise of oxygen was staggered and uneven. Modern oxic-anoxic gradients illustrate continuing chemical partitioning, rather than a boundary unchanged since the GOE.
 
@@ -308,8 +303,6 @@ Modern Earth contains both oxygenated and anoxic environments, separated by grad
 [^nitrogenase_sensitivity]: Nitrogenase requires protection from oxygen. Fixation can occur in oxygenated environments where organisms control enzyme exposure. The hot-spring mat measurements and the nodule experiment below provide examples; they do not establish one universal concentration threshold or irreversible response for every nitrogenase. [@Steunou2006; @Ott2005; @HowardRees1996]
 
 [^steunou2006]: Anne-Soisig Steunou et al., *PNAS* 103 (2006): 2398-2403, Figs. 2-4 and Methods, used mat samples, transcript assays, oxygen profiles, and acetylene reduction, not continuous individual-cell N$_2$ flux. Their follow-up, "Regulation of nif gene expression and the energetics of N2 fixation over the diel cycle in a hot spring microbial mat," *ISME Journal* 2 (2008): 364-378, reports an early-morning activity peak in its abstract. [doi:10.1073/pnas.0507513103](https://doi.org/10.1073/pnas.0507513103); [doi:10.1038/ismej.2007.117](https://doi.org/10.1038/ismej.2007.117). [@Steunou2006; @Steunou2008]
-
-[^markov_houses]: The houses image is a paraphrased metaphor attributed to Alexander Markov, *Birth of Complexity*, not a verified verbatim quotation or a claim that chloroplasts live independently of their hosts. [@Markov2010]
 
 [^nitrogen_limitation]: David S. LeBauer and Kathleen K. Treseder, "Nitrogen limitation of net primary productivity in terrestrial ecosystems is globally distributed," *Ecology* 89 (2008): 371-379, report a meta-analysis of nitrogen-addition experiments with heterogeneous productivity responses. Nitrogen can be limiting without being the only resource constraint or producing the same response everywhere. Vitousek and Howarth (1991) provide broader review context. [doi:10.1890/06-2057.1](https://doi.org/10.1890/06-2057.1). [@LeBauerTreseder2008; @VitousekHowarth1991]
 
