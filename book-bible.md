@@ -95,7 +95,8 @@ Check before a chapter is done: read the last sentence of each paragraph and the
 
 ## Visual program (simple but frequent)
 - Give each step of an argument that is hard to hold in the head its own picture, placed where the question comes up. The text around it says what to look at.
-- Plot published numbers anew and name the source, or calculate. Do not paste or trace journal figures.
+- Plot published numbers anew, or calculate. Do not paste or trace journal figures.
+- Every figure that shows published numbers ends its caption with the source: author and year linked to the original paper, and a separate link to the data set, code or database entry when one exists. For a compilation, the note also names the original measurements.
 - Line‑drawn figures (zones, ladders, profiles, flux cartoons)
 - Organism reference: Appendix E gathers the recurring organisms and their metabolic roles; extend it when a new organism carries a substantial argument
 - Profile interpretation: use the worked examples in Chapter 8 and the separate Modeling volume; add a callout only when it answers a specific reader question
