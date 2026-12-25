@@ -2,7 +2,9 @@
 title: "The Water Planet"
 ---
 
-Groundwater quality has deteriorated across much of China: in a 2012 national sampling campaign covering nearly 200 cities and regions, more than half of the well samples fell into the two poorest quality classes, and more than 60 percent of Chinese cities rely on groundwater as a major supply, most heavily in the north.[^zheng2016] That combination turns water quality into a national public-health problem.
+For 130 days, water kept flowing through a column of sediment in a laboratory. It still carried oxygen. It no longer carried toluene, the pollutant that bacteria in the column had been feeding on. When the toluene came back, how soon could the column clean the water as fast as before?
+
+We will return to that column near the end of the chapter. Whether polluted groundwater can clean itself depends on answers like that one, and a great deal of it is polluted. In 2012 a national campaign sampled groundwater in nearly 200 cities and regions of China, and more than half of the well samples fell into the two poorest quality classes. More than 60 percent of Chinese cities rely on groundwater as a major supply.[^zheng2016]
 
 What we are running out of is *clean* water -- water whose chemistry is compatible with human life, agriculture, and the ecosystems we depend on. Philippe Van Cappellen, an ecohydrologist at the University of Waterloo who has spent decades studying how water moves through landscapes and what happens to contaminants along the way, puts it plainly: degradation of water quality "is probably the most pervasive global threat to human health and human prosperity."[^vancappellen2016]
 
@@ -10,17 +12,11 @@ And the irony, for a book that has spent nine chapters describing how microbes b
 
 ## The scale of the crisis
 
-The problem is not confined to places with obvious industrial pressure. Canada, a country that most people associate with pristine wilderness and unlimited fresh water, carries its own version of the disease. Van Cappellen is blunt about this: when he moved to Canada, he noticed "this perception that there is so much water we really shouldn't really worry about it."[^vancappellen2016] The perception is wrong. Canada may have access to as much as 20 percent of the world's stock of surface freshwater, but most Canadians live in the south, where only a minority of the country's renewable freshwater is found.[^canada_water] Water-quality pressures still accumulate where people, farms, and industry concentrate. Even Lake Erie -- among the most studied bodies of fresh water on the continent -- harbors a surprise: the phosphorus fueling its algal blooms does not come only from rivers and other external inputs. A long-term mass balance of the Lake St. Clair-Lake Erie system implies that in-lake processes, which may include release from bottom sediments, shoreline erosion, and resuspension, add roughly a quarter of the total phosphorus input.[^bocaniov2023]
+Canada has a reputation for wilderness and unlimited fresh water. When Van Cappellen moved there, he noticed "this perception that there is so much water we really shouldn't really worry about it."[^vancappellen2016] The perception is wrong. The country may have access to as much as 20 percent of the world's surface freshwater, but most Canadians live in the south, with only a minority of the renewable supply.[^canada_water] Even Lake Erie, among the most studied lakes on the continent, harbors a surprise. The phosphorus that feeds its algal blooms does not come only from rivers and other outside sources. A long-term balance for Lake St. Clair and Lake Erie together implies that roughly a quarter of the total comes from processes within the two lakes. Release from bottom sediments, resuspension and shoreline erosion are candidates.[^bocaniov2023]
 
 The field that studies these problems has a name: ecohydrology. And it has undergone its own quiet revolution. Where it once focused on natural ecosystems -- how water moves through forests, wetlands, and pristine aquifers -- it has shifted to what Van Cappellen calls "socio-ecological systems where humans are an integral part."[^vancappellen2016] The pristine system is increasingly a fiction. Humans are not an external perturbation to the water cycle. We are in it, at every scale, from the nitrogen we spread on fields to the pharmaceuticals that pass through our bodies and into the sewage stream and on into rivers and groundwater.
 
 ## What microbes have to do with it
-
-Chapter 1 separated the energy a reaction can supply from the rate at which a cell can obtain it. Chapters 2 through 7 followed the environments, metabolisms and partnerships that make those exchanges possible. Chapter 8 expressed their material balances mathematically, and Chapter 9 showed why favorable chemistry alone cannot determine community activity. Water quality brings those questions together: what can react, how fast, and with what consequences for the water leaving a system?
-
-All of that machinery -- every equation, every sidebar, every porewater profile -- describes what happens when organic matter and oxidants meet in the presence of microbial communities.
-
-Water treatment is the same problem.
 
 A contaminated aquifer is a reactor. The contaminants are electron donors or acceptors (or both). The indigenous microbial community is the catalyst. The question "Will this aquifer clean itself?" is the same question we have been asking about sediments since Chapter 8: What reactions are thermodynamically favorable? Are they kinetically accessible? Can transport deliver reactants and remove products fast enough to sustain the process? The same logic extends to the coast, where groundwater seeping through sediments into the ocean carries nutrient loads that in some regions rival what rivers deliver -- a hidden flux, underground and invisible, governed by the same redox reactions we have been studying throughout this book.[^slomp2004] Submarine groundwater discharge can contribute as much nitrogen and phosphorus to coastal zones as all riverine inputs combined in some regions.[^slomp2004_detail]
 
@@ -48,9 +44,9 @@ RTMs handle this coupling naturally. They solve the conservation equation for ea
 
 RTMs become powerful diagnostic tools at this point. Given a measured porewater profile, an RTM can infer the biogeochemical reaction rates consistent with it, subject to the chosen model structure and assumptions.
 
-The pulse experiment in Chapter 8 gives a small example of this inference problem. A lower outlet peak can reflect spreading; reduced export can reflect transformation or material still stored inside. Before crediting microbes with purification, we must match the measured quantity to the model and account for what remains in the system.
+How much can we tell from the water that leaves a column? Try it first where we can account for everything, in a calculation.
 
-From the moment the pulse starts, collect the water leaving Chapter 8's meter-long column. At the mean flow velocity, water crosses that meter in 100,000 seconds. Close the bottle at that moment. Every reaction is switched off, yet the bottle holds only 47.9 percent of the dose. Where is the rest?
+Take the meter-long column of Chapter 8 and send a pulse of a dissolved substance into it. From that moment, collect the water that leaves. At the mean flow velocity, water crosses that meter in 100,000 seconds. Close the bottle at that moment. Every reaction is switched off, yet the bottle holds only 47.9 percent of the dose. Where is the rest?
 
 The other 52.1 percent is still in the column. Keep collecting to 600,000 seconds and nearly the whole dose comes out. The column looked like a purifier because we closed the bottle too early.
 
@@ -136,7 +132,7 @@ Microbes respond to their environment by regulating gene expression, changing th
 
 In a contaminated aquifer, this means that the microbial community is not a fixed parameter. It adapts. Introduce a new electron donor (a hydrocarbon plume, for instance), and the community restructures around it. Remove the donor, and the community shifts again. The timescale of this restructuring -- days to months for metabolic switching, months to years for community composition changes -- is comparable to the timescales of contaminant transport, which means biology and transport are coupled, not independent.
 
-Sometimes the microbes simply wait. In one laboratory column, bacteria that eat toluene went 130 days without it, in flowing water that still carried oxygen. Near the inlet, their numbers held. When the toluene returned, the column was cleaning at full strength again within a quarter of a day.[^mellage2015] A model in which starving cells die at a steady rate can match the toluene balance and still be wrong about the cells. The modeling guide in the companion volume works through this case.
+Sometimes the microbes simply wait. Remember the laboratory column that went 130 days without toluene? Near the inlet there was nothing to rebuild. Bacterial numbers there had held. When the toluene returned, the column was cleaning at full strength again within a quarter of a day.[^mellage2015] A model in which starving cells die at a steady rate can match the toluene balance and still be wrong about the cells. The modeling guide in the companion volume works through this case.
 
 Whether fixed-community kinetics are adequate depends on the disturbance and the timescale of interest. When adaptation changes the reactions fast enough to affect contaminant transport, the model must represent that response or account for its uncertainty. Additional detail alone does not establish a better prediction.
 
@@ -144,37 +140,13 @@ We are not there yet. As Arndt and colleagues noted, the mechanistic understandi
 
 ## From accounting to prediction
 
-Canada provides one setting for these questions, alongside the many other regions where water quality depends on coupled hydrology, chemistry and biology. Van Cappellen connects the scientific problem with a practical aim: making clean water more available.[^vancappellen2016]
-
-
-
-
-
 The scientific tools to address these challenges exist. RTMs can test hypotheses about contaminant fate and, once calibrated and checked against site data, forecast it under stated assumptions. Microbial ecology can identify the organisms doing the work. Geochemistry can characterize the reactions. Isotope proxies can track the sources.
 
 Return to Lake Erie. Draw a boundary around the water of two lakes, St. Clair and Erie. From 2003 to 2016, an average of about 11,700 metric tons of phosphorus a year crossed it from outside. The balance closes only if processes within the lakes added about 3,800 tons a year more.[^bocaniov2023]
 
+The balance tells a forecast what it has to explain. It does not supply the forecast. That takes a model, and a test against lake observations that were not used to fit it.
+
 Now move the boundary to take in the bottom mud. Phosphorus stirred up from the bed no longer counts as an arrival; it was inside all along. Phosphorus from an eroding shoreline still does. The lake has not changed, only the question we put to it. A plan to cut river loads needs the first boundary to see what else feeds the water, and the second to ask how long the mud can keep supplying it.
-
-The balance tells a forecast what it has to explain. It does not supply the forecast. That takes a model of the exchange between mud and water, and a test against lake observations that were not used to fit it.
-
-## The 4.5-billion-year operating manual
-
-We began this book with a fracture-water population 2.8 kilometers underground. Its conditional turnover estimate was 45 to 300 years, not an observed schedule of individual division, and its chemistry was energy-rich. The dominant organism, *Candidatus* Desulforudis audaxviator, was not a curiosity. It showed how geological chemistry could support life far from sunlight, while reminding us to distinguish available energy from the rate of biological activity.[^deep-life-ch10]
-
-Since then, we have followed energy budgets, microbial reactions and partnerships into the cycling of carbon, nitrogen and sulfur. We have built a mathematical framework of conservation balances, transport and rate laws, and met methanogens in deep water, sulfate reducers in sediment, phototrophs in mats, and the partners inside eukaryotic cells. Their settings differ; each requires an account of material supply, reaction and exchange.
-
-The story has a single through-line: **life is a way of harvesting chemical gradients, and the harvesting reshapes the gradients, which reshapes the opportunities for life.**
-
-The feedback loop has been running for more than 3.4 billion years, and possibly longer. It oxygenated the atmosphere. It drew down CO$_2$ through weathering and biological sequestration, and released it through degassing and organic matter oxidation. It created the redox structure of sediments and soils. It still operates in every aquifer, every ocean margin, every wetland, every wastewater treatment plant.
-
-The 4.5-billion-year story we have told is not just history. It is the operating manual for the planet we live on.
-
-The microbes that built this world are still running it. They are central to Earth's carbon cycle[^falkowski2008] and participate in the cycling of nitrogen, sulfur, and most other biologically active elements. The continental subsurface alone may harbor billions of tons of carbon in microbial biomass -- a hidden world operating on geological timescales.[^magnabosco2018_water] They operate in the dark, in the cold, in conditions few larger organisms can tolerate. And they respond to thermodynamic and kinetic constraints with a precision that, once you learn to read it, looks almost like engineering.
-
-Understanding them is not optional. It is not a curiosity for specialists. It is essential -- for predicting climate, for managing water, for designing treatment systems that work with biology rather than against it.
-
-The evidence from that fracture still asks what life requires. The question is whether we are listening.
 
 ## Takeaway
 
@@ -199,8 +171,6 @@ The evidence from that fracture still asks what life requires. The question is w
 
 [^vancappellen2016]: Philippe Van Cappellen, interview with Research2Reality, "We Need to Keep It Clean... Or Else" (18 December 2014), interview transcript and article. Quotations in this chapter follow his transcript wording; other statements are paraphrased. [@VanCappellen2014interview]
 
-[^falkowski2008]: Paul G. Falkowski, Tom Fenchel, and Edward F. DeLong, "The Microbial Engines That Drive Earth's Biogeochemical Cycles," *Science* 320 (2008): 1034--1039. [@Falkowski2008]
-
 [^canada_water]: Statistics Canada, *Freshwater Supply and Demand in Canada* (2010). Statistics Canada notes that Canada may have access to as much as 20% of the world's stock of surface freshwater, but that 98% of Canadians live in the south, which accounts for only 38% of the country's renewable freshwater. [@StatsCan2010Water]
 
 [^slomp2004_detail]: Caroline P. Slomp and Philippe Van Cappellen, "Nutrient inputs to the coastal ocean through submarine groundwater discharge: Controls and potential impact," *Journal of Hydrology* 295 (2004): 64--86. Submarine groundwater discharge is now recognized as a major, previously underappreciated pathway for delivering nutrients and contaminants to coastal waters. [@Slomp2004]
@@ -210,8 +180,6 @@ The evidence from that fracture still asks what life requires. The question is w
 [^arndt2013_detail]: Sandra Arndt et al., "Quantifying the Degradation of Organic Matter in Marine Sediments: A Review and Synthesis," *Earth-Science Reviews* 123 (2013): 53--86. Comprehensive review of organic matter degradation kinetics and the challenges of parameterizing reactivity in sediment models. [@Arndt2013]
 
 [^leal2015_stiff]: Allan M. M. Leal, Martin J. Blunt, and Tara C. LaForce, "A chemical kinetics algorithm for geochemical modelling," *Applied Geochemistry* 55 (2015): 46--61. [@Leal2015]
-
-[^magnabosco2018_water]: Cara Magnabosco et al., "The biomass and biodiversity of the continental subsurface," *Nature Geoscience* 11 (2018): 707--717. [@Magnabosco2018]
 
 [^molins2025]: Sergi Molins et al., "Alquimia v1.0: a generic interface to biogeochemical codes - a tool for interoperable development, prototyping and benchmarking for multiphysics simulators," *Geoscientific Model Development* 18 (2025): 3241--3263. Alquimia was designed to let multiphysics codes use mature geochemical engines without bespoke rewrites for every coupling. [@Molins2025]
 
@@ -250,5 +218,3 @@ The evidence from that fracture still asks what life requires. The question is w
 [^haima2025]: Yuanyuan Wang et al., "Unveiling the dynamic viral landscape across developmental stages of cold seep ecosystems: Implications for global marine biogeochemistry," *Journal of Hazardous Materials* 494 (2025): 138594, [doi:10.1016/j.jhazmat.2025.138594](https://doi.org/10.1016/j.jhazmat.2025.138594). The [author abstract indexed in PubMed](https://pubmed.ncbi.nlm.nih.gov/40367785/) describes a metagenomic comparison of seep stages and predicted metabolic genes. The citation supports potential functions rather than measured viral contributions to elemental fluxes. [@HaimaColdSeep2025]
 
 [^hazard2025]: Christina Hazard, Karthik Anantharaman, Luke S. Hillary, Uri Neri, Simon Roux, Gareth Trubl, Kurt Williamson, Jennifer Pett-Ridge, Graeme W. Nicol, and Joanne B. Emerson, "Beneath the surface: Unsolved questions in soil virus ecology," *Soil Biology and Biochemistry* 205 (2025): 109780, [doi:10.1016/j.soilbio.2025.109780](https://doi.org/10.1016/j.soilbio.2025.109780), Sections 2, 5, 6, 8, and 9 and Table 1. This perspective distinguishes viral abundance, infection, gene predictions, and effects on carbon persistence, identifying measurements needed to connect them. [@Hazard2025]
-
-[^deep-life-ch10]: Li-Hung Lin et al., "Long-Term Sustainability of a High-Energy, Low-Diversity Crustal Biome," *Science* 314 (2006): 479 to 482, especially Table 2 and p. 482, [doi:10.1126/science.1127376](https://doi.org/10.1126/science.1127376); Dylan Chivian et al., "Environmental Genomics Reveals a Single-Species Ecosystem Deep Within Earth," *Science* 322 (2008): 275 to 278, especially Fig. 1 and pp. 276 to 277, [doi:10.1126/science.1155495](https://doi.org/10.1126/science.1155495). Turnover is an assumption-dependent population estimate; genome-based capabilities and fluid-sample dominance are not direct observations of individual division. [@Lin2006; @Chivian2008]

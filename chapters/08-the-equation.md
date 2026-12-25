@@ -2,15 +2,13 @@
 title: "Modeling the Invisible"
 ---
 
-Imagine a sediment core in front of you. You want to know where oxygen can reach and where methane might escape. The drawing offers a first clue: three curves, for oxygen, sulfate, and methane. Concentration runs along the x-axis; depth below the sediment-water interface increases downward along the y-axis. This is an imagined marine sediment, a thought experiment drawn with smooth analytic functions rather than measurements from a core.
+Rasmussen and Jørgensen spent a year measuring oxygen in mud from Aarhus Bay in Denmark. In winter it reached 5.1 mm below the surface. In summer it reached only 1.2 mm.[^rasmussen1992_eq] Did less oxygen arrive in summer? Did the mud use it up faster? Could it have been both?
 
-In the sketch, oxygen falls steeply below the interface. Sulfate stays high near the surface and declines farther down. Methane rises from below. The relative scales show a possible arrangement, not concentrations or detection limits measured at a particular site.
+Now follow oxygen, sulfate and methane down through an imagined sediment, in the sketch below. Depth increases down the page, and each substance has its own horizontal scale. Stretch the scale for methane, and the point where its curve crosses the sulfate curve moves. Redrawing the graph has not moved a single molecule. What would it take to move the zone in the mud where sulfate and methane meet?
 
 ![Schematic. The curves are smooth functions, not measurements or solutions of a reaction-transport balance, so their curvature does not show where a substance is produced or consumed. Each has its own relative scale. The point where sulfate and methane cross illustrates a transition; it does not locate a measured sulfate-methane transition.](../sources/img/ch8_porewater_profile.png){#fig-porewater-profile}
 
-The sketch places sulfate falling and methane rising around a transition horizon. In a measured core, we would locate the sulfate-methane transition from actual concentrations and the processes that connect them, not from the crossing of separately scaled curves. Neither its width nor its reaction rate can be read from this drawing.
-
-A familiar biological explanation is anaerobic oxidation of methane by archaea associated with sulfate-reducing bacteria. One balanced net reaction is:
+Biology offers a familiar explanation for that zone: anaerobic oxidation of methane by archaea associated with sulfate-reducing bacteria. One balanced net reaction is:
 
 $$
 \text{CH}_4 + \text{SO}_4^{2-} \longrightarrow \text{HCO}_3^- + \text{HS}^- + \text{H}_2\text{O}
@@ -120,9 +118,11 @@ Use $L=0.03$ m, $D_s=10^{-9}$ m$^2$/s, $k=10^{-5}$ s$^{-1}$, $\phi=0.8$, and $C_
 
 At first, oxygen accumulates while diffusion feeds the surface layers and the sink consumes it. The profiles approach the dashed steady curve, where inward supply balances consumption. This calculation follows oxygen alone. The sulfate and methane in our opening sketch must wait until several species share the ledger.
 
-The companion calculation compares its profile with this independent solution and checks the material balance as its spatial and time resolution improve. That tests the numerical calculation. Whether first-order consumption describes a real core requires observations from that core; the Modeling volume gives the verification methods.
+Solving the equation correctly is one task. Choosing the right equation for a real core is another, and only observations from that core can settle it.
 
-A steady profile alone identifies $k/D_s$, not $k$ and $D_s$ separately. Imagine two versions of this same slab, with the same surface concentration, porosity and lower boundary. In the second, multiply both diffusivity $D_s$ and the consumption coefficient $k$ by two. The steady concentration profile is unchanged, although the inward flux doubles and the transient response is faster. More points on that same steady curve would not distinguish the two explanations. An independent diffusivity, flux or transient observation adds different information. The companion fit therefore estimates only the ratio from clearly labeled synthetic observations. Its separate measured-data exercise asks which archived flux corresponds to the model and whether the data version is reproducible. Solving the equation correctly and choosing it for a core remain different tasks.
+Here is a puzzle. Two versions of our slab have exactly the same steady oxygen profile, yet one consumes twice as much oxygen as the other. What would you measure to tell them apart?
+
+In the second version we doubled both the diffusivity $D_s$ and the consumption coefficient $k$. The surface concentration, the porosity and the sealed bottom stayed the same. A steady profile depends only on the ratio $k/D_s$, and the ratio has not changed. You could spend all day measuring oxygen at more depths and never see a difference. Measure what crosses the surface instead: the same slope now carries twice the flux. An independent value of $D_s$ would also separate the two, and so would watching how fast the profile settles.
 
 ## What reacts: rate expressions
 
@@ -162,9 +162,47 @@ $$
 
 Kinetics times thermodynamics. Supply times demand times feasibility. Let $r$ denote reaction progress on a stated volume basis. The substrate-only expressions give a positive forward rate; with an energetic factor, the net rate may be signed. For species $j$, $R_j=\nu_j r$ when $r$ is per bulk sediment volume, or $R_j=\phi\nu_j r$ when it is per porewater volume. The stoichiometric coefficient $\nu_j$ is negative for a reactant and positive for a product. $V_{\max}$ and $k_{\max}[B]$ must have the units of $r$. A positive respiration rate is not itself a positive source of oxygen. The biomass-specific rate constant $k_{\max}$ is distinct from the oxygen pilot's first-order $k$.
 
+## Coupling: one organism's waste is another's substrate
+
+The oxygen example let us follow a single ledger. A real sediment does not stop at three independent species obeying three independent equations. Dozens of species are linked by shared reactions. A product of one reaction can become the reactant of the next.
+
+When aerobic respiration consumes oxygen and organic carbon, it produces CO$_2$ and water. The CO$_2$ affects pH, which affects carbonate equilibria, which affects calcium concentrations. When sulfate reduction consumes sulfate and organic carbon, it produces sulfide. The sulfide reacts with dissolved iron to precipitate iron sulfide minerals. The iron came from the dissolution of iron oxides, which was mediated by iron-reducing bacteria, which were competing with sulfate reducers for the same organic carbon.
+
+Every reaction feeds into every other reaction through the shared pool of chemical species. This coupling is what makes a sediment column behave like an ecosystem rather than a collection of independent reactions.
+
+In the conservation equation, coupling appears naturally. Each species has its own equation, with its own transport terms and its own reaction terms. But the reaction terms for different species share parameters: the rate of sulfate consumption appears (with a stoichiometric coefficient) in both the sulfate equation and the sulfide equation. The rate of organic matter oxidation appears in the equations for oxygen, sulfate, methane, dissolved inorganic carbon (DIC), alkalinity, and ammonium. The equations are not independent. They are a coupled system, and they must be solved simultaneously.
+
+This is what reaction-transport models do.[^steefel2005] Classic early-diagenetic models already used this strategy to couple carbon, oxygen, nitrogen, sulfur, iron, and manganese in a single redox-stratified sediment column.[^vancappellen1996_eq] They solve the coupled system -- all the conservation equations, all the transport terms, all the rate expressions -- simultaneously, in space and time. The output is a set of profiles: concentration as a function of depth (and time, if the system is not at steady state).
+
+## The porewater profile, explained
+
+Return to the sketch of oxygen, sulfate and methane. We can now read its three curves.
+
+**Oxygen drops steeply** where net demand competes with resupply. Aerobic organic-matter respiration can contribute, but reduced inorganic compounds, sulfur oxidation linked to cable bacteria, and fauna can also matter. The O$_2$ profile alone does not apportion these sinks. A diffusion-only surface flux should be compared with diffusive oxygen uptake, rather than automatically equated with total chamber uptake.[^oxygen_sinks_eq] In the first-order example, a thin oxygen profile reflects the ratio $k/D_s$ and a stated boundary condition, not a unique biological mechanism.
+
+So what thinned the oxygen layer in Aarhus Bay? Oxygen in the bottom water fell from full air saturation in winter to 23 percent of it in summer. The mud could potentially respire faster in summer, but less oxygen was there to respire. The two changes pulled in opposite directions, and the flow of oxygen diffusing into the mud varied little over the year.[^rasmussen1992_eq] The thickness of the layer alone would never have told us that.
+
+**Sulfate declines gradually** in this sketch. Seawater sulfate can start at much higher concentrations than oxygen, but concentration alone does not establish a universally smaller rate constant for sulfate reduction. Both supply and net consumption shape a measured profile; the typical seawater concentrations provide context, not measurements represented by this drawing.[^millero2013] Under steady, constant-coefficient diffusion with a positive consumption rate $q$, the relation is $D_s C_{xx}=q$. Curvature can then constrain net consumption if $D_s$ is known. Advection, variable porosity, nonlocal exchange and changing concentrations alter that interpretation.[^berner1980]
+
+**Methane rises from below** in the sketch, suggesting a deeper source such as methanogenesis in sulfate-depleted sediment. Methane diffuses upward, toward lower concentrations. At the sulfate-methane transition zone, it meets the descending sulfate, and the anaerobic oxidation of methane (AOM) consortium consumes both.[^knittel2009] In a measured profile, the width of the overlap zone can constrain reaction relative to transport, given actual concentrations, transport coefficients and boundary conditions. The graphical crossing in this sketch supplies none of those constraints. The classic AOM consortium illustrates a syntrophic partnership: archaea and bacteria associated in methane oxidation under a limited energy budget. This example does not establish an obligatory partnership for every methane-oxidation pathway.[^knittel2009] The same coupled reaction-transport logic has been used to estimate methane escape from passive and active continental margins, where small changes in bioenergetics or transport shift the seafloor methane flux substantially.[^dale2008_eq]
+
+Now we can calculate the lower part of that picture. Take the upper four meters of an imagined marine sediment. Each year, every square meter receives 1 mol of slowly decaying organic carbon. At the surface, sulfate stays at 28 mmol/L, as in seawater, and methane at zero. At four meters diffusion stops, but burial still carries solids and porewater deeper. We look for the steady profiles. Three reactions share the ledger. While sulfate is plentiful, sulfate reducers take most of the carbon; as it runs short, more goes to methanogens. Where methane meets sulfate, anaerobic oxidation consumes both.[^coupled_ch8]
+
+![Calculated. Sulfate and methane for three supplies of organic carbon: 0.5, 1 and 2 mol per square meter per year. Dashed lines mark the depth where the two concentrations are equal; methane oxidation is fastest within a few centimeters of it. The parameters are illustrative, and oxygen is not part of the calculation.](../sources/img/ch8_coupled_profiles.png){#fig-coupled-profiles}
+
+In the middle panel, the two concentrations become equal at about 90 centimeters. This time nobody drew the crossing. The balances put it there.
+
+Now take the question from the start of the chapter and double the supply of organic matter. The boundary climbs to about 35 centimeters. The sediment now consumes nearly twice as much sulfate. It can come only from above, almost entirely by diffusion, so the concentration falls more steeply with depth. Halve the supply instead, and sulfate stays above methane through all four meters.
+
+When the supply doubles, almost all the extra carbon goes to methanogens, and methane production triples. How much of the methane escapes? In all three cases, less than one percent reaches the water above. From the middle case to the doubled one that share even falls, from about 0.10 to 0.07 percent. Does that make the sea floor a smaller source? No. Each square meter now releases about 0.48 mmol of methane a year, twice the 0.24 of the middle case. Switch off methane oxidation in the middle case, and about nine tenths gets out. Porewater carries the rest below four meters.
+
+These depths belong to our imagined sediment. We chose its carbon supply, decay rate and burial speed. Let the carbon decay twice as fast, and the boundary in the middle case disappears from the upper four meters. The calculation leaves out sulfide and gas bubbles, and it assumes a few hundred meters of water overhead, enough pressure to keep the methane dissolved. A real core would need its own supply, transport and reaction rates.
+
+A measured profile can become a test of this bookkeeping. Transport and reactions together shape its gradients and curvature.
+
 ## Let the water move
 
-The oxygen example held its supply at a surface. Now imagine a different experiment: a short pulse of a dissolved substance enters a water-saturated column. Collect the water leaving the far end. A concentration curve rises, reaches a peak, and falls. This is a thought experiment, with synthetic results. What would its shape tell us?
+In our oxygen calculation the water stood still. What changes when it flows through the pores? Imagine a different experiment: a short pulse of a dissolved substance enters a water-saturated column. Collect the water leaving the far end. A concentration curve rises, reaches a peak, and falls. This is a thought experiment, with synthetic results. What would its shape tell us?
 
 Flow carries the substance forward. Different paths through the pore network spread it along the direction of flow. We represent that spreading, together with molecular diffusion, by one longitudinal coefficient $D_L$. This is a combined transport coefficient, distinct from the sediment diffusivity $D_s$ in the oxygen example. It does not include porosity.
 
@@ -191,42 +229,6 @@ The reactive outlet curve also peaks earlier. That does not mean the water flows
 A numerical method can spread a pulse as well as transport it. Refining the spatial and time resolution helps distinguish that numerical effect from the physical spreading we chose to model. The Modeling volume gives the checks; Appendix B summarizes the governing balances and their assumptions.
 
 [^ad_boundary_ch8]: M. Th. van Genuchten and J. C. Parker, "Boundary Conditions for Displacement Experiments through Short Laboratory Soil Columns," *Soil Science Society of America Journal* 48 (1984): 703-708. The paper distinguishes resident and flux concentrations and compares finite-column boundary formulations; it does not establish a universal aquifer boundary. [@vanGenuchtenParker1984]
-
-## Coupling: one organism's waste is another's substrate
-
-The single-species examples let us follow one ledger at a time. A real sediment does not stop at three independent species obeying three independent equations. Dozens of species are linked by shared reactions. A product of one reaction can become the reactant of the next.
-
-When aerobic respiration consumes oxygen and organic carbon, it produces CO$_2$ and water. The CO$_2$ affects pH, which affects carbonate equilibria, which affects calcium concentrations. When sulfate reduction consumes sulfate and organic carbon, it produces sulfide. The sulfide reacts with dissolved iron to precipitate iron sulfide minerals. The iron came from the dissolution of iron oxides, which was mediated by iron-reducing bacteria, which were competing with sulfate reducers for the same organic carbon.
-
-Every reaction feeds into every other reaction through the shared pool of chemical species. This coupling is what makes a sediment column behave like an ecosystem rather than a collection of independent reactions.
-
-In the conservation equation, coupling appears naturally. Each species has its own equation, with its own transport terms and its own reaction terms. But the reaction terms for different species share parameters: the rate of sulfate consumption appears (with a stoichiometric coefficient) in both the sulfate equation and the sulfide equation. The rate of organic matter oxidation appears in the equations for oxygen, sulfate, methane, dissolved inorganic carbon (DIC), alkalinity, and ammonium. The equations are not independent. They are a coupled system, and they must be solved simultaneously.
-
-This is what reaction-transport models do.[^steefel2005] Classic early-diagenetic models already used this strategy to couple carbon, oxygen, nitrogen, sulfur, iron, and manganese in a single redox-stratified sediment column.[^vancappellen1996_eq] They solve the coupled system -- all the conservation equations, all the transport terms, all the rate expressions -- simultaneously, in space and time. The output is a set of profiles: concentration as a function of depth (and time, if the system is not at steady state).
-
-## The porewater profile, explained
-
-Return to the profile that opened this chapter. We can now read it.
-
-**Oxygen drops steeply** where net demand competes with resupply. Aerobic organic-matter respiration can contribute, but reduced inorganic compounds, sulfur oxidation linked to cable bacteria, and fauna can also matter. The O$_2$ profile alone does not apportion these sinks. A diffusion-only surface flux should be compared with diffusive oxygen uptake, rather than automatically equated with total chamber uptake.[^oxygen_sinks_eq] In the first-order example, a thin oxygen profile reflects the ratio $k/D_s$ and a stated boundary condition, not a unique biological mechanism.
-
-**Sulfate declines gradually** in this sketch. Seawater sulfate can start at much higher concentrations than oxygen, but concentration alone does not establish a universally smaller rate constant for sulfate reduction. Both supply and net consumption shape a measured profile; the typical seawater concentrations provide context, not measurements represented by this drawing.[^millero2013] Under steady, constant-coefficient diffusion with a positive consumption rate $q$, the relation is $D_s C_{xx}=q$. Curvature can then constrain net consumption if $D_s$ is known. Advection, variable porosity, nonlocal exchange and changing concentrations alter that interpretation.[^berner1980]
-
-**Methane rises from below** in the sketch, suggesting a deeper source such as methanogenesis in sulfate-depleted sediment. Methane diffuses upward, toward lower concentrations. At the sulfate-methane transition zone, it meets the descending sulfate, and the anaerobic oxidation of methane (AOM) consortium consumes both.[^knittel2009] In a measured profile, the width of the overlap zone can constrain reaction relative to transport, given actual concentrations, transport coefficients and boundary conditions. The graphical crossing in this sketch supplies none of those constraints. The classic AOM consortium illustrates a syntrophic partnership: archaea and bacteria associated in methane oxidation under a limited energy budget. This example does not establish an obligatory partnership for every methane-oxidation pathway.[^knittel2009] The same coupled reaction-transport logic has been used to estimate methane escape from passive and active continental margins, where small changes in bioenergetics or transport shift the seafloor methane flux substantially.[^dale2008_eq]
-
-Now we can calculate the lower part of that picture. Take the upper four meters of an imagined marine sediment. Each year, every square meter receives 1 mol of slowly decaying organic carbon. At the surface, sulfate stays at 28 mmol/L, as in seawater, and methane at zero. At four meters diffusion stops, but burial still carries solids and porewater deeper. We look for the steady profiles. Three reactions share the ledger. While sulfate is plentiful, sulfate reducers take most of the carbon; as it runs short, more goes to methanogens. Where methane meets sulfate, anaerobic oxidation consumes both.[^coupled_ch8]
-
-![Calculated. Sulfate and methane for three supplies of organic carbon: 0.5, 1 and 2 mol per square meter per year. Dashed lines mark the depth where the two concentrations are equal; methane oxidation is fastest within a few centimeters of it. The parameters are illustrative, and oxygen is not part of the calculation.](../sources/img/ch8_coupled_profiles.png){#fig-coupled-profiles}
-
-In the middle panel, the two concentrations become equal at about 90 centimeters. This time nobody drew the crossing. The balances put it there.
-
-Now take the question from the start of the chapter and double the supply of organic matter. The boundary climbs to about 35 centimeters. The sediment now consumes nearly twice as much sulfate. It can come only from above, almost entirely by diffusion, so the concentration falls more steeply with depth. Halve the supply instead, and sulfate stays above methane through all four meters.
-
-When the supply doubles, almost all the extra carbon goes to methanogens, and methane production triples. How much of the methane escapes? In all three cases, less than one percent reaches the water above. From the middle case to the doubled one that share even falls, from about 0.10 to 0.07 percent. Does that make the sea floor a smaller source? No. Each square meter now releases about 0.48 mmol of methane a year, twice the 0.24 of the middle case. Switch off methane oxidation in the middle case, and about nine tenths gets out. Porewater carries the rest below four meters.
-
-These depths belong to our imagined sediment. We chose its carbon supply, decay rate and burial speed. Let the carbon decay twice as fast, and the boundary in the middle case disappears from the upper four meters. The calculation leaves out sulfide and gas bubbles, and it assumes a few hundred meters of water overhead, enough pressure to keep the methane dissolved. A real core would need its own supply, transport and reaction rates.
-
-A measured profile can become a test of this bookkeeping. Transport and reactions together shape its gradients and curvature.
 
 ## One equation, all scales
 
@@ -269,9 +271,11 @@ These are real limitations, and we state them here so that the equation earns no
 - The conservation law carries across scales: the same accounting principle -- the amount inside changes by what enters, minus what leaves, plus what reactions make, minus what they consume -- applies whether the system is a sediment pore, an aquifer, or the global ocean. The transport operators and closure terms change, but the framework is portable.
 - The model assumes steady-state biology, effective rate constants, continuum averaging, and one-dimensionality. These assumptions define the current frontier; relaxing them is the work of the next generation of models.
 
-Continue with the oxygen exercises and worked answers in the separate [Modeling volume](https://pycckuu.github.io/the-book/modeling-en.pdf). Try each exercise before reading its solution.
+Continue with the oxygen exercises and worked answers in the separate [Modeling volume](https://pycckuu.github.io/the-book/modeling-en.pdf). Try each exercise before reading its solution. The volume also shows how to verify a numerical solution, why a fit to a steady profile recovers only $k/D_s$, and how to match a measured flux to the model.
 
 [^berner1980]: Robert A. Berner, *Early Diagenesis: A Theoretical Approach* (Princeton University Press, 1980). The conservation equation framework for sediment geochemistry. [@Berner1980Early]
+
+[^rasmussen1992_eq]: Hanne Rasmussen and Bo Barker Jørgensen, "Microelectrode Studies of Seasonal Oxygen Uptake in a Coastal Sediment: Role of Molecular Diffusion," *Marine Ecology Progress Series* 81 (1992): 289--303, [doi:10.3354/meps081289](https://doi.org/10.3354/meps081289). Oxygen in the bottom water ranged from 100 percent air saturation in winter to 23 percent in summer. [@RasmussenJorgensen1992]
 
 [^fick1855]: Adolf Fick, "Ueber Diffusion," *Annalen der Physik* 170 (1855): 59–86. [@Fick1855]
 
