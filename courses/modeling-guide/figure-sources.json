@@ -85,15 +85,21 @@
     },
     {
       "path": "figures/en/saturation-rate-and-depletion.png",
-      "sha256": "b6d9bbf8d8483144d31878b09871d5d6a59d41ed111ac43ca6ab61afbf53b473"
+      "sha256": "5618ad5c61e4b8f4d9ea116b71ef42d099680b746735748375e761a4e2e2c105",
+      "script": "sources/figures/fig_guide_saturation.py",
+      "support": "Exact rate laws evaluated on a dense grid; markers are the saved rate table; low/high snapshots and references on 401 common times."
     },
     {
       "path": "figures/en/energy-state-and-availability.png",
-      "sha256": "8a847bf8ed1933b53f62258067c46fd9113d80e1eaeedd0770bf34e221dc5f62"
+      "sha256": "05734b70055f798c9a276992c61104f2a5a43e4415c33fc8f23c52eb3e6d265c",
+      "script": "sources/figures/fig_guide_energy_state.py",
+      "support": "Forward run, 100 s native endpoints; independent c_A, c_B and G_ex references on 401 common snapshots."
     },
     {
       "path": "figures/en/energy-gross-net-and-power.png",
-      "sha256": "54afc7ed047af9ad1bcbd9b32c2f338b1c21c955aaa827f0f330a962cc2e5713"
+      "sha256": "d7b8c047a730ad3439ede55bbe0ca4f7e844d774b0150fe7bfc825a166d23247",
+      "script": "sources/figures/fig_guide_energy_power.py",
+      "support": "Forward run, 100 s native endpoints; cumulative conversions include t = 0, power starts at 100 s."
     },
     {
       "path": "figures/ru/oxygen-depth-profiles.png",
@@ -107,23 +113,33 @@
     },
     {
       "path": "figures/ru/saturation-rate-and-depletion.png",
-      "sha256": "e0d198c04d53f1cc1175c7447c29529094c3ba09bdfc41cb9f449aacb5a98aaf"
+      "sha256": "0dd4444f2725d4d813700bb7ecc6f378a27bf1e161ed279253be5008c8d95761",
+      "script": "sources/figures/fig_guide_saturation.py",
+      "support": "Exact rate laws evaluated on a dense grid; markers are the saved rate table; low/high snapshots and references on 401 common times."
     },
     {
       "path": "figures/ru/energy-state-and-availability.png",
-      "sha256": "ef52f41a24c6dfb803c2600db9027fc959bc4f76cbba2d540645df4ab69e7224"
+      "sha256": "852c34a7743ea2133ec308eaf1fb19eb76fef52b2224dd5a1337bea3cdfb6486",
+      "script": "sources/figures/fig_guide_energy_state.py",
+      "support": "Forward run, 100 s native endpoints; independent c_A, c_B and G_ex references on 401 common snapshots."
     },
     {
       "path": "figures/ru/energy-gross-net-and-power.png",
-      "sha256": "0a1ded77249604b99b1b9631ffa8eec249f05a378206cf0edc2fb4425bec0cfa"
+      "sha256": "83ceef57dc1e14e4e3c47a0a5e665b4bca13516be34abebcf1e1f952f3577758",
+      "script": "sources/figures/fig_guide_energy_power.py",
+      "support": "Forward run, 100 s native endpoints; cumulative conversions include t = 0, power starts at 100 s."
     },
     {
       "path": "figures/en/feed-pause.png",
-      "sha256": "56fa11266f127f8c4a36c5382b3c9aa94b08f490b1ee0f069e6ff058371c7f6f"
+      "sha256": "87aa633c96a930e44df2bd786fe593f3b424f50b6fb4d15668771dd170e4bc7e",
+      "script": "courses/modeling-guide/feed-pause/feed_pause_figure.py",
+      "support": "outlet-and-cells.csv, saved by feed_pause_model.py."
     },
     {
       "path": "figures/ru/feed-pause.png",
-      "sha256": "2911de38d906b48ba4748d39bac2848eb858c7fc070c3ff1cb4f672dde29cf4a"
+      "sha256": "af5c7298fb8df5c3dcfb3594fb6422092e49e7f6c427b40f7dbd451d2d3469a2",
+      "script": "courses/modeling-guide/feed-pause/feed_pause_figure.py",
+      "support": "outlet-and-cells.csv, saved by feed_pause_model.py."
     }
   ],
   "plot_support": "Oxygen cell centres at saved three startup times; AD native right-endpoint heights cover the 100 s intervals from 0 to 345600 s, AD budgets close at 600000 s, both per own final dose; SAT401 low/high snapshots use own t/T; ENERGY forward100s native endpoints and B401-snapshot reference. No model code was imported or executed.",
