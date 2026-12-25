@@ -54,6 +54,7 @@ book:
     - references.md
 
 filters:
+  - filters/interactive.lua
   - filters/companion-links.lua
   - filters/notes.lua
   - filters/delayed-footnotes.lua

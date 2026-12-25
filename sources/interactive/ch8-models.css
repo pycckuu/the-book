@@ -1,0 +1,46 @@
+/* Models that readers can change. Colours follow sources/figures/figstyle.py. */
+[data-model] {
+  margin: 1.5rem 0;
+  padding: 1rem 1.1rem 1.1rem;
+  border: 1px solid #c9cdd0;
+  border-radius: 0.5rem;
+  background: #fbfbfa;
+  color: #23292e;
+}
+.model-title { margin: 0 0 0.75rem; font-weight: 700; }
+.model-body { display: grid; gap: 1rem 1.5rem; }
+.model-controls { display: grid; gap: 0.5rem; align-content: start; }
+.model-row, .model-check { display: grid; grid-template-columns: 1fr auto; gap: 0 0.5rem; font-size: 0.92rem; }
+.model-value { color: #1d6699; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.model-controls input[type="range"] { grid-column: 1 / -1; width: 100%; height: 2.6rem; margin: 0; accent-color: #1d6699; }
+.model-check { grid-template-columns: auto 1fr; align-items: center; }
+.model-check input { width: 1.15rem; height: 1.15rem; accent-color: #1d6699; }
+.model-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.model-buttons button {
+  padding: 0.4rem 0.8rem; border: 1px solid #8a8f94; border-radius: 0.35rem;
+  background: #fff; color: #23292e; font-size: 0.9rem;
+}
+.model-buttons button:hover { border-color: #1d6699; color: #1d6699; }
+.model-plot svg { display: block; width: 100%; height: auto; }
+.model-plot .grid { stroke: #e4e6e8; }
+.model-plot .tick { fill: #5b6268; font-size: 12px; }
+.model-plot .axis { fill: #23292e; font-size: 12.5px; }
+.model-plot .curve { fill: none; stroke-width: 2.6; stroke-linejoin: round; }
+.model-plot .curve.o2 { stroke: #1d6699; }
+.model-plot .curve.so4 { stroke: #b5860f; }
+.model-plot .curve.ch4 { stroke: #4a4b50; }
+.model-plot .area.o2 { fill: #7dbde8; opacity: 0.3; }
+.model-plot .ghost { fill: none; stroke: #686d72; stroke-width: 1.3; stroke-dasharray: 5 4; }
+.model-plot .level { stroke: #5b6268; stroke-dasharray: 2 3; }
+.model-plot .note { fill: #23292e; font-size: 12.5px; }
+.model-plot .name { font-size: 13px; font-weight: 700; }
+.model-plot .name.so4 { fill: #806000; }
+.model-plot .name.ch4 { fill: #3a3b40; }
+.model-results { display: flex; flex-wrap: wrap; gap: 0.4rem 1.75rem; margin: 0.75rem 0 0; }
+.model-results dt { color: #5b6268; font-size: 0.85rem; font-weight: 400; }
+.model-results dd { margin: 0; font-size: 1.15rem; font-weight: 600; font-variant-numeric: tabular-nums; }
+@media (min-width: 640px) {
+  .model-body { grid-template-columns: 15.5rem 1fr; }
+  .model-controls { order: -1; }
+}
+@media (scripting: none) { p:has(+ [data-model]) { display: none; } }
