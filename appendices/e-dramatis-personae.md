@@ -20,7 +20,7 @@ A field guide to the organisms that appear in this book.
 - **Metabolism**: The reconstructed genome encodes hydrogen-driven sulfate reduction, inorganic carbon assimilation, and nitrogen-fixation potential. Gene presence does not establish in situ rates; dissolved ammonia could supply nitrogen without nitrogen fixation.[^deep-life-appe]
 - **Claim to fame**: Metagenomic evidence for more than 99.9 percent dominance in a particular filtered Mponeng fracture-water sample, suggesting potential metabolic independence. Attached or very small organisms were not excluded. An incomplete oxygen-resistance system suggested long isolation from oxygen; fluid-age estimates do not date individual cells.[^deep-life-appe]
 - **Key citations**: Lin et al. (2006), *Science*, and Chivian et al. (2008), *Science*, with publication details and sampling limits in the note.[^deep-life-appe]
-- **Appears in**: Chapters 1, 9, 10 and the Epilogue
+- **Appears in**: Chapters 1, 9 and the Epilogue
 
 ---
 
