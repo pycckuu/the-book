@@ -8,7 +8,7 @@ Not an ordinary book: this one is written in a language you have never seen, on 
 
 That paradox sits at the center of origin-of-life research, and for decades it stalled progress.
 
-![The chicken-and-egg problem and the proposed RNA-world escape. The self-replication loop represents a hypothesis, not a result demonstrated by the discovery of catalytic RNA.](../sources/img/ch3_rna_world.png){#fig-rna-world}
+![Schematic. The chicken-and-egg problem and the proposed RNA-world escape. Solid lines show what is observed: DNA encodes proteins, proteins help copy DNA, RNA carries information, and some RNAs catalyze reactions, drawn here as one small molecule split in two. The dashed loop is a hypothesis: the discovery of catalytic RNA does not by itself demonstrate self-copying. The strand is generic and does not depict a known ribozyme.](../sources/img/ch3_rna_world.png){#fig-rna-world}
 
 In modern cells, the division of labor is clean. DNA stores the instructions. Proteins do the work -- catalyzing reactions, building structures, transporting molecules across membranes. But proteins cannot copy themselves; they need DNA's blueprint. And DNA cannot do anything useful without the proteins that read it, unwind it, and replicate it. Which came first? The question is not rhetorical. It is a genuine engineering bottleneck: you cannot bootstrap a system that requires two specialized components if each component depends on the other for its existence.
 

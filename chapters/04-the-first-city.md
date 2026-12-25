@@ -18,7 +18,7 @@ The analogy to a city is more than decorative. A city works because different ne
 
 The metaphor has limits. A mat has no mayor, no planner, no hierarchy issuing instructions from the top. Gradients sort the organisms. Metabolism reshapes the gradients. Local interactions build the order.
 
-![A hypothetical anoxygenic mat, using modern guilds to illustrate three zones: a green phototrophic canopy, a purple phototrophic middle, and a dark recycling zone. The chosen order is not a universal sequence or a reconstruction from Archean fossils. The reactions on the left are simplified balances; the sulfide-oxidation equations end at elemental sulfur. The sulfur loop on the right additionally assumes oxidation to sulfate, which those equations do not themselves describe. External supply and export are omitted from the drawing.](../sources/img/ch4_mat_cross_section.png){#fig-mat-cross-section}
+![Schematic. A hypothetical anoxygenic mat of modern guilds: a green phototrophic canopy, a purple phototrophic middle and a dark recycling zone. The chosen order is not a universal sequence or a reconstruction from Archean fossils. The sulfide-oxidation equations of the text end at elemental sulfur, S$^0$; the dashed arrows additionally assume oxidation to sulfate. Cell shapes, sizes and numbers are symbolic; external supply and most export are omitted.](../sources/img/ch4_mat_cross_section.png){#fig-mat-cross-section}
 
 ### The green canopy
 

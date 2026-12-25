@@ -52,7 +52,8 @@ def main():
         str(path.relative_to(repo)) for root in resource_roots for path in (repo / root).rglob('*')
         if path.is_file() and '__pycache__' not in path.parts and not path.name.startswith('.')
 })
-    files = chapters + epilogue + appendices + resources + ['sources/bibliograph.bib', 'sources/img/ch3_rna_world.png', 'sources/img/ch4_mat_cross_section.png', 'translations/ru/img/ch6_cannibalism.png', 'translations/ru/img/ch5_electron_donor_ladder.png', 'translations/ru/img/ch7_integration_spectrum.png', 'translations/ru/img/ch8_porewater_profile.png', 'translations/ru/img/ch8_coupled_profiles.png', 'translations/ru/img/ch9_redox_ladder.png', 'translations/ru/img/ch10_aquifer_rtm.png',
+    images = sorted(str(path.relative_to(repo)) for path in (repo / 'translations/ru/img').glob('*.png'))
+    files = chapters + epilogue + appendices + resources + images + ['sources/bibliograph.bib',
              'translations/ru/chapter-callouts.lua', 'filters/companion-links.lua', 'filters/delayed-footnotes.lua', 'courses/README.md']
     for name in files:
         target = stage / name

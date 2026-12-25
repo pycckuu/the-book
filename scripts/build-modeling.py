@@ -22,8 +22,9 @@ def prepare(repo, stage, lang):
     # Reproduce the current book chapters; the module's own Russian copies are pinned pilot records.
     prefix = 'translations/ru/' if lang == 'ru' else ''
     prerequisites = [f'{prefix}chapters/08-the-equation.md', f'{prefix}appendices/b-model-toolkit.md']
-    for name in prerequisites + ([f'translations/ru/img/{p}.png' for p in
-                                  ['ch8_porewater_profile', 'ch8_coupled_profiles']] if lang == 'ru' else []):
+    images = sorted(str(path.relative_to(repo)) for path in (repo / 'translations/ru/img').glob('*.png')) \
+        if lang == 'ru' else []
+    for name in prerequisites + images:
         (stage / name).parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(repo / name, stage / name)
     sections = [

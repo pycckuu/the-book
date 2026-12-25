@@ -1,176 +1,187 @@
 """
-Figure: A contaminated aquifer  (Chapter 10, The Water Planet)
+Chapter 10: an idealized hydrocarbon plume in a sandy aquifer (schematic).
 
-A hydrocarbon plume in a sandy aquifer with groundwater flowing left to right.
-Concentric redox zones nest around the source and stream downstream: an aerobic
-fringe (blue, outermost), then nitrate-reducing (green), iron-reducing (sand),
-and a combined sulfate-reducing / methanogenic core (grey, as the chapter
-specifies), then the dark hydrocarbon source. Dissolved species flow in from the
-surrounding aquifer (O2, NO3-, SO4(2-)) and reduced products stream out
-downstream (Fe2+, CH4, HCO3-). Zone colors for O2/NO3/Fe match the Chapter 9
-ladder so the two figures read as the same redox sequence. Zones are named by a
-clean legend (no leader lines), keeping the only lines in the plume purposeful
-flux arrows.
+A light petroleum product, less dense than water, sits in the pores around the
+water table and feeds a dissolved plume below it. Each electron acceptor ends
+in the zone that uses it; methane and iron(II) end in the aerobic fringe, where
+they can be reoxidized. Zone edges are blurred on purpose: real zones overlap.
+The source is an assumption of the drawing. Nothing here is calculated.
 """
 
-from pathlib import Path
+import numpy as np
+from matplotlib.patches import Circle, PathPatch, Polygon
 
-import matplotlib.pyplot as plt
-from matplotlib.patches import Ellipse, FancyArrowPatch, FancyBboxPatch, Rectangle
+import figstyle as fs
+from figstyle import FILL, INK, SMALL, TEXT, WIDTH, chem, label, mix, route
 
-# ── palette (shared with the other figures) ───────────────────────────
-blue = "#2E6B8A"
-blue_bg = "#D4E8F0"
-red = "#B5452A"
-green = "#4A7C59"
-green_bg = "#D8E8D8"
-sand = "#C08A52"
-sand_bg = "#F2E4D3"
-grey = "#333333"
-mid_grey = "#8E8E8E"
-light_grey = "#D9D9D9"
-core_fill = "#DDDDDD"
-core_tc = "#5F5F5F"
+# all words in the figure, one dictionary per language
+LABELS = {
+    "en": dict(
+        source="light petroleum\nin the pores", table="water table", flow="groundwater\nflow",
+        plume="dissolved\nplume", sand="sandy aquifer",
+        core="sulfate reduction\nand methanogenesis", fe="iron\nreduction", no3="nitrate\nreduction",
+        o2="aerobic\nfringe", back="can be reoxidized here"),
+    "ru": dict(
+        source="лёгкие нефтепродукты\nв порах", table="уровень грунтовых вод", flow="поток\nподземных\nвод",
+        plume="растворённый\nшлейф", sand="песчаный водоносный горизонт",
+        core="сульфатредукция\nи метаногенез", fe="восстановление\nжелеза", no3="восстановление\nнитрата",
+        o2="аэробная\nкайма", back="здесь могут повторно окисляться"),
+}
 
-fig, ax = plt.subplots(figsize=(13.0, 7.4), dpi=300)
-fig.patch.set_facecolor("white")
-ax.set_facecolor("white")
-ax.set_xlim(0, 14.7)
-ax.set_ylim(0, 8.1)
-ax.axis("off")
-
-fig.suptitle("A contaminated aquifer", fontsize=14, fontweight="bold",
-             y=0.975, color=grey)
-
-# ── zone key: a clean horizontal legend in the top margin (NO leaders) ──
-# Naming the zones with a tidy color key keeps the plume itself free of the
-# label-leader lines that otherwise clutter the top of the figure.
-legend = [
-    (0.85,  blue_bg,  blue,     blue,    "aerobic fringe"),
-    (4.05,  green_bg, green,    green,   "nitrate-reducing"),
-    (7.15,  sand_bg,  sand,     sand,    "iron-reducing"),
-    (10.20, core_fill, mid_grey, core_tc, "sulfate / methanogenic\ncore"),
-]
-key_y = 7.35
-for sx, fc, ec, tc, name in legend:
-    ax.add_patch(FancyBboxPatch(
-        (sx, key_y - 0.17), 0.36, 0.34,
-        boxstyle="round,pad=0.02,rounding_size=0.06",
-        facecolor=fc, edgecolor=ec, linewidth=1.8, zorder=6))
-    ax.text(sx + 0.50, key_y, name, ha="left", va="center", fontsize=9.5,
-            fontweight="bold", color=tc, linespacing=1.12, zorder=6)
-
-# ── aquifer body + water table ─────────────────────────────────────────
-AQ_LEFT, AQ_RIGHT = 0.45, 13.55
-AQ_BOT, AQ_TOP = 0.85, 6.35
-ax.add_patch(Rectangle((AQ_LEFT, AQ_BOT), AQ_RIGHT - AQ_LEFT, AQ_TOP - AQ_BOT,
-             facecolor=sand_bg, edgecolor=sand, linewidth=1.2, alpha=0.5,
-             zorder=0))
-ax.plot([AQ_LEFT, AQ_RIGHT], [AQ_TOP, AQ_TOP], color=blue, linewidth=1.3,
-        linestyle=(0, (5, 3)), alpha=0.75, zorder=1)
-ax.text(AQ_RIGHT - 0.10, AQ_TOP + 0.09, "water table", ha="right", va="bottom",
-        fontsize=8.5, color=blue, style="italic", zorder=1)
-ax.text(AQ_LEFT + 0.12, AQ_BOT + 0.14, "sandy aquifer", ha="left", va="bottom",
-        fontsize=8.5, color=sand, style="italic", zorder=1)
-
-# ── nested redox plume (outer -> inner; centers shift downstream) ──────
-cy = 3.30
-plume = [
-    {"cx": 7.65, "w": 9.0, "h": 4.0, "fc": blue_bg,   "ec": blue},
-    {"cx": 6.95, "w": 7.2, "h": 3.25, "fc": green_bg,  "ec": green},
-    {"cx": 6.25, "w": 5.4, "h": 2.55, "fc": sand_bg,   "ec": sand},
-    {"cx": 5.55, "w": 3.6, "h": 1.9, "fc": core_fill,  "ec": mid_grey},
-]
-for i, p in enumerate(plume):
-    ax.add_patch(Ellipse((p["cx"], cy), p["w"], p["h"], facecolor=p["fc"],
-                 edgecolor=p["ec"], linewidth=2.0, alpha=0.94, zorder=2 + i))
+HEIGHT, CUT = 262, 24
+LENS0, LENS1 = 56, 132                          # the oil along the water table
+SAND, WET = "#F3E7CE", "#F2EFE6"
+# zone: key, upstream end, downstream tip, depth of its middle, half-thickness
+ZONES = [("o2", 45, 345, 60, 57), ("no3", 49, 286, 60, 42), ("fe", 53, 224, 59, 28), ("ch4", 57, 160, 57, 14)]
+TINT = dict(o2=0.55, no3=0.58, fe=0.57, ch4=0.47)                 # keeps the zones apart in greyscale
+TIP = 66                                        # depth of the plume axis at the tips
 
 
-def ellipse_top_y(p, x):
-    dx = max(-0.999, min(0.999, (x - p["cx"]) / (p["w"] / 2.0)))
-    return cy + (p["h"] / 2.0) * (1 - dx * dx) ** 0.5
+def table(x):
+    """The water table falls gently in the direction of flow."""
+    return 206 - 0.026 * np.asarray(x, float)
 
 
-def ellipse_bot_y(p, x):
-    dx = max(-0.999, min(0.999, (x - p["cx"]) / (p["w"] / 2.0)))
-    return cy - (p["h"] / 2.0) * (1 - dx * dx) ** 0.5
+def ground(x):
+    return 238 + 1.6 * np.sin(x / 31) + 1.0 * np.sin(x / 13 + 1)
 
 
-# hydrocarbon source (dark, innermost)
-src_x = 4.85
-ax.add_patch(Ellipse((src_x, cy), 1.45, 1.0, facecolor=grey,
-             edgecolor="black", linewidth=1.0, zorder=7))
-ax.text(src_x, cy, "source", ha="center", va="center", fontsize=8.5,
-        fontweight="bold", color="white", zorder=8)
-# Label the whole zoned plume by pointing at its OUTER envelope (lower-left),
-# so the leader never crosses the inner rings and does not duplicate "source".
-ax.annotate("hydrocarbon plume", xy=(4.0, ellipse_bot_y(plume[0], 4.0)),
-            xytext=(1.7, 1.35),
-            fontsize=10, fontweight="bold", color=grey, ha="left", va="center",
-            zorder=8,
-            arrowprops=dict(arrowstyle="-", color=mid_grey, lw=1.1,
-                            connectionstyle="arc3,rad=-0.15"))
+def ease(u):
+    u = np.clip(u, 0, 1)
+    return u * u * (3 - 2 * u)
 
-# ── groundwater flow (left margin, three parallel arrows pointing right) ─
-flow_arrow = dict(arrowstyle="-|>", mutation_scale=18, color=blue,
-                  linewidth=2.4, alpha=0.85, zorder=3)
-for fy in (2.30, 3.30, 4.30):
-    ax.add_patch(FancyArrowPatch((0.80, fy), (2.25, fy), **flow_arrow))
-ax.text(1.45, 4.92, "groundwater\nflow", ha="center", va="bottom",
-        fontsize=9.5, color=blue, style="italic", fontweight="bold",
-        linespacing=1.15, zorder=4)
 
-# ── dissolved species IN (clean flux arrows; O2/NO3 from above, SO4 below) ─
-in_arrow = dict(arrowstyle="-|>", mutation_scale=19, linewidth=2.3, zorder=6)
+def zone_edges(x, zone):
+    """Depth of the roof and floor of a zone below the water table."""
+    _, a, b, middle, w = zone
+    u = np.clip((x - a) / (b - a), 0, 1)
+    half = w * u ** 0.26 * (1 - u) ** 0.52 / (1 / 3) ** 0.26 / (2 / 3) ** 0.52
+    axis = middle + (TIP - middle) * u
+    return (axis - half) * ease((x - 96) / 62), axis + half           # under the oil every zone starts at the oil
 
-# O2 / NO3- enter from above; labels sit ABOVE the water-table line (not on it).
-ax.add_patch(FancyArrowPatch((10.05, 6.30), (10.05, ellipse_top_y(plume[0], 10.05) - 0.04),
-             color=blue, **in_arrow))
-ax.text(10.05, 6.52, r"O$_2$", ha="center", va="bottom", fontsize=12.5,
-        fontweight="bold", color=blue, zorder=7)
 
-ax.add_patch(FancyArrowPatch((9.0, 6.30), (9.0, ellipse_top_y(plume[1], 9.0) - 0.04),
-             color=green, **in_arrow))
-ax.text(9.0, 6.52, r"NO$_3^-$", ha="center", va="bottom", fontsize=12.5,
-        fontweight="bold", color=green, zorder=7)
+def plume(ax):
+    s = 4                                                             # pixels per point
+    xs, ys = np.meshgrid(np.arange(0, WIDTH, 1 / s), np.arange(0, HEIGHT, 1 / s))
+    depth = table(xs) - ys
+    image = np.zeros(xs.shape + (4,))
+    for i, zone in enumerate(ZONES):
+        roof, floor = zone_edges(xs, zone)
+        above = np.where(roof < 1, 20, depth - roof + 7 * (1 - ease(roof / 6)))       # no blur against the oil
+        inside = np.minimum(np.minimum(above, floor - depth), np.minimum(xs - zone[1], (zone[2] - xs) * 0.6))
+        k = ease(inside / 7 + 0.42) * (depth > 0)
+        color = np.array(mix(FILL[zone[0]], amount=TINT[zone[0]]))
+        image[..., :3] = color if i == 0 else image[..., :3] * (1 - k[..., None]) + color * k[..., None]
+        image[..., 3] = np.maximum(image[..., 3], k)
+    ax.imshow(image, extent=(0, WIDTH, 0, HEIGHT), origin="lower", zorder=3, interpolation="bilinear")
+    ax.set(xlim=(0, WIDTH), ylim=(CUT, HEIGHT))
 
-# SO4(2-) is drawn down into the sulfate / methanogenic CORE (innermost grey
-# zone, so it parallels O2->aerobic and NO3->nitrate); label below the frame.
-so4_x = 5.4
-ax.add_patch(FancyArrowPatch((so4_x, 1.02), (so4_x, ellipse_bot_y(plume[3], so4_x) + 0.04),
-             color=red, **in_arrow))
-ax.text(so4_x, 0.66, r"SO$_4^{2-}$", ha="center", va="top", fontsize=12.5,
-        fontweight="bold", color=red, zorder=7)
 
-ax.text(8.6, 0.62, "dissolved species in", ha="center", va="center",
-        fontsize=9.0, color=mid_grey, style="italic", zorder=6)
+def oil(ax, rng):
+    """Dark liquid between pale sand grains, thin at both ends."""
+    x = np.linspace(LENS0, LENS1, 160)
+    u = (x - LENS0) / (LENS1 - LENS0)
+    thick = np.sin(np.pi * u) ** 0.6
+    top, low = table(x) + 6.4 * thick, table(x) - 4.6 * thick
+    shape = PathPatch(fs.MPath(np.vstack([np.c_[x, top], np.c_[x, low][::-1]])), facecolor="#33261C", linewidth=0, zorder=5)
+    ax.add_patch(shape)
+    spots = fs.scatter_points(rng, (LENS0, LENS1, table(LENS1) - 7, table(LENS0) + 8), 2.45, tries=14000)
+    grains = ax.scatter(*spots.T, s=rng.uniform(1.5, 3.1, len(spots)), color="#CDB588", linewidths=0, zorder=5.1)
+    grains.set_clip_path(shape)
 
-# ── reduced products OUT (downstream, right margin) ────────────────────
-out_arrow = dict(arrowstyle="-|>", mutation_scale=18, linewidth=2.4, zorder=6)
-ax.text(13.3, 5.15, "products out", ha="center", va="bottom", fontsize=9.5,
-        color=mid_grey, style="italic", zorder=6)
-products = [
-    (4.40, sand,    r"Fe$^{2+}$"),
-    (3.50, grey,    r"HCO$_3^-$"),
-    (2.60, core_tc, r"CH$_4$"),
-]
-for py, col, lab in products:
-    # arrows cross the right aquifer wall (AQ_RIGHT=13.55) and exit; labels live
-    # fully outside the aquifer so the frame line never runs through them.
-    ax.add_patch(FancyArrowPatch((12.2, py), (13.9, py), color=col, **out_arrow))
-    ax.text(14.05, py, lab, ha="left", va="center", fontsize=12.5,
-            fontweight="bold", color=col, zorder=7)
 
-# Caption handled in markdown:
-# "The same redox ladder from sediments, replayed in an aquifer. The
-#  conservation equation reads both."
+def sand(ax, rng, quiet):
+    """Fine sand: denser and warmer above the water table."""
+    gx, gy = rng.uniform(0, WIDTH, 9000), rng.uniform(0, 240, 9000)
+    dry = gy > table(gx)
+    keep = (gy < ground(gx) - 1.5) & (dry | (rng.random(len(gx)) < 0.55)) & (np.abs(gy - table(gx)) > 0.9)
+    for a, b, c, d in quiet:
+        keep &= ~((gx > a) & (gx < b) & (gy > c) & (gy < d))
+    size = rng.uniform(0.15, 1.1, len(gx))
+    for wet, color, alpha in ((False, "#B99A63", 0.75), (True, "#8D7C5C", 0.42)):
+        ok = keep & (dry != wet)
+        ax.scatter(gx[ok], gy[ok], s=size[ok], color=color, alpha=alpha, linewidths=0, zorder=3.5)
 
-out_dir = Path(__file__).resolve().parents[1] / "img"
-out_dir.mkdir(parents=True, exist_ok=True)
-base = out_dir / "ch10_aquifer_rtm"
 
-plt.savefig(base.with_suffix(".png"), dpi=300, bbox_inches="tight", facecolor="white")
-plt.savefig(base.with_suffix(".pdf"), bbox_inches="tight", facecolor="white")
-plt.close(fig)
+def draw(lang):
+    t, rng = LABELS[lang], np.random.default_rng(4)
+    fig, ax = fs.canvas(HEIGHT - CUT, CUT)
+    x = np.linspace(-2, WIDTH + 2, 300)
+    ax.fill_between(x, 0, ground(x), color=SAND, linewidth=0, zorder=1)
+    ax.fill_between(x, 0, table(x), color=WET, linewidth=0, zorder=1.1)
+    plume(ax)
 
-print(f"Saved {base.with_suffix('.png')} and {base.with_suffix('.pdf')}")
+    # land surface
+    ax.plot(x, ground(x), color="#6E7F4E", linewidth=1.4, zorder=6)
+    for gx in np.arange(3, WIDTH, 3.1):
+        gy = float(ground(gx))
+        for lean in (-1.2, 0.2, 1.3):
+            ax.plot([gx, gx + lean + rng.uniform(-0.5, 0.5)], [gy, gy + rng.uniform(2.4, 5)], color="#7F9359",
+                    linewidth=0.5, zorder=5.9)
+
+    # words first, so that the sand can stay clear of them
+    words = []
+
+    def say(*args, **kw):
+        words.append(label(ax, *args, **kw))
+
+    blue = TEXT["o2"]
+    name = dict(ha="center", weight="bold", size=SMALL + 0.2, color=INK)
+    say(98, 167, t["core"], **name)
+    say(193.5, 132.5, t["fe"], **name)
+    say(255, 138, t["no3"], **name)
+    say(315, 134, t["o2"], **name)
+    say(141, 221, t["source"], size=SMALL, color="#3A2A1D")
+    say(344, 207, t["table"], size=SMALL, color=blue, ha="right")
+    say(3, 193, t["flow"], size=SMALL, color=blue, style="italic", va="top")
+    say(344, 33, t["sand"], size=SMALL, color="#75603A", style="italic", ha="right")
+    say(213, 189.5, t["back"], size=SMALL, color=INK)
+    say(137, 149, chem("CH_4"), color="#1B1C1F", size=10, ha="center")
+    say(170, 151, chem("Fe^{2+}"), color="#7E2E0E", size=10, ha="center")
+    say(344, 82, t["plume"], size=SMALL + 0.4, color=INK, ha="right", weight="bold")
+    chems = dict(size=10.5, ha="center")
+    say(86, 48, chem("SO_4^{2-}"), color=TEXT["so4"], **chems)
+    say(186, 48, chem("NO_3^{-}"), color=TEXT["no3"], **chems)
+    say(262, 48, chem("O_2"), color=blue, **chems)
+    fig.canvas.draw()
+    inverse = ax.transData.inverted()
+    quiet = []
+    for w in words:
+        if w.get_text():
+            (a, c), (b, d) = inverse.transform(w.get_window_extent())
+            quiet.append((a - 1.5, b + 1.5, c - 1, d + 1))
+    sand(ax, rng, quiet)
+
+    # the oil, and the water table drawn through it
+    oil(ax, rng)
+    ax.plot(x, table(x), color=blue, linewidth=1.1, zorder=5.5)
+    ax.plot([LENS0 + 1.5, LENS1 - 1.5], [table(LENS0 + 1.5), table(LENS1 - 1.5)], color="#A9D3EE",
+            linewidth=1.1, zorder=5.6)
+    tx = 344 - fs.width_of(words[5]) - 9
+    ax.add_patch(Polygon([(tx - 4, table(tx) + 6.6), (tx + 4, table(tx) + 6.6), (tx, table(tx) + 0.7)], closed=True,
+                         facecolor="white", edgecolor=blue, linewidth=0.8, zorder=6))
+    ax.plot([138, 122], [218, 207], color=INK, linewidth=0.6, zorder=6)
+    ax.add_patch(Circle((122, 207), 1.1, facecolor=INK, edgecolor="white", linewidth=0.4, zorder=6.1))
+
+    ax.plot([312, 303], [90, 106], color=INK, linewidth=0.6, zorder=6)
+    ax.add_patch(Circle((303, 106), 1.1, facecolor=INK, edgecolor="white", linewidth=0.4, zorder=6.1))
+
+    # groundwater enters from the left
+    for y in (156, 126, 96):
+        fs.arrow(ax, (4, y), (29, y - 0.7), blue, width=1.3)
+
+    # acceptors arrive with the water and end in the zone that uses them
+    kw = dict(width=1.4, halo="white")
+    route(ax, [(89, 58), (94, 84), (95, 116), (92, 148)], TEXT["so4"], **kw)
+    route(ax, [(191, 58), (200, 74), (206, 90), (208, 113)], TEXT["no3"], **kw)
+    route(ax, [(264, 57), (270, 70), (277, 84), (280, 103)], blue, **kw)
+
+    # reduced products end inside the aerobic fringe
+    route(ax, [(137, 157), (154, 175), (184, 191)], TEXT["ch4"], **kw)
+    route(ax, [(180, 157), (189, 170), (207, 182)], TEXT["fe"], **kw)
+
+    fs.save(fig, "ch10_aquifer_rtm", lang)
+
+
+for lang in LABELS:
+    draw(lang)

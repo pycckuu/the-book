@@ -79,7 +79,8 @@
     },
     {
       "path": "figures/en/transport-breakthrough-and-budget.png",
-      "sha256": "874d9b5444eb4358f6cdfce91fe00bb4e27c9d7a87fba4ec44b152d1b38118cc"
+      "sha256": "b9253432bd47d8800f08584b616d3349f96169a6b07946b3dbf7bd2286466d28",
+      "script": "sources/figures/fig_guide_transport.py"
     },
     {
       "path": "figures/en/saturation-rate-and-depletion.png",
@@ -99,7 +100,8 @@
     },
     {
       "path": "figures/ru/transport-breakthrough-and-budget.png",
-      "sha256": "bb269f7c7ee92d8ce3647e0c26e31d1b95ec939fe6761ce1c9ead21c22117a04"
+      "sha256": "b7a0b9fafe877931e332029d1033cc6a2cc270f1c4282e733fda913d535f15d3",
+      "script": "sources/figures/fig_guide_transport.py"
     },
     {
       "path": "figures/ru/saturation-rate-and-depletion.png",
@@ -122,6 +124,6 @@
       "sha256": "2911de38d906b48ba4748d39bac2848eb858c7fc070c3ff1cb4f672dde29cf4a"
     }
   ],
-  "plot_support": "Oxygen cell centres at saved three startup times; full AD native right-endpoint heights cover intervals and own final dose; SAT401 low/high snapshots use own t/T; ENERGY forward100s native endpoints and B401-snapshot reference. No model code was imported or executed.",
+  "plot_support": "Oxygen cell centres at saved three startup times; AD native right-endpoint heights cover the 100 s intervals from 0 to 345600 s, AD budgets close at 600000 s, both per own final dose; SAT401 low/high snapshots use own t/T; ENERGY forward100s native endpoints and B401-snapshot reference. No model code was imported or executed.",
   "display": "3 significant figures only; raw coordinates and source CSV bytes retained; tiny nonzero storage may be invisible at linear plot scale."
 }
