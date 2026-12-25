@@ -225,6 +225,8 @@ There is one more thing to notice. The merger between the archaeon and the alpha
 
 In earlier chapters, we watched prokaryotes cooperate: building layered mats in which one guild's waste is another's fuel, and dividing labor in biofilms and fruiting bodies. Partnerships in which organisms depend on each other's metabolism in this way are called syntrophy. The logic of symbiosis -- the advantage of metabolic complementarity -- was already ancient when the eukaryotic merger happened.
 
+Remember the two pores of Chapter 1? The reaction paid less where its products piled up. Now let a neighbor carry one of them away. A bacterium breaks down propionate and releases hydrogen. As hydrogen builds up, the reaction stops paying. A methanogen next door consumes that hydrogen, and both can make a living.[^scholten_syntrophy] How low should the hydrogen go? The less there is, the more the bacterium gains from each reaction, and the less the methanogen does. The partnership lives in the narrow range where both still earn something.
+
 What changed was the intimacy. In a biofilm, partners live side by side. In syntrophy, they exchange metabolites across a shared boundary. In the eukaryotic merger, one partner moved inside the other. The membrane that once separated two organisms became the double membrane of the mitochondrion -- a fossil boundary, still visible under the electron microscope after two billion years.
 
 The step from syntrophy to endosymbiosis is not a conceptual leap. It is a change in distance: from micrometers apart to nanometers apart to zero distance, to full enclosure. One proposed driving force is the same: metabolic partnership is more efficient when transport distances are short. The closer the partners, the faster the exchange, the less energy lost to diffusion. On this view, endosymbiosis is syntrophy taken to its logical extreme.
@@ -251,6 +253,8 @@ Outside those cells, microbial partners still exchange substances through sedime
 - Horizontal gene transfer made microbial evolution collaborative long before whole cells merged, and the 2024 nitroplast discovery shows that organellogenesis is not only an ancient event but an observable process.
 - Hydrothermal vent ecosystems demonstrate that symbiosis between autotrophs and heterotrophs can sustain entire communities without local sunlight.
 - The creative force behind some of the most consequential innovations in the history of life -- eukaryotic cells and photosynthetic eukaryotes, which in turn made complex multicellularity possible -- was integration -- the merging of independently evolved capabilities -- not competition alone.
+
+[^scholten_syntrophy]: Johannes C. M. Scholten and Ralf Conrad, "Energetics of Syntrophic Propionate Oxidation in Defined Batch and Chemostat Cocultures," *Applied and Environmental Microbiology* 66 (2000): 2934-2942, [doi:10.1128/AEM.66.7.2934-2942.2000](https://doi.org/10.1128/AEM.66.7.2934-2942.2000). [@ScholtenConrad2000]
 
 [^markov_compartment]: Markov (2010) supplies the simplified compartment comparison. The exceptions described in the main text must accompany it; the comparison is not a universal count of prokaryotic compartments. [@Markov2010]
 

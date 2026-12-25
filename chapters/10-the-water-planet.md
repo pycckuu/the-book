@@ -76,7 +76,7 @@ Arndt and colleagues frame the practical need as better quantification of benthi
 
 One of the practical challenges in building RTMs for water chemistry is the enormous range of reaction timescales. Aqueous reactions -- proton transfers, ion pairing, complexation -- happen in microseconds. Mineral dissolution and precipitation happen over days to years. Microbial metabolic reactions fall somewhere in between.
 
-This spread of timescales creates a computational nightmare. If you try to solve all reactions kinetically -- writing an ODE for every species and every reaction -- you end up with a "stiff" system: some equations want to change on microsecond timescales while others evolve over years. Explicit solvers hate this: they need absurdly small time steps to stay accurate and stable. Implicit solvers cope better, but each step becomes an expensive nonlinear solve.[^leal2015_stiff]
+This spread of timescales creates a computational nightmare. If you try to solve all reactions kinetically -- writing an ordinary differential equation (ODE) for every species and every reaction -- you end up with a "stiff" system: some equations want to change on microsecond timescales while others evolve over years. Explicit solvers hate this: they need absurdly small time steps to stay accurate and stable. Implicit solvers cope better, but each step becomes an expensive nonlinear solve.[^leal2015_stiff]
 
 A widely used remedy is an idea borrowed from classical geochemistry: partial equilibrium. It removes the fastest reactions from the system, although the remaining kinetic equations can still be stiff.[^leal2015]
 

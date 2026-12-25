@@ -1,6 +1,6 @@
 # Oxygen: worked answers and rubric
 
-Revision O2-TEACHING-1.0.1-EN. These worked answers are openly included in the book. Try the exercises before consulting them. Solutions below refer to the same accepted model and synthetic inputs as the student packet. This packet supplies the answer key and point allocation; it does not report any learner attempt or outcome.
+These worked answers are openly included in the book. Try the exercises before consulting them. Solutions below refer to the same model and synthetic inputs as the student packet. This packet supplies the answer key and point allocation; it does not report any learner attempt or outcome.
 
 ## Scoring and scientific gates
 
@@ -14,7 +14,7 @@ If two or more are uncertain, offer the 20-minute bridge: 5 minutes on one litre
 
 ## O2-E01 expected response (10 points)
 
-At z = 0, 1.4, 2.8 cm, f = 1, exp(-1) = 0.367879, exp(-2) = 0.135335. Concentration is horizontal and relative; depth is vertical and increases downward. This calculation describes the generator's schematic, not the accepted model or a sediment measurement.
+At z = 0, 1.4, 2.8 cm, f = 1, exp(-1) = 0.367879, exp(-2) = 0.135335. Concentration is horizontal and relative; depth is vertical and increases downward. This calculation describes the exercise sketch, not the numerical model or a sediment measurement.
 
 A negative C_x gives positive downward F for positive phi and D_s. Under steady, constant-coefficient diffusion-only assumptions, curvature C_xx = kC/D_s is positive for the first-order sink: the negative concentration slope relaxes with depth as downward flux is consumed. A declining profile by itself does not identify the species of microbe, a unique organic-carbon respiration rate, or the appropriateness of that rate law. Changing D_s, other transport or transient accumulation can change the inference.
 
@@ -22,7 +22,7 @@ Acceptable caption: "Schematic relative oxygen, sulfate and methane profiles ill
 
 Accept measurements of an oxygen microprofile with absolute concentrations and positions, interface oxygen, porosity/tortuosity or D_s, repeated profiles in time, boundary-layer gradients, independent flux, or reduced-species fluxes. Require at least one measurement that gives physical concentration/length units and another that tests transport/sink assumptions.
 
-Rubric: values/axes 2; flux and bounded inference 3; corrected provenance caption 3; measurements 2. Misconception prompt: "What would multiply the dimensionless curve into oxygen per volume?"
+Rubric: values/axes 2; flux and bounded inference 3; caption 3; measurements 2. Misconception prompt: "What would multiply the dimensionless curve into oxygen per volume?"
 
 ## O2-E02 expected response (15 points)
 
@@ -42,9 +42,7 @@ Rubric: slab derivation 4; units/volume basis 4; porosity and sign/conditions 3;
 
 ## O2-E03 expected response (20 points)
 
-Checked run: Python 3.9.6. In `provenance.json`, the  
-`original_executed_model_sha256`  
-field under `output_preservation` identifies the code used for this historical run. The top-level `model_sha256` identifies the current copy with the output destination precondition. The model was independently rerun in an isolated output directory. All model assertions passed. The course checker independently compares the cosh formula to the verified model's exponential form, integrates the analytic sink by Simpson quadrature, and evaluates the sensitivity/fit tables. Full machine-readable evidence and runnable checker are in the instructor bundle.
+Checked run: Python 3.9.6. The module's `provenance.json` identifies the code. The model was independently rerun in an isolated output directory. All model assertions passed. The course checker independently compares the cosh formula to the verified model's exponential form, integrates the analytic sink by Simpson quadrature, and evaluates the sensitivity/fit tables. Full machine-readable evidence and runnable checker are in the instructor bundle.
 
 Baseline ell = 0.010 m, Da = 9, diffusion scale L2/D_s = 900000 s (10.4167 days) and reaction scale 1/k = 100000 s (1.15741 days). Exact bottom C = 0.01986558548 mol/m3 water; M_ss = 0.001592087606 mol/m2; F(0) = 1.592087606e-8 mol/m2/s = 1.375563691 mmol/m2/day. Quadrature sink = 1.592087605899486e-8 mol/m2/s, relative difference from analytic flux 4.5014e-13.
 

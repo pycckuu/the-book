@@ -2,7 +2,7 @@
 title: "The Budget of the Universe"
 ---
 
-2.8 kilometers below South Africa, a microbial community lives in water filling fractures in the rock. Sunlight does not reach it. Its dominant bacterium, *Candidatus Desulforudis audaxviator*, can use hydrogen supplied by radiolytic chemistry and sulfate derived from minerals.
+2.8 kilometers below South Africa, a microbial community lives in water filling fractures in the rock. Sunlight does not reach it. Its dominant bacterium, *Candidatus Desulforudis audaxviator*, can use hydrogen, released when radiation from the rock splits water, and sulfate derived from minerals.
 
 The setting was chemically energy-rich. Yet Lin and colleagues estimated population turnover times of 45 to 300 years under their stated assumptions. They inferred extremely slow long-term activity.[^lin2006_deep] How can such slow population turnover coexist with abundant chemical energy?
 

@@ -403,7 +403,7 @@ Growth is $gX$; as the sediment fills, more of the new cells wash away. A few ce
 
 Now describe the microbes in three ways.
 
-- **Constant number.** The cells neither grow nor die, and the sediment is always full. Each uses toluene as an active cell does. This is the fixed capacity of the saturation example.
+- **Constant number.** The cells neither grow nor die, and the sediment is always full. Each uses toluene as an active cell does: hold $X$ at $X_{\max}$ and keep only the uptake term $gX/(\phi Y)$. This is the fixed capacity of the saturation example.
 - **Decay.** Cells grow, and die at a constant rate. One value, $b=0.5$ per day, was fitted to toluene at the outlet of another experiment with the same bacterium. A slower one, 0.04 per day, was estimated there from cell counts.
 - **Dormancy.** Without toluene, cells switch off at 2 per day. When it returns, they wake at 2 per day. None die. These two rates were fitted to the experiment described here, so a good match is no independent test of them.
 
@@ -416,9 +416,9 @@ Predict first: after 130 days without toluene, how dirty is the outlet when it r
 | Constant number | 11% | 11% | no break | 100% |
 | Decay 0.04/day | 11% | 11% | no break | 33% |
 | Decay 0.5/day | 11% | 86% | 14 h | 4% |
-| Dormancy | 11% | 92% | 3 h | ≈100% |
+| Dormancy | 11% | 92% | 3 h | 105% |
 
-Outlet values are shares of the toluene fed. "Restored" means 95% of the earlier removal. In the experiment, toluene broke through briefly and full removal was back within a quarter of a day. The number of cells near the inlet stayed level through the pause; farther along the column it fell by 30 to 70%.
+Outlet values are shares of the toluene fed. "Restored" means 95% of the earlier removal. With dormancy, the number of attached cells near the inlet ends 5% above its earlier value because a few cells keep arriving with the water. In the experiment, toluene broke through briefly and full removal was back within a quarter of a day. The number of cells near the inlet stayed level through the pause; farther along the column it fell by 30 to 70%.
 
 ![Calculated. Lines join saved values. Top: the grey line and the dashes on it are two separate results that nearly coincide. Shading marks the quarter of a day within which the experiment regained full removal. Bottom: cells in the third of the column nearest the inlet. The decay curves level off because a few cells keep arriving with the water.](figures/en/feed-pause.png)
 

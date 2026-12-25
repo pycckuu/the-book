@@ -108,7 +108,7 @@ It is also an organism that produces oxygen as waste.
 
 To connect water splitting with the energy accounting of Chapter 1, follow an electron through the photosynthetic machinery.
 
-A quantum of light strikes a chlorophyll molecule. The photon's energy excites it. In a reaction center, that excitation can drive charge separation: an electron is transferred to an acceptor and onward through carriers. Some of these reactions help build an electrochemical proton gradient across a membrane, which drives ATP synthesis. Not every carrier handoff is a separate proton pump.
+A quantum of light strikes a chlorophyll molecule. The photon's energy excites it. In a reaction center, that excitation can drive charge separation: an electron is transferred to an acceptor and onward through carriers. Some of these reactions help build an electrochemical proton gradient across a membrane, which drives the synthesis of adenosine triphosphate (ATP), the molecule cells use to carry energy. Not every carrier handoff is a separate proton pump.
 
 In oxygenic linear flow, Photosystem II draws replacement electrons from water. Light-driven electron transfer through carriers helps build a proton gradient for ATP synthesis. Photosystem I excites the electrons again, supplying reducing power as NADPH. The cell can use this reducing power to turn CO$_2$ into organic carbon.
 

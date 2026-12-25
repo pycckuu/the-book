@@ -1,6 +1,6 @@
 # Oxygen diffusion and consumption: student packet
 
-Revision O2-TEACHING-1.0.1-EN. This packet is a companion to Chapter 8, not a replacement chapter. Read the revised chapter accepted for the pilot and Appendix B. Work with the documented Modeling Scientist release identified in the module provenance file. The model inputs and the fitting dataset are synthetic teaching material. The chapter figure is schematic. Neither is a measured oxygen profile.
+This packet accompanies Chapter 8. Read the chapter and Appendix B first. The model inputs and the fitting dataset are synthetic teaching material. The chapter figure is schematic. Neither is a measured oxygen profile.
 
 ## A question to carry through the module
 
@@ -57,11 +57,11 @@ Use one response document with headings O2-E01 through O2-E07, plus your output 
 
 Reading: chapter opening and "The porewater profile, explained". Dependency: units and gradient signs. Outcome: O2-LO1.
 
-The canonical chapter figure generator used oxygen f(z) = exp(-z/1.4), where z is depth in cm and f is dimensionless relative concentration. Sulfate and methane were drawn from separate illustrative functions on relative scales, not from a coupled simulation or measurements.
+For this exercise, sketch oxygen as f(z) = exp(-z/1.4), where z is depth in cm and f is dimensionless relative concentration. Sulfate and methane are drawn from separate illustrative functions on relative scales, not from a coupled simulation or measurements. The first figure of Chapter 8 is drawn the same way, but its depth axis has no units.
 
 1. Make a three-row table of f at z = 0, 1.4 and 2.8 cm. State which axis increases downward.
 2. Infer oxygen's diffusive flux direction. Explain what a change in slope with depth can tell you under a steady diffusion-only assumption, and what a profile alone cannot identify about the sink.
-3. Write a corrected two-sentence caption that states provenance and avoids calling the sulfate/methane graphical crossing a measured transition.
+3. Write a two-sentence caption for this sketch that states how the curves were drawn and avoids calling the sulfate/methane graphical crossing a measured transition.
 4. Name two measurements you would need to turn this sketch into a testable field balance. Do not estimate an actual field respiration rate from the relative axes.
 
 ## O2-E02: make the bookkeeping explicit (15 points)
