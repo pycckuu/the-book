@@ -1,676 +1,1031 @@
 case,depth_cm,sulfate_mM,methane_mM
 half supply,0,28,0
-half supply,0.4994,27.8841,2.71924e-05
-half supply,0.9988,27.7687,4.22422e-05
-half supply,1.498,27.654,5.06189e-05
-half supply,1.998,27.5398,5.5324e-05
-half supply,2.497,27.4261,5.80064e-05
-half supply,2.996,27.3131,5.95731e-05
-half supply,3.496,27.2006,6.05236e-05
-half supply,3.995,27.0887,6.11333e-05
-half supply,4.494,26.9773,6.15537e-05
-half supply,4.994,26.8665,6.18686e-05
-half supply,5.493,26.7563,6.21234e-05
-half supply,6.018,26.6412,6.23551e-05
-half supply,6.568,26.5209,6.25772e-05
-half supply,7.146,26.3954,6.2798e-05
-half supply,7.753,26.2644,6.3023e-05
-half supply,8.391,26.1277,6.32554e-05
-half supply,9.06,25.9851,6.34976e-05
-half supply,9.762,25.8364,6.37508e-05
-half supply,10.5,25.6814,6.40161e-05
-half supply,11.27,25.52,6.42945e-05
-half supply,12.09,25.3518,6.45865e-05
-half supply,12.94,25.1766,6.4893e-05
-half supply,13.84,24.9944,6.52147e-05
-half supply,14.78,24.8048,6.55523e-05
-half supply,15.77,24.6077,6.59066e-05
-half supply,16.81,24.4028,6.62782e-05
-half supply,17.9,24.19,6.66681e-05
-half supply,19.04,23.9691,6.7077e-05
-half supply,20.24,23.7399,6.75058e-05
-half supply,21.51,23.5022,6.79553e-05
-half supply,22.83,23.2558,6.84265e-05
-half supply,24.22,23.0007,6.89201e-05
-half supply,25.68,22.7367,6.94372e-05
-half supply,27.22,22.4637,6.99785e-05
-half supply,28.83,22.1815,7.0545e-05
-half supply,30.52,21.8901,7.11376e-05
-half supply,32.29,21.5895,7.17572e-05
-half supply,34.16,21.2797,7.24044e-05
-half supply,36.12,20.9606,7.30801e-05
-half supply,38.17,20.6322,7.37849e-05
-half supply,40.33,20.2948,7.45194e-05
-half supply,42.6,19.9483,7.5284e-05
-half supply,44.98,19.593,7.60789e-05
-half supply,47.47,19.229,7.69043e-05
-half supply,50.1,18.8566,7.77597e-05
-half supply,52.85,18.4761,7.86447e-05
-half supply,55.74,18.0879,7.95584e-05
-half supply,58.78,17.6923,8.04993e-05
-half supply,61.97,17.2898,8.14654e-05
-half supply,65.32,16.8811,8.24541e-05
-half supply,68.83,16.4665,8.34622e-05
-half supply,72.53,16.0469,8.44871e-05
-half supply,76.4,15.6229,8.5551e-05
-half supply,80.4,15.203,8.66458e-05
-half supply,84.39,14.7998,8.76908e-05
-half supply,88.39,14.4127,8.86801e-05
-half supply,92.38,14.0411,8.961e-05
-half supply,96.38,13.6843,9.04777e-05
-half supply,100.4,13.3418,9.12802e-05
-half supply,104.4,13.0132,9.20148e-05
-half supply,108.4,12.6977,9.26789e-05
-half supply,112.4,12.395,9.32701e-05
-half supply,116.4,12.1045,9.37863e-05
-half supply,120.3,11.8257,9.42254e-05
-half supply,124.3,11.5583,9.45859e-05
-half supply,128.3,11.3018,9.48661e-05
-half supply,132.3,11.0558,9.5065e-05
-half supply,136.3,10.8198,9.51815e-05
-half supply,140.3,10.5935,9.52151e-05
-half supply,144.3,10.3765,9.51654e-05
-half supply,148.3,10.1685,9.50323e-05
-half supply,152.3,9.96912,9.4816e-05
-half supply,156.3,9.77801,9.45171e-05
-half supply,160.3,9.59488,9.41363e-05
-half supply,164.3,9.41941,9.36747e-05
-half supply,168.3,9.25132,9.31337e-05
-half supply,172.3,9.09033,9.2515e-05
-half supply,176.3,8.93616,9.18203e-05
-half supply,180.3,8.78855,9.10519e-05
-half supply,184.3,8.64726,9.0212e-05
-half supply,188.3,8.51205,8.93033e-05
-half supply,192.3,8.38267,8.83286e-05
-half supply,196.3,8.25892,8.72908e-05
-half supply,200.2,8.14057,8.6193e-05
-half supply,204.2,8.02742,8.50384e-05
-half supply,208.2,7.91928,8.38306e-05
-half supply,212.2,7.81595,8.25728e-05
-half supply,216.2,7.71725,8.12687e-05
-half supply,220.2,7.62301,7.9922e-05
-half supply,224.2,7.53305,7.85362e-05
-half supply,228.2,7.44722,7.7115e-05
-half supply,232.2,7.36535,7.56622e-05
-half supply,236.2,7.2873,7.41813e-05
-half supply,240.2,7.21293,7.26761e-05
-half supply,244.2,7.14209,7.11501e-05
-half supply,248.2,7.07464,6.96068e-05
-half supply,252.2,7.01047,6.80496e-05
-half supply,256.2,6.94945,6.64819e-05
-half supply,260.2,6.89146,6.49069e-05
-half supply,264.2,6.83639,6.33278e-05
-half supply,268.2,6.78412,6.17475e-05
-half supply,272.2,6.73455,6.01689e-05
-half supply,276.2,6.68758,5.85948e-05
-half supply,280.1,6.64311,5.70277e-05
-half supply,284.1,6.60105,5.54701e-05
-half supply,288.1,6.5613,5.39243e-05
-half supply,292.1,6.52379,5.23923e-05
-half supply,296.1,6.48843,5.08764e-05
-half supply,300.1,6.45513,4.93782e-05
-half supply,304.1,6.42382,4.78995e-05
-half supply,308.1,6.39443,4.64418e-05
-half supply,312.1,6.36688,4.50066e-05
-half supply,316.1,6.34111,4.3595e-05
-half supply,320.1,6.31705,4.22084e-05
-half supply,324.1,6.29464,4.08476e-05
-half supply,328.1,6.27381,3.95135e-05
-half supply,332.1,6.25451,3.82069e-05
-half supply,336.1,6.23668,3.69285e-05
-half supply,340.1,6.22027,3.56786e-05
-half supply,344.1,6.20522,3.44579e-05
-half supply,348.1,6.19149,3.32666e-05
-half supply,352.1,6.17903,3.21049e-05
-half supply,356.1,6.16779,3.09729e-05
-half supply,360,6.15772,2.98708e-05
-half supply,364,6.14879,2.87985e-05
-half supply,368,6.14094,2.77559e-05
-half supply,372,6.13416,2.67429e-05
-half supply,376,6.12838,2.57593e-05
-half supply,380,6.12359,2.48048e-05
-half supply,384,6.11974,2.38792e-05
-half supply,388,6.1168,2.29833e-05
-half supply,392,6.11473,2.21234e-05
-half supply,396,6.11352,2.13479e-05
-half supply,400,6.11312,2.09918e-05
+half supply,0.09986,27.9768,6.9055e-06
+half supply,0.1997,27.9536,1.30262e-05
+half supply,0.2996,27.9304,1.84521e-05
+half supply,0.3995,27.9072,2.32627e-05
+half supply,0.4993,27.8841,2.75286e-05
+half supply,0.5992,27.861,3.1312e-05
+half supply,0.699,27.8379,3.46682e-05
+half supply,0.7989,27.8148,3.76461e-05
+half supply,0.8988,27.7918,4.02889e-05
+half supply,0.9986,27.7687,4.26349e-05
+half supply,1.098,27.7457,4.4718e-05
+half supply,1.198,27.7228,4.65683e-05
+half supply,1.298,27.6998,4.82123e-05
+half supply,1.398,27.6769,4.96735e-05
+half supply,1.498,27.654,5.09729e-05
+half supply,1.598,27.6311,5.21288e-05
+half supply,1.698,27.6082,5.31577e-05
+half supply,1.798,27.5854,5.4074e-05
+half supply,1.897,27.5626,5.48905e-05
+half supply,1.997,27.5398,5.56186e-05
+half supply,2.097,27.517,5.62683e-05
+half supply,2.197,27.4943,5.68486e-05
+half supply,2.297,27.4715,5.73673e-05
+half supply,2.397,27.4488,5.78315e-05
+half supply,2.497,27.4262,5.82474e-05
+half supply,2.596,27.4035,5.86203e-05
+half supply,2.696,27.3809,5.89553e-05
+half supply,2.796,27.3583,5.92567e-05
+half supply,2.896,27.3357,5.95281e-05
+half supply,2.996,27.3131,5.97731e-05
+half supply,3.096,27.2906,5.99946e-05
+half supply,3.196,27.2681,6.01953e-05
+half supply,3.295,27.2456,6.03775e-05
+half supply,3.395,27.2231,6.05433e-05
+half supply,3.495,27.2006,6.06946e-05
+half supply,3.595,27.1782,6.08331e-05
+half supply,3.695,27.1558,6.09601e-05
+half supply,3.795,27.1334,6.1077e-05
+half supply,3.895,27.1111,6.11848e-05
+half supply,3.995,27.0887,6.12847e-05
+half supply,4.094,27.0664,6.13775e-05
+half supply,4.194,27.0441,6.1464e-05
+half supply,4.294,27.0219,6.15449e-05
+half supply,4.394,26.9996,6.16208e-05
+half supply,4.494,26.9774,6.16923e-05
+half supply,4.594,26.9552,6.17599e-05
+half supply,4.694,26.933,6.1824e-05
+half supply,4.793,26.9109,6.18849e-05
+half supply,4.893,26.8887,6.19431e-05
+half supply,4.993,26.8666,6.19987e-05
+half supply,5.093,26.8445,6.20522e-05
+half supply,5.198,26.8214,6.21062e-05
+half supply,5.308,26.7971,6.21608e-05
+half supply,5.424,26.7716,6.22162e-05
+half supply,5.545,26.7448,6.22724e-05
+half supply,5.672,26.7168,6.23295e-05
+half supply,5.806,26.6874,6.23878e-05
+half supply,5.947,26.6566,6.24474e-05
+half supply,6.094,26.6243,6.25085e-05
+half supply,6.249,26.5904,6.25712e-05
+half supply,6.412,26.5549,6.26357e-05
+half supply,6.583,26.5177,6.27023e-05
+half supply,6.762,26.4787,6.27712e-05
+half supply,6.95,26.4378,6.28426e-05
+half supply,7.148,26.3949,6.29167e-05
+half supply,7.356,26.35,6.29938e-05
+half supply,7.574,26.303,6.30742e-05
+half supply,7.803,26.2537,6.3158e-05
+half supply,8.043,26.2021,6.32456e-05
+half supply,8.295,26.148,6.33371e-05
+half supply,8.56,26.0914,6.3433e-05
+half supply,8.838,26.0321,6.35334e-05
+half supply,9.131,25.97,6.36386e-05
+half supply,9.437,25.9051,6.37489e-05
+half supply,9.759,25.837,6.38646e-05
+half supply,10.1,25.7659,6.3986e-05
+half supply,10.45,25.6914,6.41133e-05
+half supply,10.83,25.6135,6.4247e-05
+half supply,11.22,25.532,6.43873e-05
+half supply,11.63,25.4468,6.45346e-05
+half supply,12.06,25.3577,6.46892e-05
+half supply,12.51,25.2646,6.48515e-05
+half supply,12.99,25.1673,6.50218e-05
+half supply,13.49,25.0656,6.52006e-05
+half supply,14.01,24.9594,6.53883e-05
+half supply,14.56,24.8485,6.55853e-05
+half supply,15.14,24.7327,6.57921e-05
+half supply,15.75,24.6119,6.6009e-05
+half supply,16.39,24.4858,6.62368e-05
+half supply,17.06,24.3543,6.64757e-05
+half supply,17.76,24.2171,6.67264e-05
+half supply,18.5,24.0742,6.69895e-05
+half supply,19.27,23.9253,6.72654e-05
+half supply,20.09,23.7701,6.75549e-05
+half supply,20.94,23.6086,6.78584e-05
+half supply,21.84,23.4405,6.81768e-05
+half supply,22.78,23.2657,6.85106e-05
+half supply,23.77,23.0839,6.88605e-05
+half supply,24.81,22.895,6.92272e-05
+half supply,25.9,22.6987,6.96115e-05
+half supply,27.04,22.495,7.0014e-05
+half supply,28.25,22.2836,7.04356e-05
+half supply,29.51,22.0645,7.0877e-05
+half supply,30.84,21.8373,7.13389e-05
+half supply,32.23,21.6021,7.18222e-05
+half supply,33.69,21.3587,7.23275e-05
+half supply,35.22,21.1069,7.28556e-05
+half supply,36.83,20.8468,7.34073e-05
+half supply,38.53,20.5782,7.39832e-05
+half supply,40.3,20.301,7.45839e-05
+half supply,42.17,20.0154,7.521e-05
+half supply,44.13,19.7213,7.58619e-05
+half supply,46.18,19.4186,7.65401e-05
+half supply,48.34,19.1076,7.72446e-05
+half supply,50.61,18.7883,7.79757e-05
+half supply,52.99,18.4608,7.8733e-05
+half supply,55.49,18.1254,7.95162e-05
+half supply,58.12,17.7823,8.03245e-05
+half supply,60.87,17.4317,8.11568e-05
+half supply,63.77,17.074,8.20115e-05
+half supply,66.8,16.7096,8.28866e-05
+half supply,69.99,16.3389,8.37792e-05
+half supply,73.34,15.9624,8.4686e-05
+half supply,76.86,15.5806,8.56028e-05
+half supply,80.55,15.1942,8.65265e-05
+half supply,84.43,14.8039,8.74795e-05
+half supply,88.43,14.4176,8.84526e-05
+half supply,92.42,14.0467,8.93696e-05
+half supply,96.42,13.6907,9.02245e-05
+half supply,100.4,13.3489,9.10141e-05
+half supply,104.4,13.0209,9.17358e-05
+half supply,108.4,12.7061,9.2387e-05
+half supply,112.4,12.404,9.29654e-05
+half supply,116.4,12.1141,9.34688e-05
+half supply,120.4,11.8359,9.38953e-05
+half supply,124.4,11.5691,9.42432e-05
+half supply,128.4,11.3131,9.45112e-05
+half supply,132.4,11.0675,9.46981e-05
+half supply,136.4,10.832,9.4803e-05
+half supply,140.4,10.6062,9.48253e-05
+half supply,144.4,10.3897,9.47646e-05
+half supply,148.3,10.1821,9.4621e-05
+half supply,152.3,9.98308,9.43947e-05
+half supply,156.3,9.79235,9.40863e-05
+half supply,160.3,9.60958,9.36965e-05
+half supply,164.3,9.43447,9.32266e-05
+half supply,168.3,9.26671,9.26778e-05
+half supply,172.3,9.10604,9.20518e-05
+half supply,176.3,8.95218,9.13507e-05
+half supply,180.3,8.80486,9.05764e-05
+half supply,184.3,8.66385,8.97314e-05
+half supply,188.3,8.5289,8.88183e-05
+half supply,192.3,8.39978,8.78398e-05
+half supply,196.3,8.27627,8.6799e-05
+half supply,200.3,8.15815,8.56989e-05
+half supply,204.3,8.04523,8.45428e-05
+half supply,208.3,7.9373,8.3334e-05
+half supply,212.3,7.83417,8.20761e-05
+half supply,216.3,7.73566,8.07726e-05
+half supply,220.2,7.6416,7.9427e-05
+half supply,224.2,7.55182,7.80431e-05
+half supply,228.2,7.46615,7.66245e-05
+half supply,232.2,7.38444,7.51748e-05
+half supply,236.2,7.30654,7.36977e-05
+half supply,240.2,7.23231,7.21967e-05
+half supply,244.2,7.1616,7.06756e-05
+half supply,248.2,7.09429,6.91376e-05
+half supply,252.2,7.03024,6.75863e-05
+half supply,256.2,6.96934,6.60249e-05
+half supply,260.2,6.91146,6.44566e-05
+half supply,264.2,6.85649,6.28846e-05
+half supply,268.2,6.80432,6.13117e-05
+half supply,272.2,6.75484,5.97409e-05
+half supply,276.2,6.70796,5.81749e-05
+half supply,280.2,6.66358,5.66161e-05
+half supply,284.2,6.62159,5.5067e-05
+half supply,288.2,6.58192,5.35299e-05
+half supply,292.1,6.54448,5.20069e-05
+half supply,296.1,6.50918,5.05e-05
+half supply,300.1,6.47595,4.9011e-05
+half supply,304.1,6.4447,4.75415e-05
+half supply,308.1,6.41536,4.60931e-05
+half supply,312.1,6.38786,4.46672e-05
+half supply,316.1,6.36214,4.3265e-05
+half supply,320.1,6.33813,4.18876e-05
+half supply,324.1,6.31575,4.05361e-05
+half supply,328.1,6.29497,3.92113e-05
+half supply,332.1,6.2757,3.79138e-05
+half supply,336.1,6.25791,3.66444e-05
+half supply,340.1,6.24152,3.54036e-05
+half supply,344.1,6.22651,3.41917e-05
+half supply,348.1,6.2128,3.30091e-05
+half supply,352.1,6.20036,3.18559e-05
+half supply,356.1,6.18914,3.07324e-05
+half supply,360.1,6.17909,2.96386e-05
+half supply,364,6.17017,2.85744e-05
+half supply,368,6.16235,2.75397e-05
+half supply,372,6.15557,2.65345e-05
+half supply,376,6.14981,2.55584e-05
+half supply,380,6.14502,2.46113e-05
+half supply,384,6.14118,2.3693e-05
+half supply,388,6.13824,2.2804e-05
+half supply,392,6.13618,2.19509e-05
+half supply,396,6.13497,2.11813e-05
+half supply,400,6.13457,2.08278e-05
 reference,0,28,0
-reference,0.4994,27.7661,5.52951e-05
-reference,0.9988,27.5333,8.63754e-05
-reference,1.498,27.3016,0.000104175
-reference,1.998,27.0711,0.000114679
-reference,2.497,26.8418,0.00012117
-reference,2.996,26.6135,0.000125453
-reference,3.496,26.3865,0.000128524
-reference,3.995,26.1605,0.000130931
-reference,4.494,25.9357,0.000132981
-reference,4.994,25.712,0.00013484
-reference,5.493,25.4895,0.000136602
-reference,6.018,25.257,0.000138407
-reference,6.568,25.0142,0.000140291
-reference,7.146,24.7607,0.000142279
-reference,7.753,24.4961,0.000144395
-reference,8.391,24.2199,0.000146656
-reference,9.06,23.9319,0.000149079
-reference,9.762,23.6316,0.000151684
-reference,10.5,23.3185,0.000154488
-reference,11.27,22.9923,0.000157512
-reference,12.09,22.6524,0.000160779
-reference,12.94,22.2985,0.000164316
-reference,13.84,21.9302,0.00016815
-reference,14.78,21.5471,0.000172317
-reference,15.77,21.1486,0.000176853
-reference,16.81,20.7344,0.000181804
-reference,17.9,20.3042,0.00018722
-reference,19.04,19.8575,0.000193161
-reference,20.24,19.3939,0.000199698
-reference,21.51,18.9131,0.000206912
-reference,22.83,18.4147,0.000214901
-reference,24.22,17.8986,0.00022378
-reference,25.68,17.3642,0.000233689
-reference,27.22,16.8116,0.000244797
-reference,28.83,16.2403,0.00025731
-reference,30.52,15.6503,0.00027148
-reference,32.29,15.0415,0.000287623
-reference,34.16,14.4137,0.000306134
-reference,36.12,13.767,0.000327519
-reference,38.17,13.1015,0.000352428
-reference,40.33,12.4173,0.000381713
-reference,42.6,11.7145,0.00041651
-reference,44.98,10.9935,0.000458362
-reference,47.47,10.2547,0.000509412
-reference,50.1,9.49853,0.000572722
-reference,52.85,8.72557,0.000652807
-reference,55.74,7.93651,0.000756648
-reference,58.78,7.13216,0.000895862
-reference,61.97,6.31345,0.00109255
-reference,65.32,5.48148,0.00139928
-reference,68.83,4.63766,0.00197936
-reference,72.53,3.78419,0.00344396
-reference,76.4,2.9262,0.00819043
-reference,80.4,2.09386,0.0245297
-reference,84.39,1.34651,0.0740425
-reference,88.39,0.743047,0.195406
-reference,92.38,0.338171,0.424516
-reference,96.38,0.125391,0.757835
-reference,100.4,0.0384787,1.15337
-reference,104.4,0.0100398,1.56839
-reference,108.4,0.00228566,1.97924
-reference,112.4,0.000463651,2.37708
-reference,116.4,8.51813e-05,2.75968
-reference,120.3,1.43556e-05,3.12691
-reference,124.3,2.24214e-06,3.47922
-reference,128.3,3.27257e-07,3.81714
-reference,132.3,4.49488e-08,4.14122
-reference,136.3,5.84382e-09,4.45199
-reference,140.3,7.22779e-10,4.74996
-reference,144.3,8.54145e-11,5.03561
-reference,148.3,9.68105e-12,5.30943
-reference,152.3,1.05589e-12,5.57185
-reference,156.3,1.10869e-13,5.82333
-reference,160.3,8.56901e-15,6.06427
-reference,164.3,0,6.29507
-reference,168.3,0,6.51614
-reference,172.3,0,6.72784
-reference,176.3,0,6.93052
-reference,180.3,0,7.12453
-reference,184.3,0,7.31021
-reference,188.3,0,7.48787
-reference,192.3,0,7.65781
-reference,196.3,0,7.82034
-reference,200.2,0,7.97573
-reference,204.2,0,8.12426
-reference,208.2,0,8.26618
-reference,212.2,0,8.40176
-reference,216.2,0,8.53123
-reference,220.2,0,8.65482
-reference,224.2,0,8.77277
-reference,228.2,0,8.88527
-reference,232.2,0,8.99255
-reference,236.2,0,9.0948
-reference,240.2,0,9.19221
-reference,244.2,0,9.28496
-reference,248.2,0,9.37323
-reference,252.2,0,9.4572
-reference,256.2,0,9.53702
-reference,260.2,0,9.61286
-reference,264.2,0,9.68486
-reference,268.2,0,9.75317
-reference,272.2,0,9.81793
-reference,276.2,0,9.87927
-reference,280.1,0,9.93733
-reference,284.1,0,9.99222
-reference,288.1,0,10.0441
-reference,292.1,0,10.093
-reference,296.1,0,10.1391
-reference,300.1,0,10.1825
-reference,304.1,0,10.2233
-reference,308.1,0,10.2615
-reference,312.1,0,10.2974
-reference,316.1,0,10.3309
-reference,320.1,0,10.3622
-reference,324.1,0,10.3913
-reference,328.1,0,10.4184
-reference,332.1,0,10.4435
-reference,336.1,0,10.4666
-reference,340.1,0,10.4879
-reference,344.1,0,10.5074
-reference,348.1,0,10.5252
-reference,352.1,0,10.5414
-reference,356.1,0,10.5559
-reference,360,0,10.569
-reference,364,0,10.5805
-reference,368,0,10.5907
-reference,372,0,10.5994
-reference,376,0,10.6069
-reference,380,0,10.6131
-reference,384,0,10.6181
-reference,388,0,10.6218
-reference,392,0,10.6245
-reference,396,0,10.6261
-reference,400,0,10.6266
+reference,0.09986,27.9531,1.3991e-05
+reference,0.1997,27.9063,2.64136e-05
+reference,0.2996,27.8595,3.74482e-05
+reference,0.3995,27.8128,4.72547e-05
+reference,0.4993,27.7661,5.59744e-05
+reference,0.5992,27.7194,6.3732e-05
+reference,0.699,27.6728,7.06381e-05
+reference,0.7989,27.6263,7.67905e-05
+reference,0.8988,27.5798,8.22756e-05
+reference,0.9986,27.5333,8.71699e-05
+reference,1.098,27.4869,9.15411e-05
+reference,1.198,27.4405,9.5449e-05
+reference,1.298,27.3942,9.89468e-05
+reference,1.398,27.3479,0.000102081
+reference,1.498,27.3017,0.000104894
+reference,1.598,27.2555,0.000107422
+reference,1.698,27.2093,0.000109697
+reference,1.798,27.1632,0.000111749
+reference,1.897,27.1172,0.000113602
+reference,1.997,27.0712,0.000115281
+reference,2.097,27.0252,0.000116803
+reference,2.197,26.9793,0.000118188
+reference,2.297,26.9334,0.000119451
+reference,2.397,26.8876,0.000120606
+reference,2.497,26.8418,0.000121666
+reference,2.596,26.7961,0.00012264
+reference,2.696,26.7504,0.00012354
+reference,2.796,26.7048,0.000124372
+reference,2.896,26.6592,0.000125146
+reference,2.996,26.6136,0.000125868
+reference,3.096,26.5681,0.000126544
+reference,3.196,26.5227,0.000127179
+reference,3.295,26.4773,0.000127777
+reference,3.395,26.4319,0.000128344
+reference,3.495,26.3866,0.000128882
+reference,3.595,26.3413,0.000129395
+reference,3.695,26.2961,0.000129887
+reference,3.795,26.2509,0.000130358
+reference,3.895,26.2058,0.000130813
+reference,3.995,26.1607,0.000131252
+reference,4.094,26.1156,0.000131678
+reference,4.194,26.0706,0.000132092
+reference,4.294,26.0257,0.000132496
+reference,4.394,25.9808,0.000132891
+reference,4.494,25.9359,0.000133277
+reference,4.594,25.8911,0.000133657
+reference,4.694,25.8463,0.00013403
+reference,4.793,25.8016,0.000134399
+reference,4.893,25.7569,0.000134762
+reference,4.993,25.7122,0.000135121
+reference,5.093,25.6676,0.000135477
+reference,5.198,25.6209,0.000135848
+reference,5.308,25.5718,0.000136234
+reference,5.424,25.5203,0.000136636
+reference,5.545,25.4664,0.000137056
+reference,5.672,25.4098,0.000137495
+reference,5.806,25.3504,0.000137955
+reference,5.947,25.2882,0.000138435
+reference,6.094,25.223,0.00013894
+reference,6.249,25.1546,0.000139469
+reference,6.412,25.0829,0.000140024
+reference,6.583,25.0077,0.000140608
+reference,6.762,24.9289,0.000141223
+reference,6.95,24.8463,0.000141871
+reference,7.148,24.7598,0.000142553
+reference,7.356,24.6691,0.000143273
+reference,7.574,24.5741,0.000144033
+reference,7.803,24.4746,0.000144836
+reference,8.043,24.3703,0.000145685
+reference,8.295,24.2611,0.000146583
+reference,8.56,24.1468,0.000147534
+reference,8.838,24.027,0.000148541
+reference,9.131,23.9016,0.000149609
+reference,9.437,23.7704,0.000150742
+reference,9.759,23.633,0.000151944
+reference,10.1,23.4892,0.000153221
+reference,10.45,23.3388,0.000154579
+reference,10.83,23.1814,0.000156022
+reference,11.22,23.0168,0.000157559
+reference,11.63,22.8446,0.000159196
+reference,12.06,22.6646,0.000160941
+reference,12.51,22.4764,0.000162803
+reference,12.99,22.2798,0.000164791
+reference,13.49,22.0743,0.000166916
+reference,14.01,21.8597,0.000169191
+reference,14.56,21.6355,0.000171627
+reference,15.14,21.4015,0.00017424
+reference,15.75,21.1572,0.000177046
+reference,16.39,20.9023,0.000180063
+reference,17.06,20.6365,0.00018331
+reference,17.76,20.3592,0.000186812
+reference,18.5,20.0702,0.000190594
+reference,19.27,19.769,0.000194686
+reference,20.09,19.4553,0.000199119
+reference,20.94,19.1286,0.000203934
+reference,21.84,18.7887,0.000209173
+reference,22.78,18.4349,0.000214887
+reference,23.77,18.0671,0.000221134
+reference,24.81,17.6848,0.000227981
+reference,25.9,17.2877,0.000235507
+reference,27.04,16.8753,0.000243806
+reference,28.25,16.4474,0.000252987
+reference,29.51,16.0037,0.00026318
+reference,30.84,15.5437,0.000274543
+reference,32.23,15.0673,0.000287264
+reference,33.69,14.5741,0.000301573
+reference,35.22,14.064,0.000317753
+reference,36.83,13.5368,0.000336155
+reference,38.53,12.9923,0.000357219
+reference,40.3,12.4304,0.000381502
+reference,42.17,11.851,0.000409722
+reference,44.13,11.2543,0.000442816
+reference,46.18,10.6401,0.000482026
+reference,48.34,10.0087,0.000529035
+reference,50.61,9.36022,0.000586171
+reference,52.99,8.69498,0.000656746
+reference,55.49,8.01331,0.000745652
+reference,58.12,7.31567,0.000860526
+reference,60.87,6.60261,0.00101445
+reference,63.77,5.87479,0.00123363
+reference,66.8,5.13305,0.00158319
+reference,69.99,4.37852,0.00226178
+reference,73.34,3.61321,0.00395057
+reference,76.86,2.84187,0.00901655
+reference,80.55,2.07753,0.0250918
+reference,84.43,1.35396,0.0730608
+reference,88.43,0.749421,0.192664
+reference,92.42,0.342394,0.419371
+reference,96.42,0.127494,0.750349
+reference,100.4,0.0392871,1.14411
+reference,104.4,0.0102912,1.55788
+reference,108.4,0.00235169,1.96776
+reference,112.4,0.000478748,2.36476
+reference,116.4,8.82571e-05,2.74656
+reference,120.4,1.49235e-05,3.11304
+reference,124.4,2.33838e-06,3.46463
+reference,128.4,3.42387e-07,3.80186
+reference,132.4,4.71733e-08,4.12529
+reference,136.4,6.15183e-09,4.43543
+reference,140.4,7.63175e-10,4.73279
+reference,144.4,9.04575e-11,5.01787
+reference,148.3,1.02829e-11,5.29113
+reference,152.3,1.12481e-12,5.55303
+reference,156.3,1.18477e-13,5.804
+reference,160.3,9.46933e-15,6.04446
+reference,164.3,0,6.27481
+reference,168.3,0,6.49544
+reference,172.3,0,6.70671
+reference,176.3,0,6.90899
+reference,180.3,0,7.10262
+reference,184.3,0,7.28793
+reference,188.3,0,7.46524
+reference,192.3,0,7.63485
+reference,196.3,0,7.79706
+reference,200.3,0,7.95214
+reference,204.3,0,8.10038
+reference,208.3,0,8.24203
+reference,212.3,0,8.37734
+reference,216.3,0,8.50656
+reference,220.2,0,8.62991
+reference,224.2,0,8.74763
+reference,228.2,0,8.85992
+reference,232.2,0,8.96699
+reference,236.2,0,9.06904
+reference,240.2,0,9.16626
+reference,244.2,0,9.25883
+reference,248.2,0,9.34694
+reference,252.2,0,9.43075
+reference,256.2,0,9.51042
+reference,260.2,0,9.58611
+reference,264.2,0,9.65797
+reference,268.2,0,9.72615
+reference,272.2,0,9.79079
+reference,276.2,0,9.85202
+reference,280.2,0,9.90996
+reference,284.2,0,9.96475
+reference,288.2,0,10.0165
+reference,292.1,0,10.0653
+reference,296.1,0,10.1113
+reference,300.1,0,10.1547
+reference,304.1,0,10.1954
+reference,308.1,0,10.2336
+reference,312.1,0,10.2694
+reference,316.1,0,10.3028
+reference,320.1,0,10.3341
+reference,324.1,0,10.3631
+reference,328.1,0,10.3901
+reference,332.1,0,10.4152
+reference,336.1,0,10.4383
+reference,340.1,0,10.4595
+reference,344.1,0,10.479
+reference,348.1,0,10.4968
+reference,352.1,0,10.5129
+reference,356.1,0,10.5274
+reference,360.1,0,10.5404
+reference,364,0,10.552
+reference,368,0,10.5621
+reference,372,0,10.5708
+reference,376,0,10.5783
+reference,380,0,10.5845
+reference,384,0,10.5894
+reference,388,0,10.5932
+reference,392,0,10.5959
+reference,396,0,10.5974
+reference,400,0,10.5979
 double supply,0,28,0
-double supply,0.4994,27.5282,0.000114562
-double supply,0.9988,27.0587,0.00018106
-double supply,1.498,26.5914,0.000221401
-double supply,1.998,26.1265,0.000247515
-double supply,2.497,25.6638,0.000265937
-double supply,2.996,25.2034,0.000280267
-double supply,3.496,24.7453,0.000292503
-double supply,3.995,24.2895,0.000303767
-double supply,4.494,23.8359,0.000314695
-double supply,4.994,23.3846,0.000325656
-double supply,5.493,22.9355,0.000336871
-double supply,6.018,22.4664,0.000349079
-double supply,6.568,21.9764,0.000362503
-double supply,7.146,21.4648,0.000377376
-double supply,7.753,20.9308,0.000393961
-double supply,8.391,20.3735,0.000412562
-double supply,9.06,19.7922,0.000433547
-double supply,9.762,19.1859,0.000457368
-double supply,10.5,18.5539,0.000484588
-double supply,11.27,17.8953,0.000515933
-double supply,12.09,17.2091,0.000552354
-double supply,12.94,16.4946,0.000595136
-double supply,13.84,15.7509,0.000646106
-double supply,14.78,14.9771,0.000708006
-double supply,15.77,14.1724,0.000785294
-double supply,16.81,13.3359,0.000885897
-double supply,17.9,12.4668,0.00102526
-double supply,19.04,11.5645,0.00123603
-double supply,20.24,10.6282,0.00159141
-double supply,21.51,9.65747,0.00226213
-double supply,22.83,8.65227,0.00365331
-double supply,24.22,7.61343,0.00672576
-double supply,25.68,6.54386,0.0137167
-double supply,27.22,5.45082,0.0296424
-double supply,28.83,4.35032,0.0650742
-double supply,30.52,3.2735,0.140277
-double supply,32.29,2.27245,0.288922
-double supply,34.16,1.41689,0.555923
-double supply,36.12,0.771159,0.982641
-double supply,38.17,0.357504,1.58322
-double supply,40.33,0.138981,2.3336
-double supply,42.6,0.0450158,3.18799
-double supply,44.98,0.0121417,4.10508
-double supply,47.47,0.00273251,5.06009
-double supply,50.1,0.000514465,6.04189
-double supply,52.85,8.12418e-05,7.04617
-double supply,55.74,1.07869e-05,8.0711
-double supply,58.78,1.20709e-06,9.11537
-double supply,61.97,1.14106e-07,10.1777
-double supply,65.32,9.12761e-09,11.2567
-double supply,68.83,5.4567e-10,12.3508
-double supply,72.53,0,13.4583
-double supply,76.4,0,14.5772
-double supply,80.4,0,15.6851
-double supply,84.39,0,16.7488
-double supply,88.39,0,17.77
-double supply,92.38,0,18.7502
-double supply,96.38,0,19.6911
-double supply,100.4,0,20.5942
-double supply,104.4,0,21.4609
-double supply,108.4,0,22.2926
-double supply,112.4,0,23.0906
-double supply,116.4,0,23.8563
-double supply,120.3,0,24.5909
-double supply,124.3,0,25.2955
-double supply,128.3,0,25.9713
-double supply,132.3,0,26.6195
-double supply,136.3,0,27.241
-double supply,140.3,0,27.837
-double supply,144.3,0,28.4083
-double supply,148.3,0,28.9559
-double supply,152.3,0,29.4808
-double supply,156.3,0,29.9837
-double supply,160.3,0,30.4656
-double supply,164.3,0,30.9272
-double supply,168.3,0,31.3693
-double supply,172.3,0,31.7927
-double supply,176.3,0,32.1981
-double supply,180.3,0,32.5861
-double supply,184.3,0,32.9575
-double supply,188.3,0,33.3128
-double supply,192.3,0,33.6527
-double supply,196.3,0,33.9777
-double supply,200.2,0,34.2885
-double supply,204.2,0,34.5856
-double supply,208.2,0,34.8694
-double supply,212.2,0,35.1406
-double supply,216.2,0,35.3995
-double supply,220.2,0,35.6467
-double supply,224.2,0,35.8826
-double supply,228.2,0,36.1076
-double supply,232.2,0,36.3221
-double supply,236.2,0,36.5266
-double supply,240.2,0,36.7215
-double supply,244.2,0,36.907
-double supply,248.2,0,37.0835
-double supply,252.2,0,37.2515
-double supply,256.2,0,37.4111
-double supply,260.2,0,37.5628
-double supply,264.2,0,37.7068
-double supply,268.2,0,37.8434
-double supply,272.2,0,37.9729
-double supply,276.2,0,38.0956
-double supply,280.1,0,38.2117
-double supply,284.1,0,38.3215
-double supply,288.1,0,38.4252
-double supply,292.1,0,38.523
-double supply,296.1,0,38.6152
-double supply,300.1,0,38.702
-double supply,304.1,0,38.7836
-double supply,308.1,0,38.8601
-double supply,312.1,0,38.9318
-double supply,316.1,0,38.9989
-double supply,320.1,0,39.0615
-double supply,324.1,0,39.1197
-double supply,328.1,0,39.1739
-double supply,332.1,0,39.224
-double supply,336.1,0,39.2703
-double supply,340.1,0,39.3129
-double supply,344.1,0,39.3519
-double supply,348.1,0,39.3875
-double supply,352.1,0,39.4198
-double supply,356.1,0,39.4489
-double supply,360,0,39.475
-double supply,364,0,39.4981
-double supply,368,0,39.5184
-double supply,372,0,39.5359
-double supply,376,0,39.5508
-double supply,380,0,39.5632
-double supply,384,0,39.5732
-double supply,388,0,39.5807
-double supply,392,0,39.5861
-double supply,396,0,39.5892
-double supply,400,0,39.5902
+double supply,0.09986,27.9055,2.87657e-05
+double supply,0.1997,27.811,5.43994e-05
+double supply,0.2996,27.7167,7.72663e-05
+double supply,0.3995,27.6224,9.76885e-05
+double supply,0.4993,27.5282,0.00011595
+double supply,0.5992,27.4341,0.000132303
+double supply,0.699,27.3401,0.000146969
+double supply,0.7989,27.2462,0.000160143
+double supply,0.8988,27.1524,0.000171999
+double supply,0.9986,27.0587,0.00018269
+double supply,1.098,26.9651,0.000192351
+double supply,1.198,26.8715,0.000201101
+double supply,1.298,26.7781,0.000209046
+double supply,1.398,26.6848,0.00021628
+double supply,1.498,26.5915,0.000222886
+double supply,1.598,26.4983,0.000228936
+double supply,1.698,26.4052,0.000234496
+double supply,1.798,26.3123,0.000239622
+double supply,1.897,26.2194,0.000244366
+double supply,1.997,26.1266,0.000248773
+double supply,2.097,26.0339,0.000252882
+double supply,2.197,25.9412,0.000256728
+double supply,2.297,25.8487,0.000260344
+double supply,2.397,25.7563,0.000263756
+double supply,2.497,25.6639,0.00026699
+double supply,2.596,25.5717,0.000270068
+double supply,2.696,25.4795,0.000273008
+double supply,2.796,25.3875,0.000275828
+double supply,2.896,25.2955,0.000278543
+double supply,2.996,25.2036,0.000281167
+double supply,3.096,25.1118,0.000283712
+double supply,3.196,25.0201,0.000286188
+double supply,3.295,24.9285,0.000288606
+double supply,3.395,24.837,0.000290973
+double supply,3.495,24.7456,0.000293298
+double supply,3.595,24.6542,0.000295587
+double supply,3.695,24.563,0.000297846
+double supply,3.795,24.4718,0.00030008
+double supply,3.895,24.3808,0.000302295
+double supply,3.995,24.2898,0.000304495
+double supply,4.094,24.1989,0.000306682
+double supply,4.194,24.1081,0.000308862
+double supply,4.294,24.0174,0.000311037
+double supply,4.394,23.9268,0.00031321
+double supply,4.494,23.8363,0.000315382
+double supply,4.594,23.7458,0.000317558
+double supply,4.694,23.6555,0.000319738
+double supply,4.793,23.5652,0.000321924
+double supply,4.893,23.4751,0.000324118
+double supply,4.993,23.385,0.000326322
+double supply,5.093,23.295,0.000328537
+double supply,5.198,23.2006,0.000330875
+double supply,5.308,23.1016,0.000333347
+double supply,5.424,22.9978,0.000335961
+double supply,5.545,22.8889,0.000338729
+double supply,5.672,22.7747,0.000341662
+double supply,5.806,22.655,0.000344774
+double supply,5.947,22.5294,0.000348078
+double supply,6.094,22.3977,0.00035159
+double supply,6.249,22.2597,0.000355328
+double supply,6.412,22.115,0.00035931
+double supply,6.583,21.9633,0.000363557
+double supply,6.762,21.8043,0.000368091
+double supply,6.95,21.6377,0.000372939
+double supply,7.148,21.463,0.000378129
+double supply,7.356,21.2801,0.000383692
+double supply,7.574,21.0883,0.000389663
+double supply,7.803,20.8874,0.000396081
+double supply,8.043,20.677,0.00040299
+double supply,8.295,20.4566,0.00041044
+double supply,8.56,20.2258,0.000418487
+double supply,8.838,19.9841,0.000427195
+double supply,9.131,19.731,0.000436635
+double supply,9.437,19.466,0.00044689
+double supply,9.759,19.1887,0.000458057
+double supply,10.1,18.8985,0.000470244
+double supply,10.45,18.5948,0.00048358
+double supply,10.83,18.2771,0.000498215
+double supply,11.22,17.9447,0.000514326
+double supply,11.63,17.5971,0.000532123
+double supply,12.06,17.2337,0.000551858
+double supply,12.51,16.8538,0.000573839
+double supply,12.99,16.4568,0.000598444
+double supply,13.49,16.0419,0.000626149
+double supply,14.01,15.6084,0.000657562
+double supply,14.56,15.1558,0.000693487
+double supply,15.14,14.6831,0.000735014
+double supply,15.75,14.1898,0.000783681
+double supply,16.39,13.675,0.000841751
+double supply,17.06,13.138,0.000912705
+double supply,17.76,12.5779,0.00100215
+double supply,18.5,11.9942,0.0011195
+double supply,19.27,11.3858,0.00128121
+double supply,20.09,10.7522,0.00151695
+double supply,20.94,10.0926,0.0018817
+double supply,21.84,9.40627,0.00247916
+double supply,22.78,8.69285,0.00350745
+double supply,23.77,7.95209,0.00534705
+double supply,24.81,7.18436,0.00872745
+double supply,25.9,6.39105,0.0150334
+double supply,27.04,5.57542,0.026843
+double supply,28.25,4.744,0.0488075
+double supply,29.51,3.90856,0.088932
+double supply,30.84,3.08846,0.160084
+double supply,32.23,2.31228,0.281019
+double supply,33.69,1.61638,0.475453
+double supply,35.22,1.03785,0.767531
+double supply,36.83,0.602073,1.17379
+double supply,38.53,0.310988,1.69562
+double supply,40.3,0.141427,2.31819
+double supply,42.17,0.0561952,3.01756
+double supply,44.13,0.0194168,3.7706
+double supply,46.18,0.00581644,4.56091
+double supply,48.34,0.00150738,5.37935
+double supply,50.61,0.000337407,6.22168
+double supply,52.99,6.51424e-05,7.08604
+double supply,55.49,1.08363e-05,7.97149
+double supply,58.12,1.55191e-06,8.87732
+double supply,60.87,1.91252e-07,9.80273
+double supply,63.77,2.02775e-08,10.7469
+double supply,66.8,1.8498e-09,11.7087
+double supply,69.99,1.45241e-10,12.687
+double supply,73.34,9.82088e-12,13.6806
+double supply,76.86,5.72088e-13,14.688
+double supply,80.55,2.4586e-14,15.7075
+double supply,84.43,0,16.7374
+double supply,88.43,0,17.7565
+double supply,92.42,0,18.7347
+double supply,96.42,0,19.6737
+double supply,100.4,0,20.5749
+double supply,104.4,0,21.4398
+double supply,108.4,0,22.2698
+double supply,112.4,0,23.0662
+double supply,116.4,0,23.8303
+double supply,120.4,0,24.5633
+double supply,124.4,0,25.2665
+double supply,128.4,0,25.941
+double supply,132.4,0,26.5878
+double supply,136.4,0,27.2081
+double supply,140.4,0,27.8029
+double supply,144.4,0,28.373
+double supply,148.3,0,28.9195
+double supply,152.3,0,29.4433
+double supply,156.3,0,29.9453
+double supply,160.3,0,30.4262
+double supply,164.3,0,30.8869
+double supply,168.3,0,31.3281
+double supply,172.3,0,31.7507
+double supply,176.3,0,32.1553
+double supply,180.3,0,32.5425
+double supply,184.3,0,32.9131
+double supply,188.3,0,33.2677
+double supply,192.3,0,33.607
+double supply,196.3,0,33.9314
+double supply,200.3,0,34.2416
+double supply,204.3,0,34.538
+double supply,208.3,0,34.8213
+double supply,212.3,0,35.092
+double supply,216.3,0,35.3504
+double supply,220.2,0,35.5971
+double supply,224.2,0,35.8325
+double supply,228.2,0,36.0571
+double supply,232.2,0,36.2712
+double supply,236.2,0,36.4753
+double supply,240.2,0,36.6698
+double supply,244.2,0,36.8549
+double supply,248.2,0,37.0312
+double supply,252.2,0,37.1988
+double supply,256.2,0,37.3581
+double supply,260.2,0,37.5095
+double supply,264.2,0,37.6532
+double supply,268.2,0,37.7896
+double supply,272.2,0,37.9189
+double supply,276.2,0,38.0413
+double supply,280.2,0,38.1572
+double supply,284.2,0,38.2668
+double supply,288.2,0,38.3703
+double supply,292.1,0,38.4679
+double supply,296.1,0,38.56
+double supply,300.1,0,38.6466
+double supply,304.1,0,38.728
+double supply,308.1,0,38.8044
+double supply,312.1,0,38.876
+double supply,316.1,0,38.9429
+double supply,320.1,0,39.0054
+double supply,324.1,0,39.0635
+double supply,328.1,0,39.1176
+double supply,332.1,0,39.1676
+double supply,336.1,0,39.2138
+double supply,340.1,0,39.2563
+double supply,344.1,0,39.2953
+double supply,348.1,0,39.3308
+double supply,352.1,0,39.3631
+double supply,356.1,0,39.3921
+double supply,360.1,0,39.4181
+double supply,364,0,39.4412
+double supply,368,0,39.4615
+double supply,372,0,39.479
+double supply,376,0,39.4939
+double supply,380,0,39.5062
+double supply,384,0,39.5161
+double supply,388,0,39.5237
+double supply,392,0,39.529
+double supply,396,0,39.5321
+double supply,400,0,39.5332
 "reference, no methane oxidation",0,28,0
-"reference, no methane oxidation",0.4994,27.8145,0.031329
-"reference, no methane oxidation",0.9988,27.6302,0.0626219
-"reference, no methane oxidation",1.498,27.447,0.0938787
-"reference, no methane oxidation",1.998,27.2648,0.125099
-"reference, no methane oxidation",2.497,27.0838,0.156283
-"reference, no methane oxidation",2.996,26.9039,0.187431
-"reference, no methane oxidation",3.496,26.7251,0.218543
-"reference, no methane oxidation",3.995,26.5473,0.249618
-"reference, no methane oxidation",4.494,26.3707,0.280656
-"reference, no methane oxidation",4.994,26.1951,0.311658
-"reference, no methane oxidation",5.493,26.0206,0.342623
-"reference, no methane oxidation",6.018,25.8385,0.375097
-"reference, no methane oxidation",6.568,25.6485,0.409151
-"reference, no methane oxidation",7.146,25.4505,0.444859
-"reference, no methane oxidation",7.753,25.244,0.482299
-"reference, no methane oxidation",8.391,25.0289,0.521552
-"reference, no methane oxidation",9.06,24.8048,0.562703
-"reference, no methane oxidation",9.762,24.5714,0.60584
-"reference, no methane oxidation",10.5,24.3286,0.651054
-"reference, no methane oxidation",11.27,24.076,0.698441
-"reference, no methane oxidation",12.09,23.8134,0.7481
-"reference, no methane oxidation",12.94,23.5404,0.800134
-"reference, no methane oxidation",13.84,23.2569,0.854651
-"reference, no methane oxidation",14.78,22.9626,0.911763
-"reference, no methane oxidation",15.77,22.6572,0.971586
-"reference, no methane oxidation",16.81,22.3406,1.03424
-"reference, no methane oxidation",17.9,22.0125,1.09985
-"reference, no methane oxidation",19.04,21.6728,1.16854
-"reference, no methane oxidation",20.24,21.3213,1.24044
-"reference, no methane oxidation",21.51,20.9578,1.31571
-"reference, no methane oxidation",22.83,20.5823,1.39446
-"reference, no methane oxidation",24.22,20.1947,1.47686
-"reference, no methane oxidation",25.68,19.7949,1.56306
-"reference, no methane oxidation",27.22,19.3829,1.65319
-"reference, no methane oxidation",28.83,18.9589,1.74744
-"reference, no methane oxidation",30.52,18.5229,1.84594
-"reference, no methane oxidation",32.29,18.075,1.94888
-"reference, no methane oxidation",34.16,17.6155,2.05642
-"reference, no methane oxidation",36.12,17.1447,2.16872
-"reference, no methane oxidation",38.17,16.6628,2.28596
-"reference, no methane oxidation",40.33,16.1704,2.40831
-"reference, no methane oxidation",42.6,15.6679,2.53595
-"reference, no methane oxidation",44.98,15.1558,2.66904
-"reference, no methane oxidation",47.47,14.6349,2.80775
-"reference, no methane oxidation",50.1,14.1059,2.95225
-"reference, no methane oxidation",52.85,13.5697,3.10269
-"reference, no methane oxidation",55.74,13.0272,3.25924
-"reference, no methane oxidation",58.78,12.4794,3.42204
-"reference, no methane oxidation",61.97,11.9276,3.59121
-"reference, no methane oxidation",65.32,11.3729,3.76688
-"reference, no methane oxidation",68.83,10.8167,3.94914
-"reference, no methane oxidation",72.53,10.2605,4.13808
-"reference, no methane oxidation",76.4,9.70568,4.33374
-"reference, no methane oxidation",80.4,9.16386,4.53245
-"reference, no methane oxidation",84.39,8.65108,4.72811
-"reference, no methane oxidation",88.39,8.16599,4.9207
-"reference, no methane oxidation",92.38,7.7073,5.11016
-"reference, no methane oxidation",96.38,7.27376,5.29646
-"reference, no methane oxidation",100.4,6.86417,5.47957
-"reference, no methane oxidation",104.4,6.47737,5.65944
-"reference, no methane oxidation",108.4,6.11225,5.83604
-"reference, no methane oxidation",112.4,5.76774,6.00935
-"reference, no methane oxidation",116.4,5.44282,6.17932
-"reference, no methane oxidation",120.3,5.1365,6.34593
-"reference, no methane oxidation",124.3,4.84783,6.50916
-"reference, no methane oxidation",128.3,4.5759,6.66897
-"reference, no methane oxidation",132.3,4.31985,6.82535
-"reference, no methane oxidation",136.3,4.07883,6.97828
-"reference, no methane oxidation",140.3,3.85204,7.12773
-"reference, no methane oxidation",144.3,3.63873,7.27371
-"reference, no methane oxidation",148.3,3.43815,7.41619
-"reference, no methane oxidation",152.3,3.2496,7.55517
-"reference, no methane oxidation",156.3,3.07242,7.69065
-"reference, no methane oxidation",160.3,2.90597,7.82263
-"reference, no methane oxidation",164.3,2.74964,7.95111
-"reference, no methane oxidation",168.3,2.60285,8.07609
-"reference, no methane oxidation",172.3,2.46505,8.19759
-"reference, no methane oxidation",176.3,2.33572,8.31563
-"reference, no methane oxidation",180.3,2.21435,8.43022
-"reference, no methane oxidation",184.3,2.10048,8.54138
-"reference, no methane oxidation",188.3,1.99365,8.64914
-"reference, no methane oxidation",192.3,1.89345,8.75352
-"reference, no methane oxidation",196.3,1.79947,8.85456
-"reference, no methane oxidation",200.2,1.71134,8.9523
-"reference, no methane oxidation",204.2,1.6287,9.04677
-"reference, no methane oxidation",208.2,1.5512,9.13801
-"reference, no methane oxidation",212.2,1.47855,9.22606
-"reference, no methane oxidation",216.2,1.41042,9.31098
-"reference, no methane oxidation",220.2,1.34655,9.39281
-"reference, no methane oxidation",224.2,1.28667,9.47161
-"reference, no methane oxidation",228.2,1.23054,9.54741
-"reference, no methane oxidation",232.2,1.17791,9.62029
-"reference, no methane oxidation",236.2,1.12858,9.6903
-"reference, no methane oxidation",240.2,1.08233,9.75748
-"reference, no methane oxidation",244.2,1.03898,9.82192
-"reference, no methane oxidation",248.2,0.998352,9.88365
-"reference, no methane oxidation",252.2,0.960272,9.94274
-"reference, no methane oxidation",256.2,0.924587,9.99926
-"reference, no methane oxidation",260.2,0.891151,10.0533
-"reference, no methane oxidation",264.2,0.859827,10.1048
-"reference, no methane oxidation",268.2,0.830489,10.154
-"reference, no methane oxidation",272.2,0.803017,10.2008
-"reference, no methane oxidation",276.2,0.7773,10.2454
-"reference, no methane oxidation",280.1,0.753236,10.2877
-"reference, no methane oxidation",284.1,0.730727,10.328
-"reference, no methane oxidation",288.1,0.709684,10.3661
-"reference, no methane oxidation",292.1,0.690023,10.4022
-"reference, no methane oxidation",296.1,0.671666,10.4363
-"reference, no methane oxidation",300.1,0.654539,10.4686
-"reference, no methane oxidation",304.1,0.638575,10.499
-"reference, no methane oxidation",308.1,0.623711,10.5276
-"reference, no methane oxidation",312.1,0.609886,10.5544
-"reference, no methane oxidation",316.1,0.597047,10.5796
-"reference, no methane oxidation",320.1,0.585141,10.6032
-"reference, no methane oxidation",324.1,0.57412,10.6251
-"reference, no methane oxidation",328.1,0.56394,10.6456
-"reference, no methane oxidation",332.1,0.554558,10.6646
-"reference, no methane oxidation",336.1,0.545935,10.6821
-"reference, no methane oxidation",340.1,0.538034,10.6983
-"reference, no methane oxidation",344.1,0.530822,10.7131
-"reference, no methane oxidation",348.1,0.524266,10.7267
-"reference, no methane oxidation",352.1,0.518336,10.739
-"reference, no methane oxidation",356.1,0.513004,10.7501
-"reference, no methane oxidation",360,0.508244,10.76
-"reference, no methane oxidation",364,0.50403,10.7689
-"reference, no methane oxidation",368,0.50034,10.7766
-"reference, no methane oxidation",372,0.497152,10.7833
-"reference, no methane oxidation",376,0.494445,10.789
-"reference, no methane oxidation",380,0.4922,10.7938
-"reference, no methane oxidation",384,0.490399,10.7976
-"reference, no methane oxidation",388,0.489024,10.8005
-"reference, no methane oxidation",392,0.488061,10.8025
-"reference, no methane oxidation",396,0.487493,10.8037
-"reference, no methane oxidation",400,0.487306,10.8041
+"reference, no methane oxidation",0.09986,27.9628,0.00625754
+"reference, no methane oxidation",0.1997,27.9256,0.0125136
+"reference, no methane oxidation",0.2996,27.8885,0.0187683
+"reference, no methane oxidation",0.3995,27.8515,0.0250215
+"reference, no methane oxidation",0.4993,27.8145,0.0312733
+"reference, no methane oxidation",0.5992,27.7775,0.0375236
+"reference, no methane oxidation",0.699,27.7406,0.0437724
+"reference, no methane oxidation",0.7989,27.7037,0.0500198
+"reference, no methane oxidation",0.8988,27.6668,0.0562658
+"reference, no methane oxidation",0.9986,27.63,0.0625103
+"reference, no methane oxidation",1.098,27.5933,0.0687534
+"reference, no methane oxidation",1.198,27.5566,0.074995
+"reference, no methane oxidation",1.298,27.5199,0.0812352
+"reference, no methane oxidation",1.398,27.4833,0.0874739
+"reference, no methane oxidation",1.498,27.4467,0.0937112
+"reference, no methane oxidation",1.598,27.4102,0.099947
+"reference, no methane oxidation",1.698,27.3737,0.106181
+"reference, no methane oxidation",1.798,27.3373,0.112414
+"reference, no methane oxidation",1.897,27.3009,0.118646
+"reference, no methane oxidation",1.997,27.2645,0.124876
+"reference, no methane oxidation",2.097,27.2282,0.131104
+"reference, no methane oxidation",2.197,27.192,0.137331
+"reference, no methane oxidation",2.297,27.1558,0.143557
+"reference, no methane oxidation",2.397,27.1196,0.149781
+"reference, no methane oxidation",2.497,27.0835,0.156004
+"reference, no methane oxidation",2.596,27.0474,0.162225
+"reference, no methane oxidation",2.696,27.0113,0.168445
+"reference, no methane oxidation",2.796,26.9753,0.174663
+"reference, no methane oxidation",2.896,26.9394,0.18088
+"reference, no methane oxidation",2.996,26.9035,0.187096
+"reference, no methane oxidation",3.096,26.8676,0.193309
+"reference, no methane oxidation",3.196,26.8318,0.199522
+"reference, no methane oxidation",3.295,26.796,0.205733
+"reference, no methane oxidation",3.395,26.7603,0.211943
+"reference, no methane oxidation",3.495,26.7246,0.218151
+"reference, no methane oxidation",3.595,26.6889,0.224357
+"reference, no methane oxidation",3.695,26.6533,0.230563
+"reference, no methane oxidation",3.795,26.6178,0.236766
+"reference, no methane oxidation",3.895,26.5823,0.242969
+"reference, no methane oxidation",3.995,26.5468,0.249169
+"reference, no methane oxidation",4.094,26.5114,0.255369
+"reference, no methane oxidation",4.194,26.476,0.261566
+"reference, no methane oxidation",4.294,26.4406,0.267763
+"reference, no methane oxidation",4.394,26.4053,0.273958
+"reference, no methane oxidation",4.494,26.3701,0.280151
+"reference, no methane oxidation",4.594,26.3349,0.286343
+"reference, no methane oxidation",4.694,26.2997,0.292534
+"reference, no methane oxidation",4.793,26.2646,0.298723
+"reference, no methane oxidation",4.893,26.2295,0.30491
+"reference, no methane oxidation",4.993,26.1944,0.311096
+"reference, no methane oxidation",5.093,26.1594,0.317281
+"reference, no methane oxidation",5.198,26.1227,0.323773
+"reference, no methane oxidation",5.308,26.0842,0.330589
+"reference, no methane oxidation",5.424,26.0439,0.337743
+"reference, no methane oxidation",5.545,26.0016,0.345252
+"reference, no methane oxidation",5.672,25.9572,0.353135
+"reference, no methane oxidation",5.806,25.9107,0.361409
+"reference, no methane oxidation",5.947,25.8619,0.370094
+"reference, no methane oxidation",6.094,25.8109,0.37921
+"reference, no methane oxidation",6.249,25.7573,0.388779
+"reference, no methane oxidation",6.412,25.7012,0.398822
+"reference, no methane oxidation",6.583,25.6424,0.409363
+"reference, no methane oxidation",6.762,25.5808,0.420427
+"reference, no methane oxidation",6.95,25.5162,0.432038
+"reference, no methane oxidation",7.148,25.4486,0.444224
+"reference, no methane oxidation",7.356,25.3778,0.457014
+"reference, no methane oxidation",7.574,25.3036,0.470436
+"reference, no methane oxidation",7.803,25.226,0.484521
+"reference, no methane oxidation",8.043,25.1447,0.499303
+"reference, no methane oxidation",8.295,25.0596,0.514814
+"reference, no methane oxidation",8.56,24.9705,0.531091
+"reference, no methane oxidation",8.838,24.8772,0.54817
+"reference, no methane oxidation",9.131,24.7797,0.56609
+"reference, no methane oxidation",9.437,24.6776,0.584893
+"reference, no methane oxidation",9.759,24.5709,0.604621
+"reference, no methane oxidation",10.1,24.4593,0.625319
+"reference, no methane oxidation",10.45,24.3426,0.647032
+"reference, no methane oxidation",10.83,24.2206,0.669812
+"reference, no methane oxidation",11.22,24.0931,0.693707
+"reference, no methane oxidation",11.63,23.96,0.718773
+"reference, no methane oxidation",12.06,23.8208,0.745064
+"reference, no methane oxidation",12.51,23.6755,0.77264
+"reference, no methane oxidation",12.99,23.5239,0.801561
+"reference, no methane oxidation",13.49,23.3656,0.831891
+"reference, no methane oxidation",14.01,23.2004,0.863696
+"reference, no methane oxidation",14.56,23.0282,0.897047
+"reference, no methane oxidation",15.14,22.8485,0.932016
+"reference, no methane oxidation",15.75,22.6613,0.968678
+"reference, no methane oxidation",16.39,22.4663,1.00711
+"reference, no methane oxidation",17.06,22.2631,1.0474
+"reference, no methane oxidation",17.76,22.0516,1.08963
+"reference, no methane oxidation",18.5,21.8315,1.13389
+"reference, no methane oxidation",19.27,21.6026,1.18027
+"reference, no methane oxidation",20.09,21.3646,1.22887
+"reference, no methane oxidation",20.94,21.1174,1.27979
+"reference, no methane oxidation",21.84,20.8605,1.33313
+"reference, no methane oxidation",22.78,20.594,1.389
+"reference, no methane oxidation",23.77,20.3174,1.44752
+"reference, no methane oxidation",24.81,20.0308,1.5088
+"reference, no methane oxidation",25.9,19.7338,1.57296
+"reference, no methane oxidation",27.04,19.4263,1.64012
+"reference, no methane oxidation",28.25,19.1082,1.71041
+"reference, no methane oxidation",29.51,18.7794,1.78398
+"reference, no methane oxidation",30.84,18.4397,1.86094
+"reference, no methane oxidation",32.23,18.0892,1.94145
+"reference, no methane oxidation",33.69,17.7278,2.02564
+"reference, no methane oxidation",35.22,17.3555,2.11367
+"reference, no methane oxidation",36.83,16.9723,2.20569
+"reference, no methane oxidation",38.53,16.5785,2.30184
+"reference, no methane oxidation",40.3,16.1741,2.40229
+"reference, no methane oxidation",42.17,15.7593,2.5072
+"reference, no methane oxidation",44.13,15.3344,2.61673
+"reference, no methane oxidation",46.18,14.8998,2.73103
+"reference, no methane oxidation",48.34,14.4557,2.85027
+"reference, no methane oxidation",50.61,14.0028,2.97461
+"reference, no methane oxidation",52.99,13.5415,3.10422
+"reference, no methane oxidation",55.49,13.0725,3.23924
+"reference, no methane oxidation",58.12,12.5964,3.37983
+"reference, no methane oxidation",60.87,12.1141,3.52613
+"reference, no methane oxidation",63.77,11.6264,3.67829
+"reference, no methane oxidation",66.8,11.1343,3.83642
+"reference, no methane oxidation",69.99,10.6388,4.00065
+"reference, no methane oxidation",73.34,10.1411,4.17107
+"reference, no methane oxidation",76.86,9.64246,4.34776
+"reference, no methane oxidation",80.55,9.14412,4.53077
+"reference, no methane oxidation",84.43,8.64751,4.72014
+"reference, no methane oxidation",88.43,8.16319,4.91217
+"reference, no methane oxidation",92.42,7.70522,5.10108
+"reference, no methane oxidation",96.42,7.27233,5.28683
+"reference, no methane oxidation",100.4,6.86334,5.4694
+"reference, no methane oxidation",104.4,6.4771,5.64873
+"reference, no methane oxidation",108.4,6.11248,5.82481
+"reference, no methane oxidation",112.4,5.76843,5.99759
+"reference, no methane oxidation",116.4,5.44393,6.16705
+"reference, no methane oxidation",120.4,5.13798,6.33316
+"reference, no methane oxidation",124.4,4.84965,6.49589
+"reference, no methane oxidation",128.4,4.57803,6.65521
+"reference, no methane oxidation",132.4,4.32224,6.81111
+"reference, no methane oxidation",136.4,4.08146,6.96356
+"reference, no methane oxidation",140.4,3.85489,7.11255
+"reference, no methane oxidation",144.4,3.64176,7.25807
+"reference, no methane oxidation",148.3,3.44134,7.40011
+"reference, no methane oxidation",152.3,3.25294,7.53865
+"reference, no methane oxidation",156.3,3.07588,7.6737
+"reference, no methane oxidation",160.3,2.90953,7.80526
+"reference, no methane oxidation",164.3,2.75328,7.93333
+"reference, no methane oxidation",168.3,2.60656,8.05792
+"reference, no methane oxidation",172.3,2.46881,8.17903
+"reference, no methane oxidation",176.3,2.33952,8.29669
+"reference, no methane oxidation",180.3,2.21818,8.41091
+"reference, no methane oxidation",184.3,2.10432,8.52172
+"reference, no methane oxidation",188.3,1.9975,8.62913
+"reference, no methane oxidation",192.3,1.8973,8.73318
+"reference, no methane oxidation",196.3,1.80332,8.8339
+"reference, no methane oxidation",200.3,1.71517,8.93132
+"reference, no methane oxidation",204.3,1.63251,9.02548
+"reference, no methane oxidation",208.3,1.55499,9.11643
+"reference, no methane oxidation",212.3,1.4823,9.2042
+"reference, no methane oxidation",216.3,1.41415,9.28885
+"reference, no methane oxidation",220.2,1.35024,9.37042
+"reference, no methane oxidation",224.2,1.29033,9.44896
+"reference, no methane oxidation",228.2,1.23415,9.52452
+"reference, no methane oxidation",232.2,1.18148,9.59717
+"reference, no methane oxidation",236.2,1.13211,9.66694
+"reference, no methane oxidation",240.2,1.08582,9.73392
+"reference, no methane oxidation",244.2,1.04243,9.79814
+"reference, no methane oxidation",248.2,1.00176,9.85968
+"reference, no methane oxidation",252.2,0.963633,9.91858
+"reference, no methane oxidation",256.2,0.927906,9.97492
+"reference, no methane oxidation",260.2,0.894428,10.0288
+"reference, no methane oxidation",264.2,0.863063,10.0801
+"reference, no methane oxidation",268.2,0.833685,10.1292
+"reference, no methane oxidation",272.2,0.806173,10.1758
+"reference, no methane oxidation",276.2,0.780419,10.2203
+"reference, no methane oxidation",280.2,0.756318,10.2625
+"reference, no methane oxidation",284.2,0.733773,10.3026
+"reference, no methane oxidation",288.2,0.712696,10.3406
+"reference, no methane oxidation",292.1,0.693002,10.3766
+"reference, no methane oxidation",296.1,0.674613,10.4106
+"reference, no methane oxidation",300.1,0.657456,10.4428
+"reference, no methane oxidation",304.1,0.641463,10.4731
+"reference, no methane oxidation",308.1,0.626572,10.5016
+"reference, no methane oxidation",312.1,0.612721,10.5283
+"reference, no methane oxidation",316.1,0.599857,10.5534
+"reference, no methane oxidation",320.1,0.587928,10.5769
+"reference, no methane oxidation",324.1,0.576885,10.5988
+"reference, no methane oxidation",328.1,0.566684,10.6192
+"reference, no methane oxidation",332.1,0.557283,10.6381
+"reference, no methane oxidation",336.1,0.548643,10.6556
+"reference, no methane oxidation",340.1,0.540726,10.6717
+"reference, no methane oxidation",344.1,0.533498,10.6865
+"reference, no methane oxidation",348.1,0.526928,10.7
+"reference, no methane oxidation",352.1,0.520986,10.7123
+"reference, no methane oxidation",356.1,0.515642,10.7234
+"reference, no methane oxidation",360.1,0.510872,10.7333
+"reference, no methane oxidation",364,0.506649,10.7421
+"reference, no methane oxidation",368,0.502951,10.7498
+"reference, no methane oxidation",372,0.499755,10.7565
+"reference, no methane oxidation",376,0.497042,10.7622
+"reference, no methane oxidation",380,0.494792,10.7669
+"reference, no methane oxidation",384,0.492987,10.7707
+"reference, no methane oxidation",388,0.49161,10.7736
+"reference, no methane oxidation",392,0.490644,10.7757
+"reference, no methane oxidation",396,0.490075,10.7769
+"reference, no methane oxidation",400,0.489887,10.7773
 "reference, twice the decay rate",0,28,0
-"reference, twice the decay rate",0.4994,27.7563,0.000109204
-"reference, twice the decay rate",0.9988,27.5149,0.000170095
-"reference, twice the decay rate",1.498,27.2759,0.000204475
-"reference, twice the decay rate",1.998,27.0393,0.00022427
-"reference, twice the decay rate",2.497,26.8049,0.000236023
-"reference, twice the decay rate",2.996,26.5729,0.000243331
-"reference, twice the decay rate",3.496,26.3432,0.000248177
-"reference, twice the decay rate",3.995,26.1157,0.000251653
-"reference, twice the decay rate",4.494,25.8905,0.000254366
-"reference, twice the decay rate",4.994,25.6675,0.000256648
-"reference, twice the decay rate",5.493,25.4467,0.000258679
-"reference, twice the decay rate",6.018,25.2173,0.000260663
-"reference, twice the decay rate",6.568,24.9789,0.000262659
-"reference, twice the decay rate",7.146,24.7314,0.000264706
-"reference, twice the decay rate",7.753,24.4746,0.000266832
-"reference, twice the decay rate",8.391,24.2082,0.000269055
-"reference, twice the decay rate",9.06,23.9322,0.000271387
-"reference, twice the decay rate",9.762,23.6462,0.00027384
-"reference, twice the decay rate",10.5,23.3503,0.000276422
-"reference, twice the decay rate",11.27,23.0441,0.000279141
-"reference, twice the decay rate",12.09,22.7277,0.000282007
-"reference, twice the decay rate",12.94,22.401,0.000285026
-"reference, twice the decay rate",13.84,22.0638,0.000288207
-"reference, twice the decay rate",14.78,21.7161,0.00029156
-"reference, twice the decay rate",15.77,21.358,0.000295092
-"reference, twice the decay rate",16.81,20.9894,0.000298813
-"reference, twice the decay rate",17.9,20.6105,0.000302733
-"reference, twice the decay rate",19.04,20.2214,0.000306862
-"reference, twice the decay rate",20.24,19.8222,0.000311209
-"reference, twice the decay rate",21.51,19.4131,0.000315785
-"reference, twice the decay rate",22.83,18.9944,0.0003206
-"reference, twice the decay rate",24.22,18.5663,0.000325664
-"reference, twice the decay rate",25.68,18.1294,0.000330987
-"reference, twice the decay rate",27.22,17.684,0.000336579
-"reference, twice the decay rate",28.83,17.2306,0.000342448
-"reference, twice the decay rate",30.52,16.7697,0.000348601
-"reference, twice the decay rate",32.29,16.302,0.000355046
-"reference, twice the decay rate",34.16,15.8282,0.000361787
-"reference, twice the decay rate",36.12,15.3491,0.000368825
-"reference, twice the decay rate",38.17,14.8654,0.000376161
-"reference, twice the decay rate",40.33,14.3781,0.000383789
-"reference, twice the decay rate",42.6,13.8881,0.0003917
-"reference, twice the decay rate",44.98,13.3965,0.000399877
-"reference, twice the decay rate",47.47,12.9044,0.000408298
-"reference, twice the decay rate",50.1,12.4128,0.00041693
-"reference, twice the decay rate",52.85,11.9231,0.000425732
-"reference, twice the decay rate",55.74,11.4363,0.000434646
-"reference, twice the decay rate",58.78,10.9539,0.000443604
-"reference, twice the decay rate",61.97,10.4771,0.000452517
-"reference, twice the decay rate",65.32,10.0072,0.000461277
-"reference, twice the decay rate",68.83,9.54553,0.000469759
-"reference, twice the decay rate",72.53,9.09341,0.00047784
-"reference, twice the decay rate",76.4,8.65213,0.000485616
-"reference, twice the decay rate",80.4,8.23053,0.000492921
-"reference, twice the decay rate",84.39,7.84016,0.000498975
-"reference, twice the decay rate",88.39,7.47873,0.000503661
-"reference, twice the decay rate",92.38,7.14408,0.00050692
-"reference, twice the decay rate",96.38,6.83424,0.000508715
-"reference, twice the decay rate",100.4,6.54737,0.000509025
-"reference, twice the decay rate",104.4,6.28177,0.000507846
-"reference, twice the decay rate",108.4,6.03587,0.000505191
-"reference, twice the decay rate",112.4,5.80821,0.000501093
-"reference, twice the decay rate",116.4,5.59744,0.000495596
-"reference, twice the decay rate",120.3,5.40232,0.000488763
-"reference, twice the decay rate",124.3,5.22168,0.00048067
-"reference, twice the decay rate",128.3,5.05445,0.000471404
-"reference, twice the decay rate",132.3,4.89965,0.000461062
-"reference, twice the decay rate",136.3,4.75635,0.000449749
-"reference, twice the decay rate",140.3,4.6237,0.000437576
-"reference, twice the decay rate",144.3,4.50091,0.000424658
-"reference, twice the decay rate",148.3,4.38726,0.00041111
-"reference, twice the decay rate",152.3,4.28207,0.000397049
-"reference, twice the decay rate",156.3,4.18471,0.000382588
-"reference, twice the decay rate",160.3,4.09461,0.000367837
-"reference, twice the decay rate",164.3,4.01123,0.0003529
-"reference, twice the decay rate",168.3,3.93407,0.000337876
-"reference, twice the decay rate",172.3,3.86267,0.000322856
-"reference, twice the decay rate",176.3,3.7966,0.000307924
-"reference, twice the decay rate",180.3,3.73548,0.000293156
-"reference, twice the decay rate",184.3,3.67893,0.000278619
-"reference, twice the decay rate",188.3,3.62663,0.000264372
-"reference, twice the decay rate",192.3,3.57824,0.000250465
-"reference, twice the decay rate",196.3,3.53349,0.000236942
-"reference, twice the decay rate",200.2,3.49211,0.000223838
-"reference, twice the decay rate",204.2,3.45385,0.00021118
-"reference, twice the decay rate",208.2,3.41847,0.000198992
-"reference, twice the decay rate",212.2,3.38576,0.000187287
-"reference, twice the decay rate",216.2,3.35553,0.000176076
-"reference, twice the decay rate",220.2,3.3276,0.000165364
-"reference, twice the decay rate",224.2,3.30179,0.000155152
-"reference, twice the decay rate",228.2,3.27794,0.000145438
-"reference, twice the decay rate",232.2,3.25592,0.000136214
-"reference, twice the decay rate",236.2,3.23558,0.000127472
-"reference, twice the decay rate",240.2,3.21681,0.000119202
-"reference, twice the decay rate",244.2,3.19949,0.000111389
-"reference, twice the decay rate",248.2,3.1835,0.000104019
-"reference, twice the decay rate",252.2,3.16876,9.70765e-05
-"reference, twice the decay rate",256.2,3.15516,9.05452e-05
-"reference, twice the decay rate",260.2,3.14263,8.44078e-05
-"reference, twice the decay rate",264.2,3.13109,7.86467e-05
-"reference, twice the decay rate",268.2,3.12046,7.32445e-05
-"reference, twice the decay rate",272.2,3.11068,6.81836e-05
-"reference, twice the decay rate",276.2,3.10168,6.34464e-05
-"reference, twice the decay rate",280.1,3.09341,5.9016e-05
-"reference, twice the decay rate",284.1,3.08581,5.48755e-05
-"reference, twice the decay rate",288.1,3.07883,5.10087e-05
-"reference, twice the decay rate",292.1,3.07243,4.73999e-05
-"reference, twice the decay rate",296.1,3.06656,4.40339e-05
-"reference, twice the decay rate",300.1,3.06119,4.08961e-05
-"reference, twice the decay rate",304.1,3.05628,3.79725e-05
-"reference, twice the decay rate",308.1,3.0518,3.52499e-05
-"reference, twice the decay rate",312.1,3.0477,3.27155e-05
-"reference, twice the decay rate",316.1,3.04398,3.03574e-05
-"reference, twice the decay rate",320.1,3.04059,2.8164e-05
-"reference, twice the decay rate",324.1,3.03751,2.61247e-05
-"reference, twice the decay rate",328.1,3.03473,2.42293e-05
-"reference, twice the decay rate",332.1,3.03221,2.2468e-05
-"reference, twice the decay rate",336.1,3.02995,2.08319e-05
-"reference, twice the decay rate",340.1,3.02791,1.93126e-05
-"reference, twice the decay rate",344.1,3.02609,1.79019e-05
-"reference, twice the decay rate",348.1,3.02447,1.65925e-05
-"reference, twice the decay rate",352.1,3.02303,1.53773e-05
-"reference, twice the decay rate",356.1,3.02176,1.42497e-05
-"reference, twice the decay rate",360,3.02065,1.32037e-05
-"reference, twice the decay rate",364,3.01969,1.22335e-05
-"reference, twice the decay rate",368,3.01886,1.13337e-05
-"reference, twice the decay rate",372,3.01816,1.04994e-05
-"reference, twice the decay rate",376,3.01758,9.72591e-06
-"reference, twice the decay rate",380,3.01711,9.00901e-06
-"reference, twice the decay rate",384,3.01673,8.34518e-06
-"reference, twice the decay rate",388,3.01645,7.73279e-06
-"reference, twice the decay rate",392,3.01626,7.17763e-06
-"reference, twice the decay rate",396,3.01615,6.71643e-06
-"reference, twice the decay rate",400,3.01611,6.51703e-06
+"reference, twice the decay rate",0.09986,27.9511,2.7743e-05
+"reference, twice the decay rate",0.1997,27.9022,5.23509e-05
+"reference, twice the decay rate",0.2996,27.8535,7.41846e-05
+"reference, twice the decay rate",0.3995,27.8049,9.35634e-05
+"reference, twice the decay rate",0.4993,27.7563,0.00011077
+"reference, twice the decay rate",0.5992,27.7078,0.000126053
+"reference, twice the decay rate",0.699,27.6595,0.000139633
+"reference, twice the decay rate",0.7989,27.6112,0.000151707
+"reference, twice the decay rate",0.8988,27.563,0.000162446
+"reference, twice the decay rate",0.9986,27.515,0.000172003
+"reference, twice the decay rate",1.098,27.467,0.000180514
+"reference, twice the decay rate",1.198,27.4191,0.000188098
+"reference, twice the decay rate",1.298,27.3713,0.000194862
+"reference, twice the decay rate",1.398,27.3236,0.000200898
+"reference, twice the decay rate",1.498,27.276,0.00020629
+"reference, twice the decay rate",1.598,27.2284,0.000211111
+"reference, twice the decay rate",1.698,27.181,0.000215426
+"reference, twice the decay rate",1.798,27.1337,0.000219293
+"reference, twice the decay rate",1.897,27.0865,0.000222763
+"reference, twice the decay rate",1.997,27.0393,0.00022588
+"reference, twice the decay rate",2.097,26.9923,0.000228686
+"reference, twice the decay rate",2.197,26.9453,0.000231214
+"reference, twice the decay rate",2.297,26.8985,0.000233498
+"reference, twice the decay rate",2.397,26.8517,0.000235563
+"reference, twice the decay rate",2.497,26.805,0.000237436
+"reference, twice the decay rate",2.596,26.7584,0.000239137
+"reference, twice the decay rate",2.696,26.7119,0.000240687
+"reference, twice the decay rate",2.796,26.6656,0.000242102
+"reference, twice the decay rate",2.896,26.6192,0.000243397
+"reference, twice the decay rate",2.996,26.573,0.000244587
+"reference, twice the decay rate",3.096,26.5269,0.000245682
+"reference, twice the decay rate",3.196,26.4809,0.000246694
+"reference, twice the decay rate",3.295,26.435,0.000247632
+"reference, twice the decay rate",3.395,26.3891,0.000248504
+"reference, twice the decay rate",3.495,26.3434,0.000249318
+"reference, twice the decay rate",3.595,26.2977,0.00025008
+"reference, twice the decay rate",3.695,26.2521,0.000250796
+"reference, twice the decay rate",3.795,26.2066,0.00025147
+"reference, twice the decay rate",3.895,26.1613,0.000252109
+"reference, twice the decay rate",3.995,26.116,0.000252715
+"reference, twice the decay rate",4.094,26.0708,0.000253293
+"reference, twice the decay rate",4.194,26.0256,0.000253844
+"reference, twice the decay rate",4.294,25.9806,0.000254374
+"reference, twice the decay rate",4.394,25.9357,0.000254882
+"reference, twice the decay rate",4.494,25.8908,0.000255373
+"reference, twice the decay rate",4.594,25.8461,0.000255848
+"reference, twice the decay rate",4.694,25.8014,0.000256308
+"reference, twice the decay rate",4.793,25.7568,0.000256756
+"reference, twice the decay rate",4.893,25.7123,0.000257191
+"reference, twice the decay rate",4.993,25.6679,0.000257617
+"reference, twice the decay rate",5.093,25.6236,0.000258033
+"reference, twice the decay rate",5.198,25.5772,0.000258461
+"reference, twice the decay rate",5.308,25.5285,0.000258901
+"reference, twice the decay rate",5.424,25.4775,0.000259356
+"reference, twice the decay rate",5.545,25.4241,0.000259824
+"reference, twice the decay rate",5.672,25.3682,0.000260309
+"reference, twice the decay rate",5.806,25.3097,0.000260811
+"reference, twice the decay rate",5.947,25.2483,0.000261331
+"reference, twice the decay rate",6.094,25.1841,0.00026187
+"reference, twice the decay rate",6.249,25.1169,0.000262431
+"reference, twice the decay rate",6.412,25.0466,0.000263015
+"reference, twice the decay rate",6.583,24.9729,0.000263623
+"reference, twice the decay rate",6.762,24.8959,0.000264258
+"reference, twice the decay rate",6.95,24.8153,0.000264921
+"reference, twice the decay rate",7.148,24.731,0.000265613
+"reference, twice the decay rate",7.356,24.6429,0.000266338
+"reference, twice the decay rate",7.574,24.5507,0.000267097
+"reference, twice the decay rate",7.803,24.4544,0.000267893
+"reference, twice the decay rate",8.043,24.3537,0.000268727
+"reference, twice the decay rate",8.295,24.2485,0.000269602
+"reference, twice the decay rate",8.56,24.1386,0.000270521
+"reference, twice the decay rate",8.838,24.0239,0.000271486
+"reference, twice the decay rate",9.131,23.904,0.000272499
+"reference, twice the decay rate",9.437,23.779,0.000273564
+"reference, twice the decay rate",9.759,23.6485,0.000274683
+"reference, twice the decay rate",10.1,23.5124,0.000275859
+"reference, twice the decay rate",10.45,23.3704,0.000277096
+"reference, twice the decay rate",10.83,23.2225,0.000278397
+"reference, twice the decay rate",11.22,23.0683,0.000279764
+"reference, twice the decay rate",11.63,22.9077,0.000281202
+"reference, twice the decay rate",12.06,22.7405,0.000282715
+"reference, twice the decay rate",12.51,22.5665,0.000284306
+"reference, twice the decay rate",12.99,22.3855,0.000285979
+"reference, twice the decay rate",13.49,22.1972,0.000287739
+"reference, twice the decay rate",14.01,22.0015,0.00028959
+"reference, twice the decay rate",14.56,21.7983,0.000291538
+"reference, twice the decay rate",15.14,21.5872,0.000293587
+"reference, twice the decay rate",15.75,21.3682,0.000295742
+"reference, twice the decay rate",16.39,21.1411,0.000298009
+"reference, twice the decay rate",17.06,20.9057,0.000300393
+"reference, twice the decay rate",17.76,20.6619,0.000302901
+"reference, twice the decay rate",18.5,20.4096,0.000305539
+"reference, twice the decay rate",19.27,20.1486,0.000308313
+"reference, twice the decay rate",20.09,19.8788,0.000311229
+"reference, twice the decay rate",20.94,19.6002,0.000314296
+"reference, twice the decay rate",21.84,19.3127,0.00031752
+"reference, twice the decay rate",22.78,19.0163,0.000320908
+"reference, twice the decay rate",23.77,18.7109,0.000324468
+"reference, twice the decay rate",24.81,18.3967,0.000328207
+"reference, twice the decay rate",25.9,18.0736,0.000332133
+"reference, twice the decay rate",27.04,17.7419,0.000336254
+"reference, twice the decay rate",28.25,17.4015,0.000340577
+"reference, twice the decay rate",29.51,17.0527,0.000345109
+"reference, twice the decay rate",30.84,16.6958,0.000349857
+"reference, twice the decay rate",32.23,16.3309,0.000354827
+"reference, twice the decay rate",33.69,15.9584,0.000360025
+"reference, twice the decay rate",35.22,15.5787,0.000365455
+"reference, twice the decay rate",36.83,15.1921,0.000371119
+"reference, twice the decay rate",38.53,14.7992,0.00037702
+"reference, twice the decay rate",40.3,14.4006,0.000383157
+"reference, twice the decay rate",42.17,13.9967,0.000389524
+"reference, twice the decay rate",44.13,13.5883,0.000396116
+"reference, twice the decay rate",46.18,13.176,0.00040292
+"reference, twice the decay rate",48.34,12.7606,0.000409919
+"reference, twice the decay rate",50.61,12.343,0.000417093
+"reference, twice the decay rate",52.99,11.924,0.000424409
+"reference, twice the decay rate",55.49,11.5045,0.00043183
+"reference, twice the decay rate",58.12,11.0856,0.000439306
+"reference, twice the decay rate",60.87,10.6682,0.000446778
+"reference, twice the decay rate",63.77,10.2534,0.00045417
+"reference, twice the decay rate",66.8,9.84233,0.000461394
+"reference, twice the decay rate",69.99,9.43602,0.000468343
+"reference, twice the decay rate",73.34,9.03561,0.000474892
+"reference, twice the decay rate",76.86,8.64225,0.000480899
+"reference, twice the decay rate",80.55,8.25703,0.000486232
+"reference, twice the decay rate",84.43,7.88107,0.000490987
+"reference, twice the decay rate",88.43,7.52212,0.000495029
+"reference, twice the decay rate",92.42,7.18976,0.000497717
+"reference, twice the decay rate",96.42,6.88204,0.000498966
+"reference, twice the decay rate",100.4,6.59713,0.000498757
+"reference, twice the decay rate",104.4,6.33335,0.000497091
+"reference, twice the decay rate",108.4,6.08913,0.000493987
+"reference, twice the decay rate",112.4,5.86302,0.000489482
+"reference, twice the decay rate",116.4,5.65368,0.000483626
+"reference, twice the decay rate",120.4,5.45988,0.000476485
+"reference, twice the decay rate",124.4,5.28047,0.000468137
+"reference, twice the decay rate",128.4,5.11437,0.000458671
+"reference, twice the decay rate",132.4,4.96061,0.000448186
+"reference, twice the decay rate",136.4,4.81828,0.000436787
+"reference, twice the decay rate",140.4,4.68652,0.000424584
+"reference, twice the decay rate",144.4,4.56457,0.00041169
+"reference, twice the decay rate",148.3,4.45168,0.00039822
+"reference, twice the decay rate",152.3,4.3472,0.000384286
+"reference, twice the decay rate",156.3,4.25049,0.000369998
+"reference, twice the decay rate",160.3,4.161,0.000355462
+"reference, twice the decay rate",164.3,4.07817,0.000340779
+"reference, twice the decay rate",168.3,4.00152,0.000326043
+"reference, twice the decay rate",172.3,3.9306,0.000311341
+"reference, twice the decay rate",176.3,3.86498,0.000296753
+"reference, twice the decay rate",180.3,3.80426,0.000282349
+"reference, twice the decay rate",184.3,3.74809,0.000268193
+"reference, twice the decay rate",188.3,3.69613,0.00025434
+"reference, twice the decay rate",192.3,3.64807,0.000240836
+"reference, twice the decay rate",196.3,3.60362,0.000227721
+"reference, twice the decay rate",200.3,3.56251,0.000215027
+"reference, twice the decay rate",204.3,3.52449,0.00020278
+"reference, twice the decay rate",208.3,3.48935,0.000190997
+"reference, twice the decay rate",212.3,3.45686,0.000179693
+"reference, twice the decay rate",216.3,3.42683,0.000168876
+"reference, twice the decay rate",220.2,3.39908,0.000158548
+"reference, twice the decay rate",224.2,3.37344,0.00014871
+"reference, twice the decay rate",228.2,3.34975,0.000139357
+"reference, twice the decay rate",232.2,3.32787,0.000130483
+"reference, twice the decay rate",236.2,3.30767,0.000122078
+"reference, twice the decay rate",240.2,3.28902,0.00011413
+"reference, twice the decay rate",244.2,3.27181,0.000106625
+"reference, twice the decay rate",248.2,3.25593,9.95502e-05
+"reference, twice the decay rate",252.2,3.24128,9.28884e-05
+"reference, twice the decay rate",256.2,3.22777,8.66235e-05
+"reference, twice the decay rate",260.2,3.21532,8.07386e-05
+"reference, twice the decay rate",264.2,3.20386,7.52166e-05
+"reference, twice the decay rate",268.2,3.1933,7.00403e-05
+"reference, twice the decay rate",272.2,3.18358,6.51923e-05
+"reference, twice the decay rate",276.2,3.17464,6.06558e-05
+"reference, twice the decay rate",280.2,3.16642,5.64141e-05
+"reference, twice the decay rate",284.2,3.15887,5.24509e-05
+"reference, twice the decay rate",288.2,3.15193,4.87506e-05
+"reference, twice the decay rate",292.1,3.14558,4.52978e-05
+"reference, twice the decay rate",296.1,3.13975,4.20779e-05
+"reference, twice the decay rate",300.1,3.13441,3.90767e-05
+"reference, twice the decay rate",304.1,3.12953,3.6281e-05
+"reference, twice the decay rate",308.1,3.12508,3.36777e-05
+"reference, twice the decay rate",312.1,3.12101,3.12548e-05
+"reference, twice the decay rate",316.1,3.11731,2.90007e-05
+"reference, twice the decay rate",320.1,3.11394,2.69043e-05
+"reference, twice the decay rate",324.1,3.11088,2.49553e-05
+"reference, twice the decay rate",328.1,3.10812,2.31439e-05
+"reference, twice the decay rate",332.1,3.10562,2.1461e-05
+"reference, twice the decay rate",336.1,3.10336,1.98978e-05
+"reference, twice the decay rate",340.1,3.10134,1.84461e-05
+"reference, twice the decay rate",344.1,3.09953,1.70985e-05
+"reference, twice the decay rate",348.1,3.09792,1.58476e-05
+"reference, twice the decay rate",352.1,3.09649,1.46867e-05
+"reference, twice the decay rate",356.1,3.09523,1.36097e-05
+"reference, twice the decay rate",360.1,3.09413,1.26106e-05
+"reference, twice the decay rate",364,3.09317,1.16839e-05
+"reference, twice the decay rate",368,3.09235,1.08245e-05
+"reference, twice the decay rate",372,3.09166,1.00277e-05
+"reference, twice the decay rate",376,3.09108,9.28892e-06
+"reference, twice the decay rate",380,3.09061,8.60424e-06
+"reference, twice the decay rate",384,3.09023,7.97021e-06
+"reference, twice the decay rate",388,3.08996,7.38521e-06
+"reference, twice the decay rate",392,3.08977,6.85455e-06
+"reference, twice the decay rate",396,3.08965,6.41298e-06
+"reference, twice the decay rate",400,3.08962,6.22179e-06

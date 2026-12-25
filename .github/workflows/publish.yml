@@ -101,6 +101,9 @@ jobs:
       - name: Check two-volume release contract
         run: python3 scripts/test_release_translations.py
 
+      - name: Check interactive models against saved results
+        run: node --test scripts/test_interactive.cjs
+
       - name: Render (HTML)
         run: |
           quarto render --to html

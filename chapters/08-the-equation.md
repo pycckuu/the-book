@@ -124,6 +124,13 @@ Here is a puzzle. Two versions of our slab have exactly the same steady oxygen p
 
 In the second version we doubled both the diffusivity $D_s$ and the consumption coefficient $k$. The surface concentration, the porosity and the sealed bottom stayed the same. A steady profile depends only on the ratio $k/D_s$, and the ratio has not changed. You could spend all day measuring oxygen at more depths and never see a difference. Measure what crosses the surface instead: the same slope now carries twice the flux. An independent value of $D_s$ would also separate the two, and so would watching how fast the profile settles.
 
+::: {.content-visible when-format="html:js"}
+Now change the slab yourself. Double $k$, and the curve pulls toward the surface. Double $D_s$ as well, and it returns to the dashed original. Look at how much oxygen enters the mud now.
+
+::: {model="oxygen"}
+:::
+:::
+
 ## What reacts: rate expressions
 
 The reaction terms $R_i$ are where the biology enters the equation. In a sediment, the major reactions are microbially mediated: aerobic respiration, denitrification, manganese reduction, iron reduction, sulfate reduction, methanogenesis. Each one oxidizes organic matter (or hydrogen, or methane) using a different terminal electron acceptor.
@@ -194,9 +201,20 @@ In the middle panel, the two concentrations become equal at about 90 centimeters
 
 Now take the question from the start of the chapter and double the supply of organic matter. The boundary climbs to about 35 centimeters. The sediment now consumes nearly twice as much sulfate. It can come only from above, almost entirely by diffusion, so the concentration falls more steeply with depth. Halve the supply instead, and sulfate stays above methane through all four meters.
 
-When the supply doubles, almost all the extra carbon goes to methanogens, and methane production triples. How much of the methane escapes? In all three cases, less than one percent reaches the water above. From the middle case to the doubled one that share even falls, from about 0.10 to 0.07 percent. Does that make the sea floor a smaller source? No. Each square meter now releases about 0.48 mmol of methane a year, twice the 0.24 of the middle case. Switch off methane oxidation in the middle case, and about nine tenths gets out. Porewater carries the rest below four meters.
+When the supply doubles, almost all the extra carbon goes to methanogens, and methane production triples. How much of the methane escapes? In all three cases, less than one percent reaches the water above. From the middle case to the doubled one that share even falls, from about 0.09 to 0.06 percent. Does that make the sea floor a smaller source? No. Each square meter now releases about 0.46 mmol of methane a year, twice the 0.23 of the middle case. Nearly all of it is made in the top few centimeters, where sulfate slows the methanogens in our calculation but does not stop them. Oxygen, which could oxidize some of it there, is not part of the calculation. Methane from the depths hardly gets past the sulfate. Switch off methane oxidation in the middle case, and about nine tenths gets out. Porewater carries the rest below four meters.
 
-These depths belong to our imagined sediment. We chose its carbon supply, decay rate and burial speed. Let the carbon decay twice as fast, and the boundary in the middle case disappears from the upper four meters. The calculation leaves out sulfide and gas bubbles, and it assumes a few hundred meters of water overhead, enough pressure to keep the methane dissolved. A real core would need its own supply, transport and reaction rates.
+These depths belong to our imagined sediment. We chose its carbon supply, decay rate and burial speed. Let the carbon decay twice as fast, and the boundary in the middle case disappears from the upper four meters. The calculation leaves out oxygen, sulfide and gas bubbles, and it assumes a few hundred meters of water overhead, enough pressure to keep the methane dissolved. A real core would need its own supply, transport and reaction rates.
+
+::: {.content-visible when-format="html:js"}
+Move the boundary yourself. Raise the supply of carbon and compare the last two numbers: more methane reaches the water, yet it is a smaller share of what is made. Then switch off methane oxidation.
+
+::: {model="methane"}
+:::
+:::
+
+::: {.content-hidden when-format="html:js"}
+In the [online chapter](https://pycckuu.github.io/the-book/chapters/08-the-equation.html) you can change both calculations, oxygen and methane, and watch the profiles move.
+:::
 
 A measured profile can become a test of this bookkeeping. Transport and reactions together shape its gradients and curvature.
 

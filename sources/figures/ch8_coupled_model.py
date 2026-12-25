@@ -37,7 +37,7 @@ P = dict(
     SO4_top=28.0,           # mM, seawater
     K_SO4=1.6,              # mM, sulfate limitation (Wang and Van Cappellen 1996, Table 3)
     k_AOM=10.0,             # 1/mM/yr = 1e4 1/M/yr (same table)
-    dx_top=0.5, dx_max=4.0, # cm, stretched grid
+    dx_top=0.1, dx_max=4.0, # cm, stretched grid; methane bends within 1 cm of the surface
     t_end=6000.0,           # yr, long enough for a steady profile
 )
 CASES = {
@@ -158,7 +158,7 @@ def run():
 
 def check():
     keys = ("crossing_cm", "methane_escaping_mmol_m2_yr", "max_methane_mM")
-    numerical = {"reference, half the grid spacing": dict(dx_top=0.25, dx_max=2.0),
+    numerical = {"reference, half the grid spacing": dict(dx_top=0.05, dx_max=2.0),
                  "reference, 6 m column": dict(L=600.0),
                  "double supply, 6 m column": dict(F=200.0, L=600.0),
                  "reference, twice the time": dict(t_end=12000.0)}
