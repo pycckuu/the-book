@@ -244,11 +244,11 @@ The accepted default is $100\,\mathrm{s}$. Fixed-window snapshots number 401 per
 
 ### Read rate and trajectory graphs
 
-![Left: saved positive rate-grid values on a logarithmic substrate axis, compared with the low-substrate approximation and capacity limit. Points are joined for reading; the sparse grid is not a newly evaluated smooth law. The omitted zero-substrate point has q=0. Right: saved low/high trajectories and independent references, with concentration divided by each initial value and time divided by each own trajectory window.](figures/en/saturation-rate-and-depletion.png)
+![Calculated. Synthetic data. Top: the saturation law and its low-substrate approximation, drawn from their formulas, with the saved grid points on them; the saved zero point (S = 0, zero rate) has no place on a logarithmic axis. Shading marks where an approximation stays within 5% of the exact instantaneous rate. Bottom: saved runs as broad lines, independent references as dashes. Concentration is divided by each run's own start, time by its own window T.](figures/en/saturation-rate-and-depletion.png)
 
 Predict first: low substrate produces a curved declining tail, while a high start initially depletes almost at fixed capacity. At $S=K$, the exact rate is half capacity. That statement alone does not measure enzyme affinity, a binding dissociation constant or a microbial growth half-saturation.
 
-The two trajectory clocks differ: $T=4.62\times10^4$ s for the low start and $T=1.04\times10^6$ s for the high start. Equal $t/T$ positions are equal fractions of different physical windows. Each ends at 1% of its own initial substrate. The high case therefore ends at $S=K$ and has not entered the 5% linear-rate regime. Its saved numerical curve lies close to its dashed independent reference on this scale; overlapping curves cannot establish exact agreement. The separate threshold-event extension is not part of this graph.
+The two trajectory clocks differ: $T=4.62\times10^4$ s for the low start and $T=1.04\times10^6$ s for the high start. Equal $t/T$ positions are equal fractions of different physical windows. Each reference ends at 1% of its own initial substrate; the saved runs end at 1.02% (low) and 1.00% (high). The high case therefore ends at $S=K$ to that accuracy and has not entered the 5% linear-rate regime. Its saved numerical curve lies close to its dashed independent reference on this scale; overlapping curves cannot establish exact agreement. The separate threshold-event extension is not part of this graph.
 
 The low-case fixed-snapshot error normalized by $S_0$ is $0.00723$ at $400\,\mathrm{s}$, exceeding the declared $0.005$ trajectory threshold. At $200$ and $100\,\mathrm{s}$ it is $0.00363$ and $0.00182$. The transition case passes the trajectory criterion at $400\,\mathrm{s}$ but fails event/refinement criteria; the high case passes those coarse controls. Retain these differences instead of labeling every coarse case a failure. Balance and nonnegativity can pass even when accuracy fails. Error normalized by initial substrate is not a small-tail relative accuracy guarantee.
 
@@ -353,11 +353,11 @@ For the saved forward run at $100\,\mathrm{s}$, the first endpoint has $c_{\math
 
 ### Read state and energy graphs
 
-![The saved forward 100 s run, through 80000 s (22.2 h). Left: A and B concentrations, with the independently saved B reference on its 401-snapshot support. Right: remaining Gibbs availability and its state decrease, in J. The state decrease is the cumulative loss of Gibbs availability, not an independently integrated sum of endpoint-power proxies. Tiny remaining availability is visually unresolved on this linear scale. Native numerical endpoints and snapshot-reference support remain distinct.](figures/en/energy-state-and-availability.png)
+![Calculated. Synthetic forward run with 100 s steps, to 80000 s (22.2 h). Broad lines join the numerical step endpoints; dashes are independent references on 401 common snapshots. Percentages give the share dissipated by 1, 3 and 10 h: the cumulative loss of Gibbs availability, not the sum of endpoint powers times their steps. The remainder at the end is not zero, only too small to see on this scale.](figures/en/energy-state-and-availability.png)
 
-Predict first: A decreases, B increases and their sum stays fixed. Initial availability is 2.06 J; the state approaches equilibrium and loses that availability. The two energy curves partition the initial availability, rather than showing a device harvesting work. The reverse start approaches the same equilibrium from the other side in its separate saved case.
+Predict first: A decreases, B increases and their sum stays fixed. Initial availability is 2.06 J; the state approaches equilibrium and loses that availability. The falling curve divides the initial availability into what remains and what is lost; it does not show a device harvesting work. The reverse start approaches the same equilibrium from the other side in its separate saved case.
 
-![Left: independently accumulated gross forward and reverse conversion, and their signed difference, in mmol of declared equivalent. Right: dissipation power, in mW. Both use the native forward 100 s endpoints; there are no invented boundary states.](figures/en/energy-gross-net-and-power.png)
+![Calculated. The same run, at the start and at the end of each 100 s step. Top: conversion accumulated independently in each direction, in mmol of declared equivalent. The shaded gap is the signed net, with its value at 2, 5, 10 and 20 h. Bottom: power, from the end of the first step on; the initial 0.412 mW is not drawn.](figures/en/energy-gross-net-and-power.png)
 
 Gross throughputs keep increasing as net inventory change levels off. This is the model's equilibrium exchange, which concentration measurements alone do not observe. Initial forward power is 0.412 mW and decays toward zero. Power and availability have separate units and panels; do not add gross conversion to net conversion or read either energy curve as ATP or measured heat. The saved verification tables compare errors on matched supports, because curves can overlap while still failing a declared accuracy criterion.
 
@@ -420,7 +420,7 @@ Predict first: after 130 days without toluene, how dirty is the outlet when it r
 
 Outlet values are shares of the toluene fed. "Restored" means 95% of the earlier removal. In the experiment, toluene broke through briefly and full removal was back within a quarter of a day. The number of cells near the inlet stayed level through the pause; farther along the column it fell by 30 to 70%.
 
-![Calculated toluene at the outlet after the pause (left) and attached cells in the third of the column nearest the inlet during it (right, logarithmic axis). The dotted line marks the quarter of a day within which the experiment regained full removal. The decay curves level off because a few cells keep arriving with the water.](figures/en/feed-pause.png)
+![Calculated. Lines join saved values. Top: the grey line and the dashes on it are two separate results that nearly coincide. Shading marks the quarter of a day within which the experiment regained full removal. Bottom: cells in the third of the column nearest the inlet. The decay curves level off because a few cells keep arriving with the water.](figures/en/feed-pause.png)
 
 ### Read the outlet and the cells
 

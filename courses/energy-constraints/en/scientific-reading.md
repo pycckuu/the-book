@@ -81,13 +81,13 @@ $P_{\mathrm{diss}}$ is W, and $P_{\mathrm{diss}}/T$ is entropy production rate. 
 
 Before looking, predict the forward case: the initial ratio is below equilibrium, so A decreases and B increases while their sum stays fixed. Reducing the imbalance should reduce the remaining Gibbs availability and the dissipation power. The synthetic initial availability is approximately 2.06 J, with initial dissipation power 0.412 mW. These are calculated model quantities, not measured energy yields.
 
-![Synthetic forward batch, from the saved 100 s run over 0 to 80000 s. The dashed concentration reference is independently evaluated on the 401 common snapshots. The energy panel shows remaining Gibbs availability and its cumulative decrease, both in J.](figures/energy-state-and-availability.png)
+![Calculated. Synthetic forward run with 100 s steps, to 80000 s (22.2 h). Broad lines join the numerical step endpoints; dashes are independent references on 401 common snapshots. Percentages give the share dissipated by 1, 3 and 10 h: the cumulative loss of Gibbs availability, not the sum of endpoint powers times their steps. The remainder at the end is not zero, only too small to see on this scale.](figures/energy-state-and-availability.png)
 
 Read the concentration panel as two coupled inventories: gaining B does not create a new equivalent. Read the energy panel as availability being dissipated during unforced relaxation, with no extraction device. Similar-looking lines do not establish numerical accuracy; inspect the matched tabulated errors and refinement checks. Printed calculated values use about three significant figures; the saved data retain full precision.
 
-![The same synthetic forward run. Gross forward and reverse throughputs continue to accumulate, while their signed difference approaches a finite net extent. Dissipation power decays in a separate panel with units mW.](figures/energy-gross-net-and-power.png)
+![Calculated. The same run, at the start and at the end of each 100 s step. Top: conversion accumulated independently in each direction, in mmol of declared equivalent. The shaded gap is the signed net, with its value at 2, 5, 10 and 20 h. Bottom: power, from the end of the first step on; the initial 0.412 mW is not drawn.](figures/energy-gross-net-and-power.png)
 
-The left panel prevents a common mistake: adding gross turnover to the net amount converted. At nonempty equilibrium, balanced exchange can continue without net progress or continuing available work. The right panel shows why energy per reaction, finite energy and power require different units and observations. Its curve is a native saved diagnostic, not a separately measured heat or ATP flux.
+The upper panel prevents a common mistake: adding gross turnover to the net amount converted. At nonempty equilibrium, balanced exchange can continue without net progress or continuing available work. The lower panel shows why energy per reaction, finite energy and power require different units and observations. Its curve is a native saved diagnostic, not a separately measured heat or ATP flux.
 
 
 ## Boundaries and finite steps
