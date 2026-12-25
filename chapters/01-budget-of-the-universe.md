@@ -50,6 +50,8 @@ Return to the bacterium using hydrogen and sulfate. Even with a negative $\Delta
 
 Enzymes, biological catalysts, provide a reaction pathway with lower activation free-energy barriers. A slow reaction can then proceed fast enough to matter for the cell. The enzyme does not change the final $\Delta G$ or turn an unfavorable reaction into a favorable one.
 
+![Schematic. One reaction, two trails across an energy landscape. Height stands for Gibbs energy. The enzyme opens a lower pass; the reactants, the products, and the net drop between them stay the same. Heights are not measured.](../sources/img/ch1_activation_barrier.png){#fig-activation-barrier}
+
 Having a suitable enzyme still does not determine the rate of metabolism. The rate at which reactants reach the cell also matters. To assess an energy source, we therefore need the reaction's energy return as well as information about catalysis and supply.
 
 This is why we separated two questions at the start. A large store of chemical energy does not by itself mean a cell can obtain energy rapidly. Slow life deep in the crust is consistent with an energy-rich setting. Energy inventories alone cannot establish what limits its rate.

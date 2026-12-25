@@ -56,6 +56,8 @@ The other 52.1 percent is still in the column. Keep collecting to 600,000 second
 
 Now repeat the experiment with the reaction on. After 100,000 seconds, 24.7 percent has left, 21.4 percent remains inside, and 53.9 percent of the parent substance has been consumed. What did it become, and is that safe?
 
+![Calculated. The column and the bottle after 100,000 seconds. The blue profile, the blue fill in the bottle, and the hatched box are shares of the dose at one scale; the profile's width follows the calculated concentration. The fill shows the amount of the original substance, not the water level: both bottles receive the same volume of water.](../sources/img/ch10_column_and_bottle.png){#fig-column-bottle}
+
 We chose the column's flow and feed ourselves, and the separate Modeling volume lets you follow each amount through time. In groundwater, both must be established from observations.
 
 The transport description needs evidence too. Gouze and colleagues' pore-scale simulations show how microstructure and velocity distributions can delay the onset of behavior described by a constant dispersion coefficient.[^ad_gouze_ch10] The result motivates a practical question: on the distances and timescales we observe, is that coefficient an adequate approximation?
