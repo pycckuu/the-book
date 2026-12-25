@@ -12,7 +12,8 @@ def prepare(repo, stage, lang):
     for name in ['courses', 'sources/img', 'filters']:
         shutil.copytree(repo / name, stage / name,
                         ignore=shutil.ignore_patterns('__pycache__', '.quarto', '_book'))
-    for name in ['sources/bibliograph.bib', 'translations/ru/chapter-callouts.lua']:
+    references = 'translations/ru/references.md' if lang == 'ru' else 'references.md'
+    for name in ['sources/bibliograph.bib', 'translations/ru/chapter-callouts.lua', references]:
         target = stage / name
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(repo / name, target)
@@ -97,11 +98,12 @@ def prepare(repo, stage, lang):
     config = {
         'project': {'type': 'book', 'output-dir': '_book', 'resources': ['courses']},
         'book': {'title': title, 'author': 'Igor Markelov', 'output-file': f'modeling-{lang}',
-                 'chapters': ['index.md', guide] + [dict(part=t, chapters=p) for t, p in sections]},
+                 'chapters': ['index.md', guide] + [dict(part=t, chapters=p) for t, p in sections],
+                 'appendices': [references]},
         'execute': {'enabled': False},
         'filters': ['translations/ru/chapter-callouts.lua', 'filters/companion-links.lua',
-                    'filters/modeling-layout.lua', 'filters/delayed-footnotes.lua'],
-        'bibliography': 'sources/bibliograph.bib', 'suppress-bibliography': True,
+                    'filters/modeling-layout.lua', 'filters/notes.lua', 'filters/delayed-footnotes.lua'],
+        'bibliography': 'sources/bibliograph.bib',
         'lang': lang, 'format': {'html': {'toc': True}, 'epub': {'toc': True},
         'pdf': {'documentclass': 'scrbook', 'pdf-engine': 'xelatex', 'mainfont': 'PT Serif',
                 'sansfont': 'PT Sans', 'toc': True, 'toc-depth': 2,

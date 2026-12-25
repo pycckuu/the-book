@@ -3,6 +3,7 @@ import importlib.util
 import json
 import re
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -131,6 +132,43 @@ class TwoVolumeRelease(unittest.TestCase):
                     self.assertIn(new, headings)
                     self.assertIn(new, note)
                 self.assertEqual(sum('optional-observed-data/' in name for name in readings), 2)
+
+    @unittest.skipUnless(shutil.which('quarto'), 'needs the Quarto command')
+    def test_notes_print_once_and_cited_works_reach_the_references(self):
+        repo = Path(__file__).resolve().parents[1]
+        text = """---
+bibliography: work.bib
+---
+
+# One
+
+First.[^a] Second.[^b][^a] Third.[^a]
+
+# Two
+
+Again.[^a]
+
+[^a]: Ann Ash, "Old Mud," 1990. [@Ash1990]
+[^b]: A remark without its source. [@Birch1991]
+"""
+        bib = ('@article{Ash1990, author={Ash, Ann}, title={Old Mud}, year={1990}}\n'
+               '@article{Birch1991, author={Birch, Bo}, title={New Mud}, year={1991}}\n')
+        with tempfile.TemporaryDirectory() as temporary:
+            Path(temporary, 'work.bib').write_text(bib)
+            def convert(fmt):
+                return subprocess.run(['quarto', 'pandoc', '--from', 'markdown', '--to', fmt, '--lua-filter',
+                                       str(repo / 'filters/notes.lua'), '--citeproc'], input=text, text=True,
+                                      cwd=temporary, check=True, capture_output=True).stdout
+            latex, page = convert('latex'), convert('html')
+        # The full note once per chapter; a distant repeat points back, an immediate one reuses the mark.
+        self.assertEqual(latex.count('Old Mud,'), 2)
+        self.assertEqual(latex.count('See note'), 1)
+        self.assertEqual(latex.count(r'\textsuperscript{\ref{booknote-1}}'), 1)
+        self.assertIn(r'\textsuperscript{,}', latex)
+        self.assertNotIn('(Ash 1990)', latex)
+        self.assertIn('Birch 1991', latex)
+        self.assertEqual(latex.count(r'\bibitem'), 2)
+        self.assertEqual(page.count('href="#fn1"'), 3)
 
 
 if __name__ == '__main__':
