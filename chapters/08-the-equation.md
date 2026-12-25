@@ -222,7 +222,7 @@ In the middle panel, the two concentrations become equal at about 90 centimeters
 
 Now take the question from the start of the chapter and double the supply of organic matter. The boundary climbs to about 35 centimeters. The sediment now consumes nearly twice as much sulfate. It can come only from above, almost entirely by diffusion, so the concentration falls more steeply with depth. Halve the supply instead, and sulfate stays above methane through all four meters.
 
-When the supply doubles, almost all the extra carbon goes to methanogens, and methane production triples. How much of the methane escapes? In all three cases, less than one percent reaches the water above. Switch off methane oxidation in the middle case, and about nine tenths gets out. Porewater carries the rest below four meters.
+When the supply doubles, almost all the extra carbon goes to methanogens, and methane production triples. How much of the methane escapes? In all three cases, less than one percent reaches the water above. From the middle case to the doubled one that share even falls, from about 0.10 to 0.07 percent. Does that make the sea floor a smaller source? No. Each square meter now releases about 0.48 mmol of methane a year, twice the 0.24 of the middle case. Switch off methane oxidation in the middle case, and about nine tenths gets out. Porewater carries the rest below four meters.
 
 These depths belong to our imagined sediment. We chose its carbon supply, decay rate and burial speed. Let the carbon decay twice as fast, and the boundary in the middle case disappears from the upper four meters. The calculation leaves out sulfide and gas bubbles, and it assumes a few hundred meters of water overhead, enough pressure to keep the methane dissolved. A real core would need its own supply, transport and reaction rates.
 
@@ -256,7 +256,7 @@ Here is what we assumed and what we set aside:
 
 **No pore-scale heterogeneity.** The conservation equation treats the sediment as a continuum: smooth gradients, averaged concentrations, representative elementary volumes. Real sediments have hot spots -- microzones of intense activity around organic particles, biofilms on grain surfaces, channels and burrows that short-circuit diffusion. These features matter at the pore scale, and they are invisible to the continuum equation.
 
-**One dimension.** The equation as written is one-dimensional: depth only. Real sediments have lateral variability. Real aquifers have three-dimensional flow fields. The extension to multiple dimensions is mathematically straightforward (replace $\partial/\partial x$ with $\nabla$) but computationally expensive and data-hungry.
+**One dimension.** The equation as written is one-dimensional: depth only. Real sediments have lateral variability. Real aquifers have three-dimensional flow fields. The extension to multiple dimensions is mathematically straightforward (replace $\partial C/\partial x$ with the gradient $\nabla C$, and $\partial F/\partial x$ with the divergence $\nabla \cdot \mathbf{F}$) but computationally expensive and data-hungry.
 
 These are real limitations, and we state them here so that the equation earns no undeserved trust. But the limitations are not fatal. They define the frontier -- the place where the current framework runs out of answers and new science is needed. The equation is the best tool we have. It is also the starting point for whatever replaces it.
 
@@ -266,7 +266,7 @@ These are real limitations, and we state them here so that the equation earns no
 - Transport has two components: molecular diffusion (Fick's law, $F \propto -D \, \partial C / \partial x$) and advection ($F \propto u \cdot C$). The diffusion timescale $\tau \sim L^2/D$ must be compared with consumption and the actual boundary and flow conditions.
 - Reaction terms combine Michaelis-Menten kinetics (supply limitation), dual-Monod kinetics (donor + acceptor limitation), and the thermodynamic factor $F_T$ (limitation by a specified coupled driving force).
 - Coupling between species arises naturally: shared reaction terms link the equations for oxygen, sulfate, methane, iron, and all other species into a system that must be solved simultaneously.
-- The conservation law carries across scales: the same accounting principle -- accumulation equals net inflow plus net reaction -- applies whether the system is a sediment pore, an aquifer, or the global ocean. The transport operators and closure terms change, but the framework is portable.
+- The conservation law carries across scales: the same accounting principle -- the amount inside changes by what enters, minus what leaves, plus what reactions make, minus what they consume -- applies whether the system is a sediment pore, an aquifer, or the global ocean. The transport operators and closure terms change, but the framework is portable.
 - The model assumes steady-state biology, effective rate constants, continuum averaging, and one-dimensionality. These assumptions define the current frontier; relaxing them is the work of the next generation of models.
 
 Continue with the oxygen exercises and worked answers in the separate [Modeling volume](https://pycckuu.github.io/the-book/modeling-en.pdf). Try each exercise before reading its solution.

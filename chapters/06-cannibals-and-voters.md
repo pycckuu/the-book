@@ -89,9 +89,9 @@ The population-level accounting is stark. Different responses to starvation, cou
 
 *Myxococcus xanthus* is the best-characterized species of soil-dwelling myxobacteria, a group distinguished by two remarkable properties: cooperative predation and social development.[^berleman_predation][^kaiser_fruiting] Where most predatory bacteria act alone---a single cell encountering a single prey---*M. xanthus* hunts in packs.
 
-Predation is accomplished by swarming groups of cells that secrete toxic and lytic metabolites---antibiotics, enzymes, and other compounds that kill and degrade prey organisms.[^berleman_predation] The killing agents diffuse outward from the swarm, creating a zone of destruction around the advancing pack. The prey cells lyse, and their contents form an extracellular public pool of nutrients that the entire swarm shares. No individual *M. xanthus* cell could produce enough antibiotics or lytic enzymes to kill prey efficiently on its own. The predatory strategy works best when the costs are shared and the benefits are pooled.
+Predation is accomplished by swarming groups of cells that secrete toxic and lytic metabolites---antibiotics, enzymes, and other compounds that kill and degrade prey organisms.[^berleman_predation] Some of these agents diffuse outward from the swarm; other kills need direct contact. The prey cells lyse, and their contents form an extracellular public pool of nutrients that the entire swarm shares. Does a hunter need the pack to kill? No. One *M. xanthus* cell can kill an *Escherichia coli* cell on contact. But in one study, about 72 percent of solitary hunters left before the dead prey was thoroughly broken down.[^zhang_solitary] Much of the meal stayed behind. In a swarm, neighbors can take up what one hunter leaves.
 
-This is cooperative predation in the truest sense: a hunting behavior that depends on group size, coordinated movement, and the production of extracellular public goods.
+That is the sense in which this predation is cooperative. One cell can kill; a group that moves together and shares its enzymes can make more of the kill.
 
 But the social life of *M. xanthus* does not end with feeding. When amino acids become scarce---when the hunting has failed or the prey is exhausted---*M. xanthus* enters its most dramatic phase: the construction of fruiting bodies.[^kaiser_fruiting]
 
@@ -242,7 +242,9 @@ These examples also tell a modeler what a single biomass concentration can hide:
 
 [^berleman_predation]: *Myxococcus xanthus* produces a cocktail of secondary metabolites including antibiotics, bacteriolytic enzymes, and biosurfactants that collectively kill and lyse prey cells; see Berleman and Kirby (2009). [@BerlemanKirby2009]
 
-[^kaiser_fruiting]: Lee et al. (2012), Introduction, describe aggregation into mounds of approximately 10^5 cells before sporulation. Kaiser (2004) reviews the developmental signaling program. [@Lee2012CellFates; @Kaiser2004]
+[^zhang_solitary]: Wenchao Zhang et al., "Dynamics of Solitary Predation by *Myxococcus xanthus* on *Escherichia coli* Observed at the Single-Cell Level," *Applied and Environmental Microbiology* 86 (2020): e02286-19, [doi:10.1128/AEM.02286-19](https://doi.org/10.1128/AEM.02286-19). The authors tracked single cells under the microscope; the percentage belongs to that experiment. [@Zhang2020Solitary]
+
+[^kaiser_fruiting]: Lee et al. (2012), Introduction, describe aggregation into mounds of approximately 100,000 cells before sporulation. Kaiser (2004) reviews the developmental signaling program. [@Lee2012CellFates; @Kaiser2004]
 
 [^kaiser_c_signal]: The C-signal is a surface-associated protein that requires direct cell-cell contact and coordinates aggregation and sporulation during fruiting body development; see Kaiser (2004). [@Kaiser2004]
 

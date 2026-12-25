@@ -94,7 +94,7 @@ A community can remain metabolically active in aggregate while replacing its bio
 
 The range of metabolic rates is staggering even within one realm. In the measured and modeled rates that LaRowe and Amend compiled for marine environments at and below the sediment-water interface, catabolic rates vary over twelve orders of magnitude, from approximately $6 \times 10^{-9}$ to $6.66 \times 10^{3}$ nmol cm$^{-3}$ day$^{-1}$.[^larowe2015_deep] Twelve orders of magnitude. The fastest sediment communities process substrate a trillion times faster per unit volume than the slowest. And yet the slowest are still alive.
 
-Slow biomass turnover leaves a separate question: how much energy does a cell need just to stay alive without growing? We call this minimum energy flux maintenance energy. In laboratory cultures, maintenance energy can be measured: you starve a culture, track its decline, and calculate the energy cost of keeping the lights on.
+Slow biomass turnover leaves a separate question: how much energy does a cell need just to stay alive without growing? We call this minimum energy flux maintenance energy. In the laboratory you can starve a culture and track its decline. But the survivors feed on the dead.[^schink_starvation] So the death rate alone does not give the cost of keeping the lights on: we must also know how much energy the living recover from their neighbors.
 
 To compare those requirements with conditions in the deep subsurface, we need energy flux per cell. In deep subsurface settings, these fluxes are "several orders of magnitude lower than maintenance energies predicted from laboratory cultures".[^larowe2015_deep]
 
@@ -174,6 +174,8 @@ The brave wanderer descended into the dark and found a way to live there. The eq
 [^chivian2008]: Dylan Chivian et al., "Environmental Genomics Reveals a Single-Species Ecosystem Deep Within Earth," *Science* 322 (2008): 275 to 278, [doi:10.1126/science.1155495](https://doi.org/10.1126/science.1155495). Figure 1 and pp. 276 to 277 distinguish metagenomic dominance, fluid/filter coverage, and encoded metabolic capabilities. Supporting Online Material, "Collection of DNA," p. 7, dates collection to 27 to 30 September 2002. [@Chivian2008]
 
 [^lovley1995]: Derek R. Lovley and Francis H. Chapelle, "Deep Subsurface Microbial Processes," *Reviews of Geophysics* 33 (1995): 365--381. [@Lovley1995] The proposed hydrological definition and typical flow ranges are on p. 366; pore constraints and light on p. 367; the critique of geochemical models on pp. 365--366; TEAPs and their segregation on pp. 367 and 370--371; fermentation on p. 369.
+
+[^schink_starvation]: Severin J. Schink et al., "Death Rate of *E. coli* during Starvation Is Set by Maintenance Cost and Biomass Recycling," *Cell Systems* 9 (2019): 64-73, [doi:10.1016/j.cels.2019.06.003](https://doi.org/10.1016/j.cels.2019.06.003). [@Schink2019]
 
 [^larowe2015_deep]: Douglas E. LaRowe and Jan P. Amend, "Catabolic rates, population sizes and doubling/replacement times of microorganisms in natural settings," *American Journal of Science* 315 (2015): 167--203. Table 2 compiles catabolic rates in marine environments at and below the sediment-water interface, spanning twelve orders of magnitude (p. 171); long turnover times are reviewed on p. 170 and maintenance energies on pp. 177-178. [@LaRowe:2015dt]
 

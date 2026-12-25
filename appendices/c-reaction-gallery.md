@@ -18,7 +18,7 @@ $$
 \text{CH}_2\text{O} + \text{O}_2 \rightarrow \text{CO}_2 + \text{H}_2\text{O}
 $$
 
-Reaction Gibbs energy does not by itself give an ATP yield; that requires the cell's coupling mechanism and conditions (Chapter 1). In sediments, aerobic respiration consumes oxygen within the top millimeters to centimeters, creating the anoxic zone below (Chapter 8).
+Reaction Gibbs energy does not by itself give an ATP yield; that requires the cell's coupling mechanism and conditions (Chapter 1). Where organic matter is plentiful, aerobic respiration uses up oxygen within the top millimeters to centimeters of sediment, and an anoxic zone begins below (Chapter 8). Beneath the South Pacific Gyre, where little food arrives, sampled sites had oxygen all the way through the sediment column.[^dhondt_oxygen]
 
 ## Denitrification
 
@@ -146,7 +146,7 @@ $$
 \text{H}_2\text{S} + 2\text{O}_2 \rightarrow \text{SO}_4^{2-} + 2\text{H}^+
 $$
 
-Energetically generous. Sulfide-oxidizing bacteria thrive at redox interfaces where H$_2$S from below meets O$_2$ from above -- the same interface that defines the boundary between the sulfate and oxygen zones in sediment profiles.
+Energetically generous. Sulfide-oxidizing bacteria thrive at redox interfaces where H$_2$S from below meets O$_2$ from above. The sulfate they make returns to the supply that sulfate reducers draw on.
 
 ## Photosynthesis
 
@@ -218,6 +218,8 @@ A commonly used sequence of terminal electron-accepting processes, useful for in
 The distinction between reaction bases matters: an energy per mole of CH$_2$O oxidized is not on the same basis as an acetoclastic figure per mole of acetate. Acetoclastic methanogenesis is a dismutation of acetate, not the hydrogenotrophic CO$_2$ reduction represented by the last row. The latter has the $-131$ kJ per reaction gas-reference example above; it must not be inserted into a per-mol-CH$_2$O comparison. The bottom rung is therefore approximate, not an identical carbon-basis extension of the rows above it.
 
 This sequence helps organize the porewater profiles in Chapter 8. It does not predict a unique community structure wherever transport is limited: mineral phases, activities, substrate supply and physiological constraints can change energetic comparisons, allow overlap and support coexistence.[^appc-bethke2011]
+
+[^dhondt_oxygen]: Steven D'Hondt et al., "Presence of oxygen and aerobic communities from sea floor to basement in deep-sea sediments," *Nature Geoscience* 8 (2015): 299-304, [doi:10.1038/ngeo2387](https://doi.org/10.1038/ngeo2387). [@DHondt2015]
 
 [^appc-thauer1977]: Rudolf K. Thauer, Kurt Jungermann, and Karl Decker, "Energy conservation in chemotrophic anaerobic bacteria," *Bacteriological Reviews* 41(1) (1977): 100-180, DOI [10.1128/br.41.1.100-180.1977](https://doi.org/10.1128/br.41.1.100-180.1977). See p. 148 for conventions, p. 118 for the gas-phase methane reaction, and Table 14, reaction 54 and notes (p. 152), for sulfate reduction to HS$^-$. Erratum: 41(3): 809, DOI [10.1128/br.41.3.809-809.1977](https://doi.org/10.1128/br.41.3.809-809.1977). [@Thauer1977]
 
