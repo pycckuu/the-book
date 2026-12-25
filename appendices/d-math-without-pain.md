@@ -1,6 +1,4 @@
----
-title: "Math Without Pain"
----
+# Math Without Pain {#sec-appendix-d}
 
 This appendix collects the quantum-mechanical derivations and detailed mathematical treatments that support the main text. Readers who want the full machinery will find it here; readers who skipped the Sidebars can return to these sections when curiosity strikes.
 

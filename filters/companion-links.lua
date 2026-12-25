@@ -5,6 +5,9 @@ function Link(link)
   local target = link.target
   if target:match('^%a[%w+.-]*:') or target:match('^#') then return nil end
   local path = target:gsub('[?#].*$', '')
+  -- The book's own appendices are in the same PDF or EPUB: jump there.
+  local letter = path:match('^%.%./appendices/(%a)%-[%w-]+%.md$')
+  if letter then link.target = '#sec-appendix-' .. letter; return link end
   local extension = path:match('%.([%w]+)$')
   if not ({md=true,qmd=true,csv=true,json=true,tsv=true,py=true,zip=true,html=true})[extension] then return nil end
   local name = path:match('[^/]+$') or path

@@ -1,6 +1,4 @@
----
-title: "Energy Toolkit"
----
+# Energy Toolkit {#sec-appendix-a}
 
 This appendix collects two sets of tools referenced throughout the book. Sections A.1--A.5 cover enzyme kinetics: the graphical methods, inhibition types, and environmental dependencies that extend the Michaelis-Menten framework introduced in Chapter 4. Sections A.6--A.7 cover geochemical estimation tools: methods for assessing the energy content of organic matter and detecting ancient metabolism in the rock record.
 

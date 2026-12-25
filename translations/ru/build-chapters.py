@@ -9,6 +9,12 @@ import shutil
 import subprocess
 
 
+# Print "Часть I: ..." once, without KOMA-Script's own part number in front of it,
+# "2.10" rather than "2.10.", and leave room for "10.10" in the contents.
+PART_TITLES = '\n' + (r'\KOMAoptions{numbers=noenddot}\RedeclareSectionCommand[tocnumwidth=2.9em]{section}'
+                      r'\renewcommand*{\partformat}{}\renewcommand*{\addparttocentry}[2]{\addtocentrydefault{part}{}{#2}}')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--to', choices=['html', 'pdf', 'epub', 'all'], default='all')
@@ -95,30 +101,19 @@ def main():
             text = re.sub(r'(Реальные молекулы[^\n]+\[\^appd-partition-bridge\])',
                           r'```{=latex}\n\\begin{samepage}\n```\n\n\1\n\n```{=latex}\n\\end{samepage}\n```', text)
         appendix_source.write_text(text, encoding='utf-8')
-    first_chapter = stage / chapters[0]
-    first_chapter.write_text(first_chapter.read_text(encoding='utf-8').replace(
-        '../appendices/d-math-without-pain.md', '#sec-appendix-d-ru'), encoding='utf-8')
-    fourth_chapter = stage / chapters[3]
-    fourth_chapter.write_text(fourth_chapter.read_text(encoding='utf-8').replace(
-        '../appendices/a-energy-toolkit.md', '#sec-appendix-a-ru'), encoding='utf-8')
+    # PDF and EPUB readers follow links to appendices inside the same file.
+    for name in chapters + epilogue:
+        source = stage / name
+        text = source.read_text(encoding='utf-8')
+        for appendix, letter in zip(appendices, string.ascii_lowercase):
+            text = text.replace('../appendices/' + Path(appendix).name, f'#sec-appendix-{letter}-ru')
+        source.write_text(text, encoding='utf-8')
     # Keep the last Chapter 7 takeaway on its page instead of two orphaned lines.
     seventh_chapter = stage / chapters[6]
     seventh_chapter.write_text(seventh_chapter.read_text(encoding='utf-8').replace(
         '## Главное\n', '```{=latex}\n\\vspace{-\\baselineskip}\n```\n\n## Главное\n\n```{=latex}\n\\enlargethispage{2\\baselineskip}\n\\vspace{-\\baselineskip}\n```\n', 1), encoding='utf-8')
     eighth_chapter = stage / chapters[7]
-    (stage / 'index.md').write_text(
-        '# Как читать эту книгу {.unnumbered}\n\n'
-        'Книга объединяет главы 1-10, эпилог и приложения A-E. '
-        'Задания, открытые решения, учебные планы и руководство собраны во втором томе, '
-        '[«Моделирование»](https://pycckuu.github.io/the-book/modeling-ru.pdf).\n\n'
-        'Начните моделирование с главы 8 и приложения B, затем откройте второй том. '
-        'Порядок модулей: кислород, адвекция и дисперсия, насыщение, энергия. '
-        'В энергетическом модуле используются глава 1 и приложение A. '
-        'Руководство остаётся необязательным сопровождением. '
-        'Сначала выполните задания самостоятельно, затем сравните свою работу с решениями '
-        'и запишите использованную помощь. Сравнение с измерениями в кислородном модуле необязательно. '
-        'Данные, программы и рабочие листы находятся в комплекте ресурсов. '
-        'Учебные пилоты пока не проведены; заявленная длительность занятий является плановой.\n', encoding='utf-8')
+    shutil.copyfile(russian / 'index.md', stage / 'index.md')
     config = {
         'project': {'type': 'book', 'output-dir': '_book', 'resources': resources},
         'book': {'title': 'Невидимые архитекторы',
@@ -133,6 +128,16 @@ def main():
             'pdf': {'documentclass': 'scrbook', 'pdf-engine': 'xelatex',
                     'mainfont': 'PT Serif', 'sansfont': 'PT Sans', 'toc': True, 'toc-depth': 2,
                     'include-in-header': {'text': r'\interfootnotelinepenalty=10000'}}}}
+    # The title page is in Russian throughout.
+    config['book'].update({'subtitle': 'Как микробы построили мир', 'author': 'Игорь Маркелов'})
+    # Group the chapters into the four parts named in the preface and the Epilogue.
+    listed, story = config['book']['chapters'], chapters + epilogue
+    parts = [('Часть I: Правила игры', story[:2]), ('Часть II: Первое общество', story[2:5]),
+             ('Часть III: Великие слияния', story[5:7]), ('Часть IV: Скрытый мир и будущее', story[7:])]
+    config['book']['chapters'] = (['index.md'] + [{'part': title, 'chapters': files} for title, files in parts]
+                                  + [name for name in listed if name not in ['index.md'] + story])
+    # The part titles carry their own numbers.
+    config['format']['pdf']['include-in-header']['text'] += PART_TITLES
     (stage / '_quarto.yml').write_text(json.dumps(config, ensure_ascii=False, indent=2) + '\n')
     (output / 'inputs.json').write_text(json.dumps({
         str(p.relative_to(stage)): hashlib.sha256(p.read_bytes()).hexdigest()
@@ -183,10 +188,6 @@ def main():
                     text = re.sub(pattern,
                                   lambda m: '```{=latex}\n\\begin{samepage}\n```\n\n' + m[0] +
                                   '\n\n```{=latex}\n\\end{samepage}\n```', text, flags=re.MULTILINE)
-                # Keep the closing synthesis and question on the same page.
-                text = re.sub(r'(Эти три утверждения составляют.*?Вопрос в том, приложим ли мы усилие, чтобы понять их\.)',
-                              lambda m: '```{=latex}\n\\begin{samepage}\n```\n\n' + m[0] +
-                              '\n\n```{=latex}\n\\end{samepage}\n```', text, count=1, flags=re.DOTALL)
             if fmt == 'pdf' and path.name == 'e-dramatis-personae.md':
                 # Avoid stretching vertical gaps when a complete profile moves to the next page.
                 text = text.replace('\n# Приложение E.',
