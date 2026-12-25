@@ -22,7 +22,7 @@ To see how sophisticated, consider a single species that can grow flagella and s
 
 ## *Bacillus subtilis*: the bacterium that does everything
 
-*Bacillus subtilis* is a soil bacterium, a gram-positive rod that has been studied in laboratories for over a century. It was one of the first bacteria to have its genome sequenced.[^kunst_genome] It is the workhorse of bacterial genetics, the *E. coli* of the gram-positive world. And yet, for decades, most of that research was done on well-fed cells growing in shaking flasks---conditions under which *B. subtilis* behaves like the simple, solitary creature of the textbook picture.
+Researchers have studied *Bacillus subtilis*, a rod-shaped, gram-positive bacterium of the soil, for over a century. It was one of the first bacteria to have its genome sequenced.[^kunst_genome] It is the workhorse of bacterial genetics, the *E. coli* of the gram-positive world. And yet, for decades, most of that research was done on well-fed cells growing in shaking flasks---conditions under which *B. subtilis* behaves like the simple, solitary creature of the textbook picture.
 
 Take it out of the flask. Put it in soil, on a root surface, in a biofilm, or in a colony on an agar plate where nutrients are running low. Now it transforms.
 
@@ -149,39 +149,17 @@ One possible mechanism is **bistability**. Its logic has been worked out in cons
 
 At fixed conditions, a bistable system has two stable steady states. In the simplest picture, an unstable boundary separates their basins of attraction. A small disturbance fades; a large enough push carries the system into the other basin. But removing the push can also change the conditions. Persistence after withdrawal requires that the new state remain stable under those restored conditions.[^ferrell_bistable]
 
-Two basic circuit architectures can produce bistable switching. In **positive feedback**, a regulator promotes its own production.[^becskei_bistable] In **double-negative feedback**, two regulators repress each other.[^gardner_toggle] Neither wiring diagram guarantees bistability: response strength, nonlinearity, and the balance between production and loss matter. The same mutual-inhibition design can have one stable state rather than two.
+Two circuit designs can do it. In **positive feedback**, a regulator promotes its own production.[^becskei_bistable] In **double-negative feedback**, two regulators repress each other. Neither wiring diagram guarantees two stable states.
 
-Memory must be tested, not read off a diagram. **Hysteresis** means that the response at the same input depends on its history, with different switching thresholds on the way up and down. Persistence after complete signal withdrawal is a stronger, separate claim. In one synthetic *E. coli* toggle, high and low expression states persisted through 22 hours without inducer; that measured interval is not a promise of permanent memory in every cellular circuit.[^gardner_toggle][^ferrell_bistable]
+Take away the signal. Does the switch stay on? Timothy Gardner, Charles Cantor, and James Collins built circuits of mutual repression in *E. coli* and tried it. With one circuit, they started from two cultures, one glowing brightly with a fluorescent marker and one dim. Then they took the inducer away. Twenty-two hours later the bright culture was still bright and the dim one still dim. With another circuit, wired to the same plan, the glow faded away. Only one of its states was stable.[^gardner_toggle]
 
-*B. subtilis* makes the distinction important. Its Spo0A-responsive reporters can show broad, unimodal distributions, and individual cells can enter sporulation at different times under the same supplied conditions. These observations support heterogeneous activation, not the claim that the native Spo0A phosphorelay has been shown to occupy exactly two stable states. Later events, including compartment-specific sigma-factor activation, help determine whether development proceeds to a spore.[^spo0a_heterogeneity][^sporulation_commitment]
+**Hysteresis** is a different test. Raise the signal, then lower it. A switch with hysteresis turns on at one level and off at another.[^ferrell_bistable]
 
-So why does only part of a starving *B. subtilis* population produce toxin? A uniform external signal does not make the cells identical inside. Their histories, regulatory activity, and responses to that signal can differ.
+Nor are two stable states the limit. In theory, a system in which one protein is phosphorylated at many sites can have more.[^thomson_multi]
 
-Different Spo0A targets also turn on at different activity levels: the Sdp program can respond before early sporulation genes do.[^spo0a_thresholds] Differences in phosphorelay activity and timing can therefore produce different behaviors without a sharp two-state split. A mixed population can be interpreted as bet-hedging, keeping several options open. That evolutionary interpretation is not proof of a bistable circuit or a direct measurement of its fitness advantage.[^spo0a_heterogeneity]
+Now look again at starving *B. subtilis*. Arnaud Chastanet and colleagues followed a fluorescent reporter that responds to Spo0A. Brightness varied widely from cell to cell, with no clear split into two groups.[^spo0a_heterogeneity] The Sdp toxin genes can respond at lower Spo0A activity than the early sporulation genes,[^spo0a_thresholds] and later events help determine whether a cell can still resume growth when food returns.[^sporulation_commitment] So a uniform signal can produce very different fates without a two-state switch. A cell can grow, or it can form a spore. Counting those outcomes does not tell us how many stable states the Spo0A circuit has.
 
-Bistability remains an important possibility in cellular regulation. Synthetic switches demonstrate that cells can retain a history of past inputs. For any natural developmental decision, however, an all-or-none output, a mixed population, and two stable attractors are different claims. Each needs its own evidence.[^ferrell_bistable][^gardner_toggle]
-
-The principle can extend to richer dynamics. A theoretical family of multisite phosphorylation systems can support more than two stable steady states.[^thomson_multi] In that family, the possible number has no fixed ceiling as the number of sites is increased. A particular finite-site system does not acquire infinitely many stable states, and its many chemical configurations are not automatically stable attractors. This is a mathematical result under specified kinetic assumptions, not evidence of unlimited memory in the Spo0A phosphorelay.
-
-## The ecology of decision
-
-The pieces fit together.
-
-A single bacterial cell contains metabolic feedback loops that adjust its energy state in real time. Layered on top are regulatory circuits that can generate thresholds, delays, and different developmental outcomes. Some circuits can be bistable; the label has to be earned experimentally. External signals, nutrient conditions, and cell-cell contacts can all influence these circuits.
-
-The result is not a collection of isolated automata bumping through liquid. It is an ecology of decision-makers, each one integrating local information and producing behaviors that depend on what their neighbors are doing.
-
-Consider the sequence of events when a *B. subtilis* population faces starvation:
-
-1. Nutrient limitation changes cellular physiology, and several regulatory inputs reach the sporulation phosphorelay.
-2. Spo0A activity varies among cells; different targets respond at different activity levels.
-3. Local extracellular signals can influence the response, but the Sdp mechanism does not establish a compulsory high-density quorum.
-4. Spo0A-active cells can produce Sdp toxin before commitment. Susceptible siblings die and release nutrients; immunity regulation helps protect survivors.
-5. If the nutrient pulse is sufficient and commitment has not been passed, survivors can postpone sporulation and resume growth. Otherwise, they may continue toward spores.
-
-The sequence combines internal regulation with local interactions. Who lives, who dies, and who sporulates depends on a cell's state and on the environment its neighbors help create. No single bistable switch has to explain every step.
-
-The voting image is useful for the shared chemical environment: cells contribute signals and respond locally. Signal production, transport and sensitivity differ among cells, so coordinated behavior can arise through several regulatory routes.
+A mixed population may even be an advantage when nobody can predict whether food will return, a strategy called bet-hedging. These experiments did not measure that advantage. But they do warn a modeler: a single biomass concentration can hide growing cells, toxin producers and spores in the making, each responding differently to the same surroundings.
 
 ## The ancient social contract
 
@@ -197,9 +175,7 @@ This has a practical consequence for the rest of the book. When we reach the gre
 
 The bacteria had been signaling, cooperating, and consuming each other long before the first eukaryote stirred.
 
-## Where we go next
-
-These examples also tell a modeler what a single biomass concentration can hide: growing cells, toxin producers and dormant or developing cells can respond differently to the same surroundings. A useful model must choose which distinctions matter on its timescale. In the next chapter, we follow a different kind of dependence: an archaeal cell and a bacterial partner became so closely associated that their descendants formed a new kind of cell. How the bacterium first came to live inside its host remains uncertain.
+One bacterium kills another, and the contents of the dead cell feed the survivor. What happens when one cell ends up inside another and both stay alive?
 
 ## Takeaway
 

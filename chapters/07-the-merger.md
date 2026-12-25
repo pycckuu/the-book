@@ -72,7 +72,9 @@ The samples came from deep-sea sediments about 15 kilometers from a hydrothermal
 
 These archaea, dubbed *Lokiarchaeota*, carried genes that no one expected to find in a prokaryote.[^spang_loki] Genes for actin-like cytoskeletal proteins -- the molecular scaffolding that eukaryotic cells use to change shape, crawl, and engulf particles. Genes suggesting the capacity for membrane remodeling. Genes whose eukaryotic counterparts participate in phagocytosis -- the act of wrapping your cell membrane around another object and pulling it inside. Whether these archaea actually engulfed particles remains debated.
 
-*Lokiarchaeota* did not have a nucleus. They did not have mitochondria. But they had the genetic toolkit that could, in principle, lead to both. They were closer to eukaryotes than any other prokaryote known at the time -- a bridge between the two great domains of cellular life.
+They were closer to eukaryotes than any other prokaryote known at the time: a bridge between the two great domains of cellular life. But what does such a cell look like? The DNA could not say.
+
+Hiroyuki Imachi and his colleagues had started from mud collected at a methane seep in the Nankai Trough, off Japan. It took twelve years before they had a relative of the Arctic archaea growing in the laboratory with a single partner, a methanogen. The cell is a tiny sphere, about 550 nm across, and extremely slow to grow. The microscope showed no nucleus and nothing resembling an organelle. But long extensions reach out from its surface, and many of them branch.[^imachi_mka] Could a cell like this have gradually enclosed a bacterial partner? The images show what a living relative can do. How the ancient partners came together remains open.
 
 ::: {.callout-note}
 ## Sidebar --- The Asgard archaea
@@ -180,8 +182,6 @@ The story of *Ruthia* is not an isolated curiosity. At hydrothermal vents and co
 ## The pattern
 
 A thread runs through these examples, though not a single trajectory. In every case, a partnership formed. In some, integration deepened and independence eroded until the boundary between host and symbiont blurred. In others -- lichens, kleptoplasts -- the partners remain distinct, the arrangement stable or temporary. **The pattern is not a conveyor belt from symbiont to organelle. It is a landscape of possibilities, most of which stop well short of that destination.**
-
-*Ruthia* still retains much of its core metabolic toolkit. *Carsonella* has lost most of its own. Mitochondria have transferred the vast majority of their genes to the host nucleus and retained only a handful -- just enough to build the core machinery of the electron transport chain, the very apparatus that made the partnership worthwhile in the first place. Chloroplasts tell the same story: once free-living cyanobacteria, now organelles with shrunken genomes, dependent on the host for most of their proteins.
 
 The early stages of the trajectory are common: a free-living organism enters a host -- by predation, by accident, by mutual convenience. If the partnership is beneficial, both partners persist. Over time, the symbiont loses genes it no longer needs, because the host supplies the missing functions. Each lost gene tightens the bond. Many symbioses stall at this stage -- deeply dependent, genomically eroded, but not organelles. The final steps -- evolving a protein-import system, integrating into host cell division, transferring regulatory control to the host nucleus -- have occurred only a handful of times. But when they did, the line between "two organisms" and "one organism with internal compartments" vanished. That is the mechanism that built the eukaryotic cell.
 
@@ -298,7 +298,7 @@ Outside those cells, microbial partners still exchange substances through sedime
 
 [^grosberg_multicell]: Grosberg and Strathmann (2007) review the repeated evolution of multicellularity from unicellular ancestors and explain why organisms that develop clonally from a single cell show more cell differentiation than those that form by aggregation. [@Grosberg2007]
 
-[^imachi_mka]: Imachi et al. (2020) cultured *Candidatus Prometheoarchaeum syntrophicum*, the first Asgard archaeon grown in the laboratory. Rather than a phagocyte, it was a small, slow-growing organism that extended long membrane protrusions, suggesting that the initial archaeon-bacterium association may not have required engulfment. [@Imachi2020]
+[^imachi_mka]: Imachi et al. (2020) cultured *Candidatus Prometheoarchaeum syntrophicum*, the first Asgard archaeon grown in the laboratory, "after a 12-year study" that included more than 2,000 days of enrichment in a bioreactor. Rather than a phagocyte, it was a small, slow-growing organism that extended long membrane protrusions, suggesting that the initial archaeon-bacterium association may not have required engulfment. [@Imachi2020]
 
 [^sand2018]: Karina Krarup Sand and Stanislav Jelavić, "Mineral facilitated horizontal gene transfer: A new principle for evolution of life?" *Frontiers in Microbiology* 9 (2018): 2217. Minerals can preserve environmental DNA and extend the time window over which horizontal gene transfer remains possible. [@SandJelavic2018]
 
