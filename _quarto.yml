@@ -66,6 +66,14 @@ format:
   pdf:
     documentclass: scrbook
     pdf-engine: xelatex
+    include-in-header:
+      text: |
+        % The part titles carry their own numbers.
+        \renewcommand*{\partformat}{}
+        \renewcommand*{\addparttocentry}[2]{\addtocentrydefault{part}{}{#2}}
+        % Room for numbers such as 10.10 in the contents.
+        \RedeclareSectionCommand[tocnumwidth=2.9em]{section}
+        \RedeclareSectionCommand[tocindent=4.4em,tocnumwidth=3.7em]{subsection}
     toc: true
     number-sections: true
   epub:

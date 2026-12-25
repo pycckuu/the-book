@@ -5,6 +5,7 @@ A field guide to the organisms that appear in this book.
 ---
 
 ***Ferroplasma acidiphilum***
+
 - **Habitat**: Acidic, iron-rich environments; the type strain was isolated from a pilot-plant bioreactor in Tula, Russia, that was bioleaching gold-bearing arsenopyrite-pyrite ore concentrate
 - **Metabolism**: Iron oxidation (Fe$^{2+}$ to Fe$^{3+}$); no cell wall, just a membrane
 - **Claim to fame**: Sometimes cited as a possible analog for early iron-based metabolism. Its cellular machinery is unusually iron-rich: 86 percent of 189 proteins examined were iron-containing proteins, and it gains energy by oxidizing ferrous iron. Whether this reflects ancient features or convergent adaptation to modern acidic iron-rich environments is unresolved.
@@ -14,7 +15,8 @@ A field guide to the organisms that appear in this book.
 ---
 
 ***Candidatus* Desulforudis audaxviator**
-- **Habitat**: Fracture water in deep gold mines, South Africa, 2.8 kilometers below the surface
+
+- **Habitat**: Water in deep rock fractures: 2.8 kilometers below the surface in the Mponeng gold mine, South Africa. A related population was found at 975 meters in Sweden [@Westmeijer2024]
 - **Metabolism**: The reconstructed genome encodes hydrogen-driven sulfate reduction, inorganic carbon assimilation, and nitrogen-fixation potential. Gene presence does not establish in situ rates; dissolved ammonia could supply nitrogen without nitrogen fixation.[^deep-life-appe]
 - **Claim to fame**: Metagenomic evidence for more than 99.9 percent dominance in a particular filtered Mponeng fracture-water sample, suggesting potential metabolic independence. Attached or very small organisms were not excluded. An incomplete oxygen-resistance system suggested long isolation from oxygen; fluid-age estimates do not date individual cells.[^deep-life-appe]
 - **Key citations**: Lin et al. (2006), *Science*, and Chivian et al. (2008), *Science*, with publication details and sampling limits in the note.[^deep-life-appe]
@@ -23,6 +25,7 @@ A field guide to the organisms that appear in this book.
 ---
 
 ***Synechococcus* (and cyanobacteria generally)**
+
 - **Habitat**: Oceans, freshwater, soil, hot springs -- nearly everywhere light reaches
 - **Metabolism**: Oxygenic photosynthesis (H$_2$O as electron donor, CO$_2$ fixation via Calvin cycle)
 - **Claim to fame**: Oxygen from ancient cyanobacteria made the Great Oxidation Event possible; its atmospheric accumulation also depended on oxygen sinks (Chapter 5). Chloroplasts derive from cyanobacterial endosymbiosis, discussed in Chapter 7.
@@ -32,6 +35,7 @@ A field guide to the organisms that appear in this book.
 ---
 
 ***Bacillus subtilis***
+
 - **Habitat**: Soil, plant roots, biofilms
 - **Metabolism**: Aerobic heterotroph (versatile; also ferments)
 - **Claim to fame**: Among the most socially complex bacteria documented. Communicates via quorum sensing, forms biofilms, and under starvation activates a cannibalism circuit (SdpC toxin) that kills a fraction of the population to feed the survivors, delaying sporulation.
@@ -41,6 +45,7 @@ A field guide to the organisms that appear in this book.
 ---
 
 ***Myxococcus xanthus***
+
 - **Habitat**: Soil
 - **Metabolism**: Aerobic heterotroph (predatory)
 - **Claim to fame**: Hunts in swarms that secrete antibiotics and lytic enzymes that kill and degrade prey. Under amino-acid starvation, cells aggregate into multicellular fruiting bodies; in one laboratory study most cells lysed, some became spores and others remained outside as peripheral rods (Chapter 6). A bacterial pack hunter.
@@ -50,6 +55,7 @@ A field guide to the organisms that appear in this book.
 ---
 
 ***Ruthia magnifica***
+
 - **Habitat**: Gill cells of the giant white clam *Calyptogena magnifica*, at hydrothermal vents
 - **Metabolism**: Chemoautotrophy -- oxidizes H$_2$S, fixes CO$_2$ via Calvin cycle
 - **Claim to fame**: An intracellular symbiont whose genome still encodes major chemoautotrophic pathways and pathways for vitamins, cofactors and all 20 amino acids the clam requires; gene content does not show that it can live outside the host. Shows a symbiont that keeps a broad metabolic toolkit while depending on its host's environment.
@@ -59,6 +65,7 @@ A field guide to the organisms that appear in this book.
 ---
 
 ***Candidatus* Carsonella ruddii**
+
 - **Habitat**: Specialized cells (bacteriocytes) inside psyllid insects
 - **Metabolism**: Amino acid biosynthesis for the host (cannot replicate independently)
 - **Claim to fame**: Possesses one of the smallest genomes of any known cellular organism (160 kb -- the smallest bacterial genome known when it was published in 2006, since surpassed by symbionts such as *Nasuia*) -- so reduced that some biologists question whether it is still a living organism or has become an organelle. Shows extreme genome reduction in an obligate symbiont, not a stage on a single route to an organelle.
@@ -68,6 +75,7 @@ A field guide to the organisms that appear in this book.
 ---
 
 ***Lokiarchaeota* (Asgard archaea)**
+
 - **Habitat**: Deep-sea sediments about 15 km from the Loki's Castle hydrothermal vent field, Arctic Mid-Ocean Ridge, 3,283 m depth
 - **Metabolism**: The original genomes came from uncultured sediment DNA, so their metabolism was predicted from genes. A related Asgard archaeon, *Candidatus* Prometheoarchaeum syntrophicum, was later grown in the laboratory with partner microorganisms [@Imachi2020] (Chapter 7).
 - **Claim to fame**: One of the Asgard archaea, the broader clade that phylogenetic analyses place as the closest prokaryotic relatives of eukaryotes. Its reconstructed genome encodes eukaryotic signature proteins, including actin homologs and proteins linked to membrane remodeling in eukaryotes; such protein families were once thought exclusive to eukaryotes, though gene content alone does not show eukaryote-like cell behavior. Most analyses place eukaryotes *within* the Asgard archaea, not as their sister group, though the exact branching order among Asgard lineages is still being resolved.
@@ -77,6 +85,7 @@ A field guide to the organisms that appear in this book.
 ---
 
 ***Riftia pachyptila***
+
 - **Habitat**: Hydrothermal vents, East Pacific Rise
 - **Metabolism**: Entirely dependent on chemoautotrophic endosymbionts (has no mouth, gut, or anus)
 - **Claim to fame**: The iconic tube worm of deep-sea vents. Its trophosome organ is packed with sulfur-oxidizing bacteria that fix carbon, fed by a specialized hemoglobin that transports both O$_2$ and H$_2$S simultaneously.
@@ -86,6 +95,7 @@ A field guide to the organisms that appear in this book.
 ---
 
 ***Elysia chlorotica***
+
 - **Habitat**: Tidal marshes and shallow coastal waters of eastern North America; feeds on algae
 - **Metabolism**: Steals functional chloroplasts from the alga *Vaucheria litorea* and retains them in its own digestive cells -- a temporary, non-heritable photosynthesis (kleptoplasty)
 - **Claim to fame**: Temporary use of acquired plastids rather than a surviving early stage of chloroplast evolution. Each generation must acquire chloroplasts anew by feeding. How the plastids remain active is unresolved, and egg-genome analyses found no evidence for algal gene transfer into the slug germ line (see Chapter 7). [@Bhattacharya2013; @Chan2018]
