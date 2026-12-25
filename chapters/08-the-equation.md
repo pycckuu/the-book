@@ -116,7 +116,7 @@ Use $L=0.03$ m, $D_s=10^{-9}$ m$^2$/s, $k=10^{-5}$ s$^{-1}$, $\phi=0.8$, and $C_
 
 ![Oxygen at three saved startup times, at numerical cell centres. Depth is horizontal and concentration is per porewater volume. The dashed curve is a finite-domain steady analytical reference, not an exact transient. The analytical values are evaluated at cell centres, not exactly averaged over each cell. Times are displayed in days; a curve indistinguishable from zero on this linear scale does not establish exact depletion.](../courses/modeling-guide/figures/en/oxygen-depth-profiles.png){#fig-oxygen-worked-profile}
 
-At first, oxygen accumulates while diffusion feeds the surface layers and the sink consumes it. The profiles approach the dashed steady curve, where inward supply balances consumption. This calculation follows oxygen alone; it does not solve for the sulfate and methane in our opening sketch.
+At first, oxygen accumulates while diffusion feeds the surface layers and the sink consumes it. The profiles approach the dashed steady curve, where inward supply balances consumption. This calculation follows oxygen alone. The sulfate and methane in our opening sketch must wait until several species share the ledger.
 
 The companion calculation compares its profile with this independent solution and checks the material balance as its spatial and time resolution improve. That tests the numerical calculation. Whether first-order consumption describes a real core requires observations from that core; the Modeling volume gives the verification methods.
 
@@ -212,7 +212,19 @@ Return to the profile that opened this chapter. We can now read it.
 
 **Methane rises from below** in the sketch, suggesting a deeper source such as methanogenesis in sulfate-depleted sediment. Methane diffuses upward, toward lower concentrations. At the sulfate-methane transition zone, it meets the descending sulfate, and the anaerobic oxidation of methane (AOM) consortium consumes both.[^knittel2009] In a measured profile, the width of the overlap zone can constrain reaction relative to transport, given actual concentrations, transport coefficients and boundary conditions. The graphical crossing in this sketch supplies none of those constraints. The classic AOM consortium illustrates a syntrophic partnership: archaea and bacteria associated in methane oxidation under a limited energy budget. This example does not establish an obligatory partnership for every methane-oxidation pathway.[^knittel2009] The same coupled reaction-transport logic has been used to estimate methane escape from passive and active continental margins, where small changes in bioenergetics or transport shift the seafloor methane flux substantially.[^dale2008_eq]
 
-A measured profile can become a test of this bookkeeping. Transport and reactions together shape its gradients and curvature. Our opening sketch only illustrates that idea; it is not a solution of a coupled system. The oxygen curve we have just derived is a solution we can check.
+Now we can calculate the lower part of that picture. Take the upper four meters of an imagined marine sediment. Each year, every square meter receives 1 mol of slowly decaying organic carbon. At the surface, sulfate stays at 28 mmol/L, as in seawater, and methane at zero. At four meters diffusion stops, but burial still carries solids and porewater deeper. We look for the steady profiles. Three reactions share the ledger. While sulfate is plentiful, sulfate reducers take most of the carbon; as it runs short, more goes to methanogens. Where methane meets sulfate, anaerobic oxidation consumes both.[^coupled_ch8]
+
+![Sulfate and methane calculated for three supplies of organic carbon: 0.5, 1 and 2 mol per square meter per year. Dashed lines mark the depth where the two concentrations are equal; methane oxidation is fastest within a few centimeters of it. The parameters are illustrative, and oxygen is not part of the calculation.](../sources/img/ch8_coupled_profiles.png){#fig-coupled-profiles}
+
+In the middle panel, the two concentrations become equal at about 90 centimeters. This time nobody drew the crossing. The balances put it there.
+
+Now take the question from the start of the chapter and double the supply of organic matter. The boundary climbs to about 35 centimeters. The sediment now consumes nearly twice as much sulfate. It can come only from above, almost entirely by diffusion, so the concentration falls more steeply with depth. Halve the supply instead, and sulfate stays above methane through all four meters.
+
+When the supply doubles, almost all the extra carbon goes to methanogens, and methane production triples. How much of the methane escapes? In all three cases, less than one percent reaches the water above. Switch off methane oxidation in the middle case, and about nine tenths gets out. Porewater carries the rest below four meters.
+
+These depths belong to our imagined sediment. We chose its carbon supply, decay rate and burial speed. Let the carbon decay twice as fast, and the boundary in the middle case disappears from the upper four meters. The calculation leaves out sulfide and gas bubbles, and it assumes a few hundred meters of water overhead, enough pressure to keep the methane dissolved. A real core would need its own supply, transport and reaction rates.
+
+A measured profile can become a test of this bookkeeping. Transport and reactions together shape its gradients and curvature.
 
 ## One equation, all scales
 
@@ -269,6 +281,8 @@ Continue with the oxygen exercises and worked answers in the separate [Modeling 
 [^knittel2009]: Katrin Knittel and Antje Boetius, "Anaerobic Oxidation of Methane: Progress with an Unknown Process," *Annual Review of Microbiology* 63 (2009): 311–334. [@Knittel2009]
 
 [^millero2013]: Seawater concentrations from Frank J. Millero, *Chemical Oceanography*, 4th ed. (CRC Press, 2013). [@Millero2013]
+
+[^coupled_ch8]: Sulfate limitation and the methane oxidation constant follow Yifeng Wang and Philippe Van Cappellen, "A Multicomponent Reactive Transport Model of Early Diagenesis: Application to Redox Cycling in Coastal Marine Sediments," *Geochimica et Cosmochimica Acta* 60 (1996): 2993–3014, Table 3. Diffusion coefficients at 4 °C come from Niels Iversen and Bo Barker Jørgensen, "Diffusion Coefficients of Sulfate and Methane in Marine Sediments: Influence of Porosity," *Geochimica et Cosmochimica Acta* 57 (1993): 571–578, corrected here for tortuosity. Appendix B links the model and its saved results. [@WangVanCappellen1996; @IversenJorgensen1993]
 
 [^steefel2005]: Carl I. Steefel, Donald J. DePaolo, and Peter C. Lichtner, "Reactive Transport Modeling: An Essential Tool and a New Research Approach for the Earth Sciences," *Earth and Planetary Science Letters* 240 (2005): 539–558. [@Steefel2005]
 

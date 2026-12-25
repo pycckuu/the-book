@@ -1,0 +1,16 @@
+quantity,half supply,reference,double supply,"reference, no methane oxidation","reference, twice the decay rate"
+supply_mol_C_m2_yr,0.5,1,2,1,1
+crossing_cm,,91.84,35.73,110.5,
+fastest_oxidation_cm,4.994,88.39,34.16,,4.994
+sulfate_uptake_mmol_m2_yr,249.9,481.4,948.2,386.6,501.7
+carbon_to_sulfate_reducers_mmol_m2_yr,440.2,500.1,516.3,772.4,880.9
+carbon_to_methanogens_mmol_m2_yr,49.98,480.3,1444,208,118.7
+methane_made_mmol_m2_yr,24.99,240.1,722.2,104,59.33
+methane_oxidized_mmol_m2_yr,24.87,231.4,690,0,58.87
+methane_escaping_mmol_m2_yr,0.1163,0.2355,0.483,95.34,0.4663
+escaping_percent,0.4656,0.09805,0.06688,91.69,0.786
+max_methane_mM,9.522e-05,10.63,39.59,10.8,0.000509
+min_sulfate_mM,6.113,0,0,0.4873,3.016
+added_by_clipping_all_steps_mmol_m2,0,6.837e-08,4.063e-06,0,0
+last_step_change_mM,2.751e-05,2.075e-06,1.309e-06,2.033e-10,4.357e-06
+mass_balance_closes_1e-8,True,True,True,True,True
