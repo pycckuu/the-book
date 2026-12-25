@@ -105,7 +105,16 @@ Gene exchange shares biochemical capabilities without sharing a body. Endosymbio
 
 The transformation from free-living bacterium to mitochondrion did not happen overnight. That ancient partnership changed both organisms. Living symbioses let us ask a more immediate question: what does each partner supply, and what does it need from the other?
 
-![Different forms of symbiotic integration. Four living associations are compared, not stages on one evolutionary route or points on a measured integration scale. Sizes identify specific bacterial chromosomes or human reference mtDNA; they do not measure metabolic autonomy. Elysia acquires plastids by feeding, and no slug or plastid genome size is represented. Genome lengths are labels, not proportional bars.[^integration_figure_genomes]](../sources/img/ch7_integration_spectrum.png){#fig-integration-spectrum}
+| Partner | What the association is | Sequence length |
+|:------------------|:-----------------------------|:------------------|
+| *Ruthia magnifica* | Bacterium inside clam cells; its genome keeps the core metabolic pathways | 1.16 Mb, chromosome, strain Cm |
+| *Elysia chlorotica* | Sea slug with plastids of the alga *Vaucheria litorea*, acquired by feeding in each generation | not listed |
+| *Carsonella ruddii* | Obligate bacterial symbiont of a psyllid; strongly reduced genome | 160 kb, chromosome, strain PV |
+| Human mitochondrion | Organelle; depends on proteins encoded in the nucleus | 16.6 kb, human reference mtDNA |
+
+: Four living forms of symbiotic integration. {#tbl-integration}
+
+The rows compare living associations. They are not stages on one evolutionary route or points on a measured scale of integration. Each length belongs to one named sequence and does not measure metabolic autonomy. *Elysia* inherits no symbiont chromosome, and the table lists neither the slug's genome nor the plastid's.[^integration_figure_genomes]
 
 Start with the work being shared. A host may supply shelter and reactants; a symbiont may supply metabolic products. Some symbionts retain a broad biochemical toolkit. Others depend on their host for functions they no longer encode. Genome length alone does not tell us how that partnership works.
 
@@ -293,4 +302,4 @@ Outside those cells, microbial partners still exchange substances through sedime
 
 [^massana2024]: Ramon Massana, "The nitroplast: A nitrogen-fixing organelle," *Science* 384 (2024): 160--161. A short perspective on why the nitroplast qualifies as an organelle and why it matters for understanding organellogenesis. [@Massana2024]
 
-[^integration_figure_genomes]: The selected chromosomes are *Candidatus Ruthia magnifica* strain Cm from *Calyptogena magnifica* (NC_008610.1, identical to CP000488.1; 1,160,782 bp, displayed as 1.16 Mb) and *Candidatus Carsonella ruddii* strain PV from *Pachypsylla venusta* (NC_008512.1, identical to AP009180.1; 159,662 bp, displayed as 160 kb). The organelle example is specifically human reference mtDNA, NC_012920.1 (16,569 bp, displayed as 16.6 kb), not the size of every mitochondrial genome or all DNA copies in an organelle. These are selected sequence lengths, not a ranking. The *Elysia* card represents acquired *Vaucheria litorea* plastids, not an inherited bacterial chromosome. [Human reference sequence](https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1). [@Newton2007; @Nakabachi2006; @Bhattacharya2013; @NCBIMtDNAReference]
+[^integration_figure_genomes]: The selected chromosomes are *Candidatus Ruthia magnifica* strain Cm from *Calyptogena magnifica* (NC_008610.1, identical to CP000488.1; 1,160,782 bp, displayed as 1.16 Mb) and *Candidatus Carsonella ruddii* strain PV from *Pachypsylla venusta* (NC_008512.1, identical to AP009180.1; 159,662 bp, displayed as 160 kb). The organelle example is specifically human reference mtDNA, NC_012920.1 (16,569 bp, displayed as 16.6 kb), not the size of every mitochondrial genome or all DNA copies in an organelle. These are selected sequence lengths, not a ranking. The *Elysia* row represents acquired *Vaucheria litorea* plastids, not an inherited bacterial chromosome. [Human reference sequence](https://www.ncbi.nlm.nih.gov/nuccore/NC_012920.1). [@Newton2007; @Nakabachi2006; @Bhattacharya2013; @NCBIMtDNAReference]

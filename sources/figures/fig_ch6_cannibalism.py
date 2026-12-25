@@ -1,245 +1,192 @@
 """
-Figure: B. subtilis cannibalism and nutrient recycling
-Chapter 6, Cannibals and Voters
+Chapter 6: cannibalism in Bacillus subtilis (schematic).
 
-Shared genome, heterogeneous regulatory responses. Toxin production and
-immunity create different outcomes; the branches are not Spo0A attractors.
-Nutrients can postpone sporulation before commitment. Clean
-left -> right schematic; deterministic coordinates (no RNG) for reproducible
-output. Palette matched to the other figures.
+One patch of cells at three moments. The same cells keep their places, so the
+reader can follow each of them. The depth of colour is the Spo0A response, which
+is spread continuously over the patch. Shapes, numbers and distances are symbols.
 """
 
-from pathlib import Path
+import numpy as np
+from matplotlib.patches import Circle, FancyBboxPatch, PathPatch, Polygon
 
-import matplotlib.pyplot as plt
-from matplotlib.patches import Circle, Ellipse, FancyArrowPatch, FancyBboxPatch
+import figstyle as fs
+from figstyle import FILL, INK, LOSS, SMALL, SOFT, TEXT, arrow, label, mix
 
-# ── palette (shared with the other figures) ───────────────────────────
-blue = "#2E6B8A"
-blue_bg = "#D4E8F0"
-red = "#B5452A"
-red_bg = "#F2DDD5"
-green = "#4A7C59"
-green_bg = "#D8E8D8"
-sand = "#C08A52"
-sand_bg = "#F2E4D3"
-violet = "#6D6AA8"
-violet_bg = "#E5E6F4"
-grey = "#333333"
-mid_grey = "#8E8E8E"
-light_grey = "#D9D9D9"
-cell_grey_bg = "#ECECEC"
+# all words in the figure, one dictionary per language
+LABELS = {
+    "en": dict(
+        titles=("Varied response", "Toxin and lysis", "Uptake and delay"),
+        notes=("one genome, food runs out", "some cells release a toxin", "before commitment to spores"),
+        spo="Spo0A response", weak="weak", strong="strong", spread="a spread alone does not\nprove a two-state switch",
+        toxin="Sdp toxin", maker="toxin producer", immune="immune survivor", killed="susceptible sibling,\nkilled and lysed",
+        food="released nutrients", delay="Sporulation can wait.",
+        back="If food returns,\ngrowth may resume.", none="If not, spores are\nthe last resort."),
+    "ru": dict(
+        titles=("Разный ответ", "Токсин и лизис", "Питание и отсрочка"),
+        notes=("геном один, пища на исходе", "часть клеток выделяет токсин", "до необратимого перехода"),
+        spo="Ответ Spo0A", weak="слабый", strong="сильный", spread="сам по себе разброс не\nдоказывает бистабильность",
+        toxin="токсин Sdp", maker="выделяет токсин", immune="клетка с иммунитетом", killed="восприимчивая сестра,\nубита и лизирована",
+        food="питательные вещества", delay="Споры можно отложить.",
+        back="Если пища вернётся, рост\nможет возобновиться.", none="Если нет, остаётся\nспорообразование."),
+}
 
-fig, ax = plt.subplots(figsize=(12.0, 7.2), dpi=300)
-fig.patch.set_facecolor("white")
-ax.set_facecolor("white")
-ax.set_xlim(0, 13.2)
-ax.set_ylim(0, 8.0)
-ax.set_aspect("equal")
-ax.axis("off")
-
-fig.suptitle(
-    "Cannibalism and nutrient recycling",
-    fontsize=14,
-    fontweight="bold",
-    y=0.965,
-    color=grey,
-)
-
-# ── helpers ────────────────────────────────────────────────────────────
-ROD_W, ROD_H = 0.70, 0.30
+HEIGHT, BOTTOM = 234, 12                        # page height and the level of its lower edge
+SIDE, FOOT = 106, 102                           # patch size and its lower edge
+LEFT = (4, 122, 240)
+CELL = "#1F6F78"                                # living cells, the teal of the Chapter 3 plate
+SOIL = "#F4F0E8"
+# position in the patch, direction and Spo0A response of every cell
+CELLS = [(18, 88, 0.35, 0.92), (44, 92, -0.25, 0.30), (70, 86, 0.75, 0.62), (92, 92, -0.5, 0.12),
+         (32, 68, -0.7, 0.08), (56, 65, 0.15, 0.97), (87, 66, 0.3, 0.78),
+         (14, 47, 1.2, 0.55), (40, 43, 0.5, 0.42), (68, 42, -0.55, 0.20), (93, 40, 1.0, 0.88),
+         (22, 18, -0.2, 0.83), (50, 17, 0.9, 0.04), (76, 17, -0.15, 0.70)]
+KILLED = [i for i, c in enumerate(CELLS) if c[3] < 0.25]          # without enough immunity
+MAKERS = [i for i, c in enumerate(CELLS) if c[3] > 0.75]
 
 
-def rod(cx, cy, fc, ec):
-    """A bacterial cell drawn as a horizontal capsule."""
-    ax.add_patch(
-        FancyBboxPatch(
-            (cx - ROD_W / 2, cy - ROD_H / 2),
-            ROD_W,
-            ROD_H,
-            boxstyle="round,pad=0.02,rounding_size=0.15",
-            facecolor=fc,
-            edgecolor=ec,
-            linewidth=1.4,
-            zorder=4,
-        )
-    )
+def shade(response):
+    return mix("#E3EFEF", CELL, response)
 
 
-def rod_column(cx, cy, n, fc, ec, gap=0.46):
-    """A vertical stack of n identical rods centered on (cx, cy)."""
-    top = cy + (n - 1) * gap / 2
-    for i in range(n):
-        rod(cx, top - i * gap, fc, ec)
+def bacillus(ax, x, y, a, response, immune=False, maker=False, k=1.0, z=8):
+    """A rod whose colour is its response; survivors carry a second outline, toxin producers a mark."""
+    if maker:
+        ax.add_patch(Circle((x, y), 2.7 * k, facecolor="white", linewidth=0, zorder=z + 1))
+        toxin(ax, x, y, 2.0 * k, z + 2)
+    if immune:
+        ax.add_patch(PathPatch(fs.smooth(fs.rod(x, y, 22.6 * k, 11.2 * k, a), closed=True), facecolor="white",
+                               edgecolor=CELL, linewidth=0.8, zorder=z - 0.1))
+    ax.add_patch(PathPatch(fs.smooth(fs.rod(x, y, 19 * k, 7.6 * k, a), closed=True), facecolor=shade(response),
+                           edgecolor=mix(CELL, "#000000", 0.35), linewidth=0.5, zorder=z))
 
 
-def labeled_arrow(p0, p1, color, label, lx, ly, ha="center", va="center",
-                  sub=None, slx=None, sly=None, rad=0.0, ls="solid", lw=2.2,
-                  mut=18, label_fs=10, sub_fs=8.5):
-    """Draw an arrow plus a label (and optional italic sub-label)."""
-    cs = f"arc3,rad={rad}" if rad else None
-    ax.add_patch(
-        FancyArrowPatch(
-            p0, p1, arrowstyle="-|>", mutation_scale=mut,
-            linewidth=lw, color=color, linestyle=ls,
-            connectionstyle=cs, zorder=3, shrinkA=0, shrinkB=0,
-        )
-    )
-    if label:
-        ax.text(lx, ly, label, ha=ha, va=va, fontsize=label_fs,
-                fontweight="bold", color=color, zorder=6, linespacing=1.12)
-    if sub:
-        ax.text(slx, sly, sub, ha=ha, va="top", fontsize=sub_fs,
-                color=mid_grey, style="italic", zorder=6, linespacing=1.15)
+def lysed(ax, x, y, a, k=1.0, z=8):
+    """A burst cell: hatched, its outline open at one end."""
+    shape = fs.smooth(fs.rod(x, y, 19 * k, 7.6 * k, a), closed=True)
+    ax.add_patch(PathPatch(shape, facecolor=mix(LOSS, amount=0.88), edgecolor=mix(LOSS, amount=0.35), linewidth=0,
+                           hatch="//////", zorder=z))
+    ax.add_patch(PathPatch(shape, facecolor="none", edgecolor=LOSS, linewidth=0.9, linestyle=(0, (3, 1.6)), zorder=z + 0.1))
 
 
-# ── layout anchors (deterministic) ─────────────────────────────────────
-y_mid = 4.55      # axis of population / response branch
-y_high = 6.35     # toxin-producing survivors row
-y_low = 2.55      # susceptible siblings row
+def ghost(ax, x, y, a):
+    ax.add_patch(PathPatch(fs.smooth(fs.rod(x, y, 19, 7.6, a), closed=True), facecolor="none", edgecolor=mix(LOSS, amount=0.55),
+                           linewidth=0.6, linestyle=(0, (2, 2)), zorder=6))
 
-x_pop = 1.30      # uniform population
-x_switch = 3.55   # response branch position (split origin)
-x_high = 6.10     # survivor cell cluster
-x_low = 6.10      # victim cell cluster
 
-# ── stage 1: a starving population ────────────────────────────
-rod_column(x_pop, y_mid, 5, cell_grey_bg, mid_grey)
-ax.text(x_pop, y_mid + 1.55, "shared genome", ha="center", va="bottom",
-        fontsize=11, fontweight="bold", color=grey)
-ax.text(x_pop, y_mid - 1.58, "starving population", ha="center", va="top",
-        fontsize=9, color=mid_grey, style="italic")
+def toxin(ax, x, y, r=1.35, z=10):
+    ax.add_patch(Polygon([(x, y + r), (x + r, y), (x, y - r), (x - r, y)], facecolor=LOSS, linewidth=0, zorder=z))
 
-# ── heterogeneous regulatory responses ──────────────────────────────────────────────
-ax.add_patch(FancyArrowPatch((x_pop + 0.85, y_mid), (x_switch - 0.32, y_mid),
-             arrowstyle="-|>", mutation_scale=18, linewidth=2.2,
-             color=grey, zorder=3))
-ax.text((x_pop + 0.85 + x_switch - 0.32) / 2, y_mid + 0.42, "regulation",
-        ha="center", va="bottom", fontsize=10.5, fontweight="bold", color=grey)
-ax.text((x_pop + 0.85 + x_switch - 0.32) / 2, y_mid - 0.40, "varied responses",
-        ha="center", va="top", fontsize=9, color=mid_grey, style="italic")
 
-# small dial node marking the branch point
-ax.add_patch(Circle((x_switch, y_mid), 0.20, facecolor="white",
-             edgecolor=grey, linewidth=1.8, zorder=5))
-ax.add_patch(Circle((x_switch, y_mid), 0.055, facecolor=grey,
-             edgecolor="none", zorder=6))
+def food(ax, x, y, r=1.15):
+    ax.add_patch(Circle((x, y), r, facecolor=FILL["so4"], edgecolor=TEXT["organic"], linewidth=0.45, zorder=9))
 
-# schematic outcomes, not two regulatory attractors
-ax.add_patch(FancyArrowPatch((x_switch + 0.18, y_mid + 0.12),
-             (x_high - 0.50, y_high - 0.18),
-             arrowstyle="-|>", mutation_scale=18, linewidth=2.2,
-             connectionstyle="arc3,rad=-0.20", color=blue, zorder=3))
-ax.add_patch(FancyArrowPatch((x_switch + 0.18, y_mid - 0.12),
-             (x_low - 0.50, y_low + 0.18),
-             arrowstyle="-|>", mutation_scale=18, linewidth=2.2,
-             connectionstyle="arc3,rad=0.20", color=mid_grey, zorder=3))
 
-# ── upper outcome: toxin-producing cells with immunity ────────────────────────
-rod_column(x_high, y_high, 3, blue_bg, blue)
-ax.text(x_high, y_high + 1.05, "toxin producers", ha="center", va="bottom",
-        fontsize=11, fontweight="bold", color=blue)
-ax.text(x_high, y_high + 0.78, "immunity active", ha="center", va="bottom",
-        fontsize=9, color=blue, style="italic")
+def distance(i, x, y):
+    """From a point to the axis of one cell."""
+    cx, cy, a, _ = CELLS[i]
+    u = np.clip((x - cx) * np.cos(a) + (y - cy) * np.sin(a), -5.8, 5.8)
+    return np.hypot(x - cx - u * np.cos(a), y - cy - u * np.sin(a))
 
-# ── lower outcome: susceptible siblings ──────────────────────────────────
-rod_column(x_low, y_low, 3, cell_grey_bg, mid_grey)
-ax.text(x_low, y_low - 0.78, "susceptible siblings", ha="center", va="top",
-        fontsize=11, fontweight="bold", color=mid_grey)
-ax.text(x_low, y_low - 1.05, "insufficient immunity", ha="center", va="top",
-        fontsize=9, color=mid_grey, style="italic")
 
-# ── Sdp toxin: production and susceptible neighbors ────────────
-# Dotted arrow runs in a clean vertical LANE just left of the clusters,
-# clearly headed downward from the high row to the low row. Its label sits
-# to the LEFT in open space, so toxin owns its own lane (no crossings).
-toxin_x = x_high - 0.62
-toxin_top = y_high - 0.52
-toxin_bot = y_low + 0.52
-ax.add_patch(FancyArrowPatch((toxin_x, toxin_top), (toxin_x, toxin_bot),
-             arrowstyle="-|>", mutation_scale=16, color=red,
-             linewidth=1.8, linestyle=(0, (1.2, 1.4)), zorder=4))
-# toxin dots hug the lane (small deterministic offsets), evenly spaced and
-# kept clear of the arrowhead at the bottom
-n_dots = 5
-d_top, d_bot = toxin_top - 0.33, toxin_bot + 0.55   # evenly spaced, clear of head
-for k in range(n_dots):
-    ty = d_top - k * (d_top - d_bot) / (n_dots - 1)
-    off = -0.045 if k % 2 == 0 else 0.045
-    ax.add_patch(Circle((toxin_x + off, ty), 0.056,
-                 facecolor=red, edgecolor="none", zorder=5))
-ax.text(toxin_x - 0.30, y_mid, "Sdp\ntoxin", ha="right", va="center",
-        fontsize=10, fontweight="bold", color=red, linespacing=1.12, zorder=6)
+def clear(x, y, gap):
+    """Is the point inside the patch and at least gap away from every cell axis?"""
+    return 4 < x < SIDE - 4 and 4 < y < SIDE - 4 and all(distance(i, x, y) >= gap for i in range(len(CELLS)))
 
-# ── lysis releases nutrients ───────────────────────────────────────────
-x_nutri = 8.85
-ax.add_patch(FancyArrowPatch((x_low + 0.55, y_low), (x_nutri - 0.95, y_low),
-             arrowstyle="-|>", mutation_scale=18, linewidth=2.2,
-             color=mid_grey, zorder=3))
-ax.text((x_low + 0.55 + x_nutri - 0.95) / 2, y_low + 0.38, "lysis",
-        ha="center", va="bottom", fontsize=9.5, color=mid_grey, style="italic")
 
-# nutrient cloud: a small cluster of translucent green disks
-for dx, dy, r in [(-0.34, 0.12, 0.36), (0.26, 0.20, 0.32),
-                  (0.34, -0.22, 0.29), (-0.20, -0.24, 0.28), (0.02, 0.0, 0.42)]:
-    ax.add_patch(Circle((x_nutri + dx, y_low + dy), r, facecolor=green_bg,
-                 edgecolor=green, linewidth=1.3, alpha=0.9, zorder=4))
-ax.text(x_nutri, y_low - 0.92, "nutrients released", ha="center", va="top",
-        fontsize=10, fontweight="bold", color=green, zorder=6)
+def uptake(i, j):
+    """Ends of an arrow from a burst cell to the outline of a survivor."""
+    start, stop = np.array(CELLS[i][:2], float), np.array(CELLS[j][:2], float)
+    u = (stop - start) / np.hypot(*(stop - start))
+    while distance(j, *stop) < 7.6:
+        stop = stop - 0.2 * u
+    return start + 2 * u, stop
 
-# ── nutrients feed the survivors (feedback) ─────────────────────────────
-# Routed through the open mid-right space and into the survivor cluster's
-# RIGHT edge, staying clear of the toxin lane (left of clusters) and below
-# the blue outcome arrow — so nothing crosses.
-ax.add_patch(FancyArrowPatch((x_nutri - 0.20, y_low + 0.78),
-             (x_high + 0.48, y_high - 0.55),
-             arrowstyle="-|>", mutation_scale=18, linewidth=2.2,
-             connectionstyle="arc3,rad=0.26", color=green, zorder=3))
-ax.text(7.35, y_mid + 0.30, "used by survivors", ha="center", va="center",
-        fontsize=9.5, fontweight="bold", color=green, style="italic", zorder=6,
-        bbox=dict(boxstyle="round,pad=0.15", facecolor="white", edgecolor="none",
-                  alpha=0.85))
 
-# ── survivor outcome: delay sporulation / keep growing ──────────────────
-box_x, box_y = 9.95, y_high
-box_w, box_h = 3.0, 1.0
-ax.add_patch(FancyArrowPatch((x_high + 0.55, y_high), (box_x - 0.12, y_high),
-             arrowstyle="-|>", mutation_scale=18, linewidth=2.2,
-             color=blue, zorder=3))
-ax.add_patch(
-    FancyBboxPatch((box_x, box_y - box_h / 2), box_w, box_h,
-                   boxstyle="round,pad=0.06,rounding_size=0.12",
-                   facecolor=green_bg, edgecolor=green, linewidth=2.0, zorder=4))
-ax.text(box_x + box_w / 2, box_y, "can delay sporulation\nbefore commitment",
-        ha="center", va="center", fontsize=10.5, fontweight="bold",
-        color=green, linespacing=1.22, zorder=5)
+def nearest(i, among):
+    return sorted(among, key=lambda j: np.hypot(CELLS[i][0] - CELLS[j][0], CELLS[i][1] - CELLS[j][1]))
 
-# ── the deferred alternative: sporulation ──────────────────────────────
-spore_cx, spore_cy = box_x + box_w / 2, 3.65
-ax.add_patch(Ellipse((spore_cx, spore_cy), 1.85, 1.0, facecolor=sand_bg,
-             edgecolor=sand, linewidth=1.6, alpha=0.85, zorder=3))
-ax.text(spore_cx, spore_cy, "may proceed\nto spores", ha="center", va="center",
-        fontsize=9.5, color=sand, style="italic", linespacing=1.2, zorder=4)
-ax.add_patch(FancyArrowPatch((spore_cx, box_y - box_h / 2 - 0.06),
-             (spore_cx, spore_cy + 0.55),
-             arrowstyle="-|>", mutation_scale=15, color=sand,
-             linewidth=1.8, linestyle=(0, (4, 3)), zorder=3))
-ax.text(spore_cx + 0.18, (box_y - box_h / 2 + spore_cy + 0.55) / 2,
-        "if starvation\ncontinues", ha="left", va="center", fontsize=8.5,
-        color=sand, style="italic", linespacing=1.15, zorder=5)
 
-ax.text(6.6, 0.45, "Schematic outcomes, not two stable Spo0A states",
-        ha="center", va="center", fontsize=8.5, color=mid_grey)
+def draw(lang):
+    t, rng = LABELS[lang], np.random.default_rng(4)
+    fig, ax = fs.canvas(HEIGHT, BOTTOM)
+    head = FOOT + SIDE
+    for n, left in enumerate(LEFT):
+        ax.add_patch(FancyBboxPatch((left + 6, FOOT + 6), SIDE - 12, SIDE - 12, boxstyle="round,pad=6,rounding_size=9",
+                                    facecolor=SOIL, edgecolor="#CFC6B6", linewidth=0.6, zorder=1))
+        label(ax, left + 1, head + 24, str(n + 1), fs.HEAD, CELL, weight="bold", va="baseline")
+        label(ax, left + 10, head + 24, t["titles"][n], fs.HEAD, INK, weight="bold", va="baseline")
+        label(ax, left + 1, head + 9, t["notes"][n], SMALL, SOFT, va="baseline")
+        if n:
+            middle = FOOT + SIDE / 2
+            ax.add_patch(Polygon([(left - 9, middle + 5), (left - 3, middle), (left - 9, middle - 5)], facecolor=SOFT,
+                                 linewidth=0, zorder=5))
 
-# Caption handled in markdown:
-# "Same genome, different responses. Toxin production and immunity can divide a starving population into killers and susceptible siblings."
+    for i, (x, y, a, response) in enumerate(CELLS):
+        bacillus(ax, LEFT[0] + x, FOOT + y, a, response)
+        for n in (1, 2):
+            if i in KILLED:
+                (lysed if n == 1 else ghost)(ax, LEFT[n] + x, FOOT + y, a)
+            else:
+                bacillus(ax, LEFT[n] + x, FOOT + y, a, response, immune=True, maker=i in MAKERS)
 
-out_dir = Path(__file__).resolve().parents[1] / "img"
-out_dir.mkdir(parents=True, exist_ok=True)
-base = out_dir / "ch6_cannibalism"
+    # contents of the burst cells, and their way to the nearest toxin producers
+    survivors = [j for j in range(len(CELLS)) if j not in KILLED]
+    ways = [uptake(i, j) for i in KILLED for j in nearest(i, MAKERS)[:2] if np.hypot(CELLS[i][0] - CELLS[j][0], CELLS[i][1] - CELLS[j][1]) < 36]
+    spilled = []
+    for i in KILLED:
+        kept = []
+        while len(kept) < 8:
+            r, way = rng.uniform(5, 17), rng.uniform(0, 2 * np.pi)
+            p = np.array([CELLS[i][0] + r * np.cos(way), CELLS[i][1] + r * np.sin(way)])
+            path = min(np.hypot(*(a + s * (b - a) - p)) for a, b in ways for s in np.linspace(0, 1, 15))
+            if clear(*p, 5.6) and min(distance(j, *p) for j in survivors) > 7.6 and path > 3.6 and all(np.hypot(*(p - q)) > 3.4 for q in spilled + kept):
+                kept.append(p)
+        spilled += kept
+        for n, some in ((1, kept[:5]), (2, kept)):
+            for p in some:
+                food(ax, LEFT[n] + p[0], FOOT + p[1])
+    offset = np.array([LEFT[2], FOOT])
+    for start, stop in ways:
+        arrow(ax, start + offset, stop + offset, TEXT["organic"], width=1.0, head=5, z=12)
 
-plt.savefig(base.with_suffix(".png"), dpi=300, bbox_inches="tight", facecolor="white")
-plt.savefig(base.with_suffix(".pdf"), bbox_inches="tight", facecolor="white")
-plt.close(fig)
+    # toxin spreads from the strong responders; more of it lies near them
+    for x, y in fs.scatter_points(rng, (0, SIDE, 0, SIDE), 4.6, lambda x, y: clear(x, y, 7.6)):
+        far = min(np.hypot(x - CELLS[j][0], y - CELLS[j][1]) for j in MAKERS)
+        if rng.random() < 1.15 * np.exp(-far / 26) and all(np.hypot(*(q - (x, y))) > 3.4 for q in spilled):
+            toxin(ax, LEFT[1] + x, FOOT + y)
 
-print(f"Saved {base.with_suffix('.png')} and {base.with_suffix('.pdf')}")
+    # under the first patch: the response is a spread
+    left = LEFT[0]
+    label(ax, left + 1, 88, t["spo"], fs.BODY, INK, weight="bold")
+    for k, response in enumerate(np.linspace(0.04, 0.97, 6)):
+        bacillus(ax, left + 9 + 17.6 * k, 74, 0, response, k=0.78)
+    label(ax, left + 1, 58, t["weak"], SMALL, SOFT, va="baseline")
+    label(ax, left + SIDE - 1, 58, t["strong"], SMALL, SOFT, ha="right", va="baseline")
+    label(ax, left + 1, 40, t["spread"], SMALL, INK)
+
+    # under the second: signs beside their names
+    left = LEFT[1]
+    toxin(ax, left + 7, 88, 2.0)
+    label(ax, left + 17, 88, t["toxin"], SMALL, LOSS)
+    bacillus(ax, left + 7, 76, 0, 0.9, immune=True, maker=True, k=0.62)
+    label(ax, left + 17, 76, t["maker"], SMALL, INK)
+    bacillus(ax, left + 7, 64, 0, 0.5, immune=True, k=0.62)
+    label(ax, left + 17, 64, t["immune"], SMALL, INK)
+    lysed(ax, left + 7, 47, 0, k=0.62)
+    label(ax, left + 17, 47, t["killed"], SMALL, INK)
+    for dx, dy in ((-2.6, -1.2), (2.4, -1.6), (0.2, 2.2)):
+        food(ax, left + 7 + dx, 30 + dy, 1.3)
+    label(ax, left + 17, 30, t["food"], SMALL, TEXT["organic"])
+
+    # under the third: two conditional outcomes
+    left = LEFT[2]
+    label(ax, left + 1, 88, t["delay"], fs.BODY, INK, weight="bold")
+    ax.plot([left + 5] * 2, [80, 27], color=SOFT, linewidth=0.9, linestyle=(0, (3.2, 2)), zorder=5)
+    for y, words in ((63, "back"), (27, "none")):
+        arrow(ax, (left + 5, y), (left + 15, y), SOFT, width=0.9, head=5)
+        label(ax, left + 19, y, t[words], SMALL, INK)
+    fs.save(fig, "ch6_cannibalism", lang)
+
+
+for lang in LABELS:
+    draw(lang)

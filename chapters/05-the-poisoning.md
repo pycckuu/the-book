@@ -36,7 +36,19 @@ The chassis is simple in concept: capture a photon of light, use its energy to b
 
 A useful starting point is to compare the electron donors that living phototrophs can use, without treating that comparison as an ancestral timetable. (The half-reactions below are written in standard acid form for electron bookkeeping; actual speciation varies with pH, and in-vivo coupling partners differ.)
 
-![Selected electron donors and oxidation products. Electron counts follow the displayed donor amounts and endpoints: one H$_2$S to sulfate gives 8 electrons; two H$_2$O to O$_2$ give 4. Arrows omit proton and water balancing; Fe(III) identifies oxidation state, not mineral phase. Rows have no potential scale or universal kinetic or evolutionary ranking. PSII oxidizes water; PSII and PSI operate in series in oxygenic photosynthesis.[^griffin2007][^water_splitting]](../sources/img/ch5_electron_donor_ladder.png){#fig-electron-donor-ladder}
+| Donor | Product shown | Electrons |
+|:---------------|:---------------|:---------:|
+| H$_2$ | 2 H$^+$ | 2 |
+| H$_2$S | SO$_4^{2-}$ | 8 |
+| S (elemental) | SO$_4^{2-}$ | 6 |
+| CH$_2$O (organic carbon) | CO$_2$ | 4 |
+| Fe(II) | Fe(III) | 1 |
+| NO$_2^-$ | NO$_3^-$ | 2 |
+| 2 H$_2$O | O$_2$ | 4 |
+
+: Selected electron donors and their oxidation products. {#tbl-electron-donors}
+
+Each count in the table belongs to the amount and the product in its row: one H$_2$S oxidized to sulfate gives 8 electrons, two H$_2$O oxidized to O$_2$ give 4. The table leaves out the balancing protons and water, and Fe(III) names an oxidation state, not a mineral. The order of the rows is not a scale of potential, nor a universal ranking by kinetics or evolution. Water is oxidized in photosystem II (PSII), which works in series with photosystem I (PSI) in oxygenic photosynthesis.[^griffin2007][^water_splitting]
 
 **Hydrogen gas.** The simplest donor. One molecule of H$_2$ yields two protons and two electrons:
 
