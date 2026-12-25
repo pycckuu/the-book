@@ -5,12 +5,12 @@
   const {oxygen, methane, SLAB, COLUMN} = window.chapter8;
   const russian = document.documentElement.lang.startsWith("ru");
   const t = russian ? {
-    reset: "Вернуть как в главе", depthCm: "глубина, cm",
+    reset: "Вернуть значения из главы", depthCm: "глубина, cm",
     oxygen: {
       title: "Попробуйте сами: одна кривая, два разных ила",
       k: "Как быстро расходуется кислород, k", D: "Как быстро он диффундирует, Dₛ",
       axis: "кислород в поровой воде, μM",
-      flux: "Кислорода поступает в ил", left: "Остаётся у дна слоя, 3 cm", 
+      flux: "Кислорода поступает в ил", left: "Остаётся у нижней границы, 3 cm", 
       doubleK: "Удвоить k из главы", doubleD: "Удвоить Dₛ из главы",
       say: (f, c) => `В ил поступает ${f} mmol кислорода на квадратный метр в сутки. На глубине 3 cm остаётся ${c} μM.`,
     },
@@ -51,10 +51,7 @@
     if (text !== undefined) node.textContent = text;
     return node;
   };
-  const digits = (v, n = 2) => {
-    const s = v >= 10 ** n ? String(Math.round(v)) : v.toPrecision(n);
-    return s.includes("e") ? v.toFixed(3) : s;
-  };
+  const digits = (v, n = 2) => v >= 10 ** n - 0.5 ? String(Math.round(v)) : v.toPrecision(n);
   const power = v => {
     const e = Math.floor(Math.log10(v) + 1e-9), up = String(-e).replace(/\d/g, d => "⁰¹²³⁴⁵⁶⁷⁸⁹"[d]);
     return `${(v / 10 ** e).toFixed(1)} × 10⁻${up}`;
@@ -88,7 +85,7 @@
                  transform: `rotate(-90 12 ${(top + H - bottom) / 2})`}, yLabel);
     const line = (zs, vs, name) => add("path", {class: name,
       d: zs.map((z, i) => `${i ? "L" : "M"}${X(vs[i]).toFixed(1)} ${Y(z).toFixed(1)}`).join("")});
-    return {svg, add, line, X, Y, W, left, right, show: () => box.replaceChildren(svg)};
+    return {add, line, X, Y, W, left, right, show: () => box.replaceChildren(svg)};
   }
 
   /* Controls on one side, drawing on the other, results in words and numbers below. */
@@ -206,11 +203,11 @@
           const cross = r.crossing === null ? null : digits(r.crossing);
           if (cross) {
             p.add("line", {class: "level", x1: p.left, x2: p.W - p.right, y1: p.Y(r.crossing), y2: p.Y(r.crossing)});
-            p.add("text", {class: "note", x: p.W - p.right - 2, y: p.Y(r.crossing) + 15, "text-anchor": "end"}, w.equal(cross));
+            p.add("text", {class: "note", x: p.W - p.right - 2, y: p.Y(r.crossing) + (r.crossing > 260 ? -8 : 15), "text-anchor": "end"}, w.equal(cross));
           }
           const zs = cross ? r.crossing * 0.4 : 90;
           p.add("text", {class: "name so4", x: p.X(at(s, zs)) + 8, y: p.Y(zs) + 4}, w.so4);
-          const top = Math.max(...m), low = top < 1, right = top > 28;
+          const top = Math.max(...m), low = top < 0.1, right = top > 28;
           p.add("text", {class: "name ch4", x: p.X(at(m, 375)) + (right ? -8 : 8), y: p.Y(375) + 4, "text-anchor": right ? "end" : "start"}, low ? w.near : w.ch4);
           p.show();
           const escape = digits(r.escaping), share = digits(100 * r.escaping / r.made);

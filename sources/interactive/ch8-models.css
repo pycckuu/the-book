@@ -13,14 +13,14 @@
 .model-row, .model-check { display: grid; grid-template-columns: 1fr auto; gap: 0 0.5rem; font-size: 0.92rem; }
 .model-value { color: #1d6699; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .model-controls input[type="range"] { grid-column: 1 / -1; width: 100%; height: 2.6rem; margin: 0; accent-color: #1d6699; }
-.model-check { grid-template-columns: auto 1fr; align-items: center; }
+.model-check { grid-template-columns: auto 1fr; align-items: center; min-height: 2.6rem; }
 .model-check input { width: 1.15rem; height: 1.15rem; accent-color: #1d6699; }
 .model-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .model-buttons button {
-  padding: 0.4rem 0.8rem; border: 1px solid #8a8f94; border-radius: 0.35rem;
+  min-height: 2.6rem; padding: 0.4rem 0.8rem; border: 1px solid #8a8f94; border-radius: 0.35rem;
   background: #fff; color: #23292e; font-size: 0.9rem;
 }
-.model-buttons button:hover { border-color: #1d6699; color: #1d6699; }
+.model-buttons button:hover, .model-buttons button:focus-visible { border-color: #1d6699; color: #1d6699; }
 .model-plot svg { display: block; width: 100%; height: auto; }
 .model-plot .grid { stroke: #e4e6e8; }
 .model-plot .tick { fill: #5b6268; font-size: 12px; }
