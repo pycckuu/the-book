@@ -105,7 +105,7 @@ The earliest communities may have been simple. Perhaps methanogenic archaea redu
 
 We can see this through the lens we built in the first two chapters. Think of the earliest biosphere as a primitive electrical circuit.
 
-Each metabolic type is a different wire connecting a different pair of terminals. Methanogens connect the CO$_2$/CH$_4$ couple. Sulfate reducers connect the SO$_4^{2-}$/H$_2$S couple. Iron oxidizers connect the Fe$^{2+}$/Fe$^{3+}$ couple. Wire compatible reactions together -- let the products of one become the reactants of another -- and you can build multiple loops. But loops do not supply their own driving force. Continuing current requires energy and suitable reactants from outside.
+Each metabolic type is a different wire, and every wire has two ends. A methanogen carries electrons from hydrogen to CO$_2$ and makes methane. A sulfate reducer carries them from hydrogen to sulfate. An anoxygenic phototroph uses light to move them from Fe$^{2+}$ to CO$_2$. Wire compatible reactions together -- let the products of one become the reactants of another -- and you can build multiple loops. But loops do not supply their own driving force. Continuing current requires energy and suitable reactants from outside.
 
 In thermodynamic terms, a community is an open network. Electrons move, products accumulate, and other organisms can take those products up. Recycling matter does not recycle the energy dissipated along the way.
 

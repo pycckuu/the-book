@@ -189,7 +189,7 @@ The early stages of the trajectory are common: a free-living organism enters a h
 
 Mitochondria and chloroplasts can make organellogenesis look ancient and finished. Tyler Coale and colleagues changed that view in 2024 when they showed that the nitrogen-fixing symbiont UCYN-A inside the marine alga *Braarudosphaera bigelowii* has crossed the threshold into something better described as an organelle: the nitroplast.[^coale2024]
 
-The evidence fits an organelle in the making. The host cell encodes and imports a substantial fraction of the nitroplast's proteins. The nitroplast divides in synchrony with the host. Its genome is drastically reduced. The partnership no longer reads as ecological convenience. It sits inside the cell's architecture and inheritance. This appears to be a rare, modern example of primary endosymbiosis before deep time polished away the intermediate steps.[^massana2024]
+The evidence fits an organelle in the making. The nitroplast imports proteins encoded in the alga's own genome. The nitroplast divides in synchrony with the host. Its genome is drastically reduced. The partnership no longer reads as ecological convenience. It sits inside the cell's architecture and inheritance. This appears to be a rare, modern example of primary endosymbiosis before deep time polished away the intermediate steps.[^massana2024]
 
 The nitroplast matters for more than novelty. The process that produced chloroplasts was not a one-time event locked in the Precambrian. Under the right constraints, mergers can still deepen into anatomy.
 
@@ -201,7 +201,7 @@ In the short term: larger cells with more energy, more internal organization, an
 
 In the medium term: multicellularity. A cell with a nucleus and mitochondria offers new scope for specialization. You can devote some cells to digestion, others to locomotion, others to reproduction. You can build tissues, organs, bodies. The step from single-celled eukaryote to multicellular organism is not trivial, but it has been taken independently many times. Complex, tissue-level multicellularity arose only in eukaryotes; prokaryotes have evolved simpler forms (filamentous cyanobacteria, myxobacterial fruiting bodies).[^grosberg_multicell] Compartmentalized eukaryotic cells provided the setting in which these forms of tissue-level multicellularity evolved.
 
-In the long term: everything you see when you look around. Every animal, every plant, every fungus, every protist. The forests. The coral reefs. The grasslands. The humans. All built from eukaryotic cells. All carrying mitochondria. All descended from that ancient merger between an archaeon and a bacterium.
+In the long term: everything you see when you look around. Every animal, every plant, every fungus, every protist. The forests. The coral reefs. The grasslands. The humans. All built from eukaryotic cells. All heirs of a cell with mitochondria, though at least one lineage has since lost them completely.[^karnkowska_loss] All descended from that ancient merger between an archaeon and a bacterium.
 
 For roughly two billion years, life was prokaryotic: single-celled, small, metabolically brilliant, but architecturally constrained. The merger changed the boundary conditions. It did not violate any physical law. It did not require any new chemistry. It simply reorganized existing capabilities -- archaeal information processing, bacterial energy metabolism -- into a new configuration that could do things neither partner could do alone.
 
@@ -288,7 +288,7 @@ Outside those cells, microbial partners still exchange substances through sedime
 
 [^lane_power]: Michael Lynch and Georgi K. Marinov, "Membranes, energetics, and evolution across the prokaryote-eukaryote divide," *eLife* 6 (2017): e20437, sections on membrane costs and energy production, Table 1, and Discussion, argues against an abrupt volumetric energetic boost using comparative measurements and biochemical cost accounting. Its 2018 correction, *eLife* 7: e35006, corrects ribosome/cell-volume data in Appendix 1 Table 3 and Fig. 2. Paul E. Schavemaker and Sergio A. Muñoz-Gómez, "The role of mitochondrial energetics in the origin and diversification of eukaryotes," *Nature Ecology & Evolution* 6 (2022): 1307-1317, pp. 1309-1310, Eqs. 1-3 and Fig. 3, and pp. 1314-1316, varies cell shape, division time, respiratory membrane fraction, and genomic assumptions. Its modeled constraints need not prevent initially small eukaryote-like cells, while mitochondria can benefit larger, faster-dividing cells. These are competing quantitative interpretations, not direct observations of ancestral cells. [doi:10.7554/eLife.20437](https://doi.org/10.7554/eLife.20437); [correction](https://doi.org/10.7554/eLife.35006); [doi:10.1038/s41559-022-01833-9](https://doi.org/10.1038/s41559-022-01833-9). [@LynchMarinov2017; @LynchMarinovCorrection2018; @SchavemakerMunozGomez2022]
 
-[^keeling_plastids]: Keeling (2010) reviews the origin and diversification of plastids via primary and secondary endosymbiosis; primary plastids arose once from a cyanobacterial ancestor. [@Keeling2010]
+[^keeling_plastids]: Keeling (2010) reviews the origin and diversification of plastids via primary and secondary endosymbiosis; the primary plastids of plants, green algae, red algae and glaucophytes trace back to one cyanobacterial ancestor. The amoeba *Paulinella* acquired its photosynthetic organelle separately (Chapter 5). [@Keeling2010]
 
 [^archibald_plastid]: Archibald (2009) traces the evolutionary history of plastids, including multiple independent secondary endosymbiotic events in diverse eukaryotic lineages. [@Archibald2009]
 
@@ -297,6 +297,8 @@ Outside those cells, microbial partners still exchange substances through sedime
 [^imachi_mka]: Imachi et al. (2020) cultured *Candidatus Prometheoarchaeum syntrophicum*, the first Asgard archaeon grown in the laboratory. Rather than a phagocyte, it was a small, slow-growing organism that extended long membrane protrusions, suggesting that the initial archaeon-bacterium association may not have required engulfment. [@Imachi2020]
 
 [^sand2018]: Karina Krarup Sand and Stanislav Jelavić, "Mineral facilitated horizontal gene transfer: A new principle for evolution of life?" *Frontiers in Microbiology* 9 (2018): 2217. Minerals can preserve environmental DNA and extend the time window over which horizontal gene transfer remains possible. [@SandJelavic2018]
+
+[^karnkowska_loss]: Anna Karnkowska et al., "A Eukaryote without a Mitochondrial Organelle," *Current Biology* 26 (2016): 1274-1284, [doi:10.1016/j.cub.2016.03.053](https://doi.org/10.1016/j.cub.2016.03.053). The genome of the gut microbe *Monocercomonoides* lacks all hallmark mitochondrial proteins. Its place in the eukaryotic tree indicates a later loss, not a lineage that never had mitochondria. [@Karnkowska2016]
 
 [^coale2024]: Tyler H. Coale et al., "Nitrogen-fixing organelle in a marine alga," *Science* 384 (2024): 217--222. The authors identify UCYN-A inside *Braarudosphaera bigelowii* as a bona fide organelle, the nitroplast. [@Coale2024]
 

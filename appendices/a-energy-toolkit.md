@@ -110,7 +110,7 @@ Isotope ratios are among the most durable biosignatures available to geologists.
 For carbon, the standard measure is $\delta^{13}$C, reported in parts per thousand (per mil) relative to the VPDB (Vienna Pee Dee Belemnite) reference scale:[^appa_isotope_scale]
 
 $$
-\delta^{13}\text{C} = \left(\frac{(^{13}\text{C}/^{12}\text{C})_{\text{sample}}}{(^{13}\text{C}/^{12}\text{C})_{\text{standard}}} - 1\right) \times 1000
+\delta^{13}\text{C (per mil)} = \left(\frac{(^{13}\text{C}/^{12}\text{C})_{\text{sample}}}{(^{13}\text{C}/^{12}\text{C})_{\text{standard}}} - 1\right) \times 1000
 $$
 
 Organic carbon from biological fixation commonly has $\delta^{13}$C values of roughly $-20$ to $-30$ per mil, while marine carbonate lies near $0$ per mil. Such a range is not a pathway label, and a light value in an ancient rock is not, by itself, proof of life. Its interpretation requires the source carbon, mineral setting, age and alteration history; Chapter 2 treats the Isua and Akilia occurrences separately.[^appa_ancient_carbon]
