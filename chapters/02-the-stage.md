@@ -82,6 +82,8 @@ Earth sits about 38 percent farther from the Sun than Venus. That difference mat
 
 The key is what atmospheric scientists call the **cold trap**. In a sufficiently cold atmospheric layer, much of the rising water vapor condenses, restricting how much reaches the upper atmosphere where photolysis and escape can remove hydrogen. Its effectiveness depends on the atmospheric temperature profile and the amount of noncondensing gas.[^water_loss_models]
 
+![Schematic. The same rising vapor and the same light, but two cold traps. An effective trap returns most of the water; a weak one lets much more vapor reach the light that splits it. Stream and arrow widths only mean more or less. The fate of the oxygen is not shown, and neither column depicts a particular planet.](../sources/img/ch2_cold_trap.png){#fig-cold-trap}
+
 A warm, wet upper atmosphere weakens that protection. Whether Venus ever sustained an effective cold trap and a surface ocean remains uncertain; hot-start and ocean-start models need not follow the same history.
 
 Earth's cold trap depends on its atmospheric and surface conditions. Climate models place its breakdown at different thresholds, depending on the assumptions they use.

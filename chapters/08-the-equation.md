@@ -44,6 +44,8 @@ Three terms. Each one does exactly one job. Here $\hat{C}$ is in mol per cubic m
 
 That is the entire equation. It says: the rate of change equals what comes in minus what goes out, plus what is produced minus what is consumed. It is an accounting identity, nothing more, nothing less.
 
+![Schematic. The thin slab, magnified. Dots are the dissolved substance. Depth $x$ increases downward, and a downward flux $F$ is positive. Here more flows in than out; whether the stored amount grows also depends on the reactions. Grains, dots, and arrow widths are illustrative.](../sources/img/ch8_sediment_slab.png){#fig-sediment-slab}
+
 Suppose more oxygen enters the slab from above than leaves below. Must its inventory grow? Only if reactions use up less than the difference. When they use exactly that much, the inventory holds steady while oxygen keeps arriving and reacting.
 
 The ledger is in place. Now we need to find out how material crosses the slab and what happens to it inside.
