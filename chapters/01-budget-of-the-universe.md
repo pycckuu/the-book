@@ -6,7 +6,7 @@ title: "The Budget of the Universe"
 
 The setting was chemically energy-rich. Yet Lin and colleagues estimated population turnover times of 45 to 300 years under their stated assumptions. They inferred extremely slow long-term activity.[^lin2006_deep] How can such slow population turnover coexist with abundant chemical energy?
 
-To answer, we will follow how a cell obtains energy from a chemical reaction and what it can spend that energy on. We will need the same reasoning in marine sediments and groundwater: how much energy is available, and how quickly can a cell obtain it?
+How much energy can a cell obtain from a reaction? And how fast can the reaction supply it? We will ask the same two questions in marine mud and in groundwater.
 
 ## What a cell needs energy for
 
@@ -14,7 +14,7 @@ A cell does work. It builds molecules, moves ions across a membrane, and sometim
 
 A cell exchanges matter and energy with its surroundings. Its energy balance must therefore include changes outside the cell. Maintaining its internal organization carries a cost; staying alive does not by itself mean there is energy left for rapid growth.
 
-For our bacterium, the energy source involves the conversion of hydrogen and sulfate. Hydrogen donates electrons, while sulfate accepts them in a reduction reaction. We therefore call hydrogen an electron donor and sulfate an electron acceptor. To establish whether the cell can obtain energy from that conversion, we need to consider the whole reaction, including its reactants and products.
+Our bacterium can obtain energy by using hydrogen to reduce sulfate. Hydrogen gives up electrons, so we call it the electron donor. Sulfate takes them up, which chemists call reduction, so it is the electron acceptor. Reducing one sulfate ion to sulfide takes four hydrogen molecules, whether the population renews itself in 45 years or in 300. That proportion has no clock in it. Nor does it tell us how much energy the cell obtains. For that we need the whole reaction, reactants and products together.
 
 ## How much work can a reaction supply?
 
@@ -60,11 +60,9 @@ This is why we separated two questions at the start. A large store of chemical e
 
 So far, we have considered one cell's possibilities. In a community, cells draw on a shared environment: they consume reactants and release products. They thereby change the conditions that determine the energy return of their neighbors' reactions.
 
-Two groups can compete for dissolved hydrogen in marine sediments. Sulfate reducers use it when reducing sulfate, while hydrogenotrophic methanogens use it to produce methane from carbon dioxide. The second group's name refers to its use of hydrogen. As hydrogen is consumed, the reactions become less favorable if the other conditions remain unchanged. Measuring its concentration can therefore help us investigate which processes predominate. The closing sidebar gives the observations and limits of that inference.[^hoehler2001][^lovley1988][^oremland1982]
+In marine sediments, two groups can compete for hydrogen. Sulfate reducers use it to reduce sulfate. Hydrogenotrophic methanogens, whose name simply means that they feed on hydrogen, use it to make methane from carbon dioxide. As hydrogen runs low, both reactions yield less energy, other things being equal. How little is left? In a survey of aquatic sediments, Lovley and Goodwin found steady concentrations of about 1 to 1.5 nM (billionths of a mole per liter) where sulfate reduction predominated and 7 to 10 nM where methane production did.[^lovley1988] So the little hydrogen left in the mud gives us a clue to which reaction predominates. The closing sidebar gives the limits of that clue and shows what else we would need to calculate a threshold.[^hoehler2001][^oremland1982]
 
 Energy return alone cannot explain which organisms will persist in a community. Enzyme repertoire, supply rates and maintenance costs also matter.
-
-We will carry this way of reasoning into the rest of the book. First identify the reaction an organism uses. Then consider the environment's composition, the energy return, the reaction rate and the supply of reactants. This takes us from an individual cell to a community that changes its surroundings.
 
 ## From deep water to the early Earth
 
@@ -131,7 +129,7 @@ $$4\text{H}_2 + \text{CO}_2 \longrightarrow \text{CH}_4 + 2\text{H}_2\text{O}$$
 
 As H$_2$ is consumed, the reaction quotient rises and the forward reaction becomes less favorable, with the other activities held fixed. A cell needs both sufficient energy per reaction and a sufficient rate of energy supply. Apparent minimum reaction energies estimated in one marine sediment were about $-19$ kJ per mol sulfate and $-11$ kJ per mol methane; these are condition-dependent field estimates, not a universal single-ion price.
 
-Lovley and Goodwin reported steady-state H$_2$ concentrations of roughly 1 to 1.5 nM in sediments dominated by sulfate reduction and 7 to 10 nM where methane production predominated. Those associations illustrate competition for shared hydrogen; they are not universal stopping concentrations. Methanogenesis can coexist with sulfate reduction when substrates do not impose the same competition.
+The ranges Lovley and Goodwin reported illustrate competition for shared hydrogen; they are not universal stopping concentrations. Methanogenesis can coexist with sulfate reduction when substrates do not impose the same competition.
 
 Calculating a hydrogen threshold requires the other reactant and product activities, temperature, a minimum-yield criterion, and consistent thermodynamic reference data. The H$_2$ ranges alone do not reproduce a boundary or uniquely predict sediment zonation.
 

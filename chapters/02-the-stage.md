@@ -126,37 +126,27 @@ The history of metal use leaves clues in protein structure. Many enzymes that dr
 
 Modern metal requirements preserve clues to biochemical history, but they are not a direct inventory of the Hadean ocean. Active-site structure constrains metal use, while enzymes and metal-binding families can evolve. The reconstruction from modern proteins to ancient availability is an inference, with assumptions about evolutionary history. Biology can preserve a memory of geology without recording every original concentration.
 
-## The inventory, assembled
+### Air and energy
 
-The surviving record lets us assemble a working inventory for early Earth. The items are not all dated by the same evidence, and their amounts and histories remain partly reconstructed:
+Above the water lay an atmosphere that supplied carbon and nitrogen. Having little oxygen did not make it rich in hydrogen or methane. That depended on what volcanoes released, what escaped to space and what reacted on the way, and it matters for which organic molecules can form.
 
-**Liquid water**, cycling between ocean, atmosphere, and crust, providing the solvent and reaction medium that aqueous chemistry requires.
-
-**An atmosphere** supplying carbon and nitrogen. Its composition and the abundance of reduced gases depended on outgassing, escape, and chemical reactions. An oxygen-poor atmosphere is not automatically strongly reducing; the distinction matters for prebiotic chemistry.
-
-**Available metals**, supplied by minerals and water-rock reactions. Their dissolved concentrations and usefulness as catalysts depended on local chemistry; modern enzyme cofactors do not establish that every metal was more abundant in Hadean seawater.
-
-**Energy sources**: sunlight (ultraviolet radiation was particularly intense, since there was no ozone layer to block it), geothermal heat from a planet still cooling from accretion, chemical energy from the interaction of water with freshly exposed rock (serpentinization reactions that produce hydrogen gas), and electrical energy from lightning.
-
-**A range of temperatures**, including hot hydrothermal settings and water cool enough to remain liquid. Ancient global ocean temperatures are debated; local hot environments need not describe the whole ocean.
-
-**A day-night cycle and seasons**, arising from rotation and axial tilt. The Moon influences rotation and long-term tilt variability, but did not create those cycles.
-
-**Geological recycling**: volcanism, deformation, weathering, and exchanges between water and rock renewed chemical gradients. We do not need to assume that modern plate tectonics operated unchanged for four billion years, or that its absence alone makes a planet chemically inactive.
-
-Every item on this list is physical, but not every early inventory is directly measured. The surviving observations and the reconstructions must be kept separate when we compare Earth with Venus and Mars.
+Energy arrived from several directions at once. With no ozone layer in the way, ultraviolet light was intense. Lightning struck. The planet was still cooling from its formation, and water that reached freshly exposed rock could react with it and release hydrogen. Volcanism, deformation and weathering kept exposing new rock, whether or not modern plate tectonics was already at work. Near a hot vent the water could be scalding while the ocean around it was far cooler.
 
 ## The first signatures of life
 
-Those ingredients describe possible conditions for life. To ask when organisms were actually present, we need evidence of their activity. The date of life's appearance remains uncertain. Some of the oldest proposed evidence is indirect and debated. Greenland carbon records near 3.8 billion years ago are among those debated cases; by about 3.43 billion years ago, Australian stromatolites, layered structures of the kind microbial mats build, provide a stronger, though still interpreted, line of evidence for microbial communities.[^fig_allwood]
+Some rocks at Isua in Greenland are about 3.8 billion years old. Is the graphite in them as old as the rock?
 
-The Greenland arguments concern different localities and mineral settings, including Isua and Akilia. Reports of isotopically light carbon prompted biological interpretations, while later studies questioned particular occurrences and their geological histories.[^isua_graphite][^isua_debate]
+Some of that graphite holds unusually light carbon, and it had been read as the trace of a microbial ecosystem.[^isua_graphite] Then Mark van Zuilen, Aivo Lepland, and Gustaf Arrhenius looked at where the graphite lay. They found it in abundance in carbonate veins, formed later, when hot fluids reacted with older rock deep in the crust. At high temperature, iron-bearing carbonates can yield graphite with no help from life. The carbonate rock itself had earlier been taken for a sediment.[^isua_debate] (Light carbon reported from Akilia, another Greenland locality, comes from a different mineral setting and has a dispute of its own.)
 
-Here is how the argument works. Carbon has two stable isotopes: $^{12}$C (six protons, six neutrons, about 98.9 percent of all carbon) and $^{13}$C (six protons, seven neutrons, about 1.1 percent). When organisms fix carbon dioxide into organic matter--when they build biomass from CO$_2$--the enzymes involved (particularly RuBisCO in modern autotrophs) preferentially incorporate the lighter isotope, $^{12}$C. This is not a choice: isotope-dependent reaction kinetics produce fractionation, with a magnitude that depends on the pathway and conditions. The result is that biogenic organic matter is enriched in $^{12}$C relative to the CO$_2$ it came from, and the residual inorganic carbon (in carbonates, for instance) is correspondingly enriched in $^{13}$C.
+Why had the carbon looked biological in the first place?
+
+Carbon has two stable isotopes: $^{12}$C (six protons, six neutrons, about 98.9 percent of all carbon) and $^{13}$C (six protons, seven neutrons, about 1.1 percent). When organisms fix carbon dioxide into organic matter--when they build biomass from CO$_2$--the enzymes involved (particularly RuBisCO in modern autotrophs) preferentially incorporate the lighter isotope, $^{12}$C. This is not a choice: isotope-dependent reaction kinetics produce fractionation, with a magnitude that depends on the pathway and conditions. The result is that biogenic organic matter is enriched in $^{12}$C relative to the CO$_2$ it came from, and the residual inorganic carbon (in carbonates, for instance) is correspondingly enriched in $^{13}$C.
 
 Isotopically light carbon can be consistent with biological fixation. A $\delta^{13}\mathrm{C}$ value of roughly $-20$ to $-30$ per mil is not, by itself, an identification of an organism or of RuBisCO. Its interpretation requires the source carbon, mineral setting, and later alteration history.[^isua_isotopes]
 
-Abiotic processes also fractionate carbon isotopes. The debate concerns both the isotope signal and whether the carbon is original to the rock.[^isua_debate] These questions cannot be settled by treating a familiar biological range as proof of biological fixation by 3.8 billion years ago.
+Processes without life sort carbon isotopes too. So a light value leaves us with two questions: what made the carbon, and is it as old as the rock around it?[^isua_debate]
+
+A stronger case comes from Australia. About 3.43 billion years ago, layered structures called stromatolites formed there, of the kind microbial mats build. Their shapes and their setting still have to be interpreted, but the case does not rest on carbon alone.[^fig_allwood]
 
 If a proposed biological signal is accepted, the origin of life must predate that signal. It does not follow that it occurred during the Hadean: 3.8 billion years ago is already Archean, whereas the Hadean ends at 4.0 billion years ago.[^geologic_timescale] The fragmentary record does not tell us how quickly life followed the first habitable conditions.
 
@@ -189,7 +179,7 @@ None of this proves life beyond Earth. It does sharpen the question. The issue i
 
 The laws of thermodynamics operate everywhere. The quantum mechanics that determines bond energies and reaction rates is the same on Venus, Earth, and Mars. Gibbs free energy is Gibbs free energy whether you calculate it for a reaction in Earth's ocean or in a hypothetical Martian puddle.
 
-To evaluate a possible setting for life, we need its temperature, solvent, accessible elements, energy sources and history. The inventory assembled here describes possible settings; it does not yet explain how chemical reactions became a system capable of reproduction and evolution.
+To evaluate a possible setting for life, we need its temperature, solvent, accessible elements, energy sources and history. The conditions we have gathered describe possible settings; they do not yet explain how chemical reactions became a system capable of reproduction and evolution.
 
 Earth provided conditions in which life could persist. Its distance from the Sun, atmospheric history, mass, geological activity, and long-lived water all contributed. Their roles are reconstructed in interacting physical models; a giant impact or the presence of a large moon is not, by itself, proof that a living planet must follow.
 
@@ -197,7 +187,7 @@ Venus and Mars show how rocky planets can follow different histories under the s
 
 We can now return to the opening question. Earth's history allowed liquid water, accessible chemicals and continuing energy supplies to coexist. That gives us environments in which to investigate the origin of life, even though many details of those environments remain uncertain.
 
-At hydrothermal vents, water-rock reactions can supply hydrogen and other reduced compounds, creating local energy and carbon sources for chemistry. Calculations also predict HCN under specified conditions, though its natural supply and reaction rates remain to be established.[^hcn_vents] This brings us to a question that an inventory alone cannot answer: how could molecules copy information and sustain the reactions needed to make more copies? Chapter 3 takes up that problem.
+At hydrothermal vents, water-rock reactions can supply hydrogen and other reduced compounds, creating local energy and carbon sources for chemistry. Calculations also predict HCN under specified conditions, though its natural supply and reaction rates remain to be established.[^hcn_vents] This brings us to a question that no list of conditions can answer: how could molecules copy information and sustain the reactions needed to make more copies? Chapter 3 takes up that problem.
 
 ## Takeaway
 
