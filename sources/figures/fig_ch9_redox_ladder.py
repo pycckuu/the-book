@@ -1,109 +1,134 @@
 """
-Figure: The terminal electron acceptor hierarchy  (Chapter 9, Cities Without Sunlight)
+Chapter 9: the redox ladder in a sediment core (schematic).
 
-A qualitative sediment column of six contiguous acceptor zones, depth increasing
-downward, each labeled with its dominant metabolism. Zone thicknesses are not
-measurements. No energy values or quantitative energy comparison are shown.
-The shared zone colors (O2/NO3/Fe) are reused by the Chapter 10 aquifer figure.
+Each spindle marks the depths where one electron acceptor dominates; it is
+widest where that process leads and thins out where neighbours take over. Pale
+bands carry each depth range back to a bracket on the core, so the overlap
+named in the caption can be seen. Thickness, width, sediment shading and cells
+are symbols: nothing is measured and nothing is an energy scale.
 """
 
-from pathlib import Path
+import numpy as np
+from matplotlib.patches import Circle, Ellipse, PathPatch, Rectangle
 
-import matplotlib.pyplot as plt
-import matplotlib.patches as mpatches
-from matplotlib.patches import FancyArrowPatch
+import figstyle as fs
+from figstyle import FILL, INK, SMALL, SOFT, TEXT, arrow, chem, label, mix
 
-# ── palette (shared with the other figures) ───────────────────────────
-blue = "#2E6B8A"
-blue_bg = "#D4E8F0"
-red = "#B5452A"
-red_bg = "#F2DDD5"
-green = "#4A7C59"
-green_bg = "#D8E8D8"
-sand = "#C08A52"
-sand_bg = "#F2E4D3"
-violet = "#6D6AA8"
-violet_bg = "#E5E6F4"
-grey = "#333333"
-mid_grey = "#8E8E8E"
-light_grey = "#D9D9D9"
+# all words in the figure, one dictionary per language
+LABELS = {
+    "en": dict(
+        depth="depth", water="water",
+        names=("aerobic respiration", "nitrate reduction", "manganese reduction", "iron reduction",
+               "sulfate reduction", "methanogenesis")),
+    "ru": dict(
+        depth="глубина", water="вода",
+        names=("аэробное дыхание", "восстановление нитрата", "восстановление марганца", "восстановление железа",
+               "сульфатредукция", "метаногенез")),
+}
 
-# ── zones, top -> bottom (the six acceptors of the governing equation) ──
-# height = qualitative zone thickness (O2 thin, sulfate broad); not to scale.
-zones = [
-    {"acc": r"O$_2$",        "meta": "aerobic respiration", "h": 0.74,
-     "fc": blue_bg,   "ec": blue},
-    {"acc": r"NO$_3^-$",     "meta": "denitrification",     "h": 0.92,
-     "fc": green_bg,  "ec": green},
-    {"acc": r"Mn(IV)",       "meta": "Mn reduction",        "h": 0.92,
-     "fc": violet_bg, "ec": violet},
-    {"acc": r"Fe(III)",      "meta": "Fe reduction",        "h": 1.02,
-     "fc": sand_bg,   "ec": sand},
-    {"acc": r"SO$_4^{2-}$",  "meta": "sulfate reduction",   "h": 1.66,
-     "fc": red_bg,    "ec": red},
-    {"acc": r"CO$_2$",       "meta": "methanogenesis",      "h": 1.24,
-     "fc": "#E8E8E8", "ec": mid_grey},
+HEIGHT, FLOOR = 334, 294                        # page height, sediment surface
+CORE0, CORE1 = 24, 84
+# key, acceptor and one product, centre depth, half-height
+ZONES = [
+    ("o2", r"O_2 \rightarrow H_2O", 276, 18),
+    ("no3", r"NO_3^{-} \rightarrow N_2", 246, 26),
+    ("mn", r"Mn(IV) \rightarrow Mn^{2+}", 210, 31),
+    ("fe", r"Fe(III) \rightarrow Fe^{2+}", 170, 36),
+    ("so4", r"SO_4^{2-} \rightarrow H_2S", 110, 52),
+    ("ch4", r"CO_2 \rightarrow CH_4", 50, 44),
 ]
+STEP0, STEP, HALF = 124, 29.5, 13.5
 
-fig, ax = plt.subplots(figsize=(8.2, 7.8), dpi=300)
-fig.patch.set_facecolor("white")
-ax.set_facecolor("white")
-ax.set_xlim(0, 8.2)
-ax.set_ylim(-0.55, 8.2)
-ax.axis("off")
 
-fig.suptitle("The terminal electron acceptor hierarchy",
-             fontsize=14, fontweight="bold", y=0.97, color=grey)
+def core(ax, rng):
+    """A clear tube with neutral, evenly graded sediment."""
+    y = np.linspace(5, FLOOR, 500)
+    x = np.linspace(-1, 1, 120)
+    t = ((FLOOR - y) / (FLOOR - 5))[:, None]
+    ramp = np.array(mix("#E6DFD3", amount=0)) * (1 - t) + np.array(mix("#A7A29B", amount=0)) * t
+    shade = 1 - 0.17 * np.abs(x) ** 2.6
+    ax.imshow(np.clip(ramp[:, None, :] * shade[None, :, None], 0, 1), extent=(CORE0, CORE1, 5, FLOOR), origin="lower",
+              aspect="auto", zorder=3)
+    ax.set(xlim=(0, fs.WIDTH), ylim=(0, HEIGHT))
+    xs = np.linspace(CORE0, CORE1, 80)
+    for level in np.arange(12, FLOOR - 4, 7.2):
+        wave = level + 0.7 * np.sin(xs / 7 + level / 11) + 0.35 * np.sin(xs / 3.1 + level)
+        ax.plot(xs, wave, color="#7F786E", linewidth=0.4, alpha=0.38, zorder=3.2)
+    gx, gy = rng.uniform(CORE0 + 1.5, CORE1 - 1.5, 900), rng.uniform(7, FLOOR - 2, 900)
+    ax.scatter(gx, gy, s=rng.uniform(0.15, 0.9, 900), color="#6F685E", alpha=0.45, linewidths=0, zorder=3.3)
+    ax.add_patch(Rectangle((CORE0, FLOOR), CORE1 - CORE0, 21, facecolor="#D6E8F3", linewidth=0, zorder=2))
+    ax.plot([CORE0, CORE1], [FLOOR + 21] * 2, color=TEXT["o2"], linewidth=0.9, zorder=4)
+    ax.plot([CORE0, CORE1], [FLOOR] * 2, color="#8A8073", linewidth=0.9, zorder=4)
+    for side in (CORE0, CORE1):
+        ax.plot([side, side], [5, FLOOR + 33], color="#7C878E", linewidth=1.4, zorder=6, solid_capstyle="round")
+    ax.plot([CORE0, CORE1], [5, 5], color="#7C878E", linewidth=1.4, zorder=6)
+    ax.plot([CORE0 + 4.5] * 2, [11, FLOOR + 28], color="white", linewidth=2.0, alpha=0.45, zorder=5)
+    ax.add_patch(Ellipse(((CORE0 + CORE1) / 2, FLOOR + 33), CORE1 - CORE0, 6, facecolor="white", edgecolor="#7C878E",
+                         linewidth=1.1, zorder=6))
 
-# ── layout ──────────────────────────────────────────────────────────────
-band_L, band_R = 2.65, 7.35      # the sediment column
 
-y_top = 6.95
-y_cur = y_top
-for z in zones:
-    h = z["h"]
-    y0 = y_cur - h
-    cy = y_cur - h / 2
+def width(u):
+    return HALF * np.cos(np.pi * np.clip(u, -1, 1) / 2) ** 0.75
 
-    # contiguous band with SQUARE joins so the stack reads as one continuous
-    # sediment column (not stacked rounded cards)
-    ax.add_patch(mpatches.Rectangle(
-        (band_L, y0), band_R - band_L, h,
-        facecolor=z["fc"], edgecolor=z["ec"], linewidth=1.8, zorder=2))
-    # subtle bottom strip, as in ch4
-    ax.add_patch(mpatches.Rectangle(
-        (band_L + 0.06, y0), (band_R - band_L) - 0.12, h * 0.15,
-        facecolor=z["ec"], alpha=0.06, edgecolor="none", zorder=2.1))
 
-    # acceptor (left, bold mathtext) + metabolism (center)
-    ax.text(band_L + 0.32, cy, z["acc"], ha="left", va="center",
-            fontsize=14.5, fontweight="bold", color=z["ec"], zorder=4)
-    ax.text((band_L + band_R) / 2 + 0.62, cy, z["meta"], ha="center",
-            va="center", fontsize=11, color=grey, zorder=4)
+def dweller(ax, rng, key, x, y):
+    """One symbolic cell; bent rods and clusters as in the Chapter 4 mat."""
+    a = rng.uniform(0, np.pi)
+    if key == "ch4":
+        for dx, dy in ((-1.7, -0.7), (1.7, -1.0), (0.2, 1.7)):
+            ax.add_patch(Circle((x + dx, y + dy), 1.9, facecolor="#F1F1F2", edgecolor=TEXT["ch4"], linewidth=0.5,
+                                zorder=9))
+        return
+    shape = fs.rod(x, y, 9.8, 2.7, a * 2, curve=0.6) if key == "so4" else fs.rod(x, y, 7.4, 3.1, a)
+    ax.add_patch(PathPatch(fs.smooth(shape, closed=True), facecolor=mix(FILL[key], amount=0.86), edgecolor=TEXT[key],
+                           linewidth=0.5, zorder=9))
 
-    y_cur = y0
 
-y_bot = y_cur
+def band(ax, key, x, mid, tall):
+    """The depth range: tinted on the core, bracketed beside it, pale up to the spindle."""
+    t = np.linspace(-1, 1, 160)
+    profile = np.clip((1 - np.abs(t)) / 0.35, 0, 1) ** 0.8
+    for (a, b), strength, z in (((CORE0, CORE1), 0.24, 3.5), ((CORE1, x), 0.17, 1)):
+        image = np.ones((160, 1, 4))
+        image[..., :3] = mix(FILL[key], amount=0)
+        image[:, 0, 3] = strength * profile
+        ax.imshow(image, extent=(a, b, mid - tall, mid + tall), origin="lower", aspect="auto", zorder=z,
+                  interpolation="bilinear")
+    ax.set(xlim=(0, fs.WIDTH), ylim=(0, HEIGHT))
 
-# ── left: depth increases downward ─────────────────────────────────────
-depth_x = 1.55
-ax.add_patch(FancyArrowPatch((depth_x, y_top - 0.04), (depth_x, y_bot + 0.04),
-             arrowstyle="-|>", mutation_scale=20, color=mid_grey,
-             linewidth=2.4, zorder=3))
-ax.text(depth_x - 0.42, (y_top + y_bot) / 2, "depth", ha="center", va="center",
-        rotation=90, fontsize=12, color=mid_grey, style="italic",
-        fontweight="bold")
 
-# Caption handled in markdown by the course editor:
-# Idealized acceptor zonation; real zones can overlap. Thickness is not to scale.
-# No quantitative energy yield or conserved-ATP comparison is represented.
+def draw(lang):
+    t, rng = LABELS[lang], np.random.default_rng(6)
+    fig, ax = fs.canvas(HEIGHT)
+    core(ax, rng)
+    label(ax, (CORE0 + CORE1) / 2, FLOOR + 11, t["water"], SMALL, TEXT["o2"], ha="center", style="italic")
+    arrow(ax, (11, FLOOR), (11, 8), SOFT, width=1.1)
+    label(ax, 11, 150, t["depth"], fs.BODY, SOFT, rotation=90, ha="center",
+          bbox=dict(facecolor="white", edgecolor="none", pad=2.5))
 
-out_dir = Path(__file__).resolve().parents[1] / "img"
-out_dir.mkdir(parents=True, exist_ok=True)
-base = out_dir / "ch9_redox_ladder"
+    for i, (key, formula, mid, tall) in enumerate(ZONES):
+        x = STEP0 + i * STEP
+        band(ax, key, x, mid, tall)
+        # brackets alternate between two tracks: neighbours overlap in depth
+        track = CORE1 + (6 if i % 2 == 0 else 13)
+        ax.plot([track - 2.6, track, track, track - 2.6], [mid + tall - 0.5] * 2 + [mid - tall + 0.5] * 2, color=TEXT[key],
+                linewidth=1.2, zorder=6, solid_joinstyle="miter", solid_capstyle="butt")
 
-plt.savefig(base.with_suffix(".png"), dpi=300, bbox_inches="tight", facecolor="white")
-plt.savefig(base.with_suffix(".pdf"), bbox_inches="tight", facecolor="white")
-plt.close(fig)
+        y = np.linspace(mid - tall, mid + tall, 160)
+        w = width((y - mid) / tall)
+        ax.fill_betweenx(y, x - w, x + w, facecolor=mix(FILL[key], amount=0.48), edgecolor=TEXT[key], linewidth=0.8,
+                         zorder=7)
 
-print(f"Saved {base.with_suffix('.png')} and {base.with_suffix('.pdf')}")
+        def keep(a, b):
+            return abs(a - x) < width((b - mid) / tall) - (6.3 if key == "so4" else 4.8)
+
+        spacing = 9.8 if key == "so4" else 8.0
+        for cx, cy in fs.scatter_points(rng, (x - HALF, x + HALF, mid - tall, mid + tall), spacing, keep):
+            dweller(ax, rng, key, cx, cy)
+        label(ax, x + HALF + 6, mid + 13, chem(formula), fs.CHEM, TEXT[key])
+        label(ax, x + HALF + 6, mid, t["names"][i], fs.BODY, INK)
+    fs.save(fig, "ch9_redox_ladder", lang)
+
+
+for lang in LABELS:
+    draw(lang)

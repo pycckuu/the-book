@@ -173,7 +173,7 @@ The inlet component split is a half-cell diagnostic reconstructed from known tot
 
 ### Read the outlet and budget graphs
 
-![Left: each outlet interval uses its saved right-endpoint flux, divided by that case's own final supplied dose and expressed per day. The step height covers its native interval. Right: export, aggregate parent disappearance and retained storage at 600000 s (6.94 days), divided by the same own dose. Tiny nonzero storage may be invisible at this scale.](figures/en/transport-breakthrough-and-budget.png)
+![Calculated. Four synthetic runs of one column. Left: outlet flux divided by the run's own final dose, per day. Each saved 100 s interval through day 4 is one step at its right-endpoint value, so equal areas are equal shares of the dose. Dashed: the reference run of the first row. After day 4 at most 0.45% of a dose still leaves. Right: budgets at 600000 s (6.94 days), when less than 0.01% is still inside.](figures/en/transport-breakthrough-and-budget.png)
 
 Predict first: faster flow shifts export earlier, dispersion spreads timing, and loss removes tracked parent. The peak is a density of exported dose here, not concentration. The table below supplies the corresponding outlet concentrations. All curves share the same physical time axis; the faster-flow case received twice the dose. The reactive exported fraction has an earlier median because loss reweights the surviving material; water velocity did not change.
 
