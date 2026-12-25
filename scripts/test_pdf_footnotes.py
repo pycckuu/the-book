@@ -50,7 +50,7 @@ if __name__ == '__main__':
             stage = Path(tmp)
             shutil.copyfile(repo / 'scripts/fixtures/delayed-footnotes.qmd', stage / 'check.qmd')
             shutil.copyfile(repo / 'filters/delayed-footnotes.lua', stage / 'delayed-footnotes.lua')
-            shutil.copyfile(repo / 'sources/img/ch5_electron_donor_ladder.png', stage / 'figure.png')
+            shutil.copyfile(repo / 'sources/img/ch9_redox_ladder.png', stage / 'figure.png')
             subprocess.run([os.environ.get('QUARTO', 'quarto'), 'render', 'check.qmd',
                             '--to', 'pdf', '-M', 'latex-auto-install:false'], cwd=stage, check=True)
             check(stage / 'check.pdf')

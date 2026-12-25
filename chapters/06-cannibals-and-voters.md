@@ -63,7 +63,7 @@ Given this investment of time and energy, it should not surprise us that *B. sub
 
 And then, as a penultimate measure---the step just before the final, irreversible commitment to spore formation---it turns to cannibalism.
 
-![Same genome, different responses. Toxin production and immunity can divide a starving population into killers and susceptible siblings.](../sources/img/ch6_cannibalism.png){#fig-cannibalism}
+![Schematic. The same patch of *B. subtilis* cells at three moments. Toxin production and immunity can divide a starving population into killers and susceptible siblings; survivors feed on the released contents and can delay sporulation before commitment. Color shows the Spo0A response. Cell numbers and distances are symbols, not a density threshold.](../sources/img/ch6_cannibalism.png){#fig-cannibalism}
 
 Here is how it works.[^ellermeier_cannibalism]
 

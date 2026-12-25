@@ -75,7 +75,8 @@
   "figures": [
     {
       "path": "figures/en/oxygen-depth-profiles.png",
-      "sha256": "da8ea803dac7f8475bbfd10c9417ca5a9d01c636a2ef945e2b0937754a1c382f"
+      "sha256": "77820b182cbbaeaf92a141b98f3b6f2b0ccaf541b2783b8f214216530b0c3eba",
+      "script": "sources/figures/fig_guide_oxygen.py"
     },
     {
       "path": "figures/en/transport-breakthrough-and-budget.png",
@@ -96,7 +97,8 @@
     },
     {
       "path": "figures/ru/oxygen-depth-profiles.png",
-      "sha256": "47cd27dbe74da442b1f8d4c28e030568e352b8746dd3d5dc3f083ba0d49a7ed4"
+      "sha256": "c8ab45e15d95d0088a90c7e67f016c1f1f3df2de5c95a9b38fc4d8fccf6836f6",
+      "script": "sources/figures/fig_guide_oxygen.py"
     },
     {
       "path": "figures/ru/transport-breakthrough-and-budget.png",

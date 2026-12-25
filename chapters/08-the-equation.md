@@ -6,7 +6,7 @@ Imagine a sediment core in front of you. You want to know where oxygen can reach
 
 In the sketch, oxygen falls steeply below the interface. Sulfate stays high near the surface and declines farther down. Methane rises from below. The relative scales show a possible arrangement, not concentrations or detection limits measured at a particular site.
 
-![Schematic porewater profiles, drawn from analytic functions rather than measured data. The curve shapes are not solutions of a reaction-transport balance, so their curvature does not indicate where species are produced or consumed. Each curve uses a relative concentration scale; their plotted crossing illustrates a transition and does not locate a measured sulfate-methane transition.](../sources/img/ch8_porewater_profile.png){#fig-porewater-profile}
+![Schematic. The curves are smooth functions, not measurements or solutions of a reaction-transport balance, so their curvature does not show where a substance is produced or consumed. Each has its own relative scale. The point where sulfate and methane cross illustrates a transition; it does not locate a measured sulfate-methane transition.](../sources/img/ch8_porewater_profile.png){#fig-porewater-profile}
 
 The sketch places sulfate falling and methane rising around a transition horizon. In a measured core, we would locate the sulfate-methane transition from actual concentrations and the processes that connect them, not from the crossing of separately scaled curves. Neither its width nor its reaction rate can be read from this drawing.
 
@@ -110,11 +110,11 @@ C_*(x)=C_0\frac{\cosh((L-x)/\ell)}{\cosh(L/\ell)},\qquad
 \ell=\sqrt{\frac{D_s}{k}}.
 $$
 
-The length $\ell$ compares diffusive delivery with consumption. More rapid consumption makes the profile thinner. In a deep domain it approaches an exponential near the surface. At a finite sealed lower boundary, it flattens. Oxygen approaches low values without an exact zero at finite depth; a reported penetration depth needs a stated detection threshold.
+The length $\ell$ compares diffusive delivery with consumption. More rapid consumption makes the profile thinner. In a deep domain it approaches an exponential near the surface. At a finite sealed lower boundary, its concentration gradient falls to zero. Oxygen approaches low values without an exact zero at finite depth; a reported penetration depth needs a stated detection threshold.
 
 Use $L=0.03$ m, $D_s=10^{-9}$ m$^2$/s, $k=10^{-5}$ s$^{-1}$, $\phi=0.8$, and $C_0=0.2$ mol/m$^3$ of porewater. These are illustrative choices, not observations from a field site. They give $\ell=0.01$ m and a steady inward oxygen flux of about 1.376 mmol/m$^2$/day. The bottom still contains about 19.87 $\mu$M oxygen. A 1 $\mu$M threshold would not be crossed inside this chosen domain.
 
-![Oxygen at three saved startup times, at numerical cell centres. Depth is horizontal and concentration is per porewater volume. The dashed curve is a finite-domain steady analytical reference, not an exact transient. The analytical values are evaluated at cell centres, not exactly averaged over each cell. Times are displayed in days; a curve indistinguishable from zero on this linear scale does not establish exact depletion.](../courses/modeling-guide/figures/en/oxygen-depth-profiles.png){#fig-oxygen-worked-profile}
+![Calculated. Oxygen at three saved times after the start, drawn at the numerical cell centers; concentration is per volume of porewater. The dashed line is the analytical steady solution for a layer of finite depth, evaluated at the same points, not averaged over cells and not an exact transient. After 11.6 days the two cannot be told apart at this scale. A curve that looks like zero on this scale does not prove that oxygen is exhausted.](../courses/modeling-guide/figures/en/oxygen-depth-profiles.png){#fig-oxygen-worked-profile}
 
 At first, oxygen accumulates while diffusion feeds the surface layers and the sink consumes it. The profiles approach the dashed steady curve, where inward supply balances consumption. This calculation follows oxygen alone. The sulfate and methane in our opening sketch must wait until several species share the ledger.
 
@@ -206,7 +206,7 @@ This is what reaction-transport models do.[^steefel2005] Classic early-diageneti
 
 Return to the profile that opened this chapter. We can now read it.
 
-**Oxygen drops steeply** where net demand competes with resupply. Aerobic organic-matter respiration can contribute, but reduced inorganic compounds, sulfur oxidation linked to cable bacteria, and fauna can also matter. The O$_2$ profile alone does not apportion these sinks. A diffusion-only surface flux should be compared with diffusive oxygen uptake, rather than automatically equated with total chamber uptake.[^oxygen_sinks_eq] In the first-order example, a thin curve reflects the ratio $k/D_s$ and a stated boundary condition, not a unique biological mechanism.
+**Oxygen drops steeply** where net demand competes with resupply. Aerobic organic-matter respiration can contribute, but reduced inorganic compounds, sulfur oxidation linked to cable bacteria, and fauna can also matter. The O$_2$ profile alone does not apportion these sinks. A diffusion-only surface flux should be compared with diffusive oxygen uptake, rather than automatically equated with total chamber uptake.[^oxygen_sinks_eq] In the first-order example, a thin oxygen profile reflects the ratio $k/D_s$ and a stated boundary condition, not a unique biological mechanism.
 
 **Sulfate declines gradually** in this sketch. Seawater sulfate can start at much higher concentrations than oxygen, but concentration alone does not establish a universally smaller rate constant for sulfate reduction. Both supply and net consumption shape a measured profile; the typical seawater concentrations provide context, not measurements represented by this drawing.[^millero2013] Under steady, constant-coefficient diffusion with a positive consumption rate $q$, the relation is $D_s C_{xx}=q$. Curvature can then constrain net consumption if $D_s$ is known. Advection, variable porosity, nonlocal exchange and changing concentrations alter that interpretation.[^berner1980]
 
@@ -214,7 +214,7 @@ Return to the profile that opened this chapter. We can now read it.
 
 Now we can calculate the lower part of that picture. Take the upper four meters of an imagined marine sediment. Each year, every square meter receives 1 mol of slowly decaying organic carbon. At the surface, sulfate stays at 28 mmol/L, as in seawater, and methane at zero. At four meters diffusion stops, but burial still carries solids and porewater deeper. We look for the steady profiles. Three reactions share the ledger. While sulfate is plentiful, sulfate reducers take most of the carbon; as it runs short, more goes to methanogens. Where methane meets sulfate, anaerobic oxidation consumes both.[^coupled_ch8]
 
-![Sulfate and methane calculated for three supplies of organic carbon: 0.5, 1 and 2 mol per square meter per year. Dashed lines mark the depth where the two concentrations are equal; methane oxidation is fastest within a few centimeters of it. The parameters are illustrative, and oxygen is not part of the calculation.](../sources/img/ch8_coupled_profiles.png){#fig-coupled-profiles}
+![Calculated. Sulfate and methane for three supplies of organic carbon: 0.5, 1 and 2 mol per square meter per year. Dashed lines mark the depth where the two concentrations are equal; methane oxidation is fastest within a few centimeters of it. The parameters are illustrative, and oxygen is not part of the calculation.](../sources/img/ch8_coupled_profiles.png){#fig-coupled-profiles}
 
 In the middle panel, the two concentrations become equal at about 90 centimeters. This time nobody drew the crossing. The balances put it there.
 

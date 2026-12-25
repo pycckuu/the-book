@@ -1,146 +1,109 @@
 """
-Figure: A porewater profile  (Chapter 8, The Equation -- the book's title figure)
+Chapter 8: three porewater profiles beside a sediment core (schematic).
 
-Oxygen, sulfate, and methane against depth, with depth increasing downward and
-three shaded redox zones. The sulfate-methane transition (SMT) is computed from
-the curves' crossing, not hardcoded. The curves are SCHEMATIC / illustrative
-(smooth analytic functions, no measured data), consistent with the qualitative
-description in the chapter text. Palette matched to the other figures.
+The curves are smooth functions chosen by eye: no measurement and no solution of
+a balance. Each has its own relative scale, so there are no numbers on either
+axis, and the passage from sulfate to methane is a soft band without a mark at
+the point where the lines happen to cross.
 """
 
-from pathlib import Path
-
-import matplotlib.pyplot as plt
 import numpy as np
-from matplotlib.patches import FancyArrowPatch
+from matplotlib.collections import LineCollection
+from matplotlib.patches import Ellipse, Rectangle
 
-# ── palette (shared with the other figures) ───────────────────────────
-blue = "#2E6B8A"
-blue_bg = "#D4E8F0"
-red = "#B5452A"
-red_bg = "#F2DDD5"
-green = "#4A7C59"
-green_bg = "#D8E8D8"
-sand = "#C08A52"
-sand_bg = "#F2E4D3"
-grey = "#333333"
-mid_grey = "#8E8E8E"
-light_grey = "#D9D9D9"
+import figstyle as fs
+from figstyle import FILL, INK, SMALL, SOFT, TEXT, arrow, chem, label, mix
 
-# ── schematic profiles (illustrative, not measured) ────────────────────
-DEPTH_MAX = 120.0          # cm
-SMT_GUESS = 80.0           # cm, where sulfate and methane curves cross
-z = np.linspace(0, DEPTH_MAX, 600)
-o2 = np.exp(-z / 1.4)                              # gone within the top few cm (oxic base ~5-6 cm)
-so4 = 0.92 / (1 + np.exp((z - SMT_GUESS) / 9.0))   # plateau, then declines
-ch4 = 0.95 / (1 + np.exp(-(z - SMT_GUESS) / 9.0))  # ~0 above SMT, rises below
+# all words in the figure, one dictionary per language
+LABELS = {
+    "en": dict(depth="depth", water="water", x="relative concentration", own="each curve on its own scale",
+               o2="oxygen", so4="sulfate", ch4="methane", smt="gradual\ntransition"),
+    "ru": dict(depth="глубина", water="вода", x="относительная концентрация", own="у каждой кривой своя шкала",
+               o2="кислород", so4="сульфат", ch4="метан", smt="постепенный\nпереход"),
+}
 
-# crossing depth derived from the arrays (so it stays correct if params change)
-cross_idx = int(np.argmin(np.abs(so4 - ch4)))
-smt_depth = float(z[cross_idx])
-smt_x = float(so4[cross_idx])
-oxic_base = float(z[np.argmax(o2 < 0.02)])         # depth where O2 is spent
-o2 = np.where(o2 < 0.01, np.nan, o2)               # mask the spent tail so O2 does not trail down the axis
-
-fig, ax = plt.subplots(figsize=(7.8, 8.8), dpi=300)
-fig.patch.set_facecolor("white")
-ax.set_facecolor("white")
-
-X_MAX = 1.16
-
-# ── three redox zones (shaded bands) ───────────────────────────────────
-ax.axhspan(0, oxic_base, facecolor=blue_bg, alpha=0.7, zorder=0)
-ax.axhspan(oxic_base, smt_depth, facecolor=sand_bg, alpha=0.7, zorder=0)
-ax.axhspan(smt_depth, DEPTH_MAX, facecolor=green_bg, alpha=0.7, zorder=0)
-
-# faint hairlines at the zone boundaries for a crisp read
-ax.axhline(oxic_base, color="white", linewidth=1.0, zorder=1)
+HEIGHT, FLOOR, BASE = 290, 238, 6               # page height, sediment surface, bottom of the core
+CORE0, CORE1 = 24, 84
+ZERO, SPAN = 112, 196                           # zero of the relative scales and their length
+SMT, SOFTNESS = 0.66, 0.075                     # chosen by eye, as fractions of the core
 
 
-def zone_chip(x, y, text, color, ha="right"):
-    """A soft rounded label chip naming a redox zone."""
-    ax.text(
-        x, y, text, ha=ha, va="center",
-        fontsize=9.5, color=color, style="italic", linespacing=1.18, zorder=7,
-        bbox=dict(boxstyle="round,pad=0.34,rounding_size=0.5",
-                  facecolor="white", edgecolor=color, linewidth=1.0, alpha=0.95),
-    )
+def core(ax, rng):
+    """The clear tube of the Chapter 9 core, with neutral sediment."""
+    y, x = np.linspace(BASE, FLOOR, 500), np.linspace(-1, 1, 120)
+    t = ((FLOOR - y) / (FLOOR - BASE))[:, None]
+    ramp = np.array(mix("#E6DFD3", amount=0)) * (1 - t) + np.array(mix("#A7A29B", amount=0)) * t
+    shade = 1 - 0.17 * np.abs(x) ** 2.6
+    ax.imshow(np.clip(ramp[:, None, :] * shade[None, :, None], 0, 1), extent=(CORE0, CORE1, BASE, FLOOR), origin="lower",
+              aspect="auto", zorder=3)
+    xs = np.linspace(CORE0, CORE1, 80)
+    for level in np.arange(BASE + 7, FLOOR - 4, 7.2):
+        wave = level + 0.7 * np.sin(xs / 7 + level / 11) + 0.35 * np.sin(xs / 3.1 + level)
+        ax.plot(xs, wave, color="#7F786E", linewidth=0.4, alpha=0.38, zorder=3.2)
+    gx, gy = rng.uniform(CORE0 + 1.5, CORE1 - 1.5, 750), rng.uniform(BASE + 2, FLOOR - 2, 750)
+    ax.scatter(gx, gy, s=rng.uniform(0.15, 0.9, 750), color="#6F685E", alpha=0.45, linewidths=0, zorder=3.3)
+    ax.add_patch(Rectangle((CORE0, FLOOR), CORE1 - CORE0, 21, facecolor="#D6E8F3", linewidth=0, zorder=2))
+    ax.plot([CORE0, CORE1], [FLOOR + 21] * 2, color=TEXT["o2"], linewidth=0.9, zorder=4)
+    for side in (CORE0, CORE1):
+        ax.plot([side, side], [BASE, FLOOR + 33], color="#7C878E", linewidth=1.4, zorder=6, solid_capstyle="round")
+    ax.plot([CORE0, CORE1], [BASE, BASE], color="#7C878E", linewidth=1.4, zorder=6)
+    ax.plot([CORE0 + 4.5] * 2, [BASE + 6, FLOOR + 28], color="white", linewidth=2.0, alpha=0.45, zorder=5)
+    ax.add_patch(Ellipse(((CORE0 + CORE1) / 2, FLOOR + 33), CORE1 - CORE0, 6, facecolor="white", edgecolor="#7C878E",
+                         linewidth=1.1, zorder=6))
 
 
-# The oxic band is thin (top ~6 cm); label it directly inside the blue band
-# (no leader needed) so the chip no longer floats down in the sulfate band.
-zone_chip(X_MAX - 0.025, 4.0, "oxygen\nzone", blue)
-zone_chip(X_MAX - 0.025, (oxic_base + smt_depth) / 2, "sulfate\nzone", sand)
-zone_chip(X_MAX - 0.025, (smt_depth + DEPTH_MAX) / 2 + 8, "methane\nzone", green)
+def zones(ax, right):
+    """Tints that melt into each other: oxygen, sulfate, methane."""
+    d = np.linspace(0, 1, 400)
+    top = 1 / (1 + np.exp((d - 0.10) / 0.022))
+    low = 1 / (1 + np.exp(-(d - SMT) / (0.8 * SOFTNESS)))
+    parts = {"o2": top, "so4": (1 - top) * (1 - low), "ch4": low}
+    color = sum(np.array(mix(FILL[k], amount=0))[None, :] * w[:, None] for k, w in parts.items())
+    for a, b, strength, z in ((CORE0, CORE1, 0.24, 3.5), (CORE1, right, 0.17, 0.5)):
+        image = np.ones((400, 1, 4))
+        image[:, 0, :3], image[..., 3] = color, strength
+        ax.imshow(image, extent=(a, b, BASE, FLOOR), origin="upper", aspect="auto", zorder=z, interpolation="bilinear")
 
-# ── curves ──────────────────────────────────────────────────────────────
-ax.plot(o2, z, color=blue, linewidth=2.8, zorder=4, solid_capstyle="round")
-ax.plot(so4, z, color=sand, linewidth=2.8, zorder=4, solid_capstyle="round")
-ax.plot(ch4, z, color=green, linewidth=2.8, zorder=4, solid_capstyle="round")
 
-# ── curve labels: each sits in clear space beside its own curve ─────────
-# O2 collapses in the top few cm; label sits just right of the steep knee, with
-# a short descending connector so it reads as O2 and not as part of the curve.
-ax.text(0.40, 4.4, r"O$_2$", ha="left", va="center",
-        fontsize=15, fontweight="bold", color=blue, zorder=7)
-ax.add_patch(FancyArrowPatch(
-    (0.40, 4.0), (0.205, 2.5),
-    arrowstyle="-|>", mutation_scale=15, color=blue, linewidth=1.4,
-    shrinkA=3, shrinkB=2, zorder=6,
-))
+def draw(lang):
+    t, rng = LABELS[lang], np.random.default_rng(6)
+    fig, ax = fs.canvas(HEIGHT)
+    right = 344
+    core(ax, rng)
+    zones(ax, right)
+    ax.set(xlim=(0, fs.WIDTH), ylim=(0, HEIGHT))
+    label(ax, (CORE0 + CORE1) / 2, FLOOR + 11, t["water"], SMALL, TEXT["o2"], ha="center", style="italic")
+    arrow(ax, (11, FLOOR), (11, BASE + 3), SOFT)
+    label(ax, 11, (FLOOR + BASE) / 2, t["depth"], fs.BODY, SOFT, rotation=90, ha="center",
+          bbox=dict(facecolor="white", edgecolor="none", pad=2.5))
+    ax.plot([CORE0, right], [FLOOR] * 2, color="#8A8073", linewidth=0.9, zorder=4)
+    ax.plot([ZERO] * 2, [BASE, FLOOR], color=SOFT, linewidth=0.6, zorder=2)
+    label(ax, ZERO, HEIGHT - 12, t["x"], fs.BODY, INK)
+    label(ax, ZERO, HEIGHT - 24, t["own"], SMALL, SOFT)
+    arrow(ax, (ZERO, FLOOR + 14), (right - 6, FLOOR + 14), SOFT)
+    label(ax, ZERO - 4, FLOOR + 14, "0", fs.BODY, SOFT, ha="right")
 
-# SO4 plateaus near x=0.92; place the label just LEFT of the plateau in open
-# space so it does not sit on top of its own curve.
-ax.text(0.84, 28, r"SO$_4^{2-}$", ha="right", va="center",
-        fontsize=15, fontweight="bold", color=sand, zorder=7)
+    d = np.linspace(0, 1, 800)
+    curves = dict(o2=np.exp(-d / 0.035), so4=0.90 / (1 + np.exp((d - SMT) / SOFTNESS)),
+                  ch4=0.93 / (1 + np.exp(-(d - SMT) / SOFTNESS)))
+    y = FLOOR - (FLOOR - BASE) * d
+    for key, c in curves.items():
+        color = mix(FILL["so4"], TEXT["so4"], 0.25) if key == "so4" else TEXT[key]
+        points = np.column_stack([ZERO + SPAN * c, y])         # the tails fade into the axis: small, never cut to zero
+        ax.add_collection(LineCollection(np.stack([points[:-1], points[1:]], axis=1), linewidth=2.2, zorder=8, capstyle="butt",
+                                         colors=[mix(color, amount=1 - min(1, v / 0.05)) for v in c[1:]],
+                                         alpha=[min(1, v / 0.05) for v in c[1:]]))
 
-# CH4 rises on the right below the SMT; label it on its lower plateau.
-ax.text(0.905, 104, r"CH$_4$", ha="left", va="center",
-        fontsize=15, fontweight="bold", color=green, zorder=7)
+    def name(x, at, key, formula, **kw):
+        label(ax, x, at, chem(formula), fs.CHEM + 0.5, TEXT[key], **kw)
+        label(ax, x, at - 13, t[key], fs.BODY, INK, **kw)
 
-# ── sulfate-methane transition (computed crossing) ─────────────────────
-ax.axhline(smt_depth, color=red, linewidth=1.6, linestyle=(0, (6, 4)), zorder=3)
-ax.plot(smt_x, smt_depth, "o", color=red, markersize=9,
-        markeredgecolor="white", markeredgewidth=1.6, zorder=8)
+    name(154, 217, "o2", "O_2")
+    name(276, 158, "so4", "SO_4^{2-}", ha="right")
+    name(277, 37, "ch4", "CH_4", ha="right")
+    label(ax, right - 6, FLOOR - (FLOOR - BASE) * SMT, t["smt"], SMALL, INK, ha="right", style="italic")
+    fs.save(fig, "ch8_porewater_profile", lang)
 
-# SMT label at the LEFT end of the red dashed line (the dashed line itself is
-# the connector to the crossing marker), in clear space off both curves.
-ax.text(0.04, smt_depth - 1.5, "illustrative SMT\nmarker",
-        ha="left", va="bottom", fontsize=9, fontweight="bold", color=red,
-        linespacing=1.18, zorder=8)
 
-# ── axes: depth increases downward; concentration is relative ──────────
-ax.set_xlim(0, X_MAX)
-ax.set_ylim(DEPTH_MAX, 0)            # inverted: 0 at top, deepest at bottom
-ax.set_ylabel("depth (cm)", fontsize=11, color=grey)
-ax.set_xlabel("relative concentration", fontsize=11, color=grey, labelpad=8)
-ax.set_xticks([])                    # relative/schematic: no numeric x scale
-ax.tick_params(axis="y", labelsize=9.5, colors="#666666", length=0)
-ax.set_yticks(np.arange(0, DEPTH_MAX + 1, 20))
-
-for spine in ("top", "right"):
-    ax.spines[spine].set_visible(False)
-for spine in ("left", "bottom"):
-    ax.spines[spine].set_color(light_grey)
-    ax.spines[spine].set_linewidth(1.2)
-
-# "schematic" note tucked at the bottom-left, in clear space far from labels.
-ax.text(0.02, DEPTH_MAX - 2.5, "schematic", ha="left", va="bottom",
-        fontsize=8.5, color=mid_grey, style="italic", zorder=7)
-
-fig.suptitle("A porewater profile", fontsize=14, fontweight="bold",
-             y=0.965, color=grey)
-
-# Caption handled in markdown.
-
-out_dir = Path(__file__).resolve().parents[1] / "img"
-out_dir.mkdir(parents=True, exist_ok=True)
-base = out_dir / "ch8_porewater_profile"
-
-plt.tight_layout(rect=(0.02, 0.02, 0.98, 0.95))
-plt.savefig(base.with_suffix(".png"), dpi=300, bbox_inches="tight", facecolor="white")
-plt.savefig(base.with_suffix(".pdf"), bbox_inches="tight", facecolor="white")
-plt.close(fig)
-
-print(f"Saved {base.with_suffix('.png')} and {base.with_suffix('.pdf')}")
-print(f"  (SMT crossing at {smt_depth:.0f} cm; oxic base at {oxic_base:.0f} cm)")
+for lang in LABELS:
+    draw(lang)
