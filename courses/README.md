@@ -9,7 +9,7 @@ The course turns selected questions from the narrative into small models whose a
 3. **Saturation kinetics**: distinguish a mechanistic Michaelis-Menten approximation from an empirical Monod response and track substrate depletion under stated capacity assumptions. [English](saturation-kinetics/en/README.md), [Russian](saturation-kinetics/ru/README.md).
 4. **Energy constraints**: connect a reversible batch reaction to its declared basis, gross and net conversion, Gibbs availability and power, including boundary and empty-state domains. [English](energy-constraints/en/README.md), [Russian](energy-constraints/ru/README.md).
 
-Use the separate [English modeling guide](modeling-guide/modeling-guide-en.md) or [Russian modeling guide](modeling-guide/modeling-guide-ru.md) to orient yourself before the exercises. It explains the four examples with equations, worked calculations, saved-data graphs and the limits of each model. The guide adds no assessment workload.
+Use the separate [English modeling guide](modeling-guide/modeling-guide-en.md) or [Russian modeling guide](modeling-guide/modeling-guide-ru.md) to orient yourself before the exercises. It explains the four module examples, and a fifth on microbes that starve, with equations, worked calculations, saved-data graphs and the limits of each model. The guide adds no assessment workload.
 
 Each module supplies English and Russian readings, exercises, separately titled public worked answers, a verified model and saved outputs. The supplied tables support a route without Python. Attempt the exercises before consulting the answers and record what help you used. Access to answers does not establish unaided mastery.
 
@@ -35,7 +35,7 @@ Numerical verification concerns the declared equations and illustrative or synth
 
 The following blocks are a development sequence, not available or verified modules:
 
-1. **Growth, yield and maintenance:** couple substrate accounting to biomass, distinguish growth from maintenance and decay, and examine what observations can identify.
+1. **Growth, yield and maintenance:** start from the feed-pause example in the guide; couple substrate accounting to biomass, distinguish growth from maintenance and decay, and examine what observations can identify.
 2. **Coupled redox processes:** combine a bounded set of donor and acceptor balances and test when supply or inhibition changes the predicted ordering.
 3. **Mineral and methane applications:** add selected reaction closures only after their accounting and prerequisite models are established.
 

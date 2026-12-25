@@ -1,8 +1,8 @@
 # Process modeling guide
 
-Read the language files separately: [English](modeling-guide-en.md) and [Russian](modeling-guide-ru.md). Each explains four examples, from system boundaries and units to independent references, actual numerical checks and inference limits. Five figures in each language use saved illustrative model outputs.
+Read the language files separately: [English](modeling-guide-en.md) and [Russian](modeling-guide-ru.md). Each explains five examples, from system boundaries and units to independent references, actual numerical checks and inference limits. Six figures in each language use saved model outputs.
 
-Calculated display values use three significant figures. Input settings, equations, thresholds and raw saved tables keep their precision. Chemical formula letters are upright, atom counts are subscripts and charges are superscripts. Artificial A/B are declared equivalents. The guide does not change any solver, model case, exercise workload or default.
+Calculated display values use three significant figures, or fewer in the fifth example. Input settings, equations, thresholds and raw saved tables keep their precision. Chemical formula letters are upright, atom counts are subscripts and charges are superscripts. Artificial A/B are declared equivalents. The guide does not change any solver, model case, exercise workload or default.
 
 ## Build either language
 
@@ -21,4 +21,6 @@ Choose new output directories. Use `--to html` for standalone HTML with embedded
 
 `figure-sources.json` identifies the exact source tables or archive members, hashes, support and units used for the saved-data figures. Oxygen and advection data are unchanged published inputs; saturation and energy companions are separate reviewed open changes. Their inclusion here does not merge those revisions or publish a new whole-book edition. The configured book chapter list is unchanged.
 
-All cases are illustrative or synthetic. Numerical verification does not establish field validity, biological mechanism or learner performance.
+The fifth example, in `feed-pause/`, has no module of its own. It recalculates a published laboratory experiment with PorousMediaLab; its script, saved tables and figure script sit together in that folder.
+
+The other cases are illustrative or synthetic. Numerical verification does not establish field validity, biological mechanism or learner performance.

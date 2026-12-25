@@ -65,6 +65,11 @@
       "commit": "04b31e17ef9a9a3734c9549e83d6a0b1cea44692",
       "sha256": "b6f4bc6c44d4c17340f5d356261335714dc655318e2d37e67432737343abe2a9",
       "bytes": 53183396
+    },
+    {
+      "path": "courses/modeling-guide/feed-pause/outlet-and-cells.csv",
+      "sha256": "969c91f5b99a15cd749b48bf8ace8cd340566ef5fac223faa22efbd9b210f370",
+      "bytes": 89980
     }
   ],
   "figures": [
@@ -107,6 +112,14 @@
     {
       "path": "figures/ru/energy-gross-net-and-power.png",
       "sha256": "0a1ded77249604b99b1b9631ffa8eec249f05a378206cf0edc2fb4425bec0cfa"
+    },
+    {
+      "path": "figures/en/feed-pause.png",
+      "sha256": "56fa11266f127f8c4a36c5382b3c9aa94b08f490b1ee0f069e6ff058371c7f6f"
+    },
+    {
+      "path": "figures/ru/feed-pause.png",
+      "sha256": "2911de38d906b48ba4748d39bac2848eb858c7fc070c3ff1cb4f672dde29cf4a"
     }
   ],
   "plot_support": "Oxygen cell centres at saved three startup times; full AD native right-endpoint heights cover intervals and own final dose; SAT401 low/high snapshots use own t/T; ENERGY forward100s native endpoints and B401-snapshot reference. No model code was imported or executed.",

@@ -1,0 +1,7 @@
+quantity,fixed,decay 0.5,decay 0.04,decay 0.01,dormant
+outlet_before_pause_percent,11.41,11.41,11.41,11.41,11.41
+inlet_cells_kept_percent,100,4.273,33.07,69.21,104.8
+highest_outlet_after_percent,11.41,86.38,11.42,11.41,91.95
+recovery_hours,0,13.88,0,0,3.083
+clipped,9.888e-13,4.146e-14,3.422e-13,6.376e-13,7.798e-15
+mass_balance_closes_1e-8,True,True,True,True,True
