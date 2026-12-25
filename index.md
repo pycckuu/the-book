@@ -1,6 +1,25 @@
 ---
 subtitle: "How Microbes Built the World"
+format:
+  html:
+    toc: false
+  epub:
+    epub-cover-image: sources/img/cover.png
 ---
+
+::: {.content-visible when-format="html:js"}
+::: {.front}
+::: {.front-text}
+They are too small to see, too numerous to count and too ancient to fully trace. They engineered the planet we live on, and they are still at work.
+
+[Start with Chapter 1](chapters/01-budget-of-the-universe.md){.btn .btn-primary}
+
+To read offline: [PDF](the-invisible-architects.pdf) or [EPUB](the-invisible-architects.epub). For those who want to build the models: the [Modeling volume](modeling-en.pdf).
+:::
+
+![](sources/img/cover.png){.front-cover alt="Cover: layers of mud, each in its own color, full of cells"}
+:::
+:::
 
 # Preface {.unnumbered}
 

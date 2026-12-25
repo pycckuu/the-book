@@ -18,6 +18,15 @@ quarto render
 python3 scripts/build-release-translations.py --output _book
 ```
 
+The Russian site has the same page addresses under `ru/`. Its builder takes the chapter list and options from `_quarto.yml` and fails when a page has no Russian version. The last command fails on any broken local link:
+
+```sh
+python3 scripts/build-site-ru.py --output _book/ru
+python3 scripts/check-site.py _book
+```
+
+The covers, preview images and icon come from `sources/figures/fig_cover.py`.
+
 The release helper expects the English Book PDF and EPUB already in the output folder. It adds the Russian Book and both Modeling volumes, and rejects missing or unexpected PDF/EPUB assets. Every volume is rendered from the selected checkout, with native Quarto contents, page numbers, links and EPUB navigation. No PDF concatenation or numerical model execution is involved.
 
 For one volume:

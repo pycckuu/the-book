@@ -21,6 +21,14 @@ book:
   author: "Igor Markelov"
   date: "February 1, 2026"
   version: "0.113"
+  site-url: https://pycckuu.github.io/the-book/
+  description: "How invisible organisms engineered the planet we live on: a history of microbes from the first cells to groundwater and climate, told with real numbers."
+  favicon: sources/img/favicon.png
+  open-graph:
+    image: https://pycckuu.github.io/the-book/sources/img/social-card.png
+  twitter-card:
+    card-style: summary_large_image
+    image: https://pycckuu.github.io/the-book/sources/img/social-card.png
   search: true
   output-file: the-invisible-architects
   downloads: [pdf, epub]
@@ -57,12 +65,15 @@ filters:
   - filters/companion-links.lua
   - filters/notes.lua
   - filters/delayed-footnotes.lua
+  - filters/language-switch.lua
 
 bibliography: sources/bibliograph.bib
 
 format:
   html:
     theme: cosmo
+    css: sources/site.css
+    canonical-url: true
     toc: true
     number-sections: true
   pdf:

@@ -31,7 +31,8 @@ My hope is simple: that by the last page, you will look at the ground beneath yo
 
 ## Read online
 
-Book website: https://pycckuu.github.io/the-book/
+- English: https://pycckuu.github.io/the-book/
+- Russian: https://pycckuu.github.io/the-book/ru/
 
 ## Download
 

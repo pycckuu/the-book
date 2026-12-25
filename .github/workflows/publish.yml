@@ -123,6 +123,12 @@ jobs:
       - name: Build bilingual book and modeling volumes
         run: python3 scripts/build-release-translations.py --output _book
 
+      - name: Build Russian site
+        run: python3 scripts/build-site-ru.py --output _book/ru
+
+      - name: Check site links
+        run: python3 scripts/check-site.py _book
+
       - name: Add .nojekyll
         run: touch _book/.nojekyll
 

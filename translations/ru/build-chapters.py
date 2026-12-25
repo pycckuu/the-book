@@ -93,9 +93,6 @@ def main():
         if letter == 'B':
             text = text.replace('{#advection-dispersion-and-parent-loss} {.unnumbered}',
                                 '{#advection-dispersion-and-parent-loss .unnumbered}')
-        if letter == 'E':
-            # Start each organism's field list after its bold name paragraph.
-            text = re.sub(r'^(\*\*.*\*\*)\n(?=- )', r'\1\n\n', text, flags=re.MULTILINE)
         if letter == 'D':
             # Keep the closing explanation with its source note instead of a one-line final page.
             text = re.sub(r'(Реальные молекулы[^\n]+\[\^appd-partition-bridge\])',
