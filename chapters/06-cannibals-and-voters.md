@@ -65,7 +65,7 @@ And then, as a penultimate measure---the step just before the final, irreversibl
 
 ![Schematic. The same patch of *B. subtilis* cells at three moments. Toxin production and immunity can divide a starving population into killers and susceptible siblings; survivors feed on the released contents and can delay sporulation before commitment. Color shows the Spo0A response. Cell numbers and distances are symbols, not a density threshold.](../sources/img/ch6_cannibalism.png){#fig-cannibalism}
 
-Here is how it works.[^ellermeier_cannibalism]
+Here is how it works.
 
 When starvation activates the master sporulation regulator, a transcription factor called Spo0A, something unexpected happens: its activity does not rise uniformly across the population. Cells differ in when and how strongly they respond. Experiments that track Spo0A-responsive genes reveal broad variation, sometimes a continuous spread rather than two sharply separated groups. The active form, Spo0A~P, matters, but variation in its output is not by itself evidence of a bistable switch.[^spo0a_heterogeneity]
 

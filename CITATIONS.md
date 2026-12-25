@@ -16,6 +16,8 @@ Then put the human-readable citation in the footnote definition, and include the
 
 On GitHub, this reads like an ordinary footnote. In Quarto output, it also connects to the bibliography entry.
 
+The build (`filters/notes.lua`) prints a repeated note once per chapter and points back to it afterwards, separates adjacent marks with a comma, and drops the short `(Author Year)` label when the note already names the work. Every cited key appears in the References at the end of each volume, so its entry in `sources/bibliograph.bib` must be complete.
+
 ## Keep citations light in the narrative
 - Prefer **one citation per claim cluster** (cite once at the end of a paragraph/section rather than after every sentence).
 - Put citation density in:

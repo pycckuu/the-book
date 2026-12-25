@@ -50,13 +50,14 @@ book:
     - appendices/c-reaction-gallery.md
     - appendices/d-math-without-pain.md
     - appendices/e-dramatis-personae.md
+    - references.md
 
 filters:
   - filters/companion-links.lua
+  - filters/notes.lua
   - filters/delayed-footnotes.lua
 
 bibliography: sources/bibliograph.bib
-suppress-bibliography: true
 
 format:
   html:

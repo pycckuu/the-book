@@ -53,8 +53,10 @@ def main():
         if path.is_file() and '__pycache__' not in path.parts and not path.name.startswith('.')
 })
     images = sorted(str(path.relative_to(repo)) for path in (repo / 'translations/ru/img').glob('*.png'))
-    files = chapters + epilogue + appendices + resources + images + ['sources/bibliograph.bib',
-             'translations/ru/chapter-callouts.lua', 'filters/companion-links.lua', 'filters/delayed-footnotes.lua', 'courses/README.md']
+    references = ['translations/ru/references.md']
+    files = chapters + epilogue + appendices + references + resources + images + ['sources/bibliograph.bib',
+             'translations/ru/chapter-callouts.lua', 'filters/companion-links.lua', 'filters/notes.lua',
+             'filters/delayed-footnotes.lua', 'courses/README.md']
     for name in files:
         target = stage / name
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -121,10 +123,11 @@ def main():
         'project': {'type': 'book', 'output-dir': '_book', 'resources': resources},
         'book': {'title': 'Невидимые архитекторы',
                  'author': 'Igor Markelov', 'output-file': 'the-invisible-architects-ru',
-                 'chapters': ['index.md'] + chapters + epilogue + appendices},
-        'filters': ['translations/ru/chapter-callouts.lua', 'filters/companion-links.lua', 'filters/delayed-footnotes.lua'],
+                 'chapters': ['index.md'] + chapters + epilogue + appendices + references},
+        'filters': ['translations/ru/chapter-callouts.lua', 'filters/companion-links.lua', 'filters/notes.lua',
+                    'filters/delayed-footnotes.lua'],
         'execute': {'enabled': False},
-        'bibliography': 'sources/bibliograph.bib', 'suppress-bibliography': True,
+        'bibliography': 'sources/bibliograph.bib',
         'lang': 'ru', 'format': {
             'html': {'toc': True}, 'epub': {'toc': True},
             'pdf': {'documentclass': 'scrbook', 'pdf-engine': 'xelatex',

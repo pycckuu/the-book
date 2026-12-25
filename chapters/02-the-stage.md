@@ -265,7 +265,7 @@ Sources for the sidebar: isotope scales,[^isotope_scales] the carbon record,[^ca
 
 [^nacre_structure]: Ian C. Olson et al., "Mollusk Shell Nacre Ultrastructure Correlates with Environmental Temperature and Pressure," *Journal of the American Chemical Society* 134 (2012): 7351–7358. [@Olson:2012hh]
 
-[^yapp_goethite]: Crayton J. Yapp and Harald Poths, "Ancient Atmospheric $\mathrm{CO}_{2}$ Pressures Inferred from Natural Goethites," *Nature* 355 (1992): 342–344 [@Yapp:1992ca]; Crayton J. Yapp, "The Abundance of $\mathrm{Fe}(\mathrm{CO}_{3})\mathrm{OH}$ in Goethite," *Geochimica et Cosmochimica Acta* 60 (1996): 4905–4916 [@Yapp:1996eh]; Crayton J. Yapp and Harald Poths, "Carbon Isotopes in Continental Weathering Environments and Variations in Ancient Atmospheric $\mathrm{CO}_{2}$ Pressure," *Earth and Planetary Science Letters* 137 (1996): 71–82. [@Yapp:1996jq]
+[^yapp_goethite]: Crayton J. Yapp and Harald Poths, "Ancient Atmospheric $\mathrm{CO}_{2}$ Pressures Inferred from Natural Goethites," *Nature* 355 (1992): 342–344 [@Yapp:1992ca]; Crayton J. Yapp, "The Abundance of $\mathrm{Fe}(\mathrm{CO}_{3})\mathrm{OH}$ in Goethite," *Geochimica et Cosmochimica Acta* 60 (1996): 4397–4402 [@Yapp:1996eh]; Crayton J. Yapp and Harald Poths, "Carbon Isotopes in Continental Weathering Environments and Variations in Ancient Atmospheric $\mathrm{CO}_{2}$ Pressure," *Earth and Planetary Science Letters* 137 (1996): 71–82. [@Yapp:1996jq]
 
 [^fig_gaucher]: Eric A. Gaucher et al., "Palaeotemperature Trend for Precambrian Life Inferred from Resurrected Proteins," *Nature* 451 (2008): 704--707. Thermal stability of reconstructed elongation factors supports a conditional temperature trend for sampled lineages, not a global ocean thermometer. [@Gaucher2008]
 
