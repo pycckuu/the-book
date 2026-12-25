@@ -25,6 +25,13 @@ The build (`filters/notes.lua`) prints a repeated note once per chapter and poin
   - appendices/notes sections, or
   - Sidebar callouts (when a specific equation/history needs attribution).
 
+## Figures with published numbers
+End the caption with a short source line, linked to the original, so the reader need not search the notes:
+
+- `Source: [Haas et al. 2024](https://doi.org/...) ([data](https://doi.org/...)).`
+
+Cite the original measurement, not a later paper that repeats it. Give data sets, code and database entries their own BibTeX entry (`Haas2024Data`, `PDB1FRV`) and cite it in the note beside the figure, next to the paper.
+
 ## BibTeX source of truth
 - All references live in `sources/bibliograph.bib`.
 - Add a BibTeX entry first, then cite it via `[@Key]` inside a footnote.

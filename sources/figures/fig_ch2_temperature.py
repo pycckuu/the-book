@@ -13,8 +13,8 @@ from ch2_plate import BLUE, DASH, GOLD, LIGHT, RUST, VIOLET, WATER, dot, line, s
 from figstyle import HAIR, HEAD, INK, SMALL, SOFT, label, mix
 
 ALBEDO, FLUX, SIGMA = 0.294, 1361.0, 5.670374e-8                # NASA Earth fact sheet
-CHERT = (3.5, 55, 85)           # oxygen isotopes only, earlier work summed up by Hren et al. 2009, doi:10.1038/nature08518
-BUCK_REEF = (3.42, 40)          # oxygen and hydrogen isotopes, upper limit, same paper
+CHERT = (3.5, 55, 85)           # oxygen isotopes only, Knauth and Lowe 2003, doi:10.1130/0016-7606(2003)115<0566:HACTIF>2.0.CO;2
+BUCK_REEF = (3.42, 40)          # oxygen and hydrogen isotopes, upper limit, Hren et al. 2009, doi:10.1038/nature08518
 ICE_AGES = ((2.45, 2.2), (0.717, 0.635))    # Sobolev and Brown 2019, doi:10.1038/s41586-019-1258-4; Pu et al. 2022, doi:10.1126/sciadv.adc9430
 PROTEINS = (3.5, 0.5)           # Gaucher et al. 2008, doi:10.1038/nature06510: about 30 degrees cooler over this time
 LABELS = {
@@ -43,15 +43,15 @@ def zoom(ma):
 
 
 def y_sun(percent):
-    return 337 + 1.3 * (np.asarray(percent, float) - 70)
+    return 292 + 1.3 * (np.asarray(percent, float) - 70)
 
 
 def y(celsius):
-    return 231 + 1.06 * np.asarray(celsius, float)
+    return 207.9 + 0.82 * np.asarray(celsius, float)
 
 
 def y_zoom(celsius):
-    return 17 + 2.1 * np.asarray(celsius, float)
+    return 17 + 1.8 * np.asarray(celsius, float)
 
 
 def sun(ga):
@@ -66,7 +66,7 @@ def bare(ga):
 
 def draw(lang):
     t = LABELS[lang]
-    fig, ax = fs.canvas(383)
+    fig, ax = fs.canvas(338)
     late = table("ch2_phanda_temperature")
     young, old, cool, middle, warm = (np.array([float(r[k]) for r in late]) for k in ("young_Ma", "old_Ma", "T05_C", "T50_C", "T95_C"))
     model = table("ch2_climate_model")
@@ -96,11 +96,11 @@ def draw(lang):
     line(ax, [(LEFT, y(0)), (RIGHT, y(0))], WATER, 1, z=3)
     label(ax, LEFT + 4, y(0) - 7, t["freeze"], SMALL, WATER)
     line(ax, np.c_[x(ga), y(bare(ga))], GOLD, 1.3, DASH, z=4)
-    label(ax, x(1.95), y(-20), t["bare"], SMALL, GOLD, ha="center", weight="bold")
+    label(ax, x(1.95), y(-17), t["bare"], SMALL, GOLD, ha="center", weight="bold")
     keep = age >= 0.485
     ax.fill_between(x(age[keep]), y(low[keep]), y(high[keep]), color=mix(WATER, amount=0.72), linewidth=0, zorder=2)
     line(ax, np.c_[x(age[keep]), y(mid[keep])], WATER, 1, DASH, z=4)
-    label(ax, x(1.95), y(18.5), t["model"], SMALL, BLUE, ha="center", weight="bold")
+    label(ax, x(1.95), y(20.5), t["model"], SMALL, BLUE, ha="center", weight="bold")
     edges = np.c_[young, old].ravel() / 1000
     ax.fill_between(x(edges), y(np.repeat(cool, 2)), y(np.repeat(warm, 2)), color=WATER, linewidth=0, zorder=5)
 

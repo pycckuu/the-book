@@ -24,6 +24,9 @@ A physics‑minded, story‑driven guide to how microbes survive on tight energy
 - **No black boxes**: when we simplify, we say what we sacrificed (and what we kept).
 - **Microbes are characters**: not cartoons—real organisms with constraints, strategies, and tradeoffs.
 - **Concrete observables**: regularly return to what you would actually measure (profiles, fluxes, rates, proxies).
+- **Earn every term**: show what a term or a fact is for before naming it, or as it is named. If nothing later depends on it, cut it or move it to a note. A definition that could stand in any textbook, with no question before it and no use after it, is a fragment.
+- **Announce every list that runs over several paragraphs**: before three places, causes or steps, say that there are three, what they have in common and what will be compared. Then number them.
+- **Say a caveat once**: put it where it changes the conclusion, in plain words. Do not answer objections nobody has raised.
 
 ## Three‑layer reading (so nobody gets lost)
 - **Main text**: story + intuition; minimal equations; emphasize constraints and "what would happen if…"
@@ -88,7 +91,12 @@ Prefer consistency over completeness.
 - Evidence: what was observed, what is inferred, and what would distinguish competing explanations
 - Take‑home summary (5–8 bullets)
 
+Check before a chapter is done: read the last sentence of each paragraph and the first of the next, and name the question that joins them. Where there is none, the reader will ask "why am I being told this?"
+
 ## Visual program (simple but frequent)
+- Give each step of an argument that is hard to hold in the head its own picture, placed where the question comes up. The text around it says what to look at.
+- Plot published numbers anew, or calculate. Do not paste or trace journal figures.
+- Every figure that shows published numbers ends its caption with the source: author and year linked to the original paper, and a separate link to the data set, code or database entry when one exists. For a compilation, the note also names the original measurements.
 - Line‑drawn figures (zones, ladders, profiles, flux cartoons)
 - Organism reference: Appendix E gathers the recurring organisms and their metabolic roles; extend it when a new organism carries a substantial argument
 - Profile interpretation: use the worked examples in Chapter 8 and the separate Modeling volume; add a callout only when it answers a specific reader question
