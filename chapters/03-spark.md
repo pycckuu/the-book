@@ -18,7 +18,9 @@ A possible way around this dependence came from a molecule known chiefly as an i
 
 RNA sits between DNA and proteins in modern cells. It carries genetic messages from DNA to ribosomes, the protein-making machinery built from RNA and proteins. For much of the twentieth century, researchers treated RNA chiefly as a carrier of information.
 
-Then, in the early 1980s, Thomas Cech and Sidney Altman independently discovered that certain RNA molecules could catalyze chemical reactions.[^ch03-ribozyme-discovery] They were not just carrying information; they were *doing chemistry*. These catalytic RNAs were named ribozymes, and their discovery earned Cech and Altman the Nobel Prize in 1989.[^nobel1989]
+In the early 1980s, Thomas Cech's laboratory in Boulder was looking for the protein that cuts a stretch out of an RNA molecule in the ciliate *Tetrahymena thermophila*. No protein turned up. The cut still happened after the RNA had been boiled with detergent and treated with enzymes that destroy proteins. Was some protein clinging to it through all of that?
+
+In 1982 Kelly Kruger and others in Cech's laboratory reported a way to find out. They made a shortened version of the RNA in a test tube, using a bacterial enzyme, so that it had never been inside *Tetrahymena*. Then they removed the enzyme. They added salts and a compound of guanosine, one of RNA's own building blocks. The RNA cut out a stretch 413 building blocks long, exactly where it is cut out in the living cell. The following year Sidney Altman's group showed that the RNA part of ribonuclease P, an enzyme made of RNA and protein, could cut the precursors of transfer RNA with no protein present, given enough magnesium.[^ch03-ribozyme-discovery] RNA was not just carrying information; it was *doing chemistry*. These catalytic RNAs were named ribozymes, and their discovery earned Cech and Altman the Nobel Prize in 1989.[^nobel1989]
 
 If RNA can both store information *and* catalyze reactions, then perhaps you do not need two separate molecular systems to get replication started. A single type of molecule might fill both roles: an autocatalytic loop of replicating RNA, with ribozymes helping synthesize new copies.[^markov2010a][^cech1986] That is the proposed escape from the paradox. Catalytic RNA by itself does not establish a self-copying system.
 
@@ -46,11 +48,9 @@ RNA's backbone is not made of the bases themselves. The bases are the informatio
 
 Where did it come from? In 2005, Matthew Pasek and Dante Lauretta proposed one striking answer: iron meteorites.[^pasek2005]
 
-The early Earth was under heavy bombardment.[^lhb] Among the arriving meteorites were iron-rich bodies containing the mineral schreibersite -- an iron-nickel phosphide.[^schreibersite] When phosphides corrode in water, they release a mixture of phosphorus compounds, including reduced and condensed forms. Pasek and Lauretta tested this chemistry in prepared aqueous solutions, making meteorites a plausible source of prebiotic phosphorus, rather than establishing the source that actually fed the first RNA.[^pasek2005]
+The early Earth was under heavy bombardment.[^lhb] Among the arriving meteorites were iron-rich bodies containing the mineral schreibersite, an iron-nickel phosphide.[^schreibersite] As iron phosphide corroded in the solutions Pasek and Lauretta prepared, it released several phosphorus compounds, including reduced and condensed forms.[^pasek2005] Meteorites could have supplied some of the phosphorus available before life began. Where the phosphorus in the first RNA came from, we do not know.
 
-Researchers no longer have to lean on the meteorite pathway alone. Laboratory heating of dried phosphate and iron(II) mixtures can generate phosphite or short-chain polyphosphates under particular temperature and gas conditions.[^baidya2024] Those are precursor-producing conditions, not conditions shown to sustain RNA. Carbonate-rich lake experiments and geochemical models suggest a route to concentrated dissolved phosphate; observations of a modern soda lake show that such concentration can occur today.[^tonercatling2020][^haas2024] Lightning offers another possibility: schreibersite has been identified in a modern fulgurite, while its contribution on early Earth is estimated by extrapolation.[^hess2021] These are distinct routes with distinct requirements, not a demonstrated sequence leading to life.
-
-The chemistry of life did not arise in isolation from geology. Meteorites could have provided one route. Heated minerals could have provided another. Evaporative lakes may have provided yet another. Minerals provided surfaces. Water provided the solvent. Life did not invent its raw materials; it inherited them from a planet with more than one possible way of making them available.
+There are other candidates. In most natural waters phosphate is scarce, around a millionth of a mole per liter. In Canada's Last Chance Lake, where water evaporates from a carbonate-rich brine, it reaches 37 mM, tens of thousands of times more.[^haas2024] Experiments and geochemical models suggest that lakes on the early Earth could have concentrated it too.[^tonercatling2020] Heating dried mixtures of phosphate and iron(II) can also produce phosphite or short chains of phosphate, at particular temperatures and gas compositions.[^baidya2024] And lightning can fuse soil into glass: schreibersite has been found in one such modern fulgurite, though its contribution on the early Earth is an extrapolation.[^hess2021] Each route has its own requirements, and none has yet been followed all the way to RNA.
 
 ## Metals at the active site
 
@@ -82,8 +82,6 @@ Consider what a living system actually does. It takes in raw materials, transfor
 
 Biological recycling can extend access to resources. One organism's waste can become another organism's food. Carbon fixation and oxidation can become linked, as can sulfur reduction and oxidation. The relevant question is how much of each element returns, how much enters from outside, and how much leaves or is buried. A biosphere need not close every elemental cycle through biology alone.
 
-A single type of organism need not carry out all those transformations on its own. Geological processes can supply some of them.
-
 ```{=latex}
 \begingroup
 \interfootnotelinepenalty=10000
@@ -94,10 +92,6 @@ An organism that plugs into geological supply and sinks can persist without a bi
 ```{=latex}
 \endgroup
 ```
-
-For life that grows, diversifies, and reshapes its environment, biological recycling creates further possibilities. Its importance is a question of scale and flux, not an automatic consequence of growth.
-
-The popular narrative usually starts with a solitary replicator and adds cooperation later. The biogeochemical argument gives us a reason to consider communities early, without proving that they were necessary from the start. A single metabolic strategy can occupy a geological niche. Multiple strategies using each other's outputs can expand the network.
 
 The earliest communities may have been simple. Perhaps methanogenic archaea reduced CO$_2$ to CH$_4$ using hydrogen, while other organisms oxidized the methane or consumed other waste products. Perhaps sulfate reducers and sulfur oxidizers formed a recycling pair. These are candidate interactions, contingent on suitable reactants and energy sources, not an established roster of the first community. The network could have helped life outgrow an initial niche and reshape the planet's chemistry.
 

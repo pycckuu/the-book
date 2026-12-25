@@ -2,9 +2,9 @@
 title: "The First City"
 ---
 
-What did the first self-sustaining communities look like?
+On the tidal sands of Great Sippewissett Salt Marsh in Massachusetts, Beverly Pierson and her colleagues took apart a living mat of microbes. Under a layer of oxygen-making cyanobacteria they found two layers of purple sulfur bacteria. Deeper still lived green sulfur bacteria. In the top 2 mm, light at wavelengths of 400 to 550 nm, violet to green, faded sharply. Red and near-infrared light reached much farther down.[^spectral_niche]
 
-Among the early answers the rock record preserves are stromatolites from about 3.43 billion years ago, interpreted as products of microbial communities.[^oldest_stromatolites] To explore how a community could work, we will construct a mat from modern microbial physiology: green on top, purple beneath, dark below. Three zones, several groups sharing metabolic roles, and material passing between them. The ancient structures motivate the question; modern physiology supplies the cast for our thought experiment.
+Did the earliest mats have their layers in that order? Stromatolites from about 3.43 billion years ago are interpreted as the work of microbial communities, but they do not tell us who lived in which layer.[^oldest_stromatolites] So we will build a mat of our own from microbes alive today: green on top, purple beneath, dark below. That puts the green bacteria above the purple ones, the reverse of the order in Massachusetts, and leaves out the cyanobacteria, to picture a mat from before oxygen. We chose it for a thought experiment. What light is left for the purple bacteria under a green layer?
 
 Chapter 3 left us with a material-balance problem: reactants must arrive and products must go somewhere. A sulfur oxidizer paired with a sulfur reducer offers one possible route for recycling. We can use the mat to follow that exchange while keeping track of supplies from outside.
 
@@ -38,7 +38,7 @@ But there is a constraint that matters. The visible green or brown color reflect
 
 Below our green canopy, the light is different. Some red and far-red light has been absorbed; near-infrared light can remain available. This is one possible filtered environment for a second phototrophic layer.
 
-These are purple bacteria.[^purple_bacteria] Bacteriochlorophyll *a* or *b* lets different members of this group absorb near-infrared light, often around 800--900 nm, with some peaks beyond that range. This can create spectral niches.[^spectral_niche] But physics does not require green bacteria to sit above purple bacteria: a measured modern mat contained purple layers above a green sulfur bacterial layer. The drawing chooses an order to illustrate the principle, not to prescribe it.
+These are purple bacteria.[^purple_bacteria] Bacteriochlorophyll *a* or *b* lets different members of this group absorb near-infrared light, often around 800--900 nm, with some peaks beyond that range. This can create spectral niches.[^spectral_niche]
 
 The metabolic logic is similar to the top layer: capture photons, fix carbon, grow. For the sulfide-using guild chosen here, the simplified elemental-sulfur balance is the same. Longer wavelengths mean less energy per photon, since photon energy is inversely proportional to wavelength. That fact alone does not establish a smaller metabolic yield or tighter growth margin: absorbed photon flux and the photosynthetic machinery also matter. The pink layer is the city's secondary industry, using a different part of the available light.
 
@@ -98,25 +98,19 @@ The difference is context. Stromatolites are conspicuous in the Precambrian shal
 
 ## Reading the isotopes: fingerprints of ancient metabolism
 
-What can isotopes tell us about carbon fixation in these communities? They provide clues, but not a roster of ancient guilds.
-
-Carbon has two stable isotopes: $^{12}$C (six protons, six neutrons) and $^{13}$C (six protons, seven neutrons). Their different masses affect reaction and equilibrium behavior. Many carbon-fixation reactions preferentially incorporate the lighter isotope, but the size and direction of an isotope effect depend on the process and conditions.
+Chapter 2 used light carbon to look for life. Can it also tell us which microbes lived in a mat? It gives clues, but not a roster of ancient guilds.
 
 Several carbon-fixation pathways exist: the Calvin cycle, the reverse TCA cycle used by green sulfur bacteria, the Wood-Ljungdahl pathway, and others.[^carbon_fixation_pathways] RuBisCO preferentially incorporates $^{12}$C during CO$_2$ fixation.[^rubisco][^carbon_fractionation] Cultured organisms using different pathways can show different carbon isotope discrimination. But the whole-cell signal also depends on CO$_2$ supply, uptake, and growth conditions. A numerical range is not a universal pathway label, and depleted organic carbon alone cannot identify our green canopy.
 
-This isotopic fingerprint can survive geological time, but its interpretation needs the rock context. As Chapter 2 explains, reports of light carbon in ancient Greenland rocks involve distinct occurrences at Isua and Akilia. Their ages, alteration histories, and possible abiotic sources must be assessed separately.[^isua_carbon] Such carbon can be consistent with biological fixation without uniquely establishing its origin or the organisms responsible.
+The signal can survive for billions of years, but it has to be read together with its rock. At Isua, abundant graphite lay in veins that had formed without any help from life.[^isua_carbon]
 
 A similar story plays out with nitrogen. The enzyme nitrogenase, which fixes atmospheric N$_2$ into biologically usable ammonia (NH$_3$), also discriminates between isotopes.[^nitrogenase] Together, the carbon-fixation enzymes and nitrogenase are the key catalysts by which inorganic substances enter the biosphere -- the gatekeepers between the mineral world and the living one.
 
 The quantitative framework for isotope fractionation -- the $\delta^{13}$C scale, its measurement, and its limitations as a biosignature -- is detailed in Appendix A.
 
-## Microbes as geological agents
-
-Microbial mats did not merely inhabit the early Earth -- they reshaped it. Photosynthetic CO$_2$ uptake can raise local pH and favor carbonate precipitation where water chemistry permits it; sulfate reduction supplies sulfide that can react with available metals; iron oxidation can promote iron-oxide precipitation. The sedimentary rock record is, to a remarkable degree, a record of microbial metabolism.[^microbial_geology] The relationship between life and geology is bidirectional: the planet shaped the first communities, and those communities shaped the planet back.
-
 ## Biomineralization: when metabolism becomes rock
 
-Here, "built" takes a material meaning: microbes help form minerals as well as change water chemistry.
+Microbial mats did not merely inhabit the early Earth. The planet shaped the first communities, and those communities shaped the planet back. They changed the chemistry of the water and helped minerals to form.[^microbial_geology]
 
 Sometimes they do it indirectly. Cyanobacterial CO$_2$ uptake can raise local pH and favor carbonate precipitation, but net mineral growth also depends on water chemistry, organic matrices, and other metabolic processes. Sulfate reducers alter alkalinity and sulfide availability in ways that favor carbonate and sulfide precipitation. Iron oxidizers and iron reducers shift iron between soluble and insoluble forms, helping to create the mineral patterns that later geologists read back as environmental history.[^konhauser2007_biomineral]
 
@@ -194,9 +188,9 @@ These simplifications are not errors. They are deliberate trades: we sacrifice r
 
 [^h2s_phototrophs]: In tested *Chlorobaculum tepidum*, complete sulfide oxidation requires machinery beyond elemental-sulfur formation. Carina Holkenbrink et al., "Sulfur globule oxidation in green sulfur bacteria is dependent on the dissimilatory sulfite reductase system," *Microbiology* 157 (2011): 1229--1239, [DOI:10.1099/mic.0.044669-0](https://doi.org/10.1099/mic.0.044669-0). This organism-specific result does not prove an Archean sulfate flux. [@Holkenbrink2011]
 
-[^purple_bacteria]: "Purple bacteria" is an ecological label encompassing different lineages and pigment systems; absorption peaks are not confined to one universal 800--900 nm band. Beverly K. Pierson, Vicki M. Sands, and Judith L. Frederick, "Spectral Irradiance and Distribution of Pigments in a Highly Layered Marine Microbial Mat," *Applied and Environmental Microbiology* 56 (1990): 2327--2340, [DOI:10.1128/aem.56.8.2327-2340.1990](https://doi.org/10.1128/aem.56.8.2327-2340.1990). [@Pierson1990]
+[^purple_bacteria]: "Purple bacteria" is an ecological label encompassing different lineages and pigment systems; absorption peaks are not confined to one universal 800--900 nm band. Pierson, Sands, and Frederick, "Spectral Irradiance and Distribution of Pigments in a Highly Layered Marine Microbial Mat" (1990), cited above. [@Pierson1990]
 
-[^spectral_niche]: Pierson, Sands, and Frederick, "Spectral Irradiance and Distribution of Pigments in a Highly Layered Marine Microbial Mat" (1990), cited above, measured spectral light profiles and pigments in a modern intertidal mat containing cyanobacteria, two purple bacterial layers, and green sulfur bacteria. It is a counterexample to a compulsory green-over-purple ordering, not evidence of the same ordering in the Archean. [@Pierson1990]
+[^spectral_niche]: Beverly K. Pierson, Vicki M. Sands, and Judith L. Frederick, "Spectral Irradiance and Distribution of Pigments in a Highly Layered Marine Microbial Mat," *Applied and Environmental Microbiology* 56 (1990): 2327--2340, [DOI:10.1128/aem.56.8.2327-2340.1990](https://doi.org/10.1128/aem.56.8.2327-2340.1990). The authors measured spectral light profiles and pigments in a modern intertidal mat containing cyanobacteria, two purple bacterial layers, and green sulfur bacteria. It is a counterexample to a compulsory green-over-purple ordering, not evidence of the same ordering in the Archean. [@Pierson1990]
 
 [^niche_partitioning]: Modern spectral measurements support wavelength-dependent niche partitioning; its presence in an ancient mat is an inference. Pierson, Sands, and Frederick (1990), full publication identity given above. [@Pierson1990]
 

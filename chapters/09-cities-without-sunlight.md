@@ -150,7 +150,7 @@ Return, for a moment, to the Mponeng fracture. A particular water sample, 2.8 ki
 
 *Desulforudis audaxviator* gives the Chapter 1 distinction a field setting: favorable reaction energetics, encoded metabolic capabilities, and slow inferred population turnover occur together.[^lin2006][^chivian2008] The chemistry explains how life can obtain energy without sunlight. Establishing which process limits the rate requires substrate fluxes, active biomass and maintenance costs measured on compatible scales.
 
-Recall the four hydrogen molecules on the left of the sulfate equation in Chapter 1's hydrogen sidebar. How many moles of hydrogen does sulfate reduction use each second in a liter of fracture water? Divide by four to get moles of sulfate per second. Multiply by the joules available per mole of sulfate, and the answer comes out in joules per second: watts.
+Recall from Chapter 1 that reducing one sulfate ion takes four hydrogen molecules. How many moles of hydrogen does sulfate reduction use each second in a liter of fracture water? Divide by four to get moles of sulfate per second. Multiply by the joules available per mole of sulfate, and the answer comes out in joules per second: watts.
 
 The reaction can be generous and the power tiny. A stock is not a supply.
 
