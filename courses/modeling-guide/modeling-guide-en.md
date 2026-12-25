@@ -3,9 +3,9 @@ title: "A practical guide to process modeling"
 lang: en
 ---
 
-A useful model connects a question to something we can observe. It states what is stored, what crosses a boundary, what changes inside, and which details we can afford to leave out. Equations then make those choices testable. Four worked examples below follow that path: oxygen in sediment, a dissolved pulse in flowing water, substrate depletion in a batch, and reversible conversion with an energy budget.
+A useful model connects a question to something we can observe. It states what is stored, what crosses a boundary, what changes inside, and which details we can afford to leave out. Equations then make those choices testable. Five worked examples below follow that path: oxygen in sediment, a dissolved pulse in flowing water, substrate depletion in a batch, reversible conversion with an energy budget, and microbes that lose their food for 130 days.
 
-The examples use illustrative parameters and saved simulated or synthetic results. [Source notes and companion locations](#sources-and-companions) identify their saved tables. Their numerical checks test their stated equations. Testing a real sediment, enzyme assay or reaction system needs independent observations and an observation rule that matches the calculation.
+The first four examples use illustrative parameters and saved simulated or synthetic results, and each has its own module. The fifth is shorter: it takes its constants from a published experiment and compares the calculation with what was observed. [Source notes and companion locations](#sources-and-companions) identify their saved tables. Their numerical checks test their stated equations. Testing a real sediment, enzyme assay or reaction system needs independent observations and an observation rule that matches the calculation.
 
 For orientation, take one example at a time: read its question, declared system, boundary conditions and prediction, then the graph-reading paragraphs with the complete captions. Return to the reference calculations, refinement studies and reproduction instructions when checking how the result was obtained. Keep the stated units, assumptions and inference limits in both readings. This is a choice of reading depth for the guide; the assigned module tasks remain unchanged.
 
@@ -379,6 +379,76 @@ Open four files in `results-r2/`: `case-settings.csv`, `step-ledger.csv`, `compa
 
 A real test would require concentration time series under known reservoir conditions to constrain relaxation, and separate exchange observations to constrain gross conversion. Heat measurements need a heat/enthalpy balance and cannot be compared directly with this Gibbs drop. ATP or growth observations require additional coupled mechanisms. None is supplied by renaming artificial A/B as natural species.
 
+## Microbes that grow, starve and wait
+
+### Question and conceptual box
+
+The saturation example fixed the amount of catalyst. Microbes are a catalyst that grows when it is fed. What happens to them when the food stops, and could you tell from the outlet?
+
+An experiment analysed in [Eckert's dissertation (2015), chapter 7](https://publikationen.uni-tuebingen.de/xmlui/handle/10900/59851) asked this directly. Water carrying toluene and oxygen flowed through a 1.6 cm column of sediment inoculated with the bacterium *Pseudomonas putida* F1. On day 3 the toluene was switched off. Water with oxygen kept flowing for 130 days, and then the toluene returned. Two things were observed: toluene in the water, and the number of cells attached to the sediment.
+
+### Equation and three descriptions
+
+Let $X$ be active attached cells and $Z$ dormant ones, both per volume of sediment. The sediment holds at most $X_{\max}$. With toluene $T$ and oxygen $O$ in the porewater,
+
+$$
+\begin{gathered}
+g=\mu\,\frac{T}{K_T+T}\,\frac{O}{K_O+O},\\
+\frac{dX}{dt}=gX\left(1-\frac{X+Z}{X_{\max}}\right)+a-bX-sX+wZ,\\
+\frac{dZ}{dt}=sX-wZ.
+\end{gathered}
+$$
+
+Growth is $gX$; as the sediment fills, more of the new cells wash away. A few cells arrive with the water and attach at rate $a$, more slowly as space runs out. Decay is $bX$. The last two terms move cells into dormancy and back: $s$ takes over when toluene falls below about 0.001 mg/L, $w$ when it rises above. Growth consumes toluene at $gX/(\phi Y)$ per volume of porewater, where $Y$ is the yield in cells per milligram, and each milligram takes 1.4 mg of oxygen with it. Transport is the advection-dispersion balance used above.
+
+Now describe the microbes in three ways.
+
+- **Constant number.** The cells neither grow nor die, and the sediment is always full. Each cell uses toluene as fast as an active cell does in the other cases. This is the fixed capacity of the saturation example.
+- **Decay.** Cells grow, and die at a constant rate. One value, $b=0.5$ per day, was fitted to toluene at the outlet of another experiment with the same bacterium. A slower one, 0.04 per day, was estimated there from cell counts.
+- **Dormancy.** Without toluene, cells switch off at 2 per day. When it returns, they wake at 2 per day. None die. These two rates were fitted to the experiment described here, so a good match is no independent test of them.
+
+### Prediction and result
+
+Predict first: after 130 days without toluene, how dirty is the outlet when it returns, and for how long?
+
+| Description | Outlet before the pause | Highest outlet after it | Removal restored in | Cells left near the inlet |
+|:------------------|:---------:|:---------:|:---------:|:---------:|
+| Constant number | 11% | 11% | no break | 100% |
+| Decay, 0.04 per day | 11% | 11% | no break | 33% |
+| Decay, 0.5 per day | 11% | 86% | 14 h | 4% |
+| Dormancy | 11% | 92% | 3 h | about 100% |
+
+Outlet values are shares of the toluene fed. "Restored" means 95% of the earlier removal. In the experiment, toluene broke through briefly and full removal was back within a quarter of a day. The number of cells near the inlet stayed level through the pause; farther along the column it fell by 30 to 70%.
+
+![Calculated toluene at the outlet after the pause (left) and attached cells in the third of the column nearest the inlet during it (right, logarithmic axis). The dotted line marks the quarter of a day within which the experiment regained full removal. The decay curves level off because a few cells keep arriving with the water.](figures/en/feed-pause.png)
+
+### Read the outlet and the cells
+
+Just before the pause all four rows agree. The 11% is set by oxygen, which runs out before the toluene does. Another month of steady sampling would not separate these descriptions.
+
+The pause does better. A constant number of cells gives no break at all, yet the experiment had one. Six hours after the toluene returns, fast decay still lets 67% of it through, while the experiment had already regained its capacity to remove it. Dormancy gives a short break: the cells are still there, but they need a few hours to wake.
+
+Slow decay is the hardest to catch. Even after the pause, its outlet looks like that of a constant population. At 0.04 per day two thirds of the cells near the inlet are gone, and the outlet shows nothing, because the column held far more cells than it needed. To see that loss you have to count cells.
+
+Why did 0.5 per day look right elsewhere? In that other experiment the toluene plume was moved away and then brought back. If every delay is blamed on regrowth, many cells must have died first. That model matched the toluene balance as well as one with dormancy did. It also implied that cell numbers would fall more than a million-fold in 29 days. The final count suggested a factor of about three, if both plume positions started with equally dense populations (Eckert, chapter 5).
+
+A good fit to one observable can hide a wrong story about another. Before trusting a fitted rate, ask what else the model predicts, and measure that.
+
+### What this calculation leaves out
+
+This is one species in a small laboratory column with oxygen supplied throughout. Most constants come from the dissertation. We read the starting and arriving cell numbers partly from its figure 7.8 and chose the dispersivity ourselves. The hours depend on such choices. In the variants we ran, recovery takes 2 to 5 h with dormancy and 13 to 29 h with decay at 0.5 per day. With that decay and no arriving cells, the calculated number left in the whole column is far below one. Like the original model, ours lets cells accumulate far from the inlet, which the experiment did not show. In an aquifer, food, oxygen and species change together.
+
+### Reproduce or inspect saved output
+
+The [model script](https://github.com/pycckuu/the-book/blob/main/courses/modeling-guide/feed-pause/feed_pause_model.py) gives each input and its source. It needs PorousMediaLab 4.34.0. From `courses/modeling-guide/feed-pause`:
+
+```sh
+python3 feed_pause_model.py run
+python3 feed_pause_model.py check
+```
+
+The second command repeats the cases with SciPy alone and runs the variants. Without Python, open the [summary](https://github.com/pycckuu/the-book/blob/main/courses/modeling-guide/feed-pause/summary.csv) and the [outlet and cell histories](https://github.com/pycckuu/the-book/blob/main/courses/modeling-guide/feed-pause/outlet-and-cells.csv). Find the day when decay at 0.04 per day has removed half the cells near the inlet, then look for any sign of it at the outlet.
+
 ## Use graphs to test a prediction
 
 Before interpreting a curve, state the direction of change the model predicts and why. Oxygen responds to diffusion versus demand; the column responds to transport, dose and loss; a saturation batch responds to capacity versus supply; reversible conversion responds to relaxation speed versus equilibrium driving. Reading the curve then becomes a test of that reasoning.
@@ -390,12 +460,13 @@ Verification asks whether an implementation solves its stated equations on the s
 
 ## Sources and companions
 
-The cases above are illustrative model calculations, not measured environmental or physiological data. Full-precision CSVs, declared settings and reproducible commands are available in the separate model companions. This guide rounds printed calculated results to three significant figures; it does not change the equations, inputs, acceptance criteria or saved results. First try reading the balance and graph yourself, then consult the openly available worked answers.
+The first four cases are illustrative model calculations, not measured environmental or physiological data. The fifth recalculates a published laboratory experiment. Full-precision CSVs, declared settings and reproducible commands are available in the separate model companions. This guide rounds printed calculated results to three significant figures, or fewer in the fifth example, where the inputs are less certain; it does not change the equations, inputs, acceptance criteria or saved results. First try reading the balance and graph yourself, then consult the openly available worked answers.
 
 - [Oxygen model and full saved results](https://github.com/pycckuu/the-book/tree/1ac8a01aab51028cb75ad4a243f4312e1befdc35/courses/oxygen-diffusion/en/model), including grid/time verification and the finite-domain analytical reference.
 - [Advection-dispersion model and full saved results](https://github.com/pycckuu/the-book/tree/1ac8a01aab51028cb75ad4a243f4312e1befdc35/courses/advection-dispersion/model), including finite-window budgets, observation support and preserved failure history.
 - [Saturation model and saved-result archive](https://github.com/pycckuu/the-book/tree/1ac8a01aab51028cb75ad4a243f4312e1befdc35/courses/saturation-kinetics/model); [scientific reading and named primary sources](https://github.com/pycckuu/the-book/blob/1ac8a01aab51028cb75ad4a243f4312e1befdc35/courses/saturation-kinetics/en/scientific-reading.md).
 - [Reversible energy model and saved-result archive](https://github.com/pycckuu/the-book/tree/04b31e17ef9a9a3734c9549e83d6a0b1cea44692/courses/energy-constraints/model), including null-domain controls, independent references and actual refinement outcomes.
+- [Feed-pause model and saved results](https://github.com/pycckuu/the-book/tree/main/courses/modeling-guide/feed-pause). The experiment, constants and page numbers are from Dominik Eckert, [In-Situ Biodegradation of Organic Groundwater Contaminants](https://publikationen.uni-tuebingen.de/xmlui/handle/10900/59851), dissertation, University of Tübingen (2015); the experiment is also reported in [Mellage et al. (2015)](https://doi.org/10.1021/es5058538).
 - [Corrected chemical and transformed Gibbs conventions](https://github.com/pycckuu/the-book/blob/e39402c05fe22473009cb1e6bb57097a9ab42680/chapters/01-budget-of-the-universe.md). The thermodynamic framework follows [IUPAC-IUBMB, Recommendations for nomenclature and tables in biochemical thermodynamics (1994)](https://doi.org/10.1351/pac199466081647) and [Rao and Esposito, Nonequilibrium Thermodynamics of Chemical Reaction Networks (2016)](https://doi.org/10.1103/PhysRevX.6.041064).
 
-These links identify exact source revisions, including open companion revisions. They do not imply publication of a new whole-book edition. No independent field observations or learner attempts have been supplied for the four examples.
+For the first four examples these links identify exact source revisions, including open companion revisions; the fifth links to the current files. They do not imply publication of a new whole-book edition. No independent field observations or learner attempts have been supplied for the first four examples.
