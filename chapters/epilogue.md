@@ -31,17 +31,13 @@ Strip away the details -- the metabolisms, the redox ladders, the transport equa
 
 Information without work is a library with no readers. Work without information is a fire. Life is both: a system that reads its own instructions and pays the energy cost of following them.
 
-## `\texorpdfstring{\protect\phantomsection}{}`{=latex}The arc of the book {.unnumbered}
+## `\texorpdfstring{\protect\phantomsection}{}`{=latex}Three claims {.unnumbered}
 
-This book began with a bacterium in the dark and the energy accounting it forces on us, and it ended with planetary engineering. The same physics operates at every scale.
+**Getting by may be enough.** Can a population obtain energy fast enough to maintain its cells and replace the ones it loses? I borrowed Simon's term *satisficing*[^simon1956_ep] to ask whether strategies that are good enough for local conditions can explain why different groups persist side by side. Coexistence alone cannot settle it. Optimization models can produce it too.
 
-The same $\Delta G$ that governs a single electron-transfer reaction constrains the energy available to a bacterial community 2.8 kilometers underground. Whether it thrives or slowly starves also depends on kinetics, transport and maintenance. The Michaelis-Menten kinetics that describe a single purified enzyme reappear, in effective form, as the rate laws of entire ecosystems -- not because the enzyme and the ecosystem are the same system, but because saturation logic applies at both levels. The same conservation law that tracks a solute diffusing through a sediment column applies to carbon moving through the global ocean -- though the transport operators and boundary conditions change substantially.
+**The books must balance at every scale.** One calculation stays the same from a pore in the mud to an ocean. Start with the amount of a substance that is present. Add what flows in and what reactions produce. Subtract what flows out and what reactions consume. The boundaries change, and so do the ways we describe transport and reactions. The bookkeeping does not.
 
-The underlying physics does not change. The models built on it must.
-
-The claim is empirical, and it is the reason reaction-transport models can be portable at all. If the physics changed with scale -- if microbial communities invented new thermodynamics -- then every model would be an ad hoc curve fit. A model calibrated in one sediment may transfer to another where the same constraints dominate, though that transfer still has to be tested against site data and often needs recalibration. When it works, it is evidence that the non-equilibrium framework is more than a metaphor.
-
-Look back at the route. We began with a budget (*The Rules of the Game*). We met the organisms that first learned to live on it and changed the air in doing so (*The First Society*). We watched separate cells become a single body (*The Great Mergers*). Then we learned to read a profile in the mud and to ask what keeps it there (*The Hidden World and the Future*). Each stage kept the books of the one before.
+**A forecast about water can hinge on its microbes.** How soon will the water be clean? Under conditions we have tested, a fixed rate constant may serve us well. But suppose the chemistry changes and the community has time to adapt. Then make two forecasts, one that allows for the adaptation and one that does not, and check both against observations kept out of the fit.
 
 ## `\texorpdfstring{\protect\phantomsection}{}`{=latex}What we still do not know {.unnumbered}
 
@@ -51,7 +47,7 @@ A book that pretends to have all the answers is advertising. Here are questions 
 
 **What would count as convincing evidence of life elsewhere now that ocean worlds and Mars are back on the table?** Enceladus has phosphates, organics, and hydrogen. Two spacecraft are now on their way to Europa with instruments designed to investigate habitability. Mars has begun yielding redox-sensitive minerals and organics in settings that look, to a geomicrobiologist, uncomfortably familiar. But none of these observations is self-interpreting. We still do not know what combination of isotopes, minerals, textures, and disequilibria would amount to a persuasive biosignature rather than an intriguing chemical story.
 
-**How far does satisficing take us?** I have used Simon's term to ask whether communities persist through strategies adequate under local constraints.[^simon1956_ep][^carmel2005_ep][^brennanlo2012_ep] The examples motivate that lens; they do not establish a predictive advantage over optimization. Critics point out that pricing search or information costs into an objective can turn apparent satisficing into constrained optimization.[^callebaut2007_ep] A useful test would compare explicit models under independently constrained resources, costs and timescales.
+**How far does satisficing take us?** The examples in this book motivate the idea,[^carmel2005_ep][^brennanlo2012_ep] but they do not establish a predictive advantage over optimization. Critics point out that pricing search or information costs into an objective can turn apparent satisficing into constrained optimization.[^callebaut2007_ep] A useful test would compare explicit models under independently constrained resources, costs and timescales.
 
 **How do we model the lag phase?** Every microbiologist knows that cells do not respond instantaneously to a new substrate or a new environment. There is a lag -- sometimes minutes, sometimes weeks -- during which gene expression shifts, enzymes are synthesized, and the population adjusts.[^blanch1981_ep] Most reaction-transport models ignore this entirely. Whether that matters depends on the timescale you care about, but for predicting transient responses to environmental change, the lag phase may be the largest unmodeled source of error.
 
@@ -59,9 +55,7 @@ A book that pretends to have all the answers is advertising. Here are questions 
 
 **Can we build predictive reaction-transport models that work across all environmental conditions?** Current RTMs are good at reproducing observations in the environments where they were calibrated.[^steefel2005_ep] Transferring them to new settings -- different temperatures, different organic matter sources, different mineral assemblages -- often requires recalibration. Better mechanistic constraints may help models transfer to new settings. Their predictive performance still requires tests against observations not used for calibration, under stated conditions.
 
-**What is the relationship between energy supply, energy demand, and microbially catalyzed processes in the deep subsurface?** Some compiled estimates imply very low per-cell power, leaving open whether individual cells remain continuously active or alternate between activity and dormancy. Understanding how these communities persist -- and whether they are truly at steady state or slowly running down -- is a question that connects microbiology to geology on timescales of millions of years.
-
-These are not footnotes. They are the frontier.
+**What does a single cell do deep underground?** By some estimates, the average power available per cell there is tiny. Is the community holding steady, or slowly running down over millions of years? Even a steady average leaves a question. Does one cell work very slowly all the time, or in brief bursts separated by long stretches of dormancy?
 
 ## `\texorpdfstring{\protect\phantomsection}{}`{=latex}The invisible architects, still at work {.unnumbered}
 
@@ -69,21 +63,9 @@ The title of this book is a statement of fact. Microbes built the oxygen atmosph
 
 But "invisible architects" is also an invitation to shift perspective. We tend to think of the living world as the part we can see: forests, animals, coral reefs. The actual biological engine of the planet is invisible. It lives in sediment pores, in deep aquifers, in fractured oceanic crust beneath the seafloor, in the thin films of water coating soil grains. By some estimates, the continental subsurface alone harbors on the order of 10$^{29}$ cells -- a substantial fraction of all prokaryotic life on Earth.[^magnabosco2018_ep] These organisms are not waiting to be discovered as curiosities. They are running the geochemistry that makes the surface habitable.[^falkowski2008_ep]
 
-## `\texorpdfstring{\protect\phantomsection}{}`{=latex}Three claims {.unnumbered}
-
-This book has made three claims, nested from the microscopic to the planetary.
-
-First: local viability deserves explicit attention. A microbial strategy must obtain usable energy and enough power to cover maintenance and replacement. Satisficing is the lens I have used to organize that question. The book does not establish that it explains coexistence or field rates better than specified optimization models; that comparison remains a research task.
-
-Second: the conservation framework carries across scales. The same accounting principle -- the amount inside changes by what enters, minus what leaves, plus what reactions make, minus what they consume -- applies to a sediment pore, a treatment wetland, a regional aquifer, and the global ocean. The transport operators, boundary conditions, and closure terms change with each setting, but the underlying logic does not. Reaction-transport models work because the physics does not reinvent itself at new scales. There is no "ecosystem thermodynamics" separate from "molecular thermodynamics." There is only thermodynamics.
-
-Third: water-quality models need to represent the biological processes that control the question being asked. Effective rate constants can be useful within tested conditions. Where changing substrates, redox conditions or community adaptation alter contaminant fate, those responses need evidence and an appropriate model. The examples show why this matters; they do not establish one universally superior treatment-model architecture.
-
-The three points have different evidential roles. Satisficing is a hypothesis to test; conservation supplies the accounting framework; water quality gives that framework a practical purpose. Together they connect the question of how a cell persists with the question of what happens to water moving through a living environment.
+**Life is a way of harvesting chemical gradients, and the harvesting reshapes the gradients, which reshapes the opportunities for life.**
 
 The invisible architects have not retired. They are still at work -- in every grain of sediment, every drop of groundwater, every square centimeter of your skin. They preceded oxygen, eukaryotes, animals, and thought -- and they will outlast us.
-
-The question is whether we will make the effort to understand them.
 
 [^schrodinger1944_ep]: Erwin Schrödinger, *What Is Life? The Physical Aspect of the Living Cell* (Cambridge University Press, 1944). [@Schrodinger1944]
 
