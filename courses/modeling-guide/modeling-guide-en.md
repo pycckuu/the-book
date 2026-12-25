@@ -399,11 +399,11 @@ g=\mu\,\frac{T}{K_T+T}\,\frac{O}{K_O+O},\\
 \end{gathered}
 $$
 
-Growth is $gX$; as the sediment fills, more of the new cells wash away. A few cells arrive with the water and attach at rate $a$, more slowly as space runs out. Decay is $bX$. The last two terms move cells into dormancy and back: $s$ takes over when toluene falls below about 0.001 mg/L, $w$ when it rises above. Growth consumes toluene at $gX/(\phi Y)$ per volume of porewater, where $Y$ is the yield in cells per milligram, and each milligram takes 1.4 mg of oxygen with it. Transport is the advection-dispersion balance used above.
+Growth is $gX$; as the sediment fills, more of the new cells wash away. A few cells arrive with the water and attach at rate $a$, more slowly as space runs out. Decay is $bX$. The last two terms move cells into dormancy and back: $s$ takes over when toluene falls below about 0.001 mg/L, $w$ when it rises above. Growth consumes toluene at $gX/(\phi Y)$ per volume of porewater, where $Y$ is the yield in cells per milligram, and each milligram takes 1.4 mg of oxygen with it. Transport is advection and dispersion, as above.
 
 Now describe the microbes in three ways.
 
-- **Constant number.** The cells neither grow nor die, and the sediment is always full. Each cell uses toluene as fast as an active cell does in the other cases. This is the fixed capacity of the saturation example.
+- **Constant number.** The cells neither grow nor die, and the sediment is always full. Each uses toluene as an active cell does. This is the fixed capacity of the saturation example.
 - **Decay.** Cells grow, and die at a constant rate. One value, $b=0.5$ per day, was fitted to toluene at the outlet of another experiment with the same bacterium. A slower one, 0.04 per day, was estimated there from cell counts.
 - **Dormancy.** Without toluene, cells switch off at 2 per day. When it returns, they wake at 2 per day. None die. These two rates were fitted to the experiment described here, so a good match is no independent test of them.
 
@@ -414,9 +414,9 @@ Predict first: after 130 days without toluene, how dirty is the outlet when it r
 | Description | Outlet before the pause | Highest outlet after it | Removal restored in | Cells left near the inlet |
 |:------------------|:---------:|:---------:|:---------:|:---------:|
 | Constant number | 11% | 11% | no break | 100% |
-| Decay, 0.04 per day | 11% | 11% | no break | 33% |
-| Decay, 0.5 per day | 11% | 86% | 14 h | 4% |
-| Dormancy | 11% | 92% | 3 h | about 100% |
+| Decay 0.04/day | 11% | 11% | no break | 33% |
+| Decay 0.5/day | 11% | 86% | 14 h | 4% |
+| Dormancy | 11% | 92% | 3 h | ≈100% |
 
 Outlet values are shares of the toluene fed. "Restored" means 95% of the earlier removal. In the experiment, toluene broke through briefly and full removal was back within a quarter of a day. The number of cells near the inlet stayed level through the pause; farther along the column it fell by 30 to 70%.
 
