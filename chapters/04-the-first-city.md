@@ -30,7 +30,7 @@ $$
 \text{CO}_2 + 2\,\text{H}_2\text{S} \xrightarrow{h\nu} \text{CH}_2\text{O} + 2\,\text{S}^0 + \text{H}_2\text{O}
 $$
 
-Sunlight supplies the driving energy, while H$_2$S can arrive from hydrothermal sources or reactions deeper in the mat. Its availability is a local condition, not a consequence of anoxia alone. Where sulfide, light, and the other nutrients suffice, the canopy is the city's power plant: it converts the primary energy input into organic carbon that other guilds can consume.
+Here CH$_2$O stands for organic matter. Sunlight supplies the driving energy, while H$_2$S can arrive from hydrothermal sources or reactions deeper in the mat. Its availability is a local condition, not a consequence of anoxia alone. Where sulfide, light, and the other nutrients suffice, the canopy is the city's power plant: it converts the primary energy input into organic carbon that other guilds can consume.
 
 But there is a constraint that matters. The visible green or brown color reflects the combined absorption of bacteriochlorophylls and carotenoids; it is not a direct map of the wavelengths that power photosynthesis. In green sulfur bacteria, bacteriochlorophyll *c*, *d*, or *e* in chlorosome antennae absorbs strongly in the red and far-red, with peaks around 720--750 nm, transferring energy toward a bacteriochlorophyll *a* reaction center (P840).[^bchl_green] In the arrangement drawn here, the canopy therefore changes the spectrum reaching the next layer. Absorption, scattering, pigment abundance, and the incoming light all matter.
 
@@ -136,7 +136,7 @@ We have been describing metabolisms -- reactions that microbes catalyze to earn 
 
 The thermodynamic answer is clear enough. Many of the reactions that life depends on are spontaneous -- they have negative $\Delta G$ under environmental conditions. Hydrogen and CO$_2$ "want" to become methane in the same way that a ball at the top of a hill "wants" to roll down. The free energy is there.
 
-But spontaneity says nothing about speed. A reaction can be thermodynamically favorable and yet proceed so slowly that it might as well not happen. Uncatalyzed reactions used in biochemistry can have extraordinarily long half-lives under specified laboratory conditions.[^catalytic_necessity] That lesson does not supply a universal time to detectable methane from CO$_2$ and H$_2$; such a time would also depend on the conditions, amount, and detection limit. Available free energy is only part of the story.
+But spontaneity says nothing about speed. A reaction can be thermodynamically favorable and yet proceed so slowly that it might as well not happen. Uncatalyzed reactions used in biochemistry can have extraordinarily long half-lives under specified laboratory conditions.[^catalytic_necessity] Available free energy is only part of the story.
 
 This is why enzymes exist. They are the difference between a reaction that is possible in principle and a reaction that is fast enough to sustain a living cell.
 

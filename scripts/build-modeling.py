@@ -7,6 +7,30 @@ import shutil
 import subprocess
 
 
+SITE = 'https://pycckuu.github.io/the-book/'
+SOURCE = 'https://github.com/pycckuu/the-book/'
+
+
+def link_files(repo, name, text, readings):
+    """Give readers working links: a jump to a reading in this volume, a web address for other files."""
+    def link(match):
+        label, target = match[1], match[2]
+        file, _, place = target.partition('#')
+        if not file or re.match(r'[a-zA-Z][\w+.-]*:', target):
+            return match[0]
+        path = ((repo / name).parent / file).resolve()
+        if not path.is_relative_to(repo) or not path.exists():
+            return match[0]
+        path = path.relative_to(repo)
+        if str(path) in readings:
+            place = place or f'reading-{readings.index(str(path))}'
+            return f'{match[0]}{{reading="{place}"}}'
+        if path.suffix == '.html':  # GitHub would show the source of a worksheet, not the page.
+            return f'[{label}]({SITE}{path})'
+        return f'[{label}]({SOURCE}{"tree" if (repo / path).is_dir() else "blob"}/main/{path})'
+    return re.sub(r'(?<!!)\[([^\[\]]+)\]\(([^()\s]+)\)(?!\{)', link, text)
+
+
 def prepare(repo, stage, lang):
     """Stage one language's guide and four modules with their original relative paths."""
     for name in ['courses', 'sources/img', 'filters']:
@@ -57,6 +81,8 @@ def prepare(repo, stage, lang):
             if not re.match(r'# ', body):
                 body = '# ' + title[1] + '\n\n' + body
             text = body
+        text = link_files(repo, name, text, readings)
+        text = re.sub(r'\A(# [^\n{]+?) *\n', rf'\1 {{#reading-{index}}}\n', text, count=1)
         # Each source retains its own note definitions when combined with overlapping readings.
         text = re.sub(r'\[\^([^\]]+)\]', lambda m: f'[^volume-{index}-{m[1]}]', text)
         for anchor in re.findall(r'\{#([\w-]+)', text):
@@ -74,7 +100,8 @@ def prepare(repo, stage, lang):
         '"Conservation: the only law you need", read "Conservation: the framework for the model". Return to Chapter 1 and Appendix A '
         'in the [Book](https://pycckuu.github.io/the-book/the-invisible-architects.pdf) for energy foundations. '
         'Attempt exercises before consulting open answers and record help used. The measured-data comparison '
-        'is optional. Data, code and worksheets retain their named resource paths. '
+        'is optional. Linked data, code and worksheets open online; '
+        'they are kept in the [courses folder](https://github.com/pycckuu/the-book/tree/main/courses) of the book\'s repository. '
         'Learner pilots are unexecuted; durations are planned, not measured.' if lang == 'en' else
         'Начните с необязательного руководства, затем проходите модули по порядку: кислород, '
         'адвекция и дисперсия, насыщение, энергия. Глава 8 и приложение B повторены для справки. '
@@ -82,7 +109,8 @@ def prepare(repo, stage, lang):
         '[книги](https://pycckuu.github.io/the-book/the-invisible-architects-ru.pdf). '
         'Сначала сохраните собственную попытку, затем сравните её с открытыми решениями '
         'и запишите использованную помощь. Сравнение с измерениями необязательно. '
-        'Данные, программы и рабочие листы сохраняют свои пути в комплекте ресурсов. '
+        'Данные, программы и рабочие листы открываются по ссылкам; все они лежат в '
+        '[папке courses](https://github.com/pycckuu/the-book/tree/main/courses) репозитория книги. '
         'Учебные пилоты пока не проведены; длительность занятий является плановой.\n\n'
         'В заданиях глава 8 и её разделы встречаются под прежними и английскими названиями:\n\n'
         '| В заданиях | В этом томе |\n|:-------|:-----|\n'

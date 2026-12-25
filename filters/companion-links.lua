@@ -2,6 +2,12 @@
 -- named files supplied with the source bundle, rather than missing local URIs.
 function Link(link)
   if not (FORMAT:match('latex') or FORMAT:match('epub')) then return nil end
+  -- The Modeling build names the reading when it is part of the same volume.
+  if link.attributes.reading then
+    link.target = '#' .. link.attributes.reading
+    link.attributes.reading = nil
+    return link
+  end
   local target = link.target
   if target:match('^%a[%w+.-]*:') or target:match('^#') then return nil end
   local path = target:gsub('[?#].*$', '')

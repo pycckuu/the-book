@@ -11,6 +11,7 @@ project:
     - courses/saturation-kinetics/en/exercise-outcome-map.json
     - courses/energy-constraints/model
     - courses/energy-constraints/en/worksheets
+    - courses/energy-constraints/ru/worksheets
     - courses/energy-constraints/en/data
     - courses/energy-constraints/en/exercise-outcome-map.json
 

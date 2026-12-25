@@ -148,7 +148,7 @@ Every item on this list is physical, but not every early inventory is directly m
 
 ## The first signatures of life
 
-Those ingredients describe possible conditions for life. To ask when organisms were actually present, we need evidence of their activity. The date of life's appearance remains uncertain. Some of the oldest proposed evidence is indirect and debated. Greenland carbon records near 3.8 billion years ago are among those debated cases; by about 3.43 billion years ago, Australian stromatolite assemblages provide a stronger, though still interpreted, line of evidence for microbial communities.[^fig_allwood]
+Those ingredients describe possible conditions for life. To ask when organisms were actually present, we need evidence of their activity. The date of life's appearance remains uncertain. Some of the oldest proposed evidence is indirect and debated. Greenland carbon records near 3.8 billion years ago are among those debated cases; by about 3.43 billion years ago, Australian stromatolites, layered structures of the kind microbial mats build, provide a stronger, though still interpreted, line of evidence for microbial communities.[^fig_allwood]
 
 The Greenland arguments concern different localities and mineral settings, including Isua and Akilia. Reports of isotopically light carbon prompted biological interpretations, while later studies questioned particular occurrences and their geological histories.[^isua_graphite][^isua_debate]
 
@@ -169,7 +169,7 @@ The most striking evidence for this comes from an ingenious approach: resurrecti
 By reconstructing these proteins in the laboratory and measuring their thermal stability, Gaucher's team inferred a temperature trend for the environments of the sampled bacterial lineages. That inference requires a link between protein stability and the conditions in which the ancestral organisms lived.[^gaucher_proteins]
 
 - The reconstructed elongation factors span an inferred interval from roughly 3.5 to 0.5 billion years ago.
-- Their thermal stability suggests a cooling trend of about 30 degrees Celsius across that interval; the youngest endpoint, about 500 million years ago, lies in the Cambrian, not the late Proterozoic.
+- Their thermal stability suggests a cooling trend of about 30 degrees Celsius across that interval; the youngest endpoint, about 500 million years ago, lies in the Cambrian.
 
 The authors compared that trend with oxygen-isotope reconstructions of seawater temperature. Such reconstructions also depend on the isotope composition of the water and preservation of the minerals; agreement does not make either method a direct measurement of the global ancient ocean.[^cooling_trend]
 

@@ -41,15 +41,7 @@ The underlying physics does not change. The models built on it must.
 
 The claim is empirical, and it is the reason reaction-transport models can be portable at all. If the physics changed with scale -- if microbial communities invented new thermodynamics -- then every model would be an ad hoc curve fit. A model calibrated in one sediment may transfer to another where the same constraints dominate, though that transfer still has to be tested against site data and often needs recalibration. When it works, it is evidence that the non-equilibrium framework is more than a metaphor.
 
-We moved through that framework in four stages:
-
-*Part I: The Rules of the Game* established the minimum accounting that the rest of the story needs: free energy, kinetics, and the planetary boundary conditions that kept Earth wet, reactive, and open long enough for chemistry to become biology.
-
-*Part II: The First Society* introduced the organisms, but in their most ancient and minimal forms: the first metabolisms, the first communities, the first catastrophic success (oxygen). Here the emphasis was on how life does not merely inhabit environments but reshapes them -- sometimes constructively, sometimes catastrophically.
-
-*Part III: The Great Mergers* traced how competition, cooperation, and endosymbiosis produced the cellular architectures we see today. Syntrophy turned out to be not an exotic curiosity but a dominant strategy: organisms that cannot survive alone thriving in partnerships where one's waste is another's fuel.
-
-*Part IV: The Hidden World and the Future* opened by turning that machinery into a way of reading real systems: the conservation equation, the transport operators, the rate expressions, and the practical art of explaining a profile rather than merely admiring it. It then carried the story into the deep biosphere, groundwater redox, water treatment, climate feedbacks, and the open questions that define the frontier of the field.
+Look back at the route. We began with a budget (*The Rules of the Game*). We met the organisms that first learned to live on it and changed the air in doing so (*The First Society*). We watched separate cells become a single body (*The Great Mergers*). Then we learned to read a profile in the mud and to ask what keeps it there (*The Hidden World and the Future*). Each stage kept the books of the one before.
 
 ## `\texorpdfstring{\protect\phantomsection}{}`{=latex}What we still do not know {.unnumbered}
 

@@ -54,7 +54,7 @@ The chemistry of life did not arise in isolation from geology. Meteorites could 
 
 ## Metals at the active site
 
-The ancient ocean was a different solvent than the one we know. Anoxic waters could sustain more dissolved iron than oxygenated waters, but availability depended on the element and the local chemistry. That does not make tungsten, molybdenum, and vanadium universally more abundant than today.[^markov2010d][^metal_ocean]
+The ancient ocean was a different solvent than the one we know. Anoxic waters could hold more dissolved iron than oxygenated waters. For tungsten, molybdenum, and vanadium, availability depended on the local chemistry.[^markov2010d][^metal_ocean]
 
 Many of the enzymes that drive modern biochemistry are not pure protein. They are metalloproteins, with metal cofactors contributing to catalysis or electron transfer.[^metalloproteins] The protein does more than provide a scaffold: it shapes the chemical environment around the cofactor. Metal and protein work together.
 

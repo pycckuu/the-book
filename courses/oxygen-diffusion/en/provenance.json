@@ -30,7 +30,7 @@
     "model-snapshot/results/synthetic-profile.csv": "b8e56c78c459e0292905b043b0494be16f7417b6d2796cbfc224c0adb2952ebd",
     "model-snapshot/results/verification.json": "e49735eaca2669430e975a507e445eb1ca24c1138c0f589423a74d24e59027b5",
     "pilot-protocol-en.md": "222e1783c61f1516905d82a70eafac032352dc00ff6486eb78bd4a98b8b61860",
-    "student-packet-en.md": "363e6b1ed435ffa1e127dd3d1876f983a64162515b7f0486b51540e286bfe909",
+    "student-packet-en.md": "d39025cd0ba2289ee193414b3c87f8f69e68956698d9823323b57c907c22f8d0",
     "verification-methods.md": "6b79e04da1083b0bd4be29e46bcb17e39b7a80c78e6b00d2680ff53a19d3629d"
   },
   "answer_access": "open book and public companion source",
@@ -124,7 +124,7 @@
     "current_pins": {
       "courses/oxygen-diffusion/en/model/oxygen_model.py": "1c9e7e17bfdf5423def1b445a1f99c2b1b20eb11eea83a6dce5cb152e873c08d",
       "courses/oxygen-diffusion/en/model/README.md": "58aa181c3eb15ea12b68e24248d34c216b551e43ebda0c1a904ed35715633f92",
-      "courses/oxygen-diffusion/en/student-packet-en.md": "363e6b1ed435ffa1e127dd3d1876f983a64162515b7f0486b51540e286bfe909",
+      "courses/oxygen-diffusion/en/student-packet-en.md": "d39025cd0ba2289ee193414b3c87f8f69e68956698d9823323b57c907c22f8d0",
       "courses/test_optimized_mode_guards.py": "58c4124b92d1147c1d379809299312e7fa5740c9287d66e537c4a9e40feec454",
       "courses/oxygen-diffusion/en/check_teaching.py": "40506d66c7becac9f6837d29ae707b6315114698d364d32475f0b7fc812e3573",
       "courses/oxygen-diffusion/optional-observed-data/compare_measured.py": "686309f19d9b9afbebdfb2abde70485ba16d1ac73fb993122b64bc57a8950cd6",

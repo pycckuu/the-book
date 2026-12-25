@@ -118,10 +118,15 @@ class TwoVolumeRelease(unittest.TestCase):
                     # A stale copy staged under the current name must fail too.
                     live = (repo / source).read_text().split('---\n', 2)[2].lstrip()
                     staged = (stage / source).read_text().split('\n\n', 1)[1]
+                    live = modeling.link_files(repo, source, live, readings)
                     self.assertEqual(live, re.sub(r'\[\^volume-\d+-', '[^', staged))
                     for image in re.findall(r'!\[[^\]]*\]\(([^)]+)\)', (stage / source).read_text()):
                         target = stage / image[1:] if image.startswith('/') else (stage / source).parent / image
                         self.assertTrue(target.is_file(), image)
+                # Every relative link in the volume leads to one of its readings.
+                self.assertEqual(re.findall(r'(?<!!)\[[^\[\]]+\]\((?!https?:|#)[^()\s]+\)(?!\{reading=)', combined), [])
+                for place in re.findall(r'\{reading="([^"]+)"', combined):
+                    self.assertIn(place, anchors)
                 self.assertFalse(any(name.endswith(('08-the-equation.ru.md', 'b-model-toolkit.ru.md'))
                                      for name in readings))
                 # The volume note maps titles cited by exercises to headings that exist now.
