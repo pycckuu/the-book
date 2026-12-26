@@ -1,0 +1,6 @@
+# Source: Pierson, Sands and Frederick 1990, https://doi.org/10.1128/aem.56.8.2327-2340.1990, page 2339, first column, in words.
+# Where each group of sulfur bacteria was found and which light its pigment absorbs. The same page says that no organism in this mat absorbed 900 to 1000 nm.
+bacteria,bacteriochlorophyll,from_nm,to_nm,top_mm,bottom_mm
+purple,a,800,900,2.5,4.5
+purple,b,1000,1050,4,6
+green,c,700,800,4,6
