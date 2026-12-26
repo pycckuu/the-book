@@ -1,0 +1,7 @@
+# Sources: Klatt et al. 2016, model and microsensor results, https://doi.org/10.3389/fmicb.2016.01973 (CC BY). Cooley & Vermaas 2001, Introduction and Results, https://doi.org/10.1128/JB.183.14.4251-4258.2001 (ASM). Ermakova et al. 2016, Introduction, https://doi.org/10.1104/pp.16.00479 (ASPB). Lea-Smith et al. 2013, https://doi.org/10.1104/pp.112.210260 (ASPB).
+# Original schematic. Qualitative connectivity only. No reproduced material, structures, measured sizes, stoichiometries or fluxes. Light at PSII and PSI. PQ denotes the quinone pool in both redox states. Mobile lumenal carrier abbreviated here as PC. Fd and FNR omitted at NADPH end.
+# SQR branch is a model for versatile cyanobacteria, not an attribution to PCC 6803. Last two routes are examples for Synechocystis PCC 6803. For PSII chemistry see https://doi.org/10.1073/pnas.1206266109
+donor,entry,pool,bridge,carrier,exit,end
+H2S,SQR,PQ,b6f,PC,PSI,NADPH
+H2O,PSII,PQ,b6f,PC,PSI,NADPH
+succinate,SDH,PQ,b6f,PC,COX,O2

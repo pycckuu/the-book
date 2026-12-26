@@ -104,7 +104,7 @@ $$
 
 where $k^\circ$ is the rate constant at the reference temperature $T_{\text{ref}} = 298.15$ K (25 °C), $T$ is absolute temperature, $E_a$ is the (apparent) activation energy and $R$ is the gas constant.
 
-Note: The Arrhenius equation is semi-empirical, derived for elementary reactions. Apparent $E_a$ values are generally calculated from rate measurements [@Arndt2013; @Leal2015].
+Note: The Arrhenius equation is semi-empirical, derived for elementary reactions. Apparent $E_a$ values are generally calculated from rate measurements [@Arndt2013; @Leal2015]. At eight stations in the mud of the Westerschelde estuary they ranged from 54 to 125 kJ mol$^{-1}$ [@Middelburg1996].
 
 ## Growth, yield, and decay
 

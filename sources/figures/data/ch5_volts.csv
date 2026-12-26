@@ -1,0 +1,13 @@
+# Sources: printed pH 7 potentials in mV vs SHE. Values are examples, not family bounds. Numerical facts only.
+# Sulfide written H2S in the chapter, HS- in these thermodynamic couples.
+# The iron span is a published range for one mineral, freshly formed ferrihydrite. PSII span is the range of calculated site potentials for the pair, not a measured confidence interval.
+id,low_mV,high_mV,meaning,source,locator,link
+hydrogen,-414,-414,H+/H2,Thauer et al. 1977,Table 5 p.109,https://doi.org/10.1128/br.41.1.100-180.1977
+sulfur,-270,-270,S/HS-,Thauer et al. 1977,Table 5 p.109,https://doi.org/10.1128/br.41.1.100-180.1977
+sulfate,-217,-217,SO4(2-)/HS-,Thauer et al. 1977,"calculated from Table 14 no. 54 (sulfate + 4 H2, -152 kJ/mol) and the H+/H2 potential of Table 5",https://doi.org/10.1128/br.41.1.100-180.1977
+iron,-100,100,"ferrihydrite/Fe2+, range given in the table",Straub et al. 2001,Table 1 p.182,https://doi.org/10.1111/j.1574-6941.2001.tb00768.x
+nitrite,433,433,NO3-/NO2-,Thauer et al. 1977,Table 5 p.109,https://doi.org/10.1128/br.41.1.100-180.1977
+water,818,818,O2/H2O,Thauer et al. 1977,Table 5 p.109,https://doi.org/10.1128/br.41.1.100-180.1977
+green,245,245,Chlorobium vibrioforme P840,Kjær and Scheller 1996,p.33 abstract,https://doi.org/10.1007/BF00017751
+purple,490,490,"primary donor of purple sulfur bacteria, as high as +0.49 V",Griffin et al. 2007,"p.1870, citing Cusanovich et al. 1968",https://doi.org/10.1126/science.1139478
+psii,1206,1222,PD1 and PD2 computed sites,Ishikita et al. 2006,p.9856 Results discussing Fig.4,https://doi.org/10.1073/pnas.0601446103
