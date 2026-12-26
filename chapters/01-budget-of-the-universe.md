@@ -2,7 +2,7 @@
 title: "The Budget of the Universe"
 ---
 
-2.8 kilometers below South Africa, a microbial community lives in water filling fractures in the rock. Sunlight does not reach it. Its dominant bacterium, *Candidatus Desulforudis audaxviator*, can use hydrogen, released when radiation from the rock splits water, and sulfate derived from minerals.
+2.8 kilometers below South Africa, a microbial community lives in water filling fractures in the rock. Sunlight does not reach it. Its dominant bacterium, *Candidatus* Desulforudis audaxviator, can use hydrogen, released when radiation from the rock splits water, and sulfate derived from minerals.
 
 The setting was chemically energy-rich. Yet Lin and colleagues estimated population turnover times of 45 to 300 years under their stated assumptions. They inferred extremely slow long-term activity.[^lin2006_deep] How can such slow population turnover coexist with abundant chemical energy?
 
@@ -40,9 +40,11 @@ $$
 
 Here $\Delta G^\circ$ is the standard reaction Gibbs energy, $R$ is the gas constant, and $T$ is absolute temperature. The reaction quotient, $Q$, accounts for the relative amounts of products and reactants. The calculation uses chemical activities, which account for both the amount of each substance and interactions between the components of the solution. Activities are expressed relative to chosen standard states. Dilute concentrations can sometimes approximate these activities.
 
-With the other conditions unchanged, accumulating products increases $Q$. The reaction Gibbs energy becomes less negative, reducing the energy return. Removing products has the opposite effect. The availability of reactants also changes the balance.
+![Schematic. One reaction in two pores. Dots stand for its products. Temperature, pressure and reactants are the same in both. On the right, products have accumulated, and the same reaction gives less energy. The number of dots and the lengths of the arrows are illustrative.](../sources/img/ch1_two_pores.png){#fig-two-pores}
 
-We can now explain the difference between the two pores: more products have accumulated in the second, so the same written reaction supplies less energy. We have not yet established how quickly cells metabolize in either pore. That requires the next part of the explanation.
+With the other conditions unchanged, accumulating products increases $Q$. The reaction Gibbs energy becomes less negative: it moves closer to zero, and the energy return shrinks. Removing products has the opposite effect. The availability of reactants also changes the balance.
+
+This is the difference between the two pores: the more products in the water, the closer $\Delta G$ comes to zero. Which cell gets more energy per second? The figure cannot tell us. Its arrows show the return from one reaction and say nothing about how often the reaction happens. That requires the next part of the explanation.
 
 ## Why a favorable energy balance is not enough
 
@@ -50,7 +52,7 @@ Return to the bacterium using hydrogen and sulfate. Even with a negative $\Delta
 
 Enzymes, biological catalysts, provide a reaction pathway with lower activation free-energy barriers. A slow reaction can then proceed fast enough to matter for the cell. The enzyme does not change the final $\Delta G$ or turn an unfavorable reaction into a favorable one.
 
-![Schematic. One reaction, two trails across an energy landscape. Height stands for Gibbs energy. The enzyme opens a lower pass; the reactants, the products, and the net drop between them stay the same. Heights are not measured.](../sources/img/ch1_activation_barrier.png){#fig-activation-barrier}
+![Schematic. One reaction, two trails across an energy landscape. Height stands for Gibbs energy. The enzyme opens a lower pass; the reactants, the products, and the drop between them, $\Delta G$, stay the same. Heights are not measured.](../sources/img/ch1_activation_barrier.png){#fig-activation-barrier}
 
 Having a suitable enzyme still does not determine the rate of metabolism. The rate at which reactants reach the cell also matters. To assess an energy source, we therefore need the reaction's energy return as well as information about catalysis and supply.
 

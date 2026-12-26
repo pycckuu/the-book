@@ -28,6 +28,7 @@ START, END = 76, 38                             # height of the two valleys
 X0, X1 = 88, 290                                # where the trails part and meet again
 PROTEIN = "#B4683C"
 HIGH, LOW = "#4C5B68", "#8E4A22"                # trail colours: bare rock, enzyme
+DROP = "#563965"                                # the energy change, same colour in the two pores figure
 x = np.linspace(-2, WIDTH + 2, 900)
 
 
@@ -109,14 +110,14 @@ def spruce(ax, px, py, h, color, z):
     ax.plot([px, px], [py - 0.6, py + 0.14 * h], color="#6B5138", linewidth=0.7, zorder=z)
 
 
-def height_mark(ax, px, low, high, color):
-    """A height, with an arrowhead at both ends."""
-    ax.plot([px, px], [low + 4, high - 4], color="white", linewidth=3.1, zorder=8, solid_capstyle="butt")
-    ax.plot([px, px], [low + 4, high - 4], color=color, linewidth=1.3, zorder=9, solid_capstyle="butt")
-    for tip, way in ((high, -1), (low, 1)):
-        head = [(px, tip), (px - 2.6, tip + 6.4 * way), (px, tip + 5 * way), (px + 2.6, tip + 6.4 * way)]
-        ax.add_patch(Polygon(head, closed=True, facecolor="white", edgecolor="white", linewidth=1.8, zorder=8))
-        ax.add_patch(Polygon(head, closed=True, facecolor=color, linewidth=0, zorder=9.1))
+def height_mark(ax, px, start, tip, color):
+    """A climb or a drop, with the arrowhead at the end of the way."""
+    way = 1 if start > tip else -1
+    ax.plot([px, px], [start, tip + 4 * way], color="white", linewidth=3.4, zorder=8, solid_capstyle="butt")
+    ax.plot([px, px], [start, tip + 4 * way], color=color, linewidth=1.6, zorder=9, solid_capstyle="butt")
+    head = [(px, tip), (px - 3, tip + 7 * way), (px, tip + 5.6 * way), (px + 3, tip + 7 * way)]
+    ax.add_patch(Polygon(head, closed=True, facecolor="white", edgecolor="white", linewidth=1.8, zorder=8))
+    ax.add_patch(Polygon(head, closed=True, facecolor=color, linewidth=0, zorder=9.1))
 
 
 def draw(lang):
@@ -167,7 +168,7 @@ def draw(lang):
     ax.plot([28, top - 8], [peak, peak], **{**guide, "color": HIGH})
     height_mark(ax, 34, START + 1.5, peak, HIGH)
     height_mark(ax, ex, START, pass_ - 2, LOW)
-    height_mark(ax, 330, END, START, INK)
+    height_mark(ax, 330, START, END + 1.5, DROP)
 
     molecule(ax, 60, START + 5.2)
     molecule(ax, top, peak + 5.2, apart=0.4)
@@ -180,7 +181,8 @@ def draw(lang):
     label(ax, top + 14, peak + 6, t["high"], fs.BODY, HIGH, weight="bold")
     label(ax, ex, pass_ + 36, t["low"], fs.BODY, LOW, ha="center", weight="bold")
     label(ax, ex - 6, 96, t["lower"], SMALL, LOW, ha="right")
-    label(ax, 341, START + 14, t["drop"], SMALL, INK, ha="right")
+    label(ax, 341, START + 14, t["drop"], SMALL, DROP, ha="right")
+    label(ax, 336, (START + END) / 2, "$ΔG$", fs.BODY, DROP)
     ax.plot([11, 11], [START, 114], color=SOFT, linewidth=1.0, zorder=6)
     ax.plot([11, 11], [186, 208], color=SOFT, linewidth=1.0, zorder=6)
     ax.add_patch(Polygon([(11, 214), (8.6, 207), (11, 208.4), (13.4, 207)], closed=True, facecolor=SOFT, linewidth=0, zorder=6))
