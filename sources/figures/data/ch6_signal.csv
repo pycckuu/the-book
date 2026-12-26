@@ -1,0 +1,7 @@
+# Source: M. P. Dalwadi and P. Pearce (2021), https://doi.org/10.1073/pnas.2022312118 Eqs. 1, 5, 6, Fig. 1C (feedback-free comparison). Paper CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/
+# Supplement: https://pmc-oa-opendata.s3.amazonaws.com/PMC7958174.1/pnas.2022312118.sapp.pdf pp. 2-3 Eqs. S13, S15b and S20, p. 10 Table S1 (model estimates).
+# Numerical inputs from https://github.com/philip-pearce/quorum-flow/tree/75b34cd38e8909a52f6bc30a72cf6659de913030 (no repository licence stated). No code or artwork reused.
+# parameters.m lines 7-18: Dd, qd, kappad. sweep_Pe.m lines 4-7: p10, rho and first Pe. write_parameters.m lines 3-16: p10 is 10 um high by 2 heights long.
+# Independent transient slab approximation, at midlength, equal diffusivities. No binding or feedback. Compare sealed and flowing cases from zero for one second (observation unit, not an experimental time). Only input data below. The script calculates all curve values.
+height_um,length_in_heights,D_um2_s,q_nM_s,decay_s_inv,cell_fraction,Pe
+10,2,500,1,0.0001,0.1,100
