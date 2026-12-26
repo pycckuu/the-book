@@ -1,0 +1,4 @@
+# Source: reference windows for the Claire plot. These are interpretive guides, not fits to the plotted points or analytical errors.
+id,low,high,unit,citation,link
+ordinary,-0.3,0.3,per mil,Uveges et al. 2023 Fig.5b,https://doi.org/10.1038/s41467-023-35820-w
+transition,2.22,2.43,Ga,Poulton et al. 2021 p.232 and Fig.4,https://doi.org/10.1038/s41586-021-03393-7

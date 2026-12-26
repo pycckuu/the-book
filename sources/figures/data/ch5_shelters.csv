@@ -1,0 +1,6 @@
+# Sources: illustrative outer diameters only. Interior detail and magnification of the infected cell are schematic.
+# Heterocyst exchange: Nürnberg et al. 2015 https://doi.org/10.1128/mBio.02109-14 and Adams 2000 https://doi.org/10.1016/S1369-5274(00)00150-8
+# Nodule: Ott et al. 2005 https://doi.org/10.1016/j.cub.2005.01.042 and Wittenberg et al. 1974 https://doi.org/10.1016/S0021-9258(19)42483-6
+id,width,unit,citation,link
+heterocyst,8,µm,Sarma et al. 2022 p.3 Anabaena duployae (length 8–9 µm),https://www.opensciencepublications.com/wp-content/uploads/JPSR-2349-2805-9-224.pdf
+nodule,4.08,mm,Lu et al. 2024 Table 1 measured day 40 (4.08 ± 0.13 mm),https://doi.org/10.3390/s24175726
