@@ -2,227 +2,188 @@
 title: "Cannibals and Voters"
 ---
 
-A population of *Bacillus subtilis* is starving. Instead of dying together, a fraction of the cells kill and feed on some of their siblings. The molecular machinery behind this strategy is one of the best-documented social behaviors in microbiology---and it is far from the only one.
+A colony of *Bacillus subtilis* is starving. All its cells are sisters, descendants of a single bacterium. They will not simply die together. Some of them will release a poison, kill a part of their neighbors, and eat what spills out.
 
-The energy budget has brought us to a question about behavior: when nutrients run short, do neighboring cells keep doing the same chemistry? They can change what they consume, what they secrete, and whether they grow or enter a resistant state. Those responses change the rates we will later put into models.
+These cells have no eyes and no nerves. Yet bacteria hunt in packs, count votes, cheat, and now and then pay for a neighbor's dinner with their lives. The last chapter ended with a question: when conditions change, do neighboring cells all do the same thing? Let us stay with this colony through its hungry hours, from the first shortage to the last spore, look in on a few other bacteria along the way, and see who does what, and why.
 
-The answer matters for everything that comes later. Eukaryotic cells---the kind that eventually built animals, plants, and fungi---did not arise from a single lucky mutation. They arose from mergers, and mergers are easier to stabilize in a world already full of social interactions: communication, exploitation, and occasionally, negotiated truces between former enemies. Before we can tell that story (the next chapter), we need to understand the social world that made it possible.
+## Out of the flask
 
-## The birth of altruism
+*Bacillus subtilis* lives in soil, and people have studied it for more than a century. For most of that time it was well fed, in flasks shaken day and night, and there it behaved like the creature in the textbook picture: it grew, it divided, it minded its own business.
 
-Cooperative behaviors---shared public goods, coordinated gene expression, programmed cell death that benefits neighbors---are found across divergent bacterial lineages.[^social_evolution] The simplest explanation for that distribution is that cooperation is ancient---or repeatedly reinvented under similar selective pressures. It is written in the behavior of modern bacteria, which still carry the molecular toolkits of that social world.
+Now put it on the root of a plant. There is plenty of food around, but it comes in the wrong size. Starch and proteins are chains far too long to pass into a cell. So the bacterium has to send enzymes outside to cut them up. An enzyme costs material and energy to make, and once it is out in the open, any neighbor can pick up the pieces.
 
-The foundation of microbial social life is chemical communication. Bacteria secrete small molecules into their environment---signals that diffuse outward and are detected by neighboring cells. Through this chemical "dialogue," microorganisms report their condition and influence their neighbors' behavior.[^social_evolution] The signals are not noise. They encode information: *I am starving*. *I am dividing*. *There are many of us here*. *There are few*.
+Something that one pays for and everyone can use is called a public good. If the cell that pays ends up with fewer descendants, and its neighbor with more, biologists speak of altruism.[^social_evolution] Nobody has to feel generous for that. The behavior is written in the genes, and natural selection decides whether it stays there.
 
-And from these signals, a pattern emerged that looks, functionally, like altruism---the ability to sacrifice one's own interests for the good of the community.[^social_evolution]
+A free cell in water would soon drift away from its investment. *B. subtilis* has an answer to that too: together the cells build a biofilm, a slimy layer of sugars and proteins that they make themselves and in which neighbors stay neighbors.[^flemming_biofilm] That is where we find our colony. And the food is running out.
 
-That word---altruism---makes biologists nervous when applied to bacteria, and rightly so. A bacterium does not "decide" to be generous. It carries genetic circuits that, under certain conditions, cause it to produce costly public goods, or to die so that its neighbors may feed. The altruism is encoded, not chosen. But the functional outcome is the same: individual cells pay a fitness cost so that the group benefits. And the evolutionary logic that maintains these behaviors is surprisingly sophisticated.
+## Can you tell a cell is hungry by its ATP?
 
-To see how sophisticated, consider a single species that can grow flagella and swim, assemble into packs, communicate by quorum sensing, share public goods, build spore-forming fortresses, and---when all else fails---murder a substantial fraction of its own population. That species is *Bacillus subtilis*.
+How does a cell notice? The obvious guess is that its ATP, the small change of the living cell, begins to run low. If we could look inside a hungry *B. subtilis*, would we see the supply dwindling?
 
-## *Bacillus subtilis*: the bacterium that does everything
+In one experiment it went up a little.
 
-Researchers have studied *Bacillus subtilis*, a rod-shaped, gram-positive bacterium of the soil, for over a century. It was one of the first bacteria to have its genome sequenced.[^kunst_genome] It is the workhorse of bacterial genetics, the *E. coli* of the gram-positive world. And yet, for decades, most of that research was done on well-fed cells growing in shaking flasks---conditions under which *B. subtilis* behaves like the simple, solitary creature of the textbook picture.
+Libor Krásný and Richard Gourse imitated a shortage of amino acids, the parts from which proteins are built.[^krasny_hunger] Proteins are assembled by ribosomes, and a growing cell spends a great deal on making more of them. With parts in short supply, why build more machines? Sure enough, the cells now less often started copying one of the RNA strands without which there is no ribosome.
 
-Take it out of the flask. Put it in soil, on a root surface, in a biofilm, or in a colony on an agar plate where nutrients are running low. Now it transforms.
+What told them to stop? The clue was in the first letter of the strand. To put it in place, the cell needs a molecule called GTP, and GTP was what had run low. When the researchers changed that one letter, so that a copy could begin with ATP, the cells went on starting copies as often as before the shortage, if anything a little more often.
 
-When conditions demand it, *B. subtilis* can grow flagella and acquire motility, swimming toward nutrients or away from toxins. It can collect into organized "packs" with consistent, coordinated movement. It can secrete enzymes that break down complex molecules in the environment---a costly investment that benefits all nearby cells, not just the producer. It can form biofilms: dense, structured communities encased in a self-produced matrix of proteins and polysaccharides.[^flemming_biofilm] And it can make "decisions"---or more precisely, its genetic circuits can switch it into distinct behaviors---based on chemical signals received from relatives.[^social_evolution]
+So the alarm is not an empty purse. A cell can stop building while it still has energy to spend. Each cell in the colony learns about the hunger for itself. Can it also learn how its neighbors are doing?
 
-One mechanism involved in bacterial coordination is **quorum sensing**: cells produce signaling molecules, or autoinducers, and detect them through regulatory circuits.[^quorum_sensing_review][^bassler_bacterial] A threshold response can coordinate behavior. The concentration depends on production and loss as well as cell density, so the voting image describes local coordination rather than a literal census.
+## Voters
 
-::: {.callout-note}
-## Sidebar --- How quorum sensing works
+In 1970 Kenneth Nealson, Terry Platt and Woody Hastings watched bacteria that glow grow in flasks. The cells multiplied, but where was the light? In fresh medium they made almost none of the enzyme that produces it. Then, in a short burst, they made a great deal.[^nealson_light] Something in the broth had changed.
 
-Quorum sensing is not a single system. Different bacterial species use different signal molecules, different receptors, and different downstream circuits. But the basic logic is shared:
+Soon Anatol Eberhard found out what. The bacteria themselves release a substance that sets the enzyme off.[^eberhard_activator] While there are few cells, it is too thin to notice. Once enough has gathered, many cells respond at the same moment. Each cell that releases the substance adds its "vote," and the light comes on when the votes are in. Biologists call this way of acting together **quorum sensing**.[^quorum_sensing_review]
 
-1. **Signal production**: Signal-producing cells release autoinducers; production can itself be regulated.
-2. **Signal accumulation**: Local concentration depends on production and loss, including diffusion and flow. Density is one influence.
-3. **Signal detection**: Receptors respond to the local signal concentration through the regulatory circuit.
-4. **Coordinated response**: Depending on the system, the response can alter biofilm formation, toxin production, sporulation or other activities.
+Where in the sea would bacteria crowd together like that? Inside a small squid, for one. Years later researchers watched one of the glowing species, *Vibrio fischeri*, settle in the light organ of newly hatched squid.[^squid_light]
 
-Coupling signal production and response permits local coordination without a central authority. How closely concentration tracks cell density depends on the signaling system and its environment.
+But do the bacteria really count each other? Picture a patch of voters clinging to a stone. Keep every cell in its place. What happens to the vote when water starts to flow past?
 
-The voting metaphor captures the logic of density-dependent coordination but simplifies: real autoinducer concentrations reflect not just cell number but diffusion geometry, flow regime, and the spatial arrangement of producers---what Redfield called "diffusion sensing" rather than quorum sensing.[^redfield_qs]
-:::
+![Calculated. The cells release their signal at the same rate on both sides. Shading shows how much has gathered after 1 s; the curves give the mean through the layer. With water flowing overhead, loss almost catches up with production. The response of the cells is left out. Sources: [Dalwadi and Pearce 2021](https://doi.org/10.1073/pnas.2022312118) ([Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC7958174.1/pnas.2022312118.sapp.pdf), [parameters](https://github.com/philip-pearce/quorum-flow/tree/75b34cd38e8909a52f6bc30a72cf6659de913030)).](../sources/img/ch6_signal.png){#fig-signal-flow}
 
-Through quorum sensing and other regulatory circuits, *B. subtilis* populations can build structured communities in which not every cell does the same job.
+Follow the dashed line. It flattens out, although the cells have not stopped sending. After one second there is about seven and a half times as much signal under the lid.[^signal_calculation] Same voters, different result.
 
-The most dramatic social behavior of *B. subtilis* is cannibalism.
+A poor way to count, then. Rosemary Redfield asked whether it might be a good way to find out something else.[^redfield_qs] If water carries the signal off this fast, it will carry off an enzyme too, and the cell would be paying for a meal eaten downstream. Perhaps the signal is a cheap scout sent out before the expensive tools. The two readings do not exclude each other, and which one fits has to be found out species by species.
 
-## The cannibalism strategy
+*B. subtilis* also talks to its neighbors. Its signals are short pieces of protein, and some of them have a say in the hardest choice a starving cell can make.[^miller_quorum]
 
-Imagine a population of *B. subtilis* in soil. Nutrients have been declining for hours. The cells have already tried the obvious responses: ramping up enzyme secretion to scavenge what remains, adjusting their metabolic pathways, slowing growth. Nothing has worked. Starvation is now severe.
+## A road with no way back
 
-Sporulation offers a route through prolonged starvation. A *B. subtilis* spore resists heat, desiccation, UV radiation, and chemical attack, and can germinate when conditions improve.[^setlow_spore] But before committing to that resistant state, some cells can gain more time by feeding on susceptible siblings.
+If the hunger does not end, a *B. subtilis* cell has one last resort. It can turn into a spore, which sits out heat, drought, ultraviolet light and chemical attack and wakes when life is good again.[^setlow_spore] The price is high: more than a hundred genes working in sequence for hours,[^stragier_sporulation] and one of two lives.
 
-But sporulation is expensive.
+A dividing bacterium usually leaves two cells that can divide again. Here only the smaller one will carry on the line. A wall goes up close to one end of the rod. The larger cell, the mother, wraps its membrane around the smaller one. And if food comes back while all this is going on?
 
-The decision to commit to spore formation is not taken lightly. Sporulation requires the coordinated control of well over a hundred genes over several hours.[^stragier_sporulation] The process involves a complete reorganization of the cell: an asymmetric division that produces a smaller forespore and a larger mother cell, followed by engulfment of the forespore by the mother cell, assembly of a multi-layered protective coat, and finally, programmed death of the mother cell to release the mature spore. The point of no return comes after asymmetric division, as nutrient-restoration experiments show, with compartment-specific gene expression helping prevent a return to ordinary growth.[^sporulation_commitment]
+![Schematic. Top: how the small compartment becomes a spore. The hours are times at which samples of a starving culture of *B. subtilis* were taken. Bottom: a separate test, in which cells were given food again at different stages. Sources: [Hosoya et al. 2007](https://doi.org/10.1128/JB.01738-06), [Dworkin and Losick 2005](https://doi.org/10.1016/j.cell.2005.02.032), [Parker et al. 1996](https://doi.org/10.1099/13500872-142-12-3445).](../sources/img/ch6_spore.png){#fig-spore}
 
-Given this investment of time and energy, it should not surprise us that *B. subtilis* treats sporulation as a last resort. Before committing, the cell exhausts every alternative. It searches for new nutrients. It adjusts its metabolism. It waits.
+Before the wall forms, a meal can bring growth back. Soon after it, different genes come on in the two compartments and close the way back for both.[^sporulation_commitment] The mother goes on dressing the spore in its protective layers. In the end it breaks open, and the spore goes free.
 
-And then, as a penultimate measure---the step just before the final, irreversible commitment to spore formation---it turns to cannibalism.
+A cell that starts down this road too early misses the next meal. A cell that starts too late may not finish. What would you give for a few more hours to wait?
 
-![Schematic. The same patch of *B. subtilis* cells at three moments. Toxin production and immunity can divide a starving population into killers and susceptible siblings; survivors feed on the released contents and can delay sporulation before commitment. Color shows the Spo0A response. Cell numbers and distances are symbols, not a density threshold.](../sources/img/ch6_cannibalism.png){#fig-cannibalism}
+## Cannibals
 
-Here is how it works.
+Some cells pay with their sisters.
 
-When starvation activates the master sporulation regulator, a transcription factor called Spo0A, something unexpected happens: its activity does not rise uniformly across the population. Cells differ in when and how strongly they respond. Experiments that track Spo0A-responsive genes reveal broad variation, sometimes a continuous spread rather than two sharply separated groups. The active form, Spo0A~P, matters, but variation in its output is not by itself evidence of a bistable switch.[^spo0a_heterogeneity]
+![Schematic. The same patch of *B. subtilis* cells at three moments. Color shows how strongly each cell responds to hunger through the protein Spo0A. Cells that make the toxin and cells that are protected from it survive; their unprotected sisters burst and feed them. The number of cells and the distances are symbols.](../sources/img/ch6_cannibalism.png){#fig-cannibalism}
 
-Cells with enough Spo0A activity to turn on the cannibalism program begin producing **SdpC**, the precursor of a secreted toxin. This can happen before the higher activity needed to activate early sporulation genes. Susceptible siblings without sufficient immunity are killed and lysed; their cellular contents spill into the surroundings, releasing nutrients a starving cell can use.[^spo0a_thresholds][^ellermeier_cannibalism]
+In a starving cell a protein called Spo0A becomes active. It switches on the genes that lead to a spore, but not all at once. Some genes need a lot of active Spo0A. Others make do with little, and among those are the genes of a poison.[^spo0a_thresholds] So a cell can arm itself before it has set out on the road to a spore.
+
+It releases the poison, a small protein known as SDP. Sisters without enough protection burst, and what was inside them spills out.[^ellermeier_cannibalism]
 
 The killers eat the dead.
 
-The nutrients released by the lysed cells are taken up by the surviving, toxin-producing population. Fed by the remains of their siblings, the cannibals can delay sporulation---and, if nutrients return before commitment, resume growth.[^ellermeier_cannibalism]
+With this meal they can put off making spores. If food returns while the way back is still open, they simply go on growing.
 
-The cannibalism system requires a precise answer to a lethal question: how does a toxin-producing cell avoid killing itself? The answer is a three-protein signaling pathway that couples toxin exposure to immunity. The SdpC-derived toxin, called SdpC here for short, is produced by Spo0A-active cells before commitment. A membrane protein, SdpI, protects the cell from the toxin. A repressor, SdpR, limits transcription of the immunity genes when the toxin signal is absent.[^ellermeier_cannibalism]
+But the poison spreads in all directions. Why does it not kill the cell that made it? A protein in the cell's own membrane protects it. And what prompts the cell to make more of that protein? The poison itself. Normally a second protein sits on the DNA and keeps production down. Experiments suggest that when the poison arrives, the protective protein catches this watchman and holds it at the membrane, away from the DNA. Now the cell can step up its defense, provided one more brake has been released, and it is Spo0A that releases it.[^sdp_immunity] A sister next door, where Spo0A has barely stirred, meets the same poison with the brake still on.
 
-The elegant twist: SdpI is not only an immunity protein but also a signal-transduction protein. Experiments support a model in which toxin exposure enables SdpI to sequester SdpR at the membrane, lifting repression and increasing immunity. The proposed direct protein contacts were not established. There is also a second lock: Spo0A relieves repression by another regulator, AbrB. Toxin exposure and relief of that repression together permit the response; susceptibility is not simply a matter of non-producers reacting too slowly.[^ellermeier_cannibalism]
+For the killer, distance matters twice. First the poison has to reach the victim. Then the food has to find its way back.
 
-For this strategy to help, toxin must reach susceptible neighbors and the released nutrients must reach survivors. Local crowding and the physical environment can therefore matter. The toxin and immunity experiments establish the mechanism, however, not a universal minimum population density or an energetic break-even threshold for cannibalism.[^ellermeier_cannibalism]
+## What survives a wash?
 
-The population-level accounting is stark. Different responses to starvation, coupled to toxin production and immunity, can divide a population into killers and victims. The survivors gain time by recycling material from their siblings. If new nutrients arrive before commitment, growth may resume. If they do not, sporulation remains the last resort. This division of outcomes does not require us to assume two stable Spo0A states.[^ellermeier_cannibalism][^spo0a_heterogeneity]
+The colony has split into killers and victims. It is tempting to think that inside each cell a switch has flipped, one way or the other. How would you find out whether a cell contains a real switch, one that stays where it was put?
 
-## *Myxococcus xanthus*: the social predators
+Give it a signal, wash the signal away, and come back tomorrow.
 
-*Bacillus subtilis* eats its own. *Myxococcus xanthus* eats everyone else---and it does so cooperatively.
+Timothy Gardner, Charles Cantor and James Collins built such a switch in *E. coli* out of two genes, each of which made a protein that silenced the other. A fluorescent marker showed which of the two had the upper hand. They split a dim culture in two and added a chemical to one half. It lit up. Six hours later both halves were washed and given the same fresh medium. Another 22 hours went by. One culture was still bright, the other still dim.[^gardner_toggle]
 
-*Myxococcus xanthus* is the best-characterized species of soil-dwelling myxobacteria, a group distinguished by two remarkable properties: cooperative predation and social development.[^berleman_predation][^kaiser_fruiting] Where most predatory bacteria act alone---a single cell encountering a single prey---*M. xanthus* hunts in packs.
+The cells lived in the same broth, but they remembered different pasts. A system that can rest in either of two stable states under the same conditions is called **bistable**.[^ferrell_bistable] The memory does not come free with the wiring: another circuit, built to the same plan, lost its glow after the wash.
 
-Predation is accomplished by swarming groups of cells that secrete toxic and lytic metabolites---antibiotics, enzymes, and other compounds that kill and degrade prey organisms.[^berleman_predation] Some of these agents diffuse outward from the swarm; other kills need direct contact. The prey cells lyse, and their contents form an extracellular public pool of nutrients that the entire swarm shares. Does a hunter need the pack to kill? No. One *M. xanthus* cell can kill an *Escherichia coli* cell on contact. But in one study, about 72 percent of solitary hunters left before the dead prey was thoroughly broken down.[^zhang_solitary] Much of the meal stayed behind. In a swarm, neighbors can take up what one hunter leaves.
+And our cannibals? Arnaud Chastanet and his colleagues made cells light up in response to Spo0A. They saw every shade from dim to bright, and no clear line between two groups.[^spo0a_heterogeneity] So the colony can divide into killers and victims without a two-way switch. Slightly different cells meet the same hunger, and one crosses a threshold that its neighbor does not reach. Tomorrow you can count the spores and learn how many cells went to the end of the road. That will not tell you how many stable states Spo0A has.
 
-That is the sense in which this predation is cooperative. One cell can kill; a group that moves together and shares its enzymes can make more of the kill.
+Perhaps the mixture is even an advantage. When nobody can tell whether food will return, a colony that does several things at once always has someone who guessed right. Biologists call this bet-hedging; in these experiments nobody measured whether it pays. But anyone who builds a model has been warned. Behind a single number for "biomass" there may be growing cells, poisoners and future spores, and the same hunger will push each of them a different way.
 
-But the social life of *M. xanthus* does not end with feeding. When amino acids become scarce---when the hunting has failed or the prey is exhausted---*M. xanthus* enters its most dramatic phase: the construction of fruiting bodies.[^kaiser_fruiting]
+## Hunters
 
-Upon amino-acid deprivation, individual cells begin to aggregate. They stream toward central collection points, piling up into mounds that grow into elaborate, species-specific structures: the fruiting bodies. A typical *M. xanthus* fruiting body contains roughly 100,000 cells, assembled through coordinated movement and the exchange of intercellular chemical signals.[^kaiser_fruiting][^kaiser_c_signal]
+*Bacillus subtilis* eats its own. *Myxococcus xanthus*, another inhabitant of the soil, goes after other bacteria.
 
-Inside the fruiting body, a fraction of the cells differentiate into stress-resistant spores---the myxobacterial equivalent of the *B. subtilis* endospore. But here is the grim arithmetic: **many cells die during development**. In one laboratory study, most cells lysed, and some survivors remained as nonaggregating peripheral rods rather than becoming spores. The lysed cells' contents presumably help fuel the survivors.[^ch06_lee_cell_fates]
+Watch a single hunter. It glides up to a cell of *E. coli*, touches it, and the prey is dead. No pack is needed for that. But then something odd happens. In one study about 72 percent of lone hunters moved on before the dead cell had been properly broken down.[^zhang_solitary] They killed and left the table.
 
-Access to the limited spore positions inside a fruiting body is a key part of fitness during development, which is why developmental cheaters matter.[^fiegna_myxo] If you are a cell entering a fruiting body, your odds of becoming a spore depend on your genotype, your position, your signaling interactions with neighbors, and the social composition of the aggregate. Cheaters---mutant cells that contribute less to the public good but sporulate at higher rates---are a constant evolutionary threat. And yet, cooperation persists, even when close relatives can be antagonists.[^velicer_myxo]
+In nature *Myxococcus* rarely hunts alone. It comes in swarms, thousands of cells gliding side by side and releasing antibiotics and enzymes that dissolve the prey.[^berleman_predation] What one hunter leaves behind, a neighbor can pick up. A single cell can kill. A swarm can clear the plate.
 
-::: {.callout-note}
-## Sidebar --- The cheater problem and evolutionary stability
+And when there is no one left to hunt? Watch which way they go. Streams of cells turn toward one another, and where they meet, the rods climb over each other into a mound.[^kaiser_fruiting] It is the beginning of a fruiting body. Now cut through it, down to the ground.
 
-The existence of cooperative behaviors in microbes raises a classic evolutionary puzzle: why don't cheaters take over? A cheater mutant that enjoys the benefits of group predation (shared nutrients) without paying the costs (producing expensive lytic enzymes) should, in the short term, outcompete cooperators.
+![Schematic. Left: a swarm of *Myxococcus xanthus* reaches its prey. Right: later, with the food gone, the cells gather into a mound. Hatching marks cells that have broken open. Only the section below is to scale. Rods remain under the future spores and around the edge. The number and position of the cells are illustrative. Sources: [Zhang et al. 2020](https://doi.org/10.1128/AEM.02286-19), [Lee et al. 2012](https://doi.org/10.1128/JB.06756-11), [Hoiczyk et al. 2009](https://doi.org/10.1111/j.1365-2958.2009.06879.x), [Bhat et al. 2014](https://doi.org/10.1128/mBio.00939-13).](../sources/img/ch6_myxococcus.png){#fig-myxococcus}
 
-And indeed, cheater mutants have been isolated in *M. xanthus*. They arise readily, they exploit cooperators, and they can spread within populations.
+About 100,000 cells gather in one mound. Inside, whole rods shorten, round up and become spores. There is no mother cell here to break open. Yet break open they do: in one laboratory culture most of the cells had burst after two days of hunger.[^ch06_lee_cell_fates] Whether the survivors fed on them is still an open question. And some cells took neither way. They stayed long and thin, and you can see them at the foot of the mound.
 
-The resolution involves several mechanisms:
+So a place among the spores is worth a great deal, and not everyone gets one.
 
-- **Kin selection**: in structured environments (soil, biofilms), cells tend to interact with close relatives. Helping relatives indirectly promotes copies of one's own genes.[^hamilton_kin][^west_kin]
-- **Population structure**: cheaters that destroy the cooperative group they depend on ultimately destroy themselves. Spatial structure can help cooperative groups outlast cheater-dominated ones, although crowding relatives together also intensifies competition among them.[^griffin_cooperation]
-- **Policing mechanisms**: policing is one proposed way to constrain exploitation; its role must be established for each system.[^travisano_policing] (*B. subtilis* cannibalism, by contrast, can be viewed as bet-hedging: the "victims" are not necessarily cheaters, and heterogeneous developmental responses need not be a bistable switch.)
+## Who gets to be a spore?
 
-Cooperation can persist when relatedness, spatial structure, or enforcement limits the advantage of exploiting neighbors. Which mechanism matters is a question for each system; cannibalism does not make every victim a cheater.
-:::
+Grow two strains of *Myxococcus* separately and let them starve. One makes plenty of spores. The other hardly manages any. Now mix them before the hunger begins. The poor builder may end up with a larger share of the spores than its share of the starting crowd. That is how you catch a cheat: it does badly alone and well at others' expense.
 
-The parallels between *M. xanthus* and *B. subtilis* are instructive. Both use intercellular signaling during development, form complex structures under stress, and produce populations with different fates. Their signaling systems and the evolutionary pressures maintaining cooperation need to be studied on their own terms.
+What happens if the game is repeated? Francesca Fiegna and Gregory Velicer let the spores germinate, let the cells multiply, starved them again, and so on, round after round. In some mixtures the cheats held on. In others they vanished. And in some they did so much harm that the whole population died out, cheats included.[^fiegna_mixtures]
 
-But the parallels extend further than any two species. These social behaviors are not oddities confined to a few laboratory favorites. Chemical signaling, quorum sensing, biofilm formation, and programmed cell death have been documented in many bacterial species across diverse lineages.[^miller_quorum][^nadell_biofilm] The social life of microbes is not an exception. It is the rule.
+Then came a stranger result. The descendant of a cheat, which could not make spores without help, learned to do so again. A single mutation was enough. It beat both the honest strain and its own cheating ancestor, which could no longer exploit it.[^fiegna_myxo]
 
-## How cells "decide": the metabolic logic
+So why have cheats not taken over the world? Kinship is one answer. If your neighbors are your close relatives, helping them helps copies of your own genes.[^hamilton_kin][^west_kin] But it has a reverse side. The same relatives crowd at the same table, and the more they have to compete with one another, the less the help is worth.[^griffin_cooperation] So kinship is no guarantee: strains of *Myxococcus* taken from a few centimeters of soil can be bitter enemies.[^velicer_myxo]
 
-To understand microbial social behavior, we need to understand how a single cell makes a "decision." Not a conscious decision---a physical one. A cell does not deliberate. It integrates chemical signals through molecular circuits and arrives at a discrete output state: divide or stop, swim or stick, cooperate or defect, sporulate or eat.
+## The social contract
 
-The machinery that enables these decisions begins with the most fundamental currency of cellular life: **ATP**.
+Who owns the meal? The hunter that killed the prey may already be far away when its neighbors arrive. Next time an enzyme from one of those neighbors will help to break down the catch, and our hunter will eat too. Nobody signed this contract, and it has a loophole: you can come to the table with empty hands. It holds as long as those who pay leave, on the whole, no fewer descendants than those who do not.
 
-The ATP supply in a typical bacterial cell is on the order of millions of molecules, and the pool turns over on a timescale of seconds---the exact numbers vary with cell size, growth rate, and conditions.[^karp_atp] A cell does not "have" energy the way a battery has charge. The pool is a steady state held far from chemical equilibrium, with synthesis and consumption matched so tightly that the total count stays roughly constant even as individual molecules are consumed and regenerated within seconds.
-
-The cell tunes its enzymes through phosphorylation, allosteric modulation, and feedback inhibition---layered mechanisms that allow it to continuously adjust its metabolic state in response to internal and external signals.[^monod_allosteric] But the key question for our story is how the cell reads its own energy status.
-
-In bacteria, falling energy charge---sensed directly by metabolic enzymes that respond to the ATP-to-AMP ratio---activates catabolic pathways and suppresses biosynthesis.[^atkinson_energy] AMP is a more sensitive indicator than ATP: a small decrease in ATP causes a proportionally larger increase in AMP, amplified by the adenylate kinase reaction ($2\,\text{ADP} \rightleftharpoons \text{ATP} + \text{AMP}$). (In eukaryotes, an analogous role is played by AMP-activated protein kinase, AMPK.[^hardie_amp])
-
-Under nutrient starvation, a second alarm fires: the stringent response, mediated by the signaling nucleotides (p)ppGpp, which reprograms transcription wholesale---shutting down ribosome synthesis, activating amino-acid scavenging, and preparing the cell for survival mode.[^stringent_response]
-
-This metabolic regulation is not "decision-making" in the way we usually mean the phrase. It is feedback control---the same logic that governs a thermostat. But when you layer multiple feedback loops on top of each other, wire them to external signals (like quorum-sensing molecules), and allow them to interact through shared intermediates, the system can produce something more interesting than gradual adjustment.
-
-It can produce switches.
-
-## Bistability: one route to cellular memory
-
-Some cellular decisions are not graded. They are all-or-none.
-
-A cell may divide or not, die or survive, finish sporulation or return to growth. Those distinct outcomes make the language of switches useful. But a binary outcome does not tell us whether the underlying circuit has two stable steady states. A developmental sequence can also cross a point of no return.[^ferrell_bistable][^sporulation_commitment]
-
-One possible mechanism is **bistability**. Its logic has been worked out in considerable detail, and carefully designed synthetic circuits show how it can create cellular memory.[^gardner_toggle]
-
-At fixed conditions, a bistable system has two stable steady states. In the simplest picture, an unstable boundary separates their basins of attraction. A small disturbance fades; a large enough push carries the system into the other basin. But removing the push can also change the conditions. Persistence after withdrawal requires that the new state remain stable under those restored conditions.[^ferrell_bistable]
-
-Two circuit designs can do it. In **positive feedback**, a regulator promotes its own production.[^becskei_bistable] In **double-negative feedback**, two regulators repress each other. Neither wiring diagram guarantees two stable states.
-
-Take away the signal. Does the switch stay on? Timothy Gardner, Charles Cantor, and James Collins built circuits of mutual repression in *E. coli* and tried it. With one circuit, they started from two cultures, one glowing brightly with a fluorescent marker and one dim. Then they took the inducer away. Twenty-two hours later the bright culture was still bright and the dim one still dim. With another circuit, wired to the same plan, the glow faded away. Only one of its states was stable.[^gardner_toggle]
-
-**Hysteresis** is a different test. Raise the signal, then lower it. A switch with hysteresis turns on at one level and off at another.[^ferrell_bistable]
-
-Nor are two stable states the limit. In theory, a system in which one protein is phosphorylated at many sites can have more.[^thomson_multi]
-
-Now look again at starving *B. subtilis*. Arnaud Chastanet and colleagues followed a fluorescent reporter that responds to Spo0A. Brightness varied widely from cell to cell, with no clear split into two groups.[^spo0a_heterogeneity] The Sdp toxin genes can respond at lower Spo0A activity than the early sporulation genes,[^spo0a_thresholds] and later events help determine whether a cell can still resume growth when food returns.[^sporulation_commitment] So a uniform signal can produce very different fates without a two-state switch. A cell can grow, or it can form a spore. Counting those outcomes does not tell us how many stable states the Spo0A circuit has.
-
-A mixed population may even be an advantage when nobody can predict whether food will return, a strategy called bet-hedging. These experiments did not measure that advantage. But they do warn a modeler: a single biomass concentration can hide growing cells, toxin producers and spores in the making, each responding differently to the same surroundings.
-
-## The ancient social contract
-
-Altruism, cooperation, voting, and organized social behavior are not human inventions. They are not even animal inventions. They are microbial inventions, and the molecular toolkits behind them---quorum-sensing circuits, toxin-immunity systems, programmed cell death---are found across divergent bacterial lineages, suggesting great antiquity.
-
-When we watch a colony of *B. subtilis* split into killers and victims, we see chemistry redistribute nutrients: susceptible siblings are killed, and survivors can use the released material to delay sporulation. When we watch *M. xanthus* swarms hunt prey and build fruiting bodies, we are watching cooperative predation and division of labor---behaviors we associate with wolves and ants, not with single-celled organisms.[^crespi_comparison]
-
-The molecular details differ from anything in the animal world. There are no neurons, no hormones, no immune cells in the mammalian sense. But the functional logic---the game theory, the evolutionary pressures, the tension between cooperation and cheating---is analogous. Natural selection does not care whether a social contract is executed by neurons or by transcription factors. It cares only whether the strategy persists.
-
-And these strategies have persisted. The quorum-sensing circuits, the bistable switches, the toxin-immunity systems, the programmed cell death pathways---all of them are found across divergent lineages. Their distribution is consistent with long maintenance, repeated origin, or both. Today, they underpin the astonishing variety of microbial social behaviors we observe.
-
-This has a practical consequence for the rest of the book. When we reach the great mergers described in the next chapter---the endosymbiotic events that produced mitochondria and chloroplasts, the construction of the eukaryotic cell from archaeal and bacterial partners---we will not be describing a sudden, miraculous leap from solitude to cooperation. We will be describing the latest chapter in a social history that was already ancient.
-
-The bacteria had been signaling, cooperating, and consuming each other long before the first eukaryote stirred.
+Signals, poisons with their antidotes, death that feeds the neighbors, all this is found in bacteria whose lines parted very long ago.[^nadell_biofilm] Either it is ancient, or it was invented many times over. In both cases bacteria had been living in company long before there was anyone to see it with the naked eye.
 
 One bacterium kills another, and the contents of the dead cell feed the survivor. What happens when one cell ends up inside another and both stay alive?
 
 ## Takeaway
 
-- Bacteria are social organisms: they communicate, cooperate, compete, and make collective "decisions" through chemical signaling.
-- Quorum sensing functions as a distributed density-inference system---often described as "voting"---allowing populations to coordinate behavior.
-- *Bacillus subtilis* cannibalism can buy time before sporulation: heterogeneous regulatory activity, toxin production, and immunity divide a population into survivors and susceptible siblings, without proving a bistable Spo0A switch.
-- *Myxococcus xanthus* hunts cooperatively and builds multicellular fruiting bodies; development can produce spores, lysed cells, and surviving peripheral rods.
-- Cellular "decisions" arise from metabolic feedback (ATP/AMP sensing), covalent modification, allosteric regulation, and genetic circuits. Some circuits are bistable; distinct cell fates alone do not establish it.
-- Altruism, cooperation, and social behavior are not animal inventions---their molecular toolkits span divergent bacterial lineages, consistent with long maintenance, repeated origin, or both.
+What the hungry colony has shown us:
+
+- A cell can sense a shortage before its energy runs out. In *B. subtilis* a drop in GTP, not in ATP, cuts back the building of ribosomes.
+- Quorum sensing lets many cells act at once. The signal tells a cell how many neighbors it has and also how fast the water carries things away.
+- Turning into a spore is a one-way road soon after the uneven division. *B. subtilis* can put it off by killing its unprotected sisters and feeding on them.
+- Different fates do not prove that there is a switch with two stable states. For that you have to take the signal away and see whether the cells remember it.
+- *Myxococcus* can kill alone, but a swarm makes more of the kill. In its fruiting bodies some cells become spores, many burst, and some stay rods.
+- Whoever feeds others can be exploited. Cooperation lasts where it helps the relatives of those who pay.
 
 [^social_evolution]: For a review of social evolution theory applied to microorganisms -- including cooperation, altruism, and public goods -- see West et al. (2006). [@West2006]
 
-[^quorum_sensing_review]: For a comprehensive review of quorum-sensing architectures and their role in coordinating population-level behavior, see Waters and Bassler (2005). [@WatersBassler2005]
-
-[^ellermeier_cannibalism]: Ellermeier et al., "A Three-Protein Signaling Pathway Governing Immunity to a Bacterial Cannibalism Toxin," *Cell* 124 (2006), 549-559, [doi:10.1016/j.cell.2005.11.041](https://doi.org/10.1016/j.cell.2005.11.041). Table 1 and Figures 2-7 connect toxin susceptibility, SdpI-dependent protection, SdpR localization, and AbrB regulation in PY79-derived strains. The direct protein contacts in the sequestration model remained unresolved. These assays do not establish a universal density threshold. [@Ellermeier2006]
-
-[^karp_atp]: Gerald Karp, *Cell and Molecular Biology: Concepts and Experiments*, 7th edition (2013). [@Karp2008]
-
-[^ferrell_bistable]: James Ferrell, "Self-perpetuating states in signal transduction: positive feedback, double-negative feedback and bistability," *Current Opinion in Cell Biology* 14 (2002), 140-148, [doi:10.1016/S0955-0674(02)00314-9](https://doi.org/10.1016/S0955-0674(02)00314-9). Figure 2 (p. 141) distinguishes hysteresis from persistence after withdrawal; pp. 142-144 discuss the kinetic conditions needed for bistability. This is an explanatory review, not a native Spo0A experiment. [@Ferrell2002]
-
-[^gardner_toggle]: Gardner, Cantor, and Collins, "Construction of a genetic toggle switch in *Escherichia coli*," *Nature* 403 (2000), 339-342, [doi:10.1038/35002131](https://doi.org/10.1038/35002131). Box 1 and Figure 2 set out parameter conditions; Figure 4 and pp. 340-342 report pulse/withdrawal experiments in strain JM2.300. The synthetic pTAK117 states persisted for 22 hours after inducer removal, whereas the same mutual-inhibition architecture in pIKE105 was monostable. Neither result establishes native Spo0A hysteresis or permanent memory. [@Gardner2000]
-
-[^becskei_bistable]: Becskei, Seraphin, and Serrano, "Positive feedback in eukaryotic gene networks: cell differentiation by graded to binary response conversion," *The EMBO Journal* 20 (2001), 2528-2535, [doi:10.1093/emboj/20.10.2528](https://doi.org/10.1093/emboj/20.10.2528). Figures 2-4 compare constitutive and autoregulatory synthetic rtTA circuits in *Saccharomyces cerevisiae* under doxycycline. The binary population response is not a demonstration of indefinite persistence after complete inducer withdrawal, nor a test of native Spo0A. [@Becskei2001]
-
-[^thomson_multi]: Thomson and Gunawardena, "Unlimited multistability in multisite phosphorylation systems," *Nature* 460 (2009), 274-277, [doi:10.1038/nature08102](https://doi.org/10.1038/nature08102). Equations 2-3 and Figure 2 concern a theoretical model family with fixed totals and specified enzyme mechanisms; a four-site example has three stable states. "Unlimited" refers to the family as site number grows, not one finite protein, and modification configurations are not all stable states. No such memory capacity was measured in *B. subtilis*. [@Thomson2009]
-
-[^fiegna_myxo]: Fiegna et al. (2006) describe *M. xanthus* fruiting-body development and show that developmentally defective cheaters can exploit cooperators in mixed groups, and that a cheater lineage evolved into a superior cooperator. [@Fiegna2006]
-
-[^kunst_genome]: The complete genome sequence of *Bacillus subtilis* (4.2 Mb, ~4,100 genes) was published by Kunst et al. (1997), making it one of the first gram-positive bacteria to be fully sequenced. [@Kunst1997]
-
 [^flemming_biofilm]: The biofilm matrix is composed of extracellular polysaccharides, proteins, and DNA that encases cells in a self-produced structure; see Flemming and Wingender (2010) for a comprehensive review. [@Flemming2010]
 
-[^bassler_bacterial]: Bassler and Losick (2006) provide an accessible overview of bacterial cell-cell communication systems, including quorum sensing and its role in coordinating collective behavior. [@BasslerLosick2006]
+[^krasny_hunger]: Krásný and Gourse, "An alternative strategy for bacterial ribosome synthesis: *Bacillus subtilis* rRNA transcription regulation," *The EMBO Journal* 23 (2004), 4473-4483, [doi:10.1038/sj.emboj.7600423](https://doi.org/10.1038/sj.emboj.7600423), Figures 4 and 6. The activity followed was that of ribosomal RNA promoters. The fall in GTP and in promoter activity depended on ppGpp, the alarm molecule of bacterial starvation. When carbon was limited instead, ATP did fall. [@KrasnyGourse2004]
+
+[^nealson_light]: Nealson, Platt, and Hastings, "Cellular Control of the Synthesis and Activity of the Bacterial Luminescent System," *Journal of Bacteriology* 104 (1970), 313-322, [doi:10.1128/jb.104.1.313-322.1970](https://doi.org/10.1128/jb.104.1.313-322.1970). [@Nealson1970]
+
+[^eberhard_activator]: Eberhard, "Inhibition and Activation of Bacterial Luciferase Synthesis," *Journal of Bacteriology* 109 (1972), 1101-1105, [doi:10.1128/jb.109.3.1101-1105.1972](https://doi.org/10.1128/jb.109.3.1101-1105.1972). The activator was seen in a minimal medium. A rich broth also contained an inhibitor, which the bacteria removed as they grew. [@Eberhard1972]
+
+[^quorum_sensing_review]: For a comprehensive review of quorum-sensing architectures and their role in coordinating population-level behavior, see Waters and Bassler (2005). [@WatersBassler2005]
+
+[^squid_light]: McFall-Ngai and Ruby, "Symbiont Recognition and Subsequent Morphogenesis as Early Events in an Animal-Bacterial Mutualism," *Science* 254 (1991), 1491-1494, [doi:10.1126/science.1962208](https://doi.org/10.1126/science.1962208). [@McFallNgaiRuby1991]
+
+[^signal_calculation]: The figure solves $\partial C/\partial t = D\,\partial^2 C/\partial z^2 + \rho q - kC$ in a layer 10 µm thick, starting from zero, with $D=500$ µm$^2$/s, a cell fraction $\rho=0.1$, production $q=1$ nM/s and decay $k=10^{-4}$ s$^{-1}$. The floor is sealed. The surface is either sealed too or loses signal to flowing water by the steady mass-transfer law of Dalwadi and Pearce (their equations 5 and 6) halfway along a patch 20 µm long at a Péclet number of 100. The parameters are the authors' model estimates. The start of the flow, diffusion along the layer, and the binding of the signal are left out. [@DalwadiPearce2021; @QuorumFlowParameters]
+
+[^redfield_qs]: Redfield (2002) argued that quorum sensing may often function as "diffusion sensing" -- measuring how well secreted molecules accumulate locally -- rather than as a true census of cell number. [@Redfield2002]
+
+[^miller_quorum]: Quorum sensing is used by both Gram-negative and Gram-positive bacteria to regulate diverse activities, from virulence and competence to sporulation and biofilm formation; see Miller and Bassler (2001). [@MillerBassler2001]
 
 [^setlow_spore]: *Bacillus subtilis* endospores exhibit extreme resistance to wet heat (surviving temperatures that rapidly kill growing cells), radiation (withstanding UV and gamma rays at doses lethal to vegetative cells), and chemical assault (including oxidizers, aldehydes, and detergents); see Setlow (2006). [@Setlow2006]
 
 [^stragier_sporulation]: Sporulation in *B. subtilis* is controlled by a cascade of sigma factors controlling more than 125 genes in a temporal and spatial sequence; see Stragier and Losick (1996). [@Stragier1996]
 
-[^velicer_myxo]: Vos and Velicer (2009) found strong developmental antagonisms even among genetically similar *M. xanthus* isolates from a single centimeter-scale soil population. [@VelicerVos2009]
+[^sporulation_commitment]: Parker et al. (1996) place the point of no return soon after the uneven division. Dworkin and Losick, "Developmental Commitment in a Bacterium," *Cell* 121 (2005), 401-409, [doi:10.1016/j.cell.2005.02.032](https://doi.org/10.1016/j.cell.2005.02.032), found that neither compartment could return to growth after division, and that cells lacking two proteins, SpoIIQ and SpoIIP, could. The hours in the figure are the sampling times of Hosoya et al. (2007). The coat begins to form while the small cell is still being engulfed; see McKenney and Eichenberger (2012). Commitment does not guarantee a finished spore; see Narula et al. (2012). [@Parker1996; @DworkinLosick2005; @Hosoya2007; @McKenneyEichenberger2012; @Narula2012]
 
-[^berleman_predation]: *Myxococcus xanthus* produces a cocktail of secondary metabolites including antibiotics, bacteriolytic enzymes, and biosurfactants that collectively kill and lyse prey cells; see Berleman and Kirby (2009). [@BerlemanKirby2009]
+[^spo0a_thresholds]: Fujita, Gonzalez-Pastor, and Losick, "High- and Low-Threshold Genes in the Spo0A Regulon of *Bacillus subtilis*," *Journal of Bacteriology* 187 (2005), 1357-1368, [doi:10.1128/JB.187.4.1357-1368.2005](https://doi.org/10.1128/JB.187.4.1357-1368.2005). Table 3 and Figure 5 distinguish low-threshold Sdp regulation from high-threshold sporulation genes in PY79-derived strains. Spo0A abundance, inducible expression, reporters, and binding assays constrain the interpretation; they do not directly measure every cell's Spo0A~P or prove two attractors. [@Fujita2005]
+
+[^ellermeier_cannibalism]: González-Pastor et al. (2003) gave cannibalism its name; Ellermeier et al., "A Three-Protein Signaling Pathway Governing Immunity to a Bacterial Cannibalism Toxin," *Cell* 124 (2006), 549-559, [doi:10.1016/j.cell.2005.11.041](https://doi.org/10.1016/j.cell.2005.11.041), worked out the defense. The toxin SDP is cut out of a longer protein, SdpC; see Pérez Morales et al. (2013). These experiments set no general limit of cell density below which cannibalism does not work, and no energy balance for it. [@GonzalezPastor2003; @Ellermeier2006; @PerezMorales2013]
+
+[^sdp_immunity]: In this model from the same work the protective protein is SdpI, the watchman is the repressor SdpR, and the second brake is the repressor AbrB, whose hold is loosened by active Spo0A. Whether SdpI and SdpR touch directly was not established. [@Ellermeier2006]
+
+[^gardner_toggle]: Gardner, Cantor, and Collins, "Construction of a genetic toggle switch in *Escherichia coli*," *Nature* 403 (2000), 339-342, [doi:10.1038/35002131](https://doi.org/10.1038/35002131). Box 1 and Figure 2 set out parameter conditions; Figure 4 and pp. 340-342 report pulse/withdrawal experiments in strain JM2.300. The synthetic pTAK117 states persisted for 22 hours after inducer removal, whereas the same mutual-inhibition architecture in pIKE105 was monostable. Neither result establishes native Spo0A hysteresis or permanent memory. [@Gardner2000]
+
+[^ferrell_bistable]: James Ferrell, "Self-perpetuating states in signal transduction: positive feedback, double-negative feedback and bistability," *Current Opinion in Cell Biology* 14 (2002), 140-148, [doi:10.1016/S0955-0674(02)00314-9](https://doi.org/10.1016/S0955-0674(02)00314-9). Figure 2 (p. 141) distinguishes hysteresis from persistence after withdrawal; pp. 142-144 discuss the kinetic conditions needed for bistability. This is an explanatory review, not a native Spo0A experiment. [@Ferrell2002]
+
+[^spo0a_heterogeneity]: Chastanet et al., "Broadly heterogeneous activation of the master regulator for sporulation in *Bacillus subtilis*," *PNAS* 107 (2010), 8486-8491, [doi:10.1073/pnas.1002499107](https://doi.org/10.1073/pnas.1002499107), Figure 4, report broad, non-bimodal Spo0A-target reporter distributions after nutrient downshift. Russell et al., "Noise in a phosphorelay drives stochastic entry into sporulation in *Bacillus subtilis*," *The EMBO Journal* 36 (2017), 2856-2869, [doi:10.15252/embj.201796988](https://doi.org/10.15252/embj.201796988), Figures 2-4 and 7, follow NCIB3610-derived cells under continuously supplied microfluidic starvation conditions. Their trajectories differ from previously reported multi-cycle pulses on agarose pads. Strain, medium, history, and observation method matter; reporters are activity proxies, and these studies do not test native Spo0A hysteresis. [@Chastanet2010; @Russell2017]
 
 [^zhang_solitary]: Wenchao Zhang et al., "Dynamics of Solitary Predation by *Myxococcus xanthus* on *Escherichia coli* Observed at the Single-Cell Level," *Applied and Environmental Microbiology* 86 (2020): e02286-19, [doi:10.1128/AEM.02286-19](https://doi.org/10.1128/AEM.02286-19). The authors tracked single cells under the microscope; the percentage belongs to that experiment. [@Zhang2020Solitary]
 
-[^kaiser_fruiting]: Lee et al. (2012), Introduction, describe aggregation into mounds of approximately 100,000 cells before sporulation. Kaiser (2004) reviews the developmental signaling program. [@Lee2012CellFates; @Kaiser2004]
+[^berleman_predation]: *Myxococcus xanthus* produces a cocktail of secondary metabolites including antibiotics, bacteriolytic enzymes, and biosurfactants that collectively kill and lyse prey cells; see Berleman and Kirby (2009). [@BerlemanKirby2009]
 
-[^kaiser_c_signal]: The C-signal is a surface-associated protein that requires direct cell-cell contact and coordinates aggregation and sporulation during fruiting body development; see Kaiser (2004). [@Kaiser2004]
+[^kaiser_fruiting]: Kaiser (2004) reviews the signals that guide the cells; Lee et al. (2012), Introduction, give the figure of about 100,000 cells in a mound. The section in the figure follows the size reported by Hoiczyk et al. (2009), Figure 3, about 35 by 100 µm; cell sizes are from Bhat et al. (2014). [@Kaiser2004; @Lee2012CellFates; @Hoiczyk2009; @Bhat2014]
+
+[^ch06_lee_cell_fates]: Lee, Holkenbrink, Treuner-Lange, and Higgs, "Myxococcus xanthus Developmental Cell Fate Production," *Journal of Bacteriology* 194 (2012), 3058-3068, [doi:10.1128/JB.06756-11](https://doi.org/10.1128/JB.06756-11). In submerged cultures of strain DZ2 about 64 percent of the cells lysed between 24 and 48 hours, after an initial rise in cell number (Figure 1B). The share differs between strains and conditions. [@Lee2012CellFates]
+
+[^fiegna_mixtures]: Fiegna and Velicer, "Competitive fates of bacterial social parasites: persistence and self-induced extinction of *Myxococcus xanthus* cheaters," *Proceedings of the Royal Society B* 270 (2003), 1527-1534, [doi:10.1098/rspb.2003.2387](https://doi.org/10.1098/rspb.2003.2387). [@FiegnaVelicer2003]
+
+[^fiegna_myxo]: Fiegna, Yu, Kadam, and Velicer, "Evolution of an obligate social cheater to a superior cooperator," *Nature* 441 (2006), 310-314, [doi:10.1038/nature04677](https://doi.org/10.1038/nature04677). [@Fiegna2006]
 
 [^hamilton_kin]: Hamilton's rule (rB > C) formalizes kin selection: altruistic behavior is favored when the benefit to relatives (B), weighted by relatedness (r), exceeds the cost to the actor (C); see Hamilton (1964). [@Hamilton1964a; @Hamilton1964b]
 
@@ -230,28 +191,6 @@ One bacterium kills another, and the contents of the dead cell feed the survivor
 
 [^griffin_cooperation]: Griffin et al. (2004) showed experimentally in *Pseudomonas aeruginosa* that higher relatedness favors cooperative siderophore production, while more local competition among relatives selects against it. [@Griffin2004]
 
-[^travisano_policing]: Travisano and Velicer (2004) outline a range of hypothetical mechanisms by which microbial cheaters might be constrained. [@TravisanoVelicer2004]
+[^velicer_myxo]: Vos and Velicer (2009) found strong developmental antagonisms even among genetically similar *M. xanthus* isolates from a single centimeter-scale soil population. [@VelicerVos2009]
 
-[^miller_quorum]: Quorum sensing is used by both Gram-negative and Gram-positive bacteria to regulate diverse activities, from virulence and competence to sporulation and biofilm formation; see Miller and Bassler (2001). [@MillerBassler2001]
-
-[^nadell_biofilm]: Nadell et al. (2016) review the ecological and evolutionary dynamics of biofilm formation across bacterial taxa, emphasizing the prevalence of matrix production as a cooperative trait. [@Nadell2016]
-
-[^monod_allosteric]: The concept of allosteric regulation was formalized by Monod, Changeux, and Jacob (1963), describing how regulatory molecules binding at sites distinct from the active site can modulate enzyme activity. [@MonodChangeuxJacob1963]
-
-[^hardie_amp]: AMP-activated protein kinase (AMPK) is the master regulator of energy homeostasis in eukaryotes, activated by rising AMP/ATP ratios; see Hardie (2007). In bacteria, energy-charge sensing operates through direct AMP binding to metabolic enzymes rather than through a single master kinase. [@Hardie2007]
-
-[^stringent_response]: The stringent response, mediated by (p)ppGpp, is the primary transcriptional reprogramming mechanism bacteria use under nutrient stress. It redirects resources from growth to survival. Hauryliuk et al. (2015) provide a comprehensive review. [@Hauryliuk2015]
-
-[^redfield_qs]: Redfield (2002) argued that quorum sensing may often function as "diffusion sensing" -- measuring how well secreted molecules accumulate locally -- rather than as a true census of cell number. [@Redfield2002]
-
-[^atkinson_energy]: The "energy charge" concept, defined as ([ATP] + 0.5[ADP]) / ([ATP] + [ADP] + [AMP]), was introduced by Atkinson (1968) to describe cellular energy status; AMP is a sensitive indicator because adenylate kinase amplifies small ATP changes. [@Atkinson1968]
-
-[^crespi_comparison]: Crespi (2001) draws explicit parallels between microbial social behaviors (quorum sensing, cooperative predation, altruistic cell death) and the eusocial insects, arguing that similar selective pressures produce convergent social strategies. [@Crespi2001]
-
-[^spo0a_thresholds]: Fujita, Gonzalez-Pastor, and Losick, "High- and Low-Threshold Genes in the Spo0A Regulon of *Bacillus subtilis*," *Journal of Bacteriology* 187 (2005), 1357-1368, [doi:10.1128/JB.187.4.1357-1368.2005](https://doi.org/10.1128/JB.187.4.1357-1368.2005). Table 3 and Figure 5 distinguish low-threshold Sdp regulation from high-threshold sporulation genes in PY79-derived strains. Spo0A abundance, inducible expression, reporters, and binding assays constrain the interpretation; they do not directly measure every cell's Spo0A~P or prove two attractors. [@Fujita2005]
-
-[^spo0a_heterogeneity]: Chastanet et al., "Broadly heterogeneous activation of the master regulator for sporulation in *Bacillus subtilis*," *PNAS* 107 (2010), 8486-8491, [doi:10.1073/pnas.1002499107](https://doi.org/10.1073/pnas.1002499107), Figure 4, report broad, non-bimodal Spo0A-target reporter distributions after nutrient downshift. Russell et al., "Noise in a phosphorelay drives stochastic entry into sporulation in *Bacillus subtilis*," *The EMBO Journal* 36 (2017), 2856-2869, [doi:10.15252/embj.201796988](https://doi.org/10.15252/embj.201796988), Figures 2-4 and 7, follow NCIB3610-derived cells under continuously supplied microfluidic starvation conditions. Their trajectories differ from previously reported multi-cycle pulses on agarose pads. Strain, medium, history, and observation method matter; reporters are activity proxies, and these studies do not test native Spo0A hysteresis. [@Chastanet2010; @Russell2017]
-
-[^sporulation_commitment]: Dworkin and Losick, "Developmental Commitment in a Bacterium," *Cell* 121 (2005), 401-409, [doi:10.1016/j.cell.2005.02.032](https://doi.org/10.1016/j.cell.2005.02.032), Figures 1-4, test whether PY79-derived cells return to growth after transfer to rich medium. Compartment-specific sigma-factor activity and downstream genes constrain that return after asymmetric division. Narula et al., "Ultrasensitivity of the *Bacillus subtilis* sporulation decision," *PNAS* 109 (2012), E3513-E3522, [doi:10.1073/pnas.1213974109](https://doi.org/10.1073/pnas.1213974109), Figures 2-5, distinguish graded Spo0A response, ultrasensitive sigma-factor responses, and developmental completion in inducible-KinA and starvation experiments. Sigma-F activation alone does not guarantee a spore; sigma-E is a stronger predictor in these experiments, not an unconditional guarantee. Commitment is not proof of two stable Spo0A states. [@DworkinLosick2005; @Narula2012]
-
-[^ch06_lee_cell_fates]: Lee, Holkenbrink, Treuner-Lange, and Higgs, "Myxococcus xanthus Developmental Cell Fate Production," *Journal of Bacteriology* 194 (2012), 3058-3068, [doi:10.1128/JB.06756-11](https://doi.org/10.1128/JB.06756-11). In submerged starvation cultures of strain DZ2, Figure 1B and the Results section report about 64% lysis between 24 and 48 h, after an initial increase in cell number. The abstract and Introduction distinguish spores, lysed cells, and peripheral rods. Figures 4-5 show that deleting mazF does not significantly reduce lysis in DZ2 or DK1622; the strong effect in the DK101 background is strain-dependent. These experiments do not establish a universal death fraction or a required nutrient-transfer mechanism. [@Lee2012CellFates]
+[^nadell_biofilm]: Miller and Bassler (2001) review quorum sensing across bacteria; Nadell et al. (2016) review life in biofilms. [@MillerBassler2001; @Nadell2016]

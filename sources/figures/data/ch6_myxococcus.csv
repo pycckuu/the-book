@@ -1,0 +1,10 @@
+# Source: E. Hoiczyk et al. (2009), https://doi.org/10.1111/j.1365-2958.2009.06879.x Fig. 3E-G legend, one 48 h section, DK1622. Height ca. 35 um, diameter JUST UNDER 0.1 mm. Wiley standard terms https://onlinelibrary.wiley.com/termsAndConditions . No image reused.
+# S. Bhat et al. (2014) https://doi.org/10.1128/mBio.00939-13 Results, Physiological changes caused by TG1 and iso15:0 FA, before Fig. 3A. Approximate reference sizes for vegetative rods and spores, not measurements on the Hoiczyk section. CC BY-NC-SA 3.0 https://creativecommons.org/licenses/by-nc-sa/3.0/
+# Qualitative sources: B. Lee et al. (2012) https://doi.org/10.1128/JB.06756-11 Fig. 1B and Results (loss of cells in a separate culture), W. Zhang et al. (2020) https://doi.org/10.1128/AEM.02286-19 abstract (contact with prey). ASM, no general reuse licence assumed. New schematic, no digitisation or cell census.
+source,object,quantity,value,unit,qualifier
+Hoiczyk2009,section,age,48,h,sampling time
+Hoiczyk2009,section,height,35,µm,approximate
+Hoiczyk2009,section,width_limit,100,µm,just under this value
+Bhat2014,rod,length,7,µm,approximate
+Bhat2014,rod,width,1,µm,approximate
+Bhat2014,spore,diameter,1.8,µm,approximate

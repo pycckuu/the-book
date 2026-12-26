@@ -1,0 +1,7 @@
+# Source: S. Hosoya et al. (2007), https://doi.org/10.1128/JB.01738-06 pp. 2561-2562 Fig. 1 and "Mother cell death observed in liquid culture", strain 168. Pairs of sampling times, not durations or exact onset times. Copyright ASM, no open licence assumed.
+# Coat starts during engulfment: McKenney and Eichenberger (2012), Figs. 1-2, https://doi.org/10.1111/j.1365-2958.2011.07936.x (Wiley standard terms). No image, individual measurements or curves reproduced.
+study,strain,event,hours,origin
+Hosoya2007,168,early_sample,3,induction
+Hosoya2007,168,early_sample,6,induction
+Hosoya2007,168,late_sample,9,induction
+Hosoya2007,168,late_sample,12,induction

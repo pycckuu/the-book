@@ -17,15 +17,15 @@ LABELS = {
     "en": dict(
         titles=("Varied response", "Toxin and lysis", "Uptake and delay"),
         notes=("one genome, food runs out", "some cells release a toxin", "before commitment to spores"),
-        spo="Spo0A response", weak="weak", strong="strong", spread="a spread alone does not\nprove a two-state switch",
-        toxin="Sdp toxin", maker="toxin producer", immune="immune survivor", killed="susceptible sibling,\nkilled and lysed",
+        spo="Spo0A response", weak="weak", strong="strong", spread="follow the same cell\nfrom left to right",
+        toxin="SDP toxin", maker="toxin producer", immune="immune survivor", killed="susceptible sibling,\nkilled and lysed",
         food="released nutrients", delay="Sporulation can wait.",
         back="If food returns,\ngrowth may resume.", none="If not, spores are\nthe last resort."),
     "ru": dict(
         titles=("Разный ответ", "Токсин и лизис", "Питание и отсрочка"),
         notes=("геном один, пища на исходе", "часть клеток выделяет токсин", "до необратимого перехода"),
-        spo="Ответ Spo0A", weak="слабый", strong="сильный", spread="сам по себе разброс не\nдоказывает бистабильность",
-        toxin="токсин Sdp", maker="выделяет токсин", immune="клетка с иммунитетом", killed="восприимчивая сестра,\nубита и лизирована",
+        spo="Ответ Spo0A", weak="слабый", strong="сильный", spread="проследите за одной\nклеткой слева направо",
+        toxin="токсин SDP", maker="выделяет токсин", immune="клетка с иммунитетом", killed="восприимчивая сестра,\nубита и лизирована",
         food="питательные вещества", delay="Споры можно отложить.",
         back="Если пища вернётся, рост\nможет возобновиться.", none="Если нет, остаётся\nспорообразование."),
 }
@@ -78,7 +78,7 @@ def toxin(ax, x, y, r=1.35, z=10):
 
 
 def food(ax, x, y, r=1.15):
-    ax.add_patch(Circle((x, y), r, facecolor=FILL["so4"], edgecolor=TEXT["organic"], linewidth=0.45, zorder=9))
+    ax.add_patch(Circle((x, y), r, facecolor=mix(FILL["organic"], amount=0.35), edgecolor=TEXT["organic"], linewidth=0.45, zorder=9))
 
 
 def distance(i, x, y):
