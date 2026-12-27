@@ -235,9 +235,10 @@ $$
 The inlet is the known interval-average flux. Its dose increment is the exact overlap of $[t_n,t_{n+1})$ with $[0,T_p)$, multiplied by $\phi uC_{\mathrm{ref}}$. This handles a step crossing the feed endpoint without changing the dose. The outlet is $\phi uC_N^{n+1}$, so the saved ledger uses
 
 $$
-M^{n+1}-M^n=\Delta I_n-\Delta O_n-\Delta B_n,
-\quad \Delta O_n=\Delta t_n\phi uC_N^{n+1},
-\quad \Delta B_n=\Delta t_n kM^{n+1}.
+\begin{gathered}
+M^{n+1}-M^n=\Delta I_n-\Delta O_n-\Delta B_n,\\
+\Delta O_n=\Delta t_n\phi uC_N^{n+1},\qquad \Delta B_n=\Delta t_n kM^{n+1}.
+\end{gathered}
 $$
 
 Use these increments for readback. Trapezoidal integration of the displayed diagnostics tests a different ledger. Optional inlet component exports use a declared half-cell diagnostic trace

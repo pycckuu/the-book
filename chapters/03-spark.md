@@ -2,14 +2,6 @@
 title: "Spark"
 ---
 
-```{=latex}
-% This chapter has many figures: let them share pages with text.
-\renewcommand{\topfraction}{0.9}
-\renewcommand{\bottomfraction}{0.8}
-\renewcommand{\textfraction}{0.08}
-\renewcommand{\floatpagefraction}{0.85}
-```
-
 Imagine you find a book.
 
 Not an ordinary book: this one is written in a language you have never seen, on pages that crumble in your hands, and only a special machine can copy it. The instructions for building the machine are in the book.
@@ -147,13 +139,6 @@ And at the end we have two cells that feed each other. How close do they have to
 In Western Australia, at Strelley Pool, there is a reef 3.43 billion years old, built in thin layers. Its shape and setting suggest that microbes built it, living together.[^stromatolites] We can count the layers in the stone. We cannot tell who lived in the top one, or whom they fed.[^microbial_mats]
 
 To watch neighbors feed each other, we have to visit a community that is still alive. There are such places: a sheet of microbes on wet sand, layered like the reef, a city as thick as a coin. In the next chapter we will take it apart, one layer at a time.
-
-```{=latex}
-\renewcommand{\topfraction}{0.7}
-\renewcommand{\bottomfraction}{0.3}
-\renewcommand{\textfraction}{0.2}
-\renewcommand{\floatpagefraction}{0.5}
-```
 
 ## Takeaway
 
