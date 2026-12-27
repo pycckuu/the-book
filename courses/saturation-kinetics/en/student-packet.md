@@ -7,6 +7,8 @@ lang: en
 
 A solute disappears from a sealed bottle. On paper, give units for the amount lost per volume per second. How would you turn concentration into amount? What sign belongs on a term that removes solute? If two answers give you trouble, label a bottle with its volume and draw its contents a second later. Try again.
 
+Worked examples are in [D.1](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-units) and D.3 of Appendix D in the book.
+
 ## One curve, three experiments
 
 What was measured to draw the vertical axis? An enzyme experiment might follow product formation with a fixed amount of active enzyme. A growth experiment might follow biomass $X$ and ask for its fractional rate of increase $d\ln X/dt$. Both can give a curve that levels off.[^shape] Our third experiment follows dissolved substrate $S$ in a well-mixed liquid. We keep the capacity to consume substrate fixed.
@@ -31,6 +33,8 @@ Use synthetic inputs $K=0.1\,\mathrm{mol/m^3}$, $q_{\max}=10^{-5}\,\mathrm{mol\,
 
 Submit three rows for a reduced single-enzyme model, an empirical Monod growth curve and our bottle. Give the response, its units and one assumption needed to interpret each row. Why would a fitted hyperbola fail to distinguish these explanations?
 
+Check which volume the depletion rate refers to in [D.1](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-units).
+
 ## SK-E02. Where can you simplify? (20 points) {#sk-e02}
 
 Sketch $q$ against $S$ before opening [saturation.xlsx](../../tables/saturation.xlsx), **Rate**. Mark half capacity and derive the low and high limits. Give dimensions of $K,q_{\max},V_\ell$. At $S=K$ convert the rate to mol/s.
@@ -38,6 +42,8 @@ Sketch $q$ against $S$ before opening [saturation.xlsx](../../tables/saturation.
 Hand in your sketch and the ranges of $S/K$ where the linear and constant approximations each miss the instantaneous rate by at most 5% of the exact positive rate. Check against the sheet. Does that limit the error in a whole history? What else would you need before calling $K$ a binding affinity?
 
 For each approximation divide its excess over $q(S)$ by $q(S)$. What happens to that comparison at $S=0$?
+
+Compare the low and high concentration limits in [D.7](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-separate).
 
 ## SK-E03. What stays in the bottle? (25 points) {#sk-e03}
 
@@ -48,6 +54,8 @@ Open [saturation.xlsx](../../tables/saturation.xlsx), **Low**, **High** and **Ev
 Separate variables. Start by collecting $(K+S)/S$ with $dS$. Obtain the relation between concentration and time. Compare analytical and numerical times in seconds to 50% and 1% remaining, identifying the intervals that contain the crossings. Can $S$ reach zero in finite time for positive $K$? Does the concentrated bottle enter the 5% linear range by its own $T$?
 
 In **Events**, columns G and H bracket the numerical crossing. The independent solution finds a concentration at a given time by solving the integrated equation directly.
+
+Use your starting concentration in the integration limits in [D.7](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-separate).
 
 ## SK-E04. Can the balance close at the wrong time? (25 points) {#sk-e04}
 
@@ -61,8 +69,12 @@ Add a short comparison of 400, 200, 100, 50 and 25 s. Which checks hold at 100 s
 
 Explain the last low snapshot and the numerical 1% crossing. Extra steps to find a crossing stay outside the trajectory comparison. Snapshot rates add no steps to the balance. Why might a positive, balanced solution still need a shorter step? Keep negative values visible and physical inputs fixed.
 
+Check when to evaluate the rate for a step in [D.3](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-cell).
+
 ## SK-E05. From bottle to mat (15 points) {#sk-e05}
 
 Use your E02 limits. In about 150 words assess “A fitted depletion curve proves Monod growth, identifies the enzyme mechanism and applies to a natural mat.” Name the observable and capacity assumptions. What combination can low concentrations constrain? How much does a plateau tell you about $K$? Propose an independent measurement to distinguish explanations. Separate solving this equation correctly from testing it in a mat.
 
 Record how long each stage took. Score each part before and after revising.
+
+See which constants appear together at low concentration in [D.7](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-separate).

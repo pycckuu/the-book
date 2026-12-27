@@ -35,7 +35,7 @@ A physics‑minded, story‑driven guide to how microbes survive on tight energy
   - **Appendix A** (Energy Toolkit): Lineweaver-Burk, inhibition types, pH/temperature optima
   - **Appendix B** (Model Toolkit): diagenetic equation, transport terms, rate expressions, partial equilibrium, growth/yield/decay, software tools
   - **Appendix C** (Reaction Gallery): balanced equations, ΔG° values, and brief context for each major metabolism (aerobic respiration through radiolysis)
-  - **Appendix D** (Math Without Pain): Schrödinger equation derivation, molecular energy hierarchy, partition functions
+  - **Appendix D** (Math Without Pain): units, slopes and curvature, fluxes and cell balances, logarithms, decay, cosh at a sealed floor, separation of variables and comparison with samples. Chapter 1 links to the web note [Molecular Energy Levels](notes/molecular-energy-levels.md).
   - **Appendix E** (Dramatis Personae): One-page cards for key organisms (*Ferroplasma acidiphilum*, *D. audaxviator*, *Synechococcus*, *B. subtilis*, *M. xanthus*, *Ruthia magnifica*, *Carsonella ruddii*, *Lokiarchaeota*, *Riftia pachyptila*, *Elysia chlorotica*)
 
 ## Physics‑forward mental models (recurring)

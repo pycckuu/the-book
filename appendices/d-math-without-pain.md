@@ -1,139 +1,185 @@
 # Math Without Pain {#sec-appendix-d}
 
-This appendix collects the quantum-mechanical derivations and detailed mathematical treatments that support the main text. Readers who want the full machinery will find it here; readers who skipped the Sidebars can return to these sections when curiosity strikes.
+## How much oxygen is in a litre of mud? {#d-units}
 
-## The Schrödinger equation: from waves to energy levels
+A probe reads 100 µM of oxygen throughout the porewater of a sample. Would a litre of wet mud give us 100 µmol of dissolved oxygen?
 
-Planck introduced quantized oscillator energies in his account of thermal radiation, and Einstein proposed light quanta.[^appd-light-quanta] But the discreteness runs deeper. Particles themselves behave as waves---a fact confirmed experimentally in the 1920s[^davisson1927] and formalized by the Schrödinger equation. Electrons confined to an atom cannot have arbitrary energies, for the same reason a guitar string cannot vibrate at arbitrary frequencies: the boundary conditions select only certain standing-wave patterns, and each pattern corresponds to a specific energy. Bound systems have discrete levels; free particles can have a continuous spectrum. Quantum mechanics underlies the molecular energies and spectra used throughout this book.
+It would take a litre of *water* to give us that much. Suppose water fills the pores and occupies six tenths of the mud. Our litre contains 0.6 L of water and therefore 60 µmol of oxygen. These are practice numbers. Try each question before checking the eight answers at the end.
 
-The machinery that connects wave-particle duality to energy quantization is the Schrödinger equation. Before we motivate it, the experimental evidence that demands it.
-
-In 1924, Louis de Broglie proposed that every particle has an associated wavelength:
+Now change the units. Micro means $10^{-6}$, one divided by a million. A cubic metre holds a thousand litres.[^d-si] Put the two factors together.
 
 $$
-\lambda = \frac{h}{mv}
+100\,\mu\mathrm{M}
+=100\,\mu\mathrm{mol/L}
+=100\times10^{-6}\times10^3\,\mathrm{mol/m^3}
+=0.10\,\mathrm{mol\,m^{-3}}.
 $$
 
-Here $mv$ is the nonrelativistic momentum, with $m$ the mass and $v$ the speed. For a baseball, $\lambda$ is far smaller than an atomic nucleus and wave behavior is undetectable. For electrons accelerated through tens of volts, as in the experiment below, $\lambda$ can be comparable to atomic spacings in a crystal, making diffraction observable. Three years later, Clinton Davisson and Lester Germer at Bell Labs fired electrons at a nickel crystal and observed a diffraction pattern --- the unmistakable signature of wave interference. Electrons were not tiny billiard balls; they were also waves. The wave-particle duality that had startled physicists with light now extended to matter.
+To go back from mol/m³ to µM, multiply by 1000. Either way, $C$ refers to water. Per cubic metre of sediment we have $\hat C=\phi C=0.060$ mol/m³, where $\phi$ is the water-filled fraction. In a bottle, multiply concentration or volumetric rate by liquid volume to get moles or moles per second.
 
-Now the construction, compressed but honest. We consider one nonrelativistic particle in one dimension, with a time-independent potential $V(x)$.
+In a saturated sand column, water moves through the pores at speed $u$. Its flow per unit of the *whole* cross section is the Darcy flux $v_D=\phi u$. The water carries $\phi uC$ moles per square metre per second.
 
-**Step 1: Start from a wave.** An ideal free-particle plane wave is:
+**Try 1.** At the same reading, how much dissolved oxygen does a litre of mud hold if $\phi=0.8$?
 
-$$
-\Psi(x, t) = e^{i(kx - \omega t)}
-$$
+## Which way does oxygen go? {#d-slope}
 
-where $k$ is the wave number ($p = \hbar k$, with $\hbar = h/2\pi$) and $\omega$ the angular frequency ($E = \hbar\omega$). This wave is not normalizable over the whole line. A localized particle is represented by a normalized superposition, a wavepacket.
-
-**Step 2: Extract momentum.** Differentiate twice with respect to position:
+In another core, lower the probe 2 mm. The reading falls from 100 to 50 µM. Count depth $x$ positive downward. A millimetre is $10^{-3}$ m. The average slope is
 
 $$
-\frac{\partial^2 \Psi}{\partial x^2} = -k^2 \Psi
+\frac{\Delta C}{\Delta x}=\frac{0.050-0.100}{0.002}
+=-25\,\mathrm{mol\,m^{-4}}.
 $$
 
-For this plane wave, $p^2 \Psi = -\hbar^2 \frac{\partial^2 \Psi}{\partial x^2}$. This motivates the momentum operator $\hat p = -i\hbar\partial/\partial x$. Using that operator for general states is a quantum postulate, not a consequence of this one example.
+Bring the measurement points closer together. The slope they approach at a point on a smooth curve is its derivative. We write $C_x=\partial C/\partial x$ to say that we kept time fixed. Hold the probe still instead and $C_t$ tells how fast the reading changes with time.
 
-**Step 3: Write the energy condition.** The classical energy is $E = \frac{p^2}{2m} + V(x)$. Replacing momentum by this operator gives, for a stationary spatial state $\psi(x)$:
+Use our slope to estimate the diffusive flux. With $D_s=10^{-9}$ m²/s and $\phi=0.6$, Fick’s law gives $F=-\phi D_s C_x\approx+1.5\times10^{-8}$ mol/m²/s. The minus sign turns a fall into a downward flux. Multiply by 1000 mmol per mole and 86400 seconds per day to get 1.296 mmol/m² per day.
 
-$$
-E\,\psi = -\frac{\hbar^2}{2m}\frac{d^2 \psi}{dx^2} + V(x)\,\psi
-$$
+Over the next 2 mm the reading falls from 50 to 25 µM. The slope rises to $-12.5$ $\mathrm{mol\,m^{-4}}$. Divide the change in slope by the distance between midpoints to estimate the **second derivative**, $C_{xx}\approx12.5/0.002=6250$ $\mathrm{mol\,m^{-5}}$. Draw two downward arrows at those midpoints. With the same porosity and diffusivity, less leaves below than enters above. At steady state with diffusion alone, the difference measures net consumption inside. During startup some oxygen can also accumulate.
 
-This is the **time-independent Schrödinger equation** (TISE). Boundary conditions select the allowed energies: a discrete set for bound states, potentially a continuum for unbound states.
+**Try 2.** What if the second slope were also $-25$? Would diffusion stop?
 
-**Step 4: Add time.** For one energy eigenstate, $\Psi(x,t) = \psi(x)e^{-iEt/\hbar}$. Differentiate once with respect to time:
+## What stays in one slice? {#d-cell}
 
-$$
-i\hbar\frac{\partial \Psi}{\partial t} = E\,\Psi
-$$
+If we mixed all the porewater in a slice, would we get the reading at its centre? Imagine a separate 2 mm slice with 100 µM in the upper quarter and 50 µM in the rest. At uniform porosity the mixture gives $100/4+3(50)/4=62.5$ µM. The centre gives 50.
 
-This stationary solution, and superpositions of such solutions, satisfy the **time-dependent Schrödinger equation**:
+A numerical cell is one such slice. The first centre lies half a cell below the surface. Add each thin strip’s concentration times its thickness and divide by the cell thickness $h$. In the limit we get the cell average
 
 $$
-i\hbar\frac{\partial \Psi}{\partial t} = -\frac{\hbar^2}{2m}\frac{\partial^2 \Psi}{\partial x^2} + V\,\Psi
+\bar C=\frac1h\int_x^{x+h} C(s)\,ds.
 $$
 
-**What we sacrificed in this presentation:** a full mathematical treatment. The Schrödinger equation is a *postulate*, motivated here by plane waves and classical energy. It is tested within its domain, not a guarantee that every approximation to a real system will match experiment. Relativistic effects require further theory.[^appd-quantum-construction]
-
-**What we kept:** the connection between wavelength, energy, and allowed states. Extending the Hamiltonian to interacting electrons and nuclei provides the basis for calculating atomic and molecular energies. The one-particle equation above is the starting point, not the full molecular calculation.
-
-The probability interpretation matters too. In one dimension, $|\Psi(x,t)|^2$ is a **probability density**. The probability of finding the particle between $a$ and $b$ is $\int_a^b |\Psi(x,t)|^2\,dx$, and a normalized state obeys $\int_{-\infty}^{\infty}|\Psi(x,t)|^2\,dx=1$. The wave function predicts a distribution of measurement outcomes, rather than a classical trajectory.[^appd-probability]
-
-## How molecules store energy: the hierarchy
-
-Molecular energy is often separated into electronic, vibrational, rotational and translational contributions. For many ordinary molecular gases, a useful schematic ordering is:
+The stock per unit area is $M=\phi h\bar C$. Here $0.6\times0.002\times0.0625=0.000075$ mol/m². If the mean consumption rate is $k\bar C$ in mol/m³/s of water, the slice loses $kM$ in mol/m²/s. Its balance is
 
 $$
-\Delta E_{\text{electronic}} \gg \Delta E_{\text{vibrational}} \gg \Delta E_{\text{rotational}} \gg \Delta E_{\text{translational}}
+\frac{dM}{dt}=F(x)-F(x+h)-kM.
 $$
 
-This ordering depends on the molecule and, for translation, the size of its container. Closely spaced electronic states and soft vibrations can break the pattern.
+Divide by $h$ and shrink the slice. The flux difference per thickness approaches $-F_x$. Consumption $q=kC$ per water volume contributes $R=-\phi q$ per sediment volume. With diffusion alone and constant $\phi$ and $D_s$, $-F_x=\phi D_s C_{xx}$. The left side becomes $\phi C_t$. Cancel $\phi$ throughout to get $C_t=D_s C_{xx}-kC$. Keep it in stock and flux.
 
-### Electronic energy
+Add neighbouring balances. Each shared flux leaves one cell and enters the next, cancelling in the sum. Over time, multiply each rate by the step length. Backward Euler uses the **end** stock for loss. With 75 µmol/m² left and $k=10^{-5}$ s$^{-1}$, the loss in a 1000 s step is $1000\times10^{-5}\times75=0.75$ µmol/m². Check the stock change against input minus export minus loss. Even if the balance closes, check accuracy separately. A final rate times a step only approximates the integral of a varying rate. Power works the same way. A watt is a joule per second.
 
-Electronic states differ in the arrangement of electrons. Their gaps are often on the electron-volt scale, larger than ordinary rotational or vibrational gaps. Light can populate electronic states, as in the pigments used by photosynthesis. A many-electron state energy is not simply the energy of one orbital.
+**Try 3.** If the two face fluxes were equal throughout this step, what was the old stock?
 
-### Vibrational energy
+## Why does a bottle need a logarithm? {#d-log}
 
-Near equilibrium, a molecular vibration can be approximated by a mass on a spring. For one harmonic mode, the energy levels are:
+In the guide’s reversible $A\rightleftharpoons B$ reaction, suppose the product activity is a tenth of the reactant activity. How much does that ratio contribute to the reaction energy?
 
-$$
-E_n = \left(n + \tfrac{1}{2}\right)h\nu_{\text{vib}} \qquad n = 0, 1, 2, \ldots
-$$
+Each activity here is a concentration divided by its standard concentration. Their ratio $Q=a_B/a_A=0.1$ has no units. What power of ten gives that number? Since $10^{-1}=0.1$, $\log_{10}Q=-1$. Equal distances on a logarithmic axis mean equal factors. The natural logarithm uses $e\approx2.718$ and gives $\ln Q=(\ln 10)\log_{10}Q\approx-2.303$.
 
-The $\tfrac{1}{2}h\nu_{\text{vib}}$ term is the zero-point energy: even the ground state has a spread of displacements. Real vibrations become anharmonic away from equilibrium. Infrared-active vibrations leave absorption fingerprints of molecular structure.
+Why a logarithm? Double all the coefficients in the reaction. The ratios multiply, giving $Q^2$, while the energies add. They agree because $\ln(Q^2)=2\ln Q$. Chapter 1 gives the scale for natural logs, $RT$. Take $R\approx8.314$ J/mol/K and $T=298.15$ K. The correction $RT\ln Q$ is about $-5708$ J/mol, or $-5.71$ kJ/mol. For the full value add $\Delta_rG^\circ$, or use $RT\ln(Q/K_{\mathrm{eq}})$.
 
-### Rotational energy
+Only positive numbers have real logarithms. For a concentration ratio $y$ approaching zero from above, $y\ln y$ approaches zero even though $\ln y$ falls without bound.
 
-Molecules rotate, and the rotation is quantized. For a **linear rigid rotor**, such as a diatomic molecule with fixed bond length, the allowed energies are:
+**Try 4.** For $Q=K_{\mathrm{eq}}=4$, which vanishes, $\ln Q$ or $\ln(Q/K_{\mathrm{eq}})$?
 
-$$
-E_J = \frac{\hbar^2}{2I}J(J+1) \qquad J = 0, 1, 2, \ldots
-$$
+## When is half gone? {#d-decay}
 
-Here $I$ is the moment of inertia about an axis perpendicular to the molecular axis. Nonlinear molecules require more rotational constants. Rotational energy gaps are often much smaller than vibrational gaps, with transitions in the microwave region.[^appd-molecular-levels]
+Seal a bottle with 100 µM of oxygen. If consumption slows in proportion to what remains, how long before the reading first halves?
 
-### Translational energy
-
-Even the simple motion of a molecule through space is quantized when the molecule is confined. For a particle in a one-dimensional box of length $a$:
+For a constant $k=10^{-5}$ s$^{-1}$ the slope in time is $dC/dt=-kC$. The exponential $e^z$ is its own derivative. With $z=-kt$, the exponent changes at rate $-k$, so
 
 $$
-\varepsilon_n = \frac{n^2 h^2}{8ma^2} \qquad n = 1, 2, 3, \ldots
+C=C_0 e^{-kt},\qquad \frac{dC}{dt}=C_0 e^{-kt}(-k).
 $$
 
-For ordinary gases in macroscopic containers, the levels are so closely spaced compared with $k_BT$ that sums over them can usually be approximated by integrals. Translation then looks continuous, while the quantum framework still supplies the counting of states.
+After $1/k=100000$ s we have $100/e\approx36.8$ µM. Half was gone earlier. Take natural logs of $e^{-kt}=1/2$. Then $-kt=-\ln 2$, giving a half-life of $(\ln 2)/k\approx69315$ s. Each such interval halves what remains. In the reversible bottle the gap from equilibrium shrinks by a factor $e^{-\lambda t}$ in time $t$. Here $\lambda$ sets the rate of approach.
 
-### Thermal population and the partition function
+**Try 5.** What will the probe read after two half-lives?
 
-At room temperature (300 K), the thermal scale is $k_BT \approx 0.0259$ eV per molecule, equivalent to the molar scale $RT \approx 2.49$ kJ/mol, with $R = N_Ak_B$.[^appd-thermal-scale]
+## Why is there oxygen at a sealed floor? {#d-floor}
 
-In thermal equilibrium, level populations depend on both energy gaps and degeneracy: $p_j/p_i = (g_j/g_i)\exp[-(E_j-E_i)/(k_BT)]$, where $p_i$ is the population probability of level $i$ and $g_i$ its number of states. Large gaps suppress excited populations; they do not make them exactly zero.
+Return to mud of thickness $L$ with concentration $C_0$ held at the surface. What must vanish at the floor? The flux, and therefore the slope. Setting $C(L)=0$ would fix the concentration instead. A falling exponential $e^{-x/\ell}$ has slope $-e^{-x/\ell}/\ell$, still negative at any finite depth.
 
-For many molecular gases at 300 K, numerous translational and rotational states are populated. Many bond-stretching vibrations remain close to their ground state because $h\nu_{\text{vib}}$ exceeds $k_BT$; softer modes can be appreciably populated. Electronic excitation is usually small, with exceptions for low-lying states.[^appd-thermal-populations]
-
-In a cubic box, different combinations of quantum numbers $(n_x,n_y,n_z)$ can share one energy. This is **degeneracy**, the number of states at a given energy. It affects both thermal populations and entropy.
-
-A molecular partition function counts thermally weighted states: $q=\sum_i g_i\exp[-E_i/(k_BT)]$, with a declared energy zero. If the contributions are independent and additive, it factors as:
+Measure distance back from the floor in units of $\ell=\sqrt{D_s/k}$. Write $u=(L-x)/\ell$ just here. Take two exponentials with opposite slopes at $u=0$ and average them. This is the hyperbolic cosine. Its derivative in $u$ is the hyperbolic sine.
 
 $$
-q_{\text{total}} = q_{\text{trans}} \cdot q_{\text{rot}} \cdot q_{\text{vib}} \cdot q_{\text{elec}}
+\cosh u=\frac{e^u+e^{-u}}2,\qquad
+\sinh u=\frac{e^u-e^{-u}}2.
 $$
 
-Real molecules couple rotation, vibration and electronic structure, so this product is an approximation. Bulk thermodynamics also requires an ensemble. For $N$ identical, noninteracting molecules in the dilute classical ideal-gas limit, the canonical partition function is $Q=q^N/N!$; $q$ includes the container volume. Interacting liquids and solutions require more than this ideal-gas counting. Reaction $\Delta G$ additionally needs consistent chemical reference states, temperature and activities, as in Chapter 1. Statistical mechanics supplies the bridge, once those assumptions are stated.[^appd-partition-bridge]
+Differentiating $\sinh u$ brings back $\cosh u$. Each derivative in **depth** also brings a factor $du/dx=-1/\ell$. Set $A=C_0/\cosh(L/\ell)$ so the surface reads $C_0$. Then
 
-[^davisson1927]: Clinton Davisson and Lester Germer, "Diffraction of Electrons by a Crystal of Nickel," *Physical Review* 30 (1927): 705–740. [@Davisson1927]
+$$
+C=A\cosh u,\qquad C_x=-\frac A\ell\sinh u,\qquad
+C_{xx}=\frac A{\ell^2}\cosh u.
+$$
 
-[^appd-thermal-scale]: The molecular and molar scales are related by Avogadro's constant, $R = N_Ak_B$. The values at 300 K use the exact SI definitions of $k_B$, $N_A$ and the elementary charge for the joule-to-electronvolt conversion. [NIST, *The International System of Units (SI)*, Section 2](https://www.nist.gov/pml/special-publication-330/sp-330-section-2).
+At the floor $\sinh 0=0$ and $\cosh 0=1$. Everywhere $D_s C_{xx}=(D_s/\ell^2)C=kC$, as steady balance requires. As $k$ falls to zero both hyperbolic cosines tend to one and the profile flattens.
 
-[^appd-quantum-construction]: Franz Kärtner, *Fundamentals of Photonics: Quantum Electronics*, MIT 6.974 (2006), Chapter 4, pp. 199-201, motivates the nonrelativistic equation from plane waves and the classical Hamiltonian. [@Kaertner2006Quantum]
+Try a layer two diffusion lengths deep. With $D_s=10^{-9}$ m²/s and $k=10^{-5}$ s$^{-1}$, $\ell=\sqrt{10^{-9}/10^{-5}}$ m $=10$ mm and $L=20$ mm. At $C_0=0.10$ mol/m³ and $\phi=0.6$, evaluate the slope at zero and multiply by $-\phi D_s$.
 
-[^appd-probability]: Allan Adams, *Quantum Physics I*, MIT 8.04 (2013), lecture 3, pp. 1-5 (density, normalization and wavepackets), lecture 5, pp. 2-3 (operators and plane-wave limits), and lecture 6, pp. 1-6 (stationary states, superpositions and continuum spectra). [@Adams2013Quantum]
+$$
+F(0)=\phi D_s\frac{C_0}{\ell}\tanh(L/\ell)
+\approx5.78\times10^{-9}\,\mathrm{mol\,m^{-2}\,s^{-1}}.
+$$
 
-[^appd-molecular-levels]: Robert W. Field and Robert Guy Griffin, *Physical Chemistry II*, MIT 5.62 (2008), lecture 11, pp. 3-9: electronic, harmonic vibrational and linear rigid-rotor levels, and the approximation of uncoupled contributions. [@FieldGriffin2008StatThermo]
+Here $\tanh=\sinh/\cosh$. Use metres for the length in $C_0/\ell$. Integrating $\phi D_s C_{xx}$ from top to bottom gives $\phi D_s[C_x(L)-C_x(0)]$, the same supply.
 
-[^appd-thermal-populations]: MIT 5.62, lecture 11, pp. 1 and 3-7, and lecture 14, pp. 3-4, treat Boltzmann weights, degeneracy and the low-temperature vibrational limit. [@FieldGriffin2008StatThermo]
+Where is half left? Check the floor first. The minimum is $1/\cosh 2\approx0.266$. Lower thresholds are never reached. Half is reached above the floor. For any fraction $\eta$ between that minimum and one inclusive, multiply by $\cosh(L/\ell)$ to recover $\cosh u$. The spreadsheet function `ACOSH` gives the nonnegative $u$. Solve for depth.
 
-[^appd-partition-bridge]: MIT 5.62, lecture 11, pp. 1-2 and 9, distinguishes molecular and ensemble partition functions. [@FieldGriffin2008StatThermo] Karl K. Irikura, *Essential Statistical Thermodynamics*, adapted from *Computational Thermochemistry* (1998), explains the ideal-gas and uncoupled-mode approximations and the reference energies needed for thermochemistry. [NIST CCCBDB](https://cccbdb.nist.gov/thermox.asp).
+$$
+x=L-\ell\operatorname{acosh}\big(\eta\cosh(L/\ell)\big).
+$$
 
-[^appd-light-quanta]: Max Planck (1901), quantized oscillator energies in thermal-radiation theory, and Albert Einstein (1905), the light-quantum proposal. The opening of this appendix provides the historical context. [@Planck1901; @Einstein1905]
+At $\eta=0.5$ this gives $20-10\operatorname{acosh}(0.5\cosh 2)\approx7.55$ mm. For an instrument limit use $\eta=C_{\mathrm{det}}/C_0$.
+
+![Calculated. Depth runs down the page. Where the blue curve turns vertical, concentration stops changing with depth. The dashed exponential still carries oxygen down.](../sources/img/appd_floor.png){#fig-appd-floor}
+
+**Try 6.** Where would you find a quarter of the surface concentration?
+
+## How long will the food last? {#d-separate}
+
+Give each bottle a little more food than the last. The initial rate levels off. Will a single half-life still do?
+
+Call the food concentration $S$ and the maximum consumption rate per liquid volume $q_{\max}$. At $S=K$ the rate is half that maximum. The saturation law gives $\dot S=dS/dt=-q_{\max} S/(K+S)$. When $S$ is far below $K$, the rate is nearly $(q_{\max}/K)S$. Far above it, the rate is nearly $q_{\max}$. For relative error, subtract the exact rate from the approximation and divide by the exact rate.
+
+To cover both regimes, move everything involving $S$ to one side. While $S>0$, multiply both sides by $(K+S)/S=1+K/S$ and by $dt$. This is separation of variables.
+
+$$
+(1+K/S)\,dS=-q_{\max}\,dt.
+$$
+
+Add up both sides from the start to time $t$. On the left the bounds are $S_0$ and $S$, on the right 0 and $t$. The integral of 1 with respect to $S$ gives the change in concentration. Since $d\ln(S/S_0)/dS=1/S$, the second term gives a logarithm.
+
+$$
+S-S_0+K\ln(S/S_0)=-q_{\max}t.
+$$
+
+For a remaining fraction $f$, with $0<f<1$, put $S=fS_0$ and change signs.
+
+$$
+t_f=\frac{S_0(1-f)+K\ln(1/f)}{q_{\max}}.
+$$
+
+Start at $S_0=K=0.1$ mol/m³ with $q_{\max}=10^{-5}$ mol/m³/s. Halving takes $(0.05+0.1\ln 2)/10^{-5}\approx11931$ s. For positive $K$, reaching zero would take forever because $K\ln(1/f)$ keeps growing.
+
+Where did the food go in the calculation? Each decrease in $S$ adds as much to the tally $Z$. Multiply both by the same fixed liquid volume to check the total in moles. The rates of change of the two amounts add to zero.
+
+**Try 7.** How long does the next halving take?
+
+## How close was the prediction? {#d-compare}
+
+A bottle catches water leaving a column at constant flow. Suppose we predict 100 µM for a quarter of the collection time and 50 µM for the rest. Which prediction should we compare with the mixed sample?
+
+Weight by time in the bottle's collection window, just as we weighted by thickness in the slice. We get 62.5 µM. To ask *when the solute left*, weight intervals by the amounts exported instead. The median splits the collected amount in half. The width measures spread about the mean time, including spread within each interval.
+
+At sea, average the diffusive fractions of oxygen uptake and each station counts equally. Divide summed diffusive flux by summed uptake and stations with greater uptake count more.
+
+Suppose the sample reads 60 µM. The residual is prediction minus observation, $+2.5$ µM. Square each residual and add. Try several parameter values, then smaller steps around the lowest sum. For the root mean square error, divide the sum by the number of samples and take the square root.
+
+To report an error as a fraction, divide by the stated scale. A small absolute error can be large beside a dwindling tail. For a grid check, compare with the same reference on the same footing. If halving the spacing cuts a positive error fourfold, the observed order is $\ln 4/\ln 2=2$.
+
+**Try 8.** What is the root mean square error for residuals of $+2.5$ and $-2.5$ µM?
+
+## Answers {#d-answers .unnumbered}
+
+1. $0.8\times100=80$ µmol.
+2. The estimated curvature is zero. Both flux estimates are equal and downward.
+3. $75+0.75=75.75$ µmol/m².
+4. $\ln(Q/K_{\mathrm{eq}})=\ln 1=0$. The correction cancels the standard term.
+5. $100/4=25$ µM. There is still oxygen.
+6. Nowhere in this layer. Even the floor has more than a quarter.
+7. $(0.025+0.1\ln 2)/10^{-5}\approx9431$ s. Only the first term shrank.
+8. $\sqrt{(2.5^2+2.5^2)/2}=2.5$ µM. The mean residual would be zero.
+
+[^d-si]: NIST, *The International System of Units (SI)*, [Table 7](https://www.nist.gov/pml/special-publication-330/sp-330-section-3) and [Table 8](https://www.nist.gov/pml/special-publication-330/sp-330-section-4), prefixes, litre and day. [@NISTSP330]

@@ -82,21 +82,28 @@ def main():
         heading = f'# Приложение {letter}. {title} {{#sec-appendix-{letter.lower()}-ru .unnumbered}}\n\n'
         text = re.sub(r'^title:.*\n', '', text, count=1, flags=re.MULTILINE)
         text = text.replace('---\n\n', '---\n\n' + heading, 1)
-        if letter in ('A', 'B'):
-            # Number the sections of Appendices A and B in the Russian book.
-            for number, heading in enumerate(re.findall(r'^## .+$', text, re.MULTILINE), 1):
+        if letter in ('A', 'B', 'D'):
+            # Retain section numbers in print, leaving the answers unnumbered.
+            headings = re.findall(r'^## .+$', text, re.MULTILINE)
+            for number, heading in enumerate((h for h in headings if '.unnumbered' not in h), 1):
                 text = text.replace(heading, f'## {letter}.{number} {heading[3:]}', 1)
         # Give each unnumbered PDF heading its own TOC destination.
         text = re.sub(r'^(#{2,6}) (.+)$',
                       r'\1 `\\texorpdfstring{\\protect\\phantomsection}{}`{=latex}\2 {.unnumbered}', text, flags=re.MULTILINE)
         text = re.sub(r'(\{#[^}\n]+)\} \{\.unnumbered\}', r'\1 .unnumbered}', text)
+        if letter == 'D':
+            text = text.replace(' .unnumbered .unnumbered}', ' .unnumbered}')
+            # The unnumbered appendices otherwise inherit Chapter 10's figure counter.
+            def floor_figure(match):
+                caption, image = match.groups()
+                return ('```{=latex}\n\\noindent\\begin{minipage}{\\linewidth}\n```\n\n'
+                        f'![{caption}]({image})  \n**Рисунок D.1.** {caption}\n\n'
+                        '```{=latex}\n\\end{minipage}\n```')
+            text = re.sub(r'^!\[([^\n]+)\]\(([^)]+)\)\{#fig-appd-floor\}$',
+                          floor_figure, text, flags=re.MULTILINE)
         if letter == 'B':
             text = text.replace('{#advection-dispersion-and-parent-loss} {.unnumbered}',
                                 '{#advection-dispersion-and-parent-loss .unnumbered}')
-        if letter == 'D':
-            # Keep the closing explanation with its source note instead of a one-line final page.
-            text = re.sub(r'(Реальные молекулы[^\n]+\[\^appd-partition-bridge\])',
-                          r'```{=latex}\n\\begin{samepage}\n```\n\n\1\n\n```{=latex}\n\\end{samepage}\n```', text)
         appendix_source.write_text(text, encoding='utf-8')
     # PDF and EPUB readers follow links to appendices inside the same file.
     for name in chapters + epilogue:

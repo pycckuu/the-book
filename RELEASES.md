@@ -26,10 +26,12 @@ done
 python3 scripts/build-release-translations.py --output _book_site
 ```
 
-The Russian site has the same page addresses under `ru/`. Its builder takes the chapter list and options from `_quarto.yml` and fails when a page has no Russian version. The last command fails on any broken local link:
+Add the English web note after rendering the Book. The Russian site builder stages the translated chapters under `ru/` and adds the Russian note. The notes have their own bibliographies and appear only on the sites. Check the completed tree, including downloads, before publishing.
 
 ```sh
+python3 scripts/build-energy-note.py --lang en --output _book_site
 python3 scripts/build-site-ru.py --output _book_site/ru
+python3 scripts/check-appendix-d.py _book_site
 python3 scripts/check-site.py _book_site
 ```
 

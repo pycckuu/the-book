@@ -22,19 +22,23 @@ def main():
     stage = output / 'project'
     chapter = 'translations/ru/chapters/01-budget-of-the-universe.md'
     files = [chapter, 'sources/bibliograph.bib',
-             'appendices/d-math-without-pain.md',
+             'translations/ru/img/ch1_two_pores.png', 'translations/ru/img/ch1_activation_barrier.png',
              'filters/companion-links.lua', 'translations/ru/chapter-callouts.lua']
     for name in files:
         target = stage / name
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(repo / name, target)
+    # This preview has no local appendices.
+    source = stage / chapter
+    source.write_text(source.read_text(encoding='utf-8').replace(
+        '../appendices/a-energy-toolkit.md', 'https://pycckuu.github.io/the-book/ru/appendices/a-energy-toolkit.html'),
+        encoding='utf-8')
     (stage / 'index.md').write_text(
         '# Частичная русская редакция {.unnumbered}\n\n'
-        'Здесь представлена глава «Бюджет Вселенной». Остальные главы книги '
-        'пока доступны на английском.\n', encoding='utf-8')
+        'В эту сборку входит только первая глава «Бюджет Вселенной». '
+        'Приложение A и заметка об уровнях энергии молекул откроются на сайте книги.\n', encoding='utf-8')
     config = {
-        'project': {'type': 'book', 'output-dir': '_book', 'resources': [
-            'appendices/d-math-without-pain.md']},
+        'project': {'type': 'book', 'output-dir': '_book'},
         'book': {'title': 'Невидимые архитекторы: Бюджет Вселенной',
                  'author': 'Igor Markelov', 'output-file': 'the-invisible-architects-chapter01-ru',
                  'chapters': ['index.md', chapter]},

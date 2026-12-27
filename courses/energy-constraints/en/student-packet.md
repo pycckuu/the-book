@@ -7,6 +7,8 @@ lang: en
 
 In $10^{-3}\,\mathrm{m^3}$ of liquid a solute has concentration $0.8\,\mathrm{mol/m^3}$. Find the amount. How does a rate differ from its integral? Why would a logarithm of a dimensional concentration or of zero cause trouble? If two answers are uncertain, write the units at every step and try taking the logarithm of a ratio of two positive concentrations.
 
+For logarithms see [D.4](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-log) in Appendix D of the book, for units D.1.
+
 ## A reaction that can run both ways
 
 Suppose you could count every conversion from $A$ to $B$ and back. Could those counts keep growing after the concentrations stopped changing? Write your prediction.
@@ -56,6 +58,8 @@ Submit the activities and $Q$ for the first case. Use $Q/K_{\mathrm{eq}}$ to inf
 
 Rewrite the same process as $2A\rightleftharpoons2B$. Show how $Q,K_{\mathrm{eq}}$, energy per reaction and rate of progress change. Check physical power. Does the new notation imply a second-order mechanism? Why must a transformed standard energy $\Delta_rG^{\circ\prime}$ go with its own $Q'$ and reservoir conditions?
 
+See what doubling the reaction coefficients does to the logarithm in [D.4](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-log).
+
 ## ENERGY-E02. Count the exchanges (20 points) {#energy-e02}
 
 After E01, use the initial rates below in the same order, in $\mathrm{mol\,m^{-3}\,s^{-1}}$. The last net value retains the rounding of the calculation.
@@ -67,6 +71,8 @@ After E01, use the initial rates below in the same order, in $\mathrm{mol\,m^{-3
 | 1.6e-5 | 1.6e-5 | -3.39e-21 |
 
 Hand in a sign table and explanation. Compare $\Xi_\pm=V_\ell\int r_\pm dt$ with $\xi=\Xi_+-\Xi_-$. Track both inventories in forward and reverse relaxation. At equilibrium, what do the counters, net conversion and capacity to do work tell you? Use the exact solution to change $\lambda$ symbolically at fixed $K_{\mathrm{eq}}$. What could stationary concentrations alone establish?
+
+In [D.5](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-decay), find the quantity that halves in a reversible reaction.
 
 ## ENERGY-E03. A finite supply (20 points) {#energy-e03}
 
@@ -84,6 +90,8 @@ Interpret these rounded values for the first start. Give meanings and units for 
 | 0 | 0.800 | 0.200 | 2.06 | 0.000412 |
 | 100 | 0.794 | 0.206 | 2.02 | 0.000403 |
 | 200 | 0.788 | 0.212 | 1.98 | 0.000394 |
+
+For the difference between joules and watts, compare a quantity with its rate of change in [D.3](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-cell).
 
 ## ENERGY-E04. Check two steps (30 points) {#energy-e04}
 
@@ -114,6 +122,8 @@ Now judge maximum $c_B$ errors across 401 times from 0 to 80000 s. The limit aft
 | 50 | 0.000551 | 0.000918 |
 | 25 | 0.000276 | 0.000459 |
 
+Check the endpoint and the step length against [D.3](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-cell).
+
 ## ENERGY-E05. When one form is missing (15 points) {#energy-e05}
 
 Use these separate coarse steps, with concentrations in $\mathrm{mol/m^3}$. Annotate $Q,\Delta_rG,P_{\mathrm{diss}},G_{\mathrm{ex}}$ at each start as zero, finite nonzero or undefined or nonfinite. Explain the first positive-time rows. For the empty vessel include both amounts and $D$. There is no interval before zero. Never insert a small concentration or turn a missing value into zero.
@@ -127,3 +137,5 @@ Use these separate coarse steps, with concentrations in $\mathrm{mol/m^3}$. Anno
 | 0 | 0 | 0 | 0 |
 
 In 120 to 180 words critique “Equilibrium concentrations measure exchange, determine the rate scale and tell us how much energy a cell can use.” Name a tracer or exchange measurement. Distinguish testing the calculation from testing a biological claim and identify the limits of this uncoupled reaction.
+
+Compare the logarithm with the whole product near zero in [D.4](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-log).
