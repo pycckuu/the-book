@@ -1,6 +1,6 @@
 # Running a session
 
-Ask everyone to draw the system before opening a file. Have each student save a prediction, then compare drawings in pairs. Ask which measurement would decide between two different drawings. Reconstruct the coloured example together. Leave the next line to each student. Close with one correction and the evidence that prompted it. In oxygen, collect the independent E07 memo before discussing the key.
+Ask everyone to draw the system before opening a file. Have each student save a prediction, then compare drawings in pairs. Ask which measurement would decide between two different drawings. Reconstruct the colored example together. Leave the next line to each student. Close with one correction and the evidence that prompted it. In oxygen, collect the independent E07 memo before discussing the key.
 
 Use these estimates in minutes. Session times follow the exercises in order. Each includes a 10-minute break after E03. If two entry answers are uncertain, use the extra time to work through one conversion and a drawing, then repeat the check.
 
@@ -52,7 +52,7 @@ Aim to identify the observable behind a curve. Check volume, rate and sign, the 
 |---|---|---:|
 | SK-E01 | Response 6, mechanism and empirical curve 6, capacity 3 | 15 |
 | SK-E02 | Curve 5, limits 6, units 6, meaning of K 3 | 20 |
-| SK-E03 | Signed balance 9, sums 6, predictions 7, scope 3 | 25 |
+| SK-E03 | Signed balance 9, times 6, predictions 7, scope 3 | 25 |
 | SK-E04 | Steps 8, reference 7, refinement 6, positivity and failures 4 | 25 |
 | SK-E05 | Mechanism and growth 5, parameters 5, observation 3, field test 2 | 15 |
 

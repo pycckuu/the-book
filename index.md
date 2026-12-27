@@ -14,7 +14,7 @@ They are too small to see, too numerous to count and too ancient to fully trace.
 
 [Start with Chapter 1](chapters/01-budget-of-the-universe.md){.btn .btn-primary}
 
-Read offline in [PDF](the-invisible-architects.pdf) or [EPUB](the-invisible-architects.epub). For the exercises, download [Modeling](modeling-en.pdf).
+Read offline in [PDF](the-invisible-architects.pdf) or [EPUB](the-invisible-architects.epub). For the exercises, open [Modeling: files and answers](workbook.html).
 :::
 
 ![](sources/img/cover.png){.front-cover alt="Cover: layers of mud, each in its own color, full of cells"}
@@ -45,6 +45,6 @@ Throughout, *Sidebar* callouts offer the mathematical machinery for readers who 
 
 This book is meant to be read straight through as narrative first. It can also be used as a technical companion, but the appendices and sidebars are there so the main text does not have to behave like a textbook every time it wants to be precise.
 
-How far does oxygen reach into the mud? Start with a sketch in [Modeling](https://pycckuu.github.io/the-book/modeling-en.pdf). Then follow a pulse through a column, watch a substrate disappear and work out how much energy a reaction leaves available. Write down what you expect before opening each table. After your first attempt, compare it with the worked answers at the back.
+How far does oxygen reach into the mud? Start with a sketch in the workbook, [Modeling](https://pycckuu.github.io/the-book/workbook.html). Then follow a pulse through a column, watch a substrate disappear and work out how much energy a reaction leaves available. Write down what you expect before opening each table. After your first attempt, compare it with the worked answers at the back.
 
 My hope is simple: that by the last page, you will look at the ground beneath your feet and see not dirt, but a reactor. Not silence, but metabolism. Not emptiness, but the invisible architects, still at work.

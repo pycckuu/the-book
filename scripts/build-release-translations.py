@@ -10,7 +10,7 @@ import tempfile
 
 
 def downloads(repo):
-    for stem in ('oxygen', 'pulse', 'saturation', 'energy'):
+    for stem in ('oxygen', 'pulse', 'saturation', 'energy', 'first-bottle', 'problems'):
         yield repo / f'courses/tables/{stem}.xlsx'
     for name in ('summary.csv', 'outlet-and-cells.csv'):
         yield repo / 'courses/modeling-guide/feed-pause' / name

@@ -135,7 +135,7 @@ Sharing equally, how many seconds a day could each cell afford at each end of th
 
 Counts and estimates from [Lin et al. 2006, p. 482](https://doi.org/10.1126/science.1127376) using [culture data](https://doi.org/10.1007/BF00402310).[^turnover9]
 
-[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch9_drops.csv) · [Modeling (PDF), answer to Chapter 9](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-09)
+[Table (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch9_drops.csv) · [Answer to Chapter 9](https://pycckuu.github.io/the-book/workbook.html#answer-09), also in [*Modeling* (PDF)](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-09)
 
 [^lin2006]: Li-Hung Lin et al., "Long-Term Sustainability of a High-Energy, Low-Diversity Crustal Biome," *Science* 314 (2006): 479 to 482, [doi:10.1126/science.1127376](https://doi.org/10.1126/science.1127376). Table 1 identifies the 2002 water samples; p. 481 and Table 2 cover community composition, fluid-age interpretations, and reaction energetics; p. 482 gives mineral-source interpretations and the conditional 45-to-300-year turnover estimate. The isotopes of light hydrocarbons fit a geological origin. Lin's proposed supply of hydrogen and sulfate could support life without a contribution from photosynthesis. How much of the remaining organic matter was also of geological origin is unclear. [@Lin2006]
 

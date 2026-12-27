@@ -129,7 +129,7 @@ How much could each get per mole if their returns were equal?
 
 Model at 37 °C and pH 6.9. Acetate and propionate concentrations are equal. CO$_2$ and methane are each at 1 atm. [Scholten and Conrad 2000](https://doi.org/10.1128/AEM.66.7.2934-2942.2000), [Westerholm et al. 2022](https://doi.org/10.1093/femsre/fuab057).[^hydrogen_window]
 
-[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch7_hydrogen.csv) · [Modeling (PDF), answer to Chapter 7](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-07)
+[Table (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch7_hydrogen.csv) · [Answer to Chapter 7](https://pycckuu.github.io/the-book/workbook.html#answer-07), also in [*Modeling* (PDF)](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-07)
 
 [^leucine_exit]: The exit of leucine and other essential amino acids from lysosomes through the protein SLC38A9 was shown by Wyant et al. (2017). The mean pH values in the figure are from Shi et al. (2020), text to Fig. 6a (lysosome); Yong et al. (2022), Fig. 3b (cytosol); and Llopis et al. (1998), p. 6805 (matrix at rest, middle and late Golgi). [@Wyant2017; @Shi2020Lysosome; @Yong2022; @Llopis1998]
 

@@ -151,7 +151,7 @@ lang: ru
 
 [Срез](https://doi.org/10.1111/j.1365-2958.2009.06879.x), [размеры клеток](https://doi.org/10.1128/mBio.00939-13) и [оценка числа клеток](https://doi.org/10.1128/JB.06756-11).[^kaiser_fruiting]
 
-[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch6_myxococcus.csv) · [«Моделирование» (PDF), ответ к главе 6](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-06)
+[Таблица (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch6_myxococcus.csv) · [Ответ к главе 6](https://pycckuu.github.io/the-book/ru/workbook.html#answer-06), также [в тетради (PDF)](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-06)
 
 [^social_evolution]: Обзор теории социальной эволюции применительно к микроорганизмам, включая кооперацию, альтруизм и общественные блага, см. West et al. (2006). [@West2006]
 

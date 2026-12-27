@@ -303,8 +303,12 @@ class TwoVolumeRelease(unittest.TestCase):
                 everything = '\n'.join((stage / p).read_text() for p in readings)
                 self.assertEqual(set(config['project']['resources']),
                                  {str(p.relative_to(repo)) for p in release.downloads(repo)})
+                files = (repo / f'courses/files-{lang}.md').read_text()
                 for file in config['project']['resources']:
-                    self.assertIn(modeling.SITE + file, everything if 'feed-pause' in file else student)
+                    if not file.endswith('problems.xlsx'):  # Linked from the chapters.
+                        self.assertIn(modeling.SITE + file, everything if 'feed-pause' in file else student)
+                    if 'feed-pause' not in file:
+                        self.assertIn(f'{"../" if lang == "ru" else ""}{file})', files)
                     self.assertEqual((stage / file).read_bytes(), (repo / file).read_bytes())
                 for name in readings:
                     self.assertTrue((stage / name).is_file(), name)
@@ -331,7 +335,10 @@ class TwoVolumeRelease(unittest.TestCase):
                 self.assertEqual(sum(map(int, re.findall(r'^\d\. \*\*.*?(\d+)\.\*\*',
                                                          (stage / teacher[-1]).read_text(), re.M))), 100)
                 chapter = repo / ('translations/ru' if lang == 'ru' else '') / 'chapters/10-the-water-planet.md'
-                self.assertIn(modeling.SOURCE + 'blob/main/' + tasks[-1], chapter.read_text())
+                page = modeling.SITE + ('ru/' if lang == 'ru' else '') + 'workbook.html'
+                self.assertIn(page + '#final-assignment', chapter.read_text())
+                self.assertIn('{#final-assignment}', files)
+                self.assertIn(page, (stage / 'index.md').read_text())
                 for image in figures:
                     self.assertTrue((guide.parent / image).is_file(), image)
                 self.assertFalse(any(stage.rglob('*pilot-protocol*')))

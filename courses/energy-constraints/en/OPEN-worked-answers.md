@@ -57,10 +57,8 @@ At 200 s both errors shrink when we halve the step from 100 to 50 s. Across all 
 
 Divide the largest material residual by $0.001$ mol to get about $2.71\times10^{-17}$. The last digits may differ with the order of arithmetic.
 
-One separate check illustrates why actual duration matters. To end at $83333\frac{1}{3}$ s with a nominal step of 400 s takes 208 full steps and one of $133\frac{1}{3}$ s. The two one-species starts in E05 instead use two full steps of 100000 s each.
-
 ## ENERGY-E05 (15 points) {#energy-answer-e05}
 
-With only $A$, $Q=0$. With only $B$ its denominator vanishes. Neither start gives a finite $\Delta_rG$ or power. Both have finite availability because $c\ln c$ tends to zero. At 100000 s all four quantities are finite for both nonempty runs. The empty system has zero amounts, rates, $G_{\mathrm{ex}}$ and $D$. Its quotient, reaction energy and power are undefined. A missing initial interval has no energy increment.
+With only $A$, $Q=0$. With only $B$ its denominator vanishes. Neither start gives a finite $\Delta_rG$ or power. Both have finite availability because $c\ln c$ tends to zero. At 100000 s all four quantities are finite for both nonempty runs. The empty system has zero amounts, rates, $G_{\mathrm{ex}}$ and $D$. Its quotient and reaction energy are undefined, and so is the power computed from them. Zero power also earns the mark if you say you took it as a limit in which both forms vanish at a fixed ratio. A missing initial interval has no energy increment.
 
 Suppose two bottles have the same concentrations at equilibrium. Scale both rate constants in just one bottle by the same factor. The equilibrium ratio stays the same, yet relaxation and both one-way rates change by that factor. A label introduced into one form could reveal exchange while total concentrations stay constant. We would need measurements over time to compare those rates. The energy available on the way to equilibrium sets an upper bound on reversible work. In this calculation there is no coupling to ATP synthesis or any other way to store that work. Agreement with the exponential checks our calculation for the chosen law. Testing a cellular yield would require a coupled reaction and independent measurements of what the cells actually conserved.

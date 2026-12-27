@@ -72,7 +72,8 @@ def prepare(repo, stage, english):
             'twitter-card': {**book['twitter-card'], 'image': book['site-url'] + 'ru/' + CARD}}
     for name in ['render', 'downloads']:  # The Russian PDF and EPUB lie next to the English ones.
         site.pop(name, None)
-    site['sidebar'] = {'tools': [{'icon': 'download', 'text': 'Скачать', 'menu': [
+    site['sidebar'] = {'tools': [{'icon': 'table', 'text': 'Моделирование: файлы и ответы',
+                                  'href': book['site-url'] + 'ru/workbook.html'}, {'icon': 'download', 'text': 'Скачать', 'menu': [
         {'text': f'Скачать {kind.upper()}', 'href': f'../{site["output-file"]}.{kind}'} for kind in book['downloads']]}]}
     return {'project': {'type': 'book', 'output-dir': '_book', 'resources': [CARD]}, 'book': site, 'lang': 'ru',
             'execute': {'enabled': False}, 'filters': english['filters'],
@@ -97,7 +98,7 @@ def main():
         config = prepare(repo, stage, english)
         (stage / '_quarto.yml').write_text(json.dumps(config, ensure_ascii=False, indent=2), encoding='utf-8')
         subprocess.run([args.quarto, 'render', '--to', 'html'], cwd=stage, check=True)
-        subprocess.run([sys.executable, str(repo / 'scripts/build-energy-note.py'), '--lang', 'ru',
+        subprocess.run([sys.executable, str(repo / 'scripts/build-web-pages.py'), '--lang', 'ru',
                         '--output', str(stage / '_book'), '--quarto', args.quarto], check=True)
         shutil.copytree(stage / '_book', args.output)
 

@@ -49,13 +49,15 @@ Compare the low and high concentration limits in [D.7](https://pycckuu.github.io
 
 Draw the closed inventory and derive $\dot M$, $\dot B$ and $M+B=M_0$. What exactly does this count? Predict the histories of rate and fraction remaining for both starts. Save both predictions.
 
-Open [saturation.xlsx](../../tables/saturation.xlsx), **Low**, **High** and **Events**. Submit the drawing, derivation and a plot of $S/S_0$ against time for each start. Use separate time axes or label $t/T$ with each bottle's own $T$, the analytical time to 1% remaining. Interpret $q/q_{\max}$ along each curve.
+Now separate variables. Until you have the times, leave D.7 and the sheets **Low**, **High** and **Events** closed. Start by collecting $(K+S)/S$ with $dS$. Obtain the relation between concentration and time. From it find the times in seconds to 50% and 1% remaining in each bottle.
 
-Separate variables. Start by collecting $(K+S)/S$ with $dS$. Obtain the relation between concentration and time. Compare analytical and numerical times in seconds to 50% and 1% remaining, identifying the intervals that contain the crossings. Can $S$ reach zero in finite time for positive $K$? Does the concentrated bottle enter the 5% linear range by its own $T$?
+Open [saturation.xlsx](../../tables/saturation.xlsx), **Low**, **High** and **Events**. Submit the drawing, derivation and a plot of $S/S_0$ against time for each start. Use separate time axes or label $t/T$ with each bottle's own $T$, your time to 1% remaining. Interpret $q/q_{\max}$ along each curve.
+
+Compare your times with the numerical ones and identify the intervals that contain the crossings. Can $S$ reach zero in finite time for positive $K$? Does the concentrated bottle enter the 5% linear range by its own $T$?
 
 In **Events**, columns G and H bracket the numerical crossing. The independent solution finds a concentration at a given time by solving the integrated equation directly.
 
-Use your starting concentration in the integration limits in [D.7](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-separate).
+For a check on your integral, see the same steps with another starting concentration in [D.7](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-separate).
 
 ## SK-E04. Can the balance close at the wrong time? (25 points) {#sk-e04}
 
@@ -65,7 +67,7 @@ Submit the first two consecutive low steps only. Reconstruct the example, then c
 
 In **Steps**, check E5:K5 and finish E6:K6. Calculate total consumption from the increments so that the comparison with the remaining amount is independent.
 
-Add a short comparison of 400, 200, 100, 50 and 25 s. Which checks hold at 100 s and which fail on coarser steps? Compare linearly interpolated concentrations against the independent solution at the same 401 times. Distinguish errors divided by $S_0$ from those divided by the shrinking reference. Use limits of 0.5% of $S_0$ for trajectory errors and 1% of reference time for events. When you halve the step, allow a change of 0.25% of $S_0$ in concentration and 0.5% in threshold times. On **Check**, compare I to K with the event limit. Column H and columns L to N compare a step with half that step. All these differences are fractions. Check positivity and balance separately. Leave missing comparisons blank.
+Add a short comparison of 400, 200, 100, 50 and 25 s. Which checks hold at 100 s and which fail on coarser steps? Every number you need is on **Check**. Recompute one of them. For 100 s take the largest absolute difference between columns S and S ref over the 401 rows of **Low**, divide it by $S_0$ and compare with cell C7 on **Check**. Distinguish errors divided by $S_0$ from those divided by the shrinking reference. Use limits of 0.5% of $S_0$ for trajectory errors and 1% of reference time for events. When you halve the step, allow a change of 0.25% of $S_0$ in concentration and 0.5% in threshold times. On **Check**, compare I to K with the event limit. Column H and columns L to N compare a step with half that step. All these differences are fractions. Check positivity and balance separately. Leave missing comparisons blank.
 
 Explain the last low snapshot and the numerical 1% crossing. Extra steps to find a crossing stay outside the trajectory comparison. Snapshot rates add no steps to the balance. Why might a positive, balanced solution still need a shorter step? Keep negative values visible and physical inputs fixed.
 

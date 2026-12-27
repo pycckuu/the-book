@@ -7,7 +7,7 @@ Each release contains two volumes per language, each in PDF and EPUB:
 | Book | `the-invisible-architects` | `the-invisible-architects-ru` | Chapters 1-10, Epilogue, Appendices A-E |
 | Modeling | `modeling-en` | `modeling-ru` | Four modules, an optional station comparison, a final assignment, worked answers, graph examples and teaching notes |
 
-The eight documents and their SHA256 values appear in `translation-assets.json`. The [four spreadsheets](courses/tables/) and the tables of the [final assignment](courses/final-assignment/) and of [its model](courses/modeling-guide/feed-pause/) are site resources. For offline work use these folders from the matching release source archive. The models, full data, curricula, verification records and pilot plans remain in the repository. Local module and guide builds are previews.
+The eight documents and their SHA256 values appear in `translation-assets.json`. The [spreadsheets](courses/tables/) and the tables of the [final assignment](courses/final-assignment/) and of [its model](courses/modeling-guide/feed-pause/) are site resources. For offline work use these folders from the matching release source archive. The models, full data, curricula, verification records and pilot plans remain in the repository. Local module and guide builds are previews.
 
 ## Build
 
@@ -26,10 +26,10 @@ done
 python3 scripts/build-release-translations.py --output _book_site
 ```
 
-Add the English web note after rendering the Book. The Russian site builder stages the translated chapters under `ru/` and adds the Russian note. The notes have their own bibliographies and appear only on the sites. Check the completed tree, including downloads, before publishing.
+Add the English web pages after rendering the Book: the note on energy levels and `workbook.html`, which lists the workbook files and the answers to the chapter problems. The Russian site builder stages the translated chapters under `ru/` and adds the same two pages in Russian. They appear only on the sites. Check the completed tree, including downloads, before publishing.
 
 ```sh
-python3 scripts/build-energy-note.py --lang en --output _book_site
+python3 scripts/build-web-pages.py --lang en --output _book_site
 python3 scripts/build-site-ru.py --output _book_site/ru
 python3 scripts/check-appendix-d.py _book_site
 python3 scripts/check-site.py _book_site

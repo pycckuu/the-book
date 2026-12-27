@@ -130,7 +130,7 @@ lang: ru
 
 Расчёт при 37 °C и pH 6.9. Концентрации ацетата и пропионата равны. На CO$_2$ и метан приходится по 1 atm. [Scholten и Conrad 2000](https://doi.org/10.1128/AEM.66.7.2934-2942.2000), [Westerholm и др. 2022](https://doi.org/10.1093/femsre/fuab057).[^hydrogen_window]
 
-[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch7_hydrogen.csv) · [«Моделирование» (PDF), ответ к главе 7](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-07)
+[Таблица (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch7_hydrogen.csv) · [Ответ к главе 7](https://pycckuu.github.io/the-book/ru/workbook.html#answer-07), также [в тетради (PDF)](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-07)
 
 [^leucine_exit]: Выход лейцина и других незаменимых аминокислот из лизосом через белок SLC38A9 показали Wyant et al. (2017). Средние значения pH на рисунке взяты из работ Shi et al. (2020), текст к рис. 6a (лизосома); Yong et al. (2022), рис. 3b (цитозоль); Llopis et al. (1998), с. 6805 (матрикс в покое, средние и поздние отделы аппарата Гольджи). [@Wyant2017; @Shi2020Lysosome; @Yong2022; @Llopis1998]
 

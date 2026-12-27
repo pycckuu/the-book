@@ -33,3 +33,7 @@ span.math.display { display: block; max-width: 100%; overflow-x: auto; overflow-
 
 /* On a phone, links land below the fixed header. */
 @media (max-width: 991.98px) { html { scroll-padding-top: 5.5rem; } }
+
+/* Answers to the chapter problems open one at a time. */
+.answer { margin: 0.6rem 0; padding: 0 1rem; border: 1px solid #c9cdd0; border-radius: 0.4rem; }
+.answer > summary { padding: 0.7rem 0; color: #1d6699; font-weight: 600; cursor: pointer; }

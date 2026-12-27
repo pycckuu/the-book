@@ -209,7 +209,7 @@ $$2\,\text{H}_2\text{O}(g) \xrightarrow{\text{УФ}} 2\,\text{H}_2(g) + \text{O}
 
 Сводка измерений [Ge 2026](https://doi.org/10.5281/zenodo.25382213). Значения для цирконов из мантии по [Valley и др. 2005](https://doi.org/10.1007/s00410-005-0025-8).[^ch02_zircon_data]
 
-[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch2_zircon_oxygen.csv) · [«Моделирование» (PDF), ответ к главе 2](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-02)
+[Таблица (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch2_zircon_oxygen.csv) · [Ответ к главе 2](https://pycckuu.github.io/the-book/ru/workbook.html#answer-02), также [в тетради (PDF)](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-02)
 
 [^wilde2001_hadean]: Simon A. Wilde et al., "Evidence from Detrital Zircons for the Existence of Continental Crust and Oceans on the Earth 4.4 Gyr Ago," *Nature* 409 (2001): 175--178. [@Wilde2001]
 

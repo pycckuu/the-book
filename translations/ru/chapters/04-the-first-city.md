@@ -188,7 +188,7 @@ $$
 
 Глубины приближённые. Измерения [Pierson и др. 1990, табл. 1](https://doi.org/10.1128/aem.56.8.2327-2340.1990).[^spectral_niche]
 
-[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch4_mat_light.csv) · [«Моделирование» (PDF), ответ к главе 4](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-04)
+[Таблица (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch4_mat_light.csv) · [Ответ к главе 4](https://pycckuu.github.io/the-book/ru/workbook.html#answer-04), также [в тетради (PDF)](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-04)
 
 [^spectral_niche]: Beverly K. Pierson, Vicki M. Sands, and Judith L. Frederick, "Spectral Irradiance and Distribution of Pigments in a Highly Layered Marine Microbial Mat," *Applied and Environmental Microbiology* 56 (1990): 2327--2340, [DOI:10.1128/aem.56.8.2327-2340.1990](https://doi.org/10.1128/aem.56.8.2327-2340.1990). Глубины взяты из таблицы 1, полосы поглощения и расположение клеток со с. 2339, пик при 748 nm с рисунка 9. [@Pierson1990]
 

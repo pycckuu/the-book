@@ -1,6 +1,6 @@
 # Final assignment. The first bottle
 
-Water flows up through sediment colonised by *Pseudomonas putida* F1. On day 3 the researchers stop adding toluene. Oxygenated water keeps flowing for 130 days. On day 133 they put the toluene back.[^column]
+Water flows up through sediment colonized by *Pseudomonas putida* F1. On day 3 the researchers stop adding toluene. Oxygenated water keeps flowing for 130 days. On day 133 they put the toluene back.[^column]
 
 At the outlet you can watch for the highest toluene concentration or collect every drop for the first six hours and find the mass in the bottle. Which model would you pick as the worst case by each measure?
 
@@ -13,9 +13,9 @@ Use only the setup here. In the model, active cells on the grains consume toluen
 - **A.** Active cells occupy all available space throughout.
 - **B.** Cells can grow and die. The loss rate is 0.04 per day.
 - **C.** As in B, with loss at 0.5 per day.
-- **D.** Cells can grow and switch between active and resting states. Scarce toluene favours rest. The maximum rate in each direction is 2 per day. No cells die.
+- **D.** Cells can grow and switch between active and resting states. Scarce toluene favors rest. The maximum rate in each direction is 2 per day. No cells die.
 
-In B, C and D some arriving cells can settle where there is room.
+In B, C and D the water also brings cells. Some of them settle where there is room, and then consume toluene like the rest.
 
 Sketch four outlet curves for the first day after the pause. Mark the earlier level. Predict the number of attached cells near the inlet at the end of the pause relative to day 3 in each case. Pick a case for the peak and one for the bottle. Keep your sketches and reasons unchanged. Note anything you remember from the book.
 
@@ -35,9 +35,9 @@ Calculate it in the feed and after all toluene has washed out. Include both valu
 
 ## 3. Fill the bottle (100 min) {.unnumbered}
 
-Both tables contain calculated values. Import comma-separated fields with decimal points. Keep full precision.
+Both tables contain calculated values. Keep full precision.
 
-Open [water.csv](https://pycckuu.github.io/the-book/courses/final-assignment/water.csv). The headings `A`, `B`, `C` and `D` denote cases. The table gives the outlet concentration as a fraction of the inlet concentration during feeding. The only negative time is day 3, just before the pause. Minute zero is day 133, just before restart.
+Open [first-bottle.xlsx](https://pycckuu.github.io/the-book/courses/tables/first-bottle.xlsx), sheet **Water** (or [water.csv](https://pycckuu.github.io/the-book/courses/final-assignment/water.csv), with commas between fields). The headings `A`, `B`, `C` and `D` denote cases. The table gives the outlet concentration as a fraction of the inlet concentration during feeding. The only negative time is day 3, just before the pause. Minute zero is day 133, just before restart.
 
 Submit a four-row table and a plot of all four curves from minute 0 to 1440. Use a numerical time axis. Mark the earlier level. Give the earlier outlet fraction, highest saved fraction after restart and value at six hours. For the two closest curves find the largest absolute difference after restart in percentage points.
 
@@ -45,19 +45,21 @@ While the feed is on, estimate the fraction removed by subtracting the outlet fr
 
 Add the mass exported from minute 0 to 360 in µg. For each adjacent pair average the outlet fractions and multiply by the toluene fed during those minutes. Sum the intervals. Where might some of the difference between input and export still be?
 
-Open [cells.csv](https://pycckuu.github.io/the-book/courses/final-assignment/cells.csv). For each day shown, `_total` and `_active` give the total and active attached counts as fractions of capacity, averaged over roughly the first third of the column. Divide both day 133 values by that case’s day 3 **total** and report percentages. When, if ever, does each total first fall below half its day 3 value? Give the first such row. Compare with your sketch and explain one result using the balance.
+Open the sheet **Cells** (or [cells.csv](https://pycckuu.github.io/the-book/courses/final-assignment/cells.csv)). For each day shown, `_total` and `_active` give the total and active attached counts as fractions of capacity, averaged over roughly the first third of the column. Divide both day 133 values by that case’s day 3 **total** and report percentages. When, if ever, does each total first fall below half its day 3 value? Give the first such row. Compare with your sketch and explain one result using the balance.
 
 ## 4. What can the water tell us? (35 min) {.unnumbered}
 
 Set the counts aside. Round the outlet percentages to tenths. Which cases could you distinguish before the pause? What about a single sample 24 hours after restart?
 
-Open [record.csv](https://pycckuu.github.io/the-book/courses/final-assignment/record.csv) in UTF-8. Use only the two `water` observations in column EN.[^record] First use the time limit, then add the curve shape. For each test list the cases you would keep or set aside and why. Does the record specify a 95% rule?
+Open the sheet **Record** (or [record.csv](https://pycckuu.github.io/the-book/courses/final-assignment/record.csv) in UTF-8). Use only the two `water` observations in column EN.[^record] First use the time limit, then add the curve shape. For each test list the cases you would keep or set aside and why. Does the record specify a 95% rule?
 
 ## 5. Where would you look next? (45 min) {.unnumbered}
 
 Read the remaining rows. Researchers dismantled parallel columns and counted attached cells in three layers. The inlet is at the bottom.
 
-Use the counts and control to revise your choice. From `fit`, identify the fitted rates and a discrepancy. Propose an independent measurement. Specify where, when, two competing predictions and a result that would change your mind.
+The model lets arriving cells consume toluene. What does the `control` row say about that? To see how much rests on them, we ran the model again with the same water but no arriving cells. Now B takes 26.8 h to recover and D takes 5.1 h. Set these beside your times from step 3. Which of the two still meets the time limit? Does that change your choice?
+
+Use the layer counts to check your choice. From `fit`, identify the fitted rates and a discrepancy. Propose an independent measurement. Specify where, when, two competing predictions and a result that would change your mind.
 
 ## 6. A decision at a well (45 min) {.unnumbered}
 
