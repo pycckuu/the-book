@@ -86,7 +86,11 @@ The methane producer can get by on a smaller release of energy because it captur
 
 In one of Matthew Kirk's reactors, even a larger driving force for methane formation failed to keep the methane producers from losing ground. Bethke's team suspected that they were dying faster than they could reproduce.[^reactors9]
 
-Here is how I would test the idea of *satisficing* from Chapter 1. Offer a choice of two foods. Give two models the same independently measured costs and supplies. In one, each group keeps using its present food source as long as it can maintain itself and replace its losses. In the other, groups switch to the mix of foods that maximizes total biomass production. Both models pay the cost of switching. Now change the supply until the models disagree about which group will switch first. Then measure which food each group consumes. Simply finding both groups alive would leave us where we started.[^simon1956_deep]
+Here is how I would test the idea of *satisficing* from Chapter 1. Imagine two groups, A and B. Each loses 2 µg of biomass a day. On its present food, with upkeep paid, A makes 1 µg of new biomass a day and B makes 2 µg. So A is shrinking and B is holding its own. Now a new food arrives, enough for one group. Switching to it has a cost. With that paid too, A would make 3 µg a day, or B would make 6.
+
+Who takes it? Suppose a group that cannot replace its losses changes food, and a group that can stays put. Then A switches, and together the two make 5 µg a day. Or suppose the food goes wherever it yields the most new biomass. Then B switches, together they make 7 µg, and A goes on shrinking.
+
+The two rules name different groups, and that we can check. Measure the supplies, the upkeep and the cost of switching independently. Write down both predictions. Then see which group is eating the new food. Simply finding both groups alive would leave us where we started.[^simon1956_deep]
 
 ## Making methane, losing ground
 

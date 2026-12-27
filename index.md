@@ -41,6 +41,8 @@ The book is organized in four parts.
 
 **Part IV: The Hidden World and the Future** opens by turning that machinery into a practical language for reading hidden systems: porewater profiles, transport, rate laws, and the conservation logic that lets us ask why a boundary sits where it does. It then moves into the deep biosphere, groundwater contamination and microbial recovery, wetland carbon and warming, lake phosphorus budgets, and the open questions that define the frontier of the field.
 
+Three questions run through all four parts. Do microbes grow as fast as they can, or is it enough for them to cover their costs? Can one balance of what comes in and what goes out serve for a pore in the mud and for a whole lake? And when does a forecast of water quality hinge on living cells? The epilogue comes back to all three.
+
 Throughout, *Sidebar* callouts offer the mathematical machinery for readers who want to see the derivations, check the units, and run their own back-of-the-envelope estimates. You can skip them without losing the narrative thread. Appendices A to E hold the deeper technical scaffolding: an energy toolkit, a model toolkit, a reaction gallery, the mathematics of the modeling exercises, and a field guide to the organisms.
 
 This book is meant to be read straight through as narrative first. It can also be used as a technical companion, but the appendices and sidebars are there so the main text does not have to behave like a textbook every time it wants to be precise.

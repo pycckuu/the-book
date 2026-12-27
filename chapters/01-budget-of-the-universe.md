@@ -26,7 +26,7 @@ What does a cell spend energy on if it is hardly growing?
 
 For one thing, on putting things back where they belong. There are ions, electrically charged particles, on both sides of the thin membrane around the cell. The cell keeps more of some kinds on one side than on the other. The membrane leaks. Even on a day when the cell puts on no weight at all, it has to pump ions back.[^ch01_upkeep]
 
-Four hydrogen molecules per sulfate. That proportion has no clock in it. Can the cell afford to run its pumps? How much work can it get from one sulfate ion, and how many can it reduce in a second?
+Four hydrogen molecules per sulfate. That proportion has no clock in it. To tell whether the cell can afford to run its pumps we need two more numbers: how much work it can get from one sulfate ion, and how many it can reduce in a second.
 
 ## How much work can a reaction supply?
 
@@ -38,7 +38,7 @@ The sign gives us three possibilities.
 2. **$\Delta G > 0$.** Uphill. The cell must pay to go that way. It can couple the reaction to another that releases more than the first costs.
 3. **$\Delta G = 0$.** Equilibrium. This reaction can supply no net work. Others in the same water may still run downhill.
 
-So what is the number for sulfate reduction? That depends. Where did you take the water from?
+So what is the number for sulfate reduction? That depends on where you took the water from.
 
 ## Why the same reaction can give different returns
 
@@ -48,7 +48,7 @@ Picture two pores in a rock. Both hold the same concentrations of hydrogen and s
 
 On the left, flowing water washes sulfide away. On the right, sulfide piles up around the cell. The chemical equation is the same. Why is the arrow on the right shorter?
 
-How do we allow for the composition of the water? We add a correction to a value we can look up in a table.
+Because the water is different. To allow for that, we add a correction to a value we can look up in a table.
 
 $$
 \Delta G = \Delta G^\circ + RT\ln Q
@@ -58,7 +58,7 @@ The little circle marks the standard Gibbs energy of reaction, with each substan
 
 The reaction quotient $Q$ is a fraction with products on top and starting materials underneath. For each substance we use its **activity**, a measure of how much is present that allows for interactions in solution. Activities are relative to standard states, so $Q$ has no units. In dilute water, doubling a concentration often roughly doubles the activity.
 
-With everything else equal, more sulfide on the right means a larger numerator. Up goes $\Delta G$. What if it reaches zero? There goes the last of our income.
+With everything else equal, more sulfide on the right means a larger numerator. Up goes $\Delta G$. If it reaches zero, there goes the last of our income.
 
 So the cell on the left gets more per sulfate. Does it get more per second?
 
@@ -92,7 +92,7 @@ RT\ln(10^4) &= 4RT\ln 10 \\
 \end{aligned}
 $$
 
-The sulfate reducer loses about 23 kJ per mole of sulfate. The methanogen loses as much per mole of methane. Equal losses. Equal returns? We would have to know what each had to start with. The field ranges suggest which reaction predominates. Neither gives a universal stopping concentration.
+The sulfate reducer loses about 23 kJ per mole of sulfate. The methanogen loses as much per mole of methane. Equal losses, but what is left to each depends on what it had to start with. The field ranges suggest which reaction predominates. Neither gives a universal stopping concentration.
 
 Suppose now that one group can use a second food. Will it switch as soon as it could grow faster on the other food? Or will it stick with the old one as long as it gets by?
 
