@@ -14,7 +14,7 @@ Yesterday's removal rate might be a good guide while the same water keeps coming
 
 Find the oil in the drawing. Now find the oxygen. Where could a bacterium get both a dissolved fuel and oxygen?
 
-![Schematic. An idealized contaminated aquifer. A light petroleum source is assumed: less dense than water, it stays in the pores around the water table and feeds a dissolved plume below. Redox zones in the plume follow the sediment redox ladder, simplified here (manganese reduction omitted; sulfate reduction and methanogenesis combined). Each acceptor arrow ends in the zone that uses it; methane and iron(II) can be reoxidized at the plume fringe. Zone shapes and sizes are illustrative, not measured, and real zones overlap. The conservation equation describes both settings.](../sources/img/ch10_aquifer_rtm.png){#fig-aquifer-rtm}
+![Schematic. An idealized contaminated aquifer. A light petroleum source is assumed: less dense than water, it stays in the pores around the water table and feeds a dissolved plume below. Redox zones in the plume follow the sediment redox ladder, simplified here (manganese reduction omitted; sulfate reduction and methanogenesis combined). Each acceptor arrow ends in the zone that uses it; methane and iron(II) can be reoxidized at the plume fringe. Zone shapes and sizes are illustrative, not measured, and real zones overlap.](../sources/img/ch10_aquifer_rtm.png){#fig-aquifer-rtm}
 
 Is there really such a place? In August 1979 an oil pipeline burst in the woods near Bemidji, Minnesota. After the cleanup about 400,000 liters of oil were still in the ground. The U.S. Geological Survey has been sampling wells there ever since. Start at the oil and walk with the water.[^bemidji10]
 

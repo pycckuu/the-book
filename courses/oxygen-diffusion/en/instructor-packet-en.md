@@ -4,7 +4,7 @@ The entry check gives $0.200\,\mathrm{mol/m^3}$ of water, $-50\,\mathrm{mol/m^4}
 
 ## O2-E01 (10 points) {#o2-answer-e01}
 
-At 0, 1.4 and 2.8 cm down the vertical axis the values are $1,e^{-1},e^{-2}$, about 1, 0.368 and 0.135. The negative slope gives downward flux. At fixed diffusivity and porosity a slope flattening with depth means less leaves each slice than enters. At steady state a sink accounts for the difference. Its identity is still open. Measure absolute oxygen versus depth and effective diffusivity, and determine porosity to express the flux per sediment area.
+At 0, 1.4 and 2.8 cm down the vertical axis the values are $1,e^{-1},e^{-2}$, about 1, 0.368 and 0.135. The negative slope gives downward flux. At fixed diffusivity and porosity a curve turning towards the vertical means less leaves each slice than enters. At steady state a sink accounts for the difference. Its identity is still open. Measure absolute oxygen versus depth and effective diffusivity, and determine porosity to express the flux per sediment area.
 
 One caption would read “Separate functions give the three relative profiles. The crossing of sulfate and methane belongs to this sketch and has no measured depth.”
 
@@ -84,7 +84,7 @@ The minimum ratio is $1/\cosh a$. Only when it is at most 0.05 can we write
 
 $$x_{0.05}=L-\ell\operatorname{acosh}(0.05\cosh a).$$
 
-A shallower closed layer consumes less and has a flatter profile. Doubling supply leaves the relative crossing unchanged but a fixed sensor limit is now a smaller fraction of $C_0$. Positive $C_0$ gives no exact zero at finite depth.
+A shallower closed layer consumes less and its concentration drops less per centimeter. Doubling supply leaves the relative crossing unchanged but a fixed sensor limit is now a smaller fraction of $C_0$. Positive $C_0$ gives no exact zero at finite depth.
 
 At baseline the bottom still has 9.93% of the surface concentration. There is no 5% depth to report.
 

@@ -118,7 +118,7 @@ The crust above our grains may be visible long afterward. Sulfide that came up f
 
 Suppose the basement starts turning out sulfide twice as fast. Can the neighbors upstairs eat twice as fast? In Chapter 1 an enzyme opened a trail over a lower pass. What happens when a queue forms at the pass?
 
-First, how long might a reaction take on its own? Anna Radzicka and Richard Wolfenden asked how long it would take half the molecules of orotic acid in neutral water to lose CO$_2$. They heated the solution in sealed tubes and worked back to room temperature. About 78 million years.
+First, how long might a reaction take on its own? Anna Radzicka and Richard Wolfenden asked how long it would take half the molecules of 1-methylorotic acid in neutral water to lose CO$_2$. They heated the solution in sealed tubes and worked back to room temperature. Their 1995 estimate: about 78 million years.[^orotic_time]
 
 In making one of the letters of RNA, a cell removes CO$_2$ from a different molecule, orotidine 5'-phosphate. How much faster does this reaction go with the enzyme orotidine 5'-phosphate decarboxylase? The researchers estimated a speedup by a factor of about $10^{17}$.[^enzyme_acceleration]
 
@@ -224,6 +224,8 @@ Approximate depths measured by [Pierson et al. 1990, Table 1](https://doi.org/10
 [^isua_carbon]: Isua and Akilia are distinct occurrences, and light carbon is not a unique biological signature. Manfred Schidlowski, "A 3,800-Million-Year Isotopic Record of Life from Carbon in Sedimentary Rocks" (1988), is historical synthesis. Aivo Lepland et al., "Questioning the Evidence for Earth's Earliest Life: Akilia Revisited," *Geology* 33 (2005): 77--79, DOI:10.1130/G20890.1; Mark A. van Zuilen et al., "Reassessing the Evidence for the Earliest Traces of Life," *Nature* 418 (2002): 627--630, DOI:10.1038/nature00934, address site-specific interpretation limits. They do not disprove every proposed Greenland biosignature. [@Schidlowski:1988de; @Lepland2005; @vanZuilen2002]
 
 [^konhauser2007_biomineral]: Kurt Konhauser, *Introduction to Geomicrobiology* (Blackwell, 2007). [@Konhauser2007]
+
+[^orotic_time]: Anna Radzicka and Richard Wolfenden, "A Proficient Enzyme," *Science* 267 (1995): 90--93, [DOI:10.1126/science.7809611](https://doi.org/10.1126/science.7809611). [@Radzicka1995] Such estimates are extrapolated from hot solutions, and they move. In 2009 Lewis and Wolfenden put the half-time at 25 °C at about 6.5 million years for 1-methylorotate and 1.7 billion years for orotate itself, [DOI:10.1021/bi901085m](https://doi.org/10.1021/bi901085m), Table 2. [@Lewis2009]
 
 [^enzyme_acceleration]: Anna Radzicka and Richard Wolfenden, "A Proficient Enzyme," *Science* 267 (1995): 90--93, [DOI:10.1126/science.7809611](https://doi.org/10.1126/science.7809611). [@Radzicka1995]
 

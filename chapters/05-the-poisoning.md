@@ -62,7 +62,7 @@ So one rung of Olson's ladder does bear weight today. Whether evolution ever ste
 
 For water, the old machinery was not enough. Two things had to be new: a stronger pull, and a way to count to four.
 
-The pull first. Chlorophyll sits in a cluster of pigments and proteins called a photosystem. In the one that works on water, Photosystem II or PSII,[^slesak2022] a chlorophyll that has just lost an electron pulls on the next one with more than a volt. That is enough to take it, through a helper, even from water:[^water_splitting]
+The pull first. Chlorophyll sits in a cluster of pigments and proteins called a photosystem. In the one that works on water, Photosystem II or PSII,[^slesak2022] a chlorophyll that has just lost an electron pulls hard on the next one: its redox potential is above one volt. That is enough to take an electron, through a helper, even from water:[^water_splitting]
 
 $$2\text{H}_2\text{O} \longrightarrow 4\text{H}^+ + \text{O}_2 + 4e^-$$
 
@@ -72,7 +72,7 @@ Where do the electrons go from there? Follow the middle row first.
 
 ![Schematic. Three routes for electrons in the inner membranes of today's cyanobacteria. They differ at the entrance and at the exit and share the middle: the carrier plastoquinone (PQ) and a protein complex called cytochrome *b*$_6$*f*. The first route is found only in some cyanobacteria. Several steps and the movement of protons are left out. Sources: [Klatt et al. 2016](https://doi.org/10.3389/fmicb.2016.01973), [Cooley and Vermaas 2001](https://doi.org/10.1128/JB.183.14.4251-4258.2001), [Ermakova et al. 2016](https://doi.org/10.1104/pp.16.00479).](../sources/img/ch5_routes.png){#fig-electron-routes}
 
-PSII hands the electrons to small carriers, and they travel along the membrane to a second photosystem, Photosystem I or PSI. (The numbers run backwards: PSII comes first.) There, light gives them another push, and they end up on NADPH, a molecule that delivers electrons to the workshop where carbon dioxide becomes organic matter. Along the way, protons pile up on one side of the membrane. They flow back through an enzyme that uses the current to make adenosine triphosphate, ATP, the molecule that carries energy to wherever the cell needs it. If the cell needs only ATP, it can send electrons from PSI around the middle of the chain again.
+PSII hands the electrons to small carriers, and they travel along the membrane to a second photosystem, Photosystem I or PSI. (The numbers run backwards: PSII comes first.) There, light gives them another push, and at the end of the chain NADP$^+$ takes two of them and a proton. That makes NADPH, which delivers the electrons to the workshop where carbon dioxide becomes organic matter. Along the way, protons pile up on one side of the membrane. They flow back through an enzyme that uses the current to make adenosine triphosphate, ATP, the molecule that carries energy to wherever the cell needs it. If the cell needs only ATP, it can send electrons from PSI around the middle of the chain again.
 
 Now the top row. Some cyanobacteria still have an enzyme that takes electrons from sulfide and feeds them into the same chain, so that no water is split and no oxygen is made. In mats from cold sulfur springs, researchers caught one cyanobacterium doing both at once.[^sulfide_route] Two entrances, one corridor.
 

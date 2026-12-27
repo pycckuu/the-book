@@ -1,12 +1,12 @@
 # Math Without Pain {#sec-appendix-d}
 
-## How much oxygen is in a litre of mud? {#d-units}
+## How much oxygen is in a liter of mud? {#d-units}
 
-A probe reads 100 µM of oxygen throughout the porewater of a sample. Would a litre of wet mud give us 100 µmol of dissolved oxygen?
+A probe reads 100 µM of oxygen throughout the porewater of a sample. Would a liter of wet mud give us 100 µmol of dissolved oxygen?
 
-It would take a litre of *water* to give us that much. Suppose water fills the pores and occupies six tenths of the mud. Our litre contains 0.6 L of water and therefore 60 µmol of oxygen. These are practice numbers. Try each question before checking the eight answers at the end.
+It would take a liter of *water* to give us that much. Suppose water fills the pores and occupies six tenths of the mud. Our liter contains 0.6 L of water and therefore 60 µmol of oxygen. These are practice numbers. Try each question before checking the eight answers at the end.
 
-Now change the units. Micro means $10^{-6}$, one divided by a million. A cubic metre holds a thousand litres.[^d-si] Put the two factors together.
+Now change the units. Micro means $10^{-6}$, one divided by a million. A cubic meter holds a thousand liters.[^d-si] Put the two factors together.
 
 $$
 100\,\mu\mathrm{M}
@@ -15,15 +15,15 @@ $$
 =0.10\,\mathrm{mol\,m^{-3}}.
 $$
 
-To go back from mol/m³ to µM, multiply by 1000. Either way, $C$ refers to water. Per cubic metre of sediment we have $\hat C=\phi C=0.060$ mol/m³, where $\phi$ is the water-filled fraction. In a bottle, multiply concentration or volumetric rate by liquid volume to get moles or moles per second.
+To go back from mol/m³ to µM, multiply by 1000. Either way, $C$ refers to water. Per cubic meter of sediment we have $\hat C=\phi C=0.060$ mol/m³, where $\phi$ is the water-filled fraction. In a bottle, multiply concentration or volumetric rate by liquid volume to get moles or moles per second.
 
-In a saturated sand column, water moves through the pores at speed $u$. Its flow per unit of the *whole* cross section is the Darcy flux $v_D=\phi u$. The water carries $\phi uC$ moles per square metre per second.
+In a saturated sand column, water moves through the pores at speed $u$. Its flow per unit of the *whole* cross section is the Darcy flux $v_D=\phi u$. The water carries $\phi uC$ moles per square meter per second.
 
-**Try 1.** At the same reading, how much dissolved oxygen does a litre of mud hold if $\phi=0.8$?
+**Try 1.** At the same reading, how much dissolved oxygen does a liter of mud hold if $\phi=0.8$?
 
 ## Which way does oxygen go? {#d-slope}
 
-In another core, lower the probe 2 mm. The reading falls from 100 to 50 µM. Count depth $x$ positive downward. A millimetre is $10^{-3}$ m. The average slope is
+In another core, lower the probe 2 mm. The reading falls from 100 to 50 µM. Count depth $x$ positive downward. A millimeter is $10^{-3}$ m. The average slope is
 
 $$
 \frac{\Delta C}{\Delta x}=\frac{0.050-0.100}{0.002}
@@ -40,9 +40,9 @@ Over the next 2 mm the reading falls from 50 to 25 µM. The slope rises to $-12.
 
 ## What stays in one slice? {#d-cell}
 
-If we mixed all the porewater in a slice, would we get the reading at its centre? Imagine a separate 2 mm slice with 100 µM in the upper quarter and 50 µM in the rest. At uniform porosity the mixture gives $100/4+3(50)/4=62.5$ µM. The centre gives 50.
+If we mixed all the porewater in a slice, would we get the reading at its center? Imagine a separate 2 mm slice with 100 µM in the upper quarter and 50 µM in the rest. At uniform porosity the mixture gives $100/4+3(50)/4=62.5$ µM. The center gives 50.
 
-A numerical cell is one such slice. The first centre lies half a cell below the surface. Add each thin strip’s concentration times its thickness and divide by the cell thickness $h$. In the limit we get the cell average
+A numerical cell is one such slice. The first center lies half a cell below the surface. Add each thin strip’s concentration times its thickness and divide by the cell thickness $h$. In the limit we get the cell average
 
 $$
 \bar C=\frac1h\int_x^{x+h} C(s)\,ds.
@@ -56,13 +56,13 @@ $$
 
 Divide by $h$ and shrink the slice. The flux difference per thickness approaches $-F_x$. Consumption $q=kC$ per water volume contributes $R=-\phi q$ per sediment volume. With diffusion alone and constant $\phi$ and $D_s$, $-F_x=\phi D_s C_{xx}$. The left side becomes $\phi C_t$. Cancel $\phi$ throughout to get $C_t=D_s C_{xx}-kC$. Keep it in stock and flux.
 
-Add neighbouring balances. Each shared flux leaves one cell and enters the next, cancelling in the sum. Over time, multiply each rate by the step length. Backward Euler uses the **end** stock for loss. With 75 µmol/m² left and $k=10^{-5}$ s$^{-1}$, the loss in a 1000 s step is $1000\times10^{-5}\times75=0.75$ µmol/m². Check the stock change against input minus export minus loss. Even if the balance closes, check accuracy separately. A final rate times a step only approximates the integral of a varying rate. Power works the same way. A watt is a joule per second.
+Add neighboring balances. Each shared flux leaves one cell and enters the next, canceling in the sum. Over time, multiply each rate by the step length. Backward Euler uses the **end** stock for loss. With 75 µmol/m² left and $k=10^{-5}$ s$^{-1}$, the loss in a 1000 s step is $1000\times10^{-5}\times75=0.75$ µmol/m². Check the stock change against input minus export minus loss. Even if the balance closes, check accuracy separately. A final rate times a step only approximates the integral of a varying rate. Power works the same way. A watt is a joule per second.
 
 **Try 3.** If the two face fluxes were equal throughout this step, what was the old stock?
 
 ## Why does a bottle need a logarithm? {#d-log}
 
-In the guide’s reversible $A\rightleftharpoons B$ reaction, suppose the product activity is a tenth of the reactant activity. How much does that ratio contribute to the reaction energy?
+Take a bottle with a reversible reaction $A\rightleftharpoons B$. Suppose the product activity is a tenth of the reactant activity. How much does that ratio contribute to the reaction energy?
 
 Each activity here is a concentration divided by its standard concentration. Their ratio $Q=a_B/a_A=0.1$ has no units. What power of ten gives that number? Since $10^{-1}=0.1$, $\log_{10}Q=-1$. Equal distances on a logarithmic axis mean equal factors. The natural logarithm uses $e\approx2.718$ and gives $\ln Q=(\ln 10)\log_{10}Q\approx-2.303$.
 
@@ -113,7 +113,7 @@ F(0)=\phi D_s\frac{C_0}{\ell}\tanh(L/\ell)
 \approx5.78\times10^{-9}\,\mathrm{mol\,m^{-2}\,s^{-1}}.
 $$
 
-Here $\tanh=\sinh/\cosh$. Use metres for the length in $C_0/\ell$. Integrating $\phi D_s C_{xx}$ from top to bottom gives $\phi D_s[C_x(L)-C_x(0)]$, the same supply.
+Here $\tanh=\sinh/\cosh$. Use meters for the length in $C_0/\ell$. Integrating $\phi D_s C_{xx}$ from top to bottom gives $\phi D_s[C_x(L)-C_x(0)]$, the same supply.
 
 Where is half left? Check the floor first. The minimum is $1/\cosh 2\approx0.266$. Lower thresholds are never reached. Half is reached above the floor. For any fraction $\eta$ between that minimum and one inclusive, multiply by $\cosh(L/\ell)$ to recover $\cosh u$. The spreadsheet function `ACOSH` gives the nonnegative $u$. Solve for depth.
 
@@ -153,7 +153,7 @@ $$
 
 Start at $S_0=K=0.1$ mol/m³ with $q_{\max}=10^{-5}$ mol/m³/s. Halving takes $(0.05+0.1\ln 2)/10^{-5}\approx11931$ s. For positive $K$, reaching zero would take forever because $K\ln(1/f)$ keeps growing.
 
-Where did the food go in the calculation? Each decrease in $S$ adds as much to the tally $Z$. Multiply both by the same fixed liquid volume to check the total in moles. The rates of change of the two amounts add to zero.
+Where did the food go in the calculation? Keep a running tally $Z$ of what has been consumed, starting from zero. Each decrease in $S$ adds as much to $Z$. Multiply both by the same fixed liquid volume to check the total in moles. The rates of change of the two amounts add to zero.
 
 **Try 7.** How long does the next halving take?
 
@@ -182,4 +182,4 @@ To report an error as a fraction, divide by the stated scale. A small absolute e
 7. $(0.025+0.1\ln 2)/10^{-5}\approx9431$ s. Only the first term shrank.
 8. $\sqrt{(2.5^2+2.5^2)/2}=2.5$ µM. The mean residual would be zero.
 
-[^d-si]: NIST, *The International System of Units (SI)*, [Table 7](https://www.nist.gov/pml/special-publication-330/sp-330-section-3) and [Table 8](https://www.nist.gov/pml/special-publication-330/sp-330-section-4), prefixes, litre and day. [@NISTSP330]
+[^d-si]: NIST, *The International System of Units (SI)*, [Table 7](https://www.nist.gov/pml/special-publication-330/sp-330-section-3) and [Table 8](https://www.nist.gov/pml/special-publication-330/sp-330-section-4), prefixes, liter and day. [@NISTSP330]

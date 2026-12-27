@@ -28,7 +28,7 @@ For positive substrate and rate, reciprocal linearization is an algebraic identi
 
 A competitive inhibitor binds the free enzyme in a way that excludes substrate binding, most often at the active site; many competitive inhibitors resemble the substrate. In the simple reversible model, the apparent $K_m$ increases by the factor $(1+[\text{I}]/K_I)$, while $V_{\max}$ is unchanged: at sufficiently high substrate concentration, the rate approaches the uninhibited $V_{\max}$.[^appa_competitive]
 
-On a Lineweaver-Burk plot, competitive inhibition changes the slope and x-intercept but leaves the y-intercept ($1/V_{\max}$) unchanged. The lines pivot around the y-axis.
+On a Lineweaver-Burk plot, competitive inhibition changes the slope and x-intercept but leaves the y-intercept ($1/V_{\max}$) unchanged. All the lines cross the y-axis at the same point.
 
 ## Non-competitive inhibition
 
@@ -48,7 +48,7 @@ $$
 
 The second factor is a simple scaling term: it multiplies the uninhibited rate by the fraction of enzyme molecules not bound to inhibitor. This form assumes rapid binding equilibria, an inactive enzyme-substrate-inhibitor complex, and a free inhibitor concentration close to the total.[^appa_inhibition]
 
-For pure non-competitive inhibition, a Lineweaver-Burk plot changes its slope and y-intercept but keeps the x-intercept ($-1/K_m$) unchanged. The lines pivot around the x-axis.
+For pure non-competitive inhibition, a Lineweaver-Burk plot changes its slope and y-intercept but keeps the x-intercept ($-1/K_m$) unchanged. All the lines cross the x-axis at the same point.
 
 ## Irreversible inhibition
 

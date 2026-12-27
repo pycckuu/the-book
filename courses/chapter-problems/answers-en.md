@@ -8,7 +8,7 @@ Subtract the amount left to drive each reaction. The cells using goethite store 
 
 To store as much, the other colony must consume acetate at $56/45\approx1.244$ times the original rate. The increase is about $100\times(1.244-1)=24.4\%$.
 
-Comparing the two percentages stored would give the wrong answer. Each is a share of a different sum. What counts here is kilojoules stored per mole times moles consumed per second.
+Dividing one percentage stored by the other picks the right winner but the wrong increase, 34.6% instead of 24.4%. Each is a share of a different sum. What counts here is kilojoules stored per mole times moles consumed per second.
 
 [^ans01]: C. M. Bethke et al. (2011), [Table 2](https://doi.org/10.2475/03.2011.01), rounded model energies. [@Bethke2011]
 
