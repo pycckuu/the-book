@@ -132,8 +132,25 @@ What the hungry colony has shown us:
 - Quorum sensing lets many cells act at once. A weak signal could mean few neighbors or fast washout. The signal alone cannot tell us which.
 - Turning into a spore is a one-way road soon after the uneven division. *B. subtilis* can put it off by killing its unprotected sisters and feeding on them.
 - Different fates do not prove that there is a switch with two stable states. For that you have to take the signal away and see whether the cells remember it.
-- *Myxococcus* can kill alone, but a swarm makes more of the kill. In its fruiting bodies some cells become spores, many burst, and some stay rods.
 - Whoever feeds others can be exploited. Cooperation lasts where it helps the relatives of those who pay.
+
+## Check the numbers {#book-problem-06 .unnumbered}
+
+About 100,000 *Myxococcus* cells gather to make a mound. Could that many rods fit inside the mound in the table? What if every rod became a round spore?
+
+Give the cells as much room as possible. Enclose the mound in a cylinder 100 µm across and ignore the gaps between cells. Treat rods as cylinders and spores as spheres. For radius $r$ and height $h$, a cylinder occupies $\pi r^2h$ and a sphere $4\pi r^3/3$. Take $\pi\approx3.1416$. The sizes in micrometers (µm) are approximate measurements from separate studies.
+
+| Object | Dimension | Size (µm) |
+|:---|:---|---:|
+| Mound at 48 hours | Height | 35 |
+| Mound at 48 hours | Diameter | just under 100 |
+| Rod | Length | 7 |
+| Rod | Diameter | 1 |
+| Spore | Diameter | 1.8 |
+
+[Mound section](https://doi.org/10.1111/j.1365-2958.2009.06879.x), [cell sizes](https://doi.org/10.1128/mBio.00939-13) and [cell count estimate](https://doi.org/10.1128/JB.06756-11).[^kaiser_fruiting]
+
+[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch6_myxococcus.csv) · [Modeling (PDF), answer to Chapter 6](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-06)
 
 [^social_evolution]: For a review of social evolution theory applied to microorganisms -- including cooperation, altruism, and public goods -- see West et al. (2006). [@West2006]
 

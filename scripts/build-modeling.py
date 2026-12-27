@@ -72,6 +72,7 @@ def prepare(repo, stage, lang, focus=None):
     if not focus:
         packets.append(f'courses/modeling-guide/feed-pause/reading-{lang}.md')
         answers.append(f'courses/modeling-guide/modeling-guide-{lang}.md')
+        answers.append(f'courses/chapter-problems/answers-{lang}.md')
         for image in (repo / 'courses/modeling-guide/figures' / lang).glob('*.png'):
             copy(image.relative_to(repo))
         tables.extend('courses/modeling-guide/feed-pause/' + name

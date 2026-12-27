@@ -113,7 +113,23 @@ What the mergers have left us:
 - Many of the lodger's genes moved to the nucleus, and their proteins are carried back in. That made the partnership almost impossible to dissolve.
 - Clam, insect, lichen and slug share work with their partners in four different ways. None of them is a stage on the way to another.
 - A partner becomes an organelle when the host supplies it with proteins and passes it on at division. The nitroplast shows that this did not happen only in the distant past.
-- Partners who stay outside depend on what lies between them. Hydrogen that is too plentiful stops one of them, hydrogen that is too scarce stops the other.
+
+## Check the numbers {#book-problem-07 .unnumbered}
+
+A bacterium releases hydrogen. Its neighbor uses it to make methane. Could both get at least 15 kilojoules (kJ) per mole (mol) of their own reaction at the same hydrogen pressure?
+
+The table gives the energy change $\Delta G$ at 1 atmosphere (atm) of hydrogen. The return is $-\Delta G$. Lowering the pressure helps the producer and hurts the consumer by equal amounts per mole of hydrogen.
+
+How much could each get per mole if their returns were equal?
+
+| Per mole of | Hydrogen (mol) | $\Delta G$ (kJ/mol) |
+|:---|:---|---:|
+| Propionate consumed | 3 released | $+68.4$ |
+| Methane formed | 4 used | $-125.9$ |
+
+Model at 37 °C and pH 6.9. Acetate and propionate concentrations are equal. CO$_2$ and methane are each at 1 atm. [Scholten and Conrad 2000](https://doi.org/10.1128/AEM.66.7.2934-2942.2000), [Westerholm et al. 2022](https://doi.org/10.1093/femsre/fuab057).[^hydrogen_window]
+
+[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch7_hydrogen.csv) · [Modeling (PDF), answer to Chapter 7](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-07)
 
 [^leucine_exit]: The exit of leucine and other essential amino acids from lysosomes through the protein SLC38A9 was shown by Wyant et al. (2017). The mean pH values in the figure are from Shi et al. (2020), text to Fig. 6a (lysosome); Yong et al. (2022), Fig. 3b (cytosol); and Llopis et al. (1998), p. 6805 (matrix at rest, middle and late Golgi). [@Wyant2017; @Shi2020Lysosome; @Yong2022; @Llopis1998]
 

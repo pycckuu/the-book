@@ -263,7 +263,8 @@ class TwoVolumeRelease(unittest.TestCase):
                         f'courses/advection-dispersion/{lang}/worked-answers-{lang}.qmd',
                         f'courses/saturation-kinetics/{lang}/OPEN-worked-answers.md',
                         f'courses/energy-constraints/{lang}/OPEN-worked-answers.md',
-                        f'courses/modeling-guide/modeling-guide-{lang}.md']
+                        f'courses/modeling-guide/modeling-guide-{lang}.md',
+                        f'courses/chapter-problems/answers-{lang}.md']
                 teacher = [f'courses/teacher-{lang}.md']
                 chapters = config['book']['chapters']
                 self.assertEqual(chapters[0], 'index.md')
@@ -310,7 +311,7 @@ class TwoVolumeRelease(unittest.TestCase):
                 anchors = re.findall(r'\{#([\w-]+)', combined)
                 self.assertEqual(len(notes), len(set(notes)), 'ambiguous note definitions')
                 self.assertEqual(len(anchors), len(set(anchors)), 'ambiguous explicit destinations')
-                guide = stage / keys[-1]
+                guide = stage / keys[-2]
                 figures = re.findall(r'^!\[.*\]\(([^)]+\.png)\)', guide.read_text(), re.M)
                 self.assertEqual(len(figures), 6)
                 for image in figures:

@@ -185,11 +185,30 @@ What have we learned about water on three planets and the first traces of life?
 - Earth, Venus, and Mars formed in the same solar system, but their initial volatile inventories need not have been equal.
 - Venus's deuterium enrichment supports water loss without uniquely establishing an earlier ocean. Moist and runaway greenhouse regimes are distinct, and their thresholds depend on conditions.
 - The magnetism of the Martian crust and the isotopes in the air tell different parts of the story. They leave open whether losing the field caused Mars to lose air.
-- Zircons from about 4.3 billion years ago onward support water interaction near the surface, without measuring the extent or temperature of a global ocean.
 - Modern metal cofactors provide clues to biochemical history, not a direct concentration inventory of Hadean seawater.
 - Isotopically light ancient carbon can be consistent with life, but the oldest Greenland records remain debated. Younger stromatolite assemblages offer a different line of evidence.
 - Resurrected proteins measure thermal stability. Environmental temperatures inferred from them depend on evolutionary and physiological assumptions.
 - The young Sun was dimmer, yet water stayed liquid. Greenhouse gases made up the difference, and the slow exchange of carbon dioxide between air, rock and volcanoes helps to steady the climate.
+
+## Check the numbers {#book-problem-02 .unnumbered}
+
+At Jack Hills, more of the high oxygen-18 readings come from younger zircons. Could the difference be down to the number of regions we sampled in each age group?
+
+A high reading can record contact between rock and water near the surface. On the oxygen isotope scale, 5.9 parts per thousand (‰) marks the upper edge of the usual range for mantle zircon.
+
+Compare the percentages above 5.9‰ in two groups of dated crystal regions. One group is at least 4.2 billion years old. The other is younger. A boundary age belongs to the older row. Does the difference survive a stricter cutoff of 6.5‰?
+
+| Age (billion years) | Regions | Above 5.9‰ | Above 6.5‰ |
+|:---|---:|---:|---:|
+| 4.30 to 4.41 | 16 | 1 | 0 |
+| 4.20 to 4.30 | 36 | 14 | 4 |
+| 4.10 to 4.20 | 108 | 80 | 33 |
+| 4.00 to 4.10 | 156 | 116 | 57 |
+| 3.90 to 4.00 | 99 | 55 | 27 |
+
+Measurements compiled by [Ge 2026](https://doi.org/10.5281/zenodo.25382213). Mantle range from [Valley et al. 2005](https://doi.org/10.1007/s00410-005-0025-8).[^ch02_zircon_data]
+
+[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch2_zircon_oxygen.csv) · [Modeling (PDF), answer to Chapter 2](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-02)
 
 [^wilde2001_hadean]: Simon A. Wilde et al., "Evidence from Detrital Zircons for the Existence of Continental Crust and Oceans on the Earth 4.4 Gyr Ago," *Nature* 409 (2001): 175–178. [@Wilde2001]
 

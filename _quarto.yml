@@ -3,6 +3,15 @@ project:
   output-dir: _book
   resources:
     - sources/img
+    - sources/figures/data/ch9_acetate.csv
+    - sources/figures/data/ch2_zircon_oxygen.csv
+    - sources/figures/data/ch3_lake_phosphate.csv
+    - sources/figures/data/ch4_mat_light.csv
+    - sources/figures/data/ch5_spring.csv
+    - sources/figures/data/ch6_myxococcus.csv
+    - sources/figures/data/ch7_hydrogen.csv
+    - sources/figures/data/ch9_drops.csv
+    - sources/figures/data/ch10_stordalen.csv
     - courses/tables
     - courses/modeling-guide/feed-pause/summary.csv
     - courses/modeling-guide/feed-pause/outlet-and-cells.csv
