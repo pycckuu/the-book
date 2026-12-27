@@ -1,145 +1,100 @@
-# Oxygen diffusion and consumption: student packet
+# How deep does oxygen go?
 
-This packet accompanies Chapter 8. Read the chapter and Appendix B first. The model inputs and the fitting dataset are synthetic teaching material. The first figure in Chapter 8 is a sketch. Neither that figure nor the fitting data show a measured oxygen profile.
+## Before you read
 
-## A question to carry through the module
+Water touches mud. Oxygen is scarce a few millimetres down. Which way does oxygen move? Try four checks on paper. They carry no points.
 
-Oxygen can enter sediment from the water above and disappear into reactions below. If a profile declines with depth, what could you calculate about that exchange, and what further observation would you need before attributing it to a particular process?
+1. Express $200\,\mu\mathrm{mol/L}$ in $\mathrm{mol/m^3}$.
+2. Depth $x$ increases downwards. Find the slope from $C=0.20$ at the surface to $0.10\,\mathrm{mol/m^3}$ at $0.002\,\mathrm m$.
+3. Draw arrows at both faces of a thin horizontal slice if concentration keeps falling with depth.
+4. A cubic metre of sediment contains $0.8\,\mathrm{m^3}$ of water. At $C=0.20\,\mathrm{mol/m^3}$ of water, how much oxygen is there per cubic metre of sediment?
 
-You will interpret a profile, construct its balance, inspect a simulation, predict parameter effects, compare with synthetic data, and critique a field inference. Submit your predictions before computing so that an incorrect first prediction can become useful evidence of how your reasoning changed.
+Stuck twice? Draw the water inside the box. Mark a litre, then the whole water volume. Redo the conversion and the arrows before E02.
 
-## Before you start
+## Oxygen in the pores
 
-You need concentration-unit conversion, basic derivatives and integrals, a first-order rate law, and either spreadsheet formulas or the ability to run a documented Python script. You do not need to write a transport solver. Complete this ungraded diagnostic: (1) convert 200 micromol/L to mol/m3; (2) calculate the gradient from C = 0.20 mol/m3 at x = 0 to C = 0.10 mol/m3 at x = 0.002 m; (3) sketch inward and outward arrows for a slab when oxygen decreases downward; (4) find bulk concentration at C = 0.20 mol/m3 and phi = 0.8. If two or more items are uncertain, use the instructor's units and balance bridge before E02.
+At first there is no oxygen inside our layer. At time zero we expose its top to water at concentration $C_0$. We hold that value there. At the bottom $x=L$ the slope is zero. How will the profile change as oxygen enters the layer? Sketch the curves at 10000, 100000 and 1000000 s. Keep the sketch for E03.
 
-Prework is approximately 45 minutes. The lesson is planned for 180 minutes with a 10-minute break and about 90 minutes of follow-up work. The optional 20-minute prerequisite bridge is additional to that budget. Actual timing will be measured in a future learner pilot.
+Only diffusion moves oxygen here. Flux $F$ is positive downwards per unit sediment area. Water occupies fraction $\phi$. Its oxygen demand per unit water volume is $q=kC$. Per unit sediment volume the signed source is $R=-\phi q$. We lump all sinks together. The model cannot tell respiration from chemical oxidation.
 
-## The accepted teaching model
+Here are two ways to write the balance. Recover both from your drawing in E02. The second takes $\phi>0$, $D_s$ and $k$ constant. $D_s$ includes the effect of winding paths through pores.
 
-Depth x increases downward from the sediment-water interface. C is dissolved oxygen per unit volume of porewater, in mol m^-3 water. Porosity phi is dimensionless. D_s is the tortuosity-corrected sediment diffusivity in m2/s; its definition does not include an additional porosity multiplier. F is flux per unit sediment area, positive downward. q = kC is oxygen consumption per unit porewater volume. R = -phi q is the bulk oxygen source, negative for consumption.
+**O2-Q01**
 
-Equation O2-Q01, bulk balance:
+$$\partial_t(\phi C)=-\partial_x F-\phi kC,\qquad F=-\phi D_s\partial_x C.$$
 
-$$\frac{\partial(\phi C)}{\partial t}=-\frac{\partial F}{\partial x}-\phi kC,\qquad F=-\phi D_s\frac{\partial C}{\partial x}.$$
+**O2-Q02**
 
-For constant phi > 0, D_s and k, no advection and no explicit biological adaptation, Equation O2-Q02 is
+$$\partial_t C=D_s\partial_{xx} C-kC.$$
 
-$$\frac{\partial C}{\partial t}=D_s\frac{\partial^2 C}{\partial x^2}-kC.$$
+When the profile stops changing and $k>0$, use the solution for the actual layer.
 
-The domain is 0 < x < L. Conditions: C(0,t) = C_0 for t > 0; dC/dx(L,t) = 0; C(x,0) = 0 in the interior. The top boundary is switched on at t = 0. The resulting discontinuity at that boundary is intentional. The lower condition closes the modeled domain; it is not an assertion that every sediment has a sealed bottom.
-
-The first-order sink is an aggregate oxygen demand. It does not distinguish aerobic organic-carbon respiration from oxidation of reduced chemical species. The baseline omits a thermodynamic factor, donor dynamics, sulfate/methane coupling, variable porosity, advection, irrigation and multidimensional geometry.
-
-Equation O2-Q03, reference steady solution (k > 0):
+**O2-Q03**
 
 $$C_{ss}(x)=C_0\frac{\cosh((L-x)/\ell)}{\cosh(L/\ell)},\qquad \ell=\sqrt{D_s/k}.$$
 
-This solution stays positive for positive C_0. An operational detection depth is a threshold crossing, not an exact oxygen-free front. Use finite-domain formulas for quantitative answers. The exponential C_0 exp(-x/ell) is only a deep-domain near-surface approximation.
+Could a simple exponential $e^{-x/\ell}$ work here? Check its slope at the bottom. For the closed layer write $\cosh y=(e^y+e^{-y})/2$. For the derivative, start with the first exponential. Its inner argument has slope $-1/\ell$. What happens to the second?
 
-All inputs below are illustrative choices, not field measurements or values calibrated from literature.
+All model inputs are illustrative. Use $L=0.03\,\mathrm m$, $D_s=10^{-9}\,\mathrm{m^2/s}$, $k=10^{-5}\,\mathrm{s^{-1}}$, $\phi=0.8$ and $C_0=0.2\,\mathrm{mol/m^3}$ of water. Start with 80 cells and steps of 1000 s.
 
-| Input | Value | Meaning |
-|---|---:|---|
-| L | 0.03 m | Domain depth |
-| D_s (code `D`) | 1e-9 m2/s | Diffusivity, excluding the porosity prefactor |
-| k | 1e-5 s^-1 | Aggregate first-order sink coefficient |
-| phi | 0.8 | Water-filled porosity |
-| C_0 | 0.2 mol/m3 water (200 micromol/L) | Interface concentration |
-| N, dt | 80 cells, 1000 s | Baseline transient settings |
+## O2-E01. What can a sketch tell you? (10 points) {#o2-e01}
 
-Use code `D` for mathematical D_s. For the E04 domain comparison the fixed evaluation depth is x = ell_baseline = 0.01 m, and the short domain is L = 0.01 m. The remaining cases use the original L unless specified.
+Sketch relative oxygen $f(z)=\exp(-z/1.4)$ with depth $z$ in cm. Tabulate $f$ at 0, 1.4 and 2.8 cm. Label the downward axis. In the Chapter 8 sketch the depth axis has no units. Sulfate and methane each follow a separate illustrative curve on a relative scale.
 
-## What to submit
+Submit the table and sketch. Mark the direction of diffusive flux. Under steady diffusion alone, what could changing slope tell you about the sink? What would remain unknown? Write a two-sentence caption explaining how the curves were drawn and what their crossing means. Name two measurements needed for a field balance. Leave field rates uncalculated.
 
-Use one response document with headings O2-E01 through O2-E07, plus your output files or spreadsheet. Each calculation must state the equation, inputs, units and which boundary conditions it assumes. Label every figure or table as schematic, simulated, synthetic fitting data, or independently measured. Keep original predictions visible beside revised reasoning. Your total is 100 points. A total of 70 or more requires two scientific gates as well: consistent flux sign and volume basis; no claim that synthetic/schematic agreement validates a real sediment. The instructor will ask for targeted correction if either gate fails.
+## O2-E02. Where does porosity belong? (15 points) {#o2-e02}
 
-## O2-E01: profile detective (10 points)
+Use the balance above. Hand in a drawing and derivation. Take unit area from $x$ to $x+dx$. Mark storage, both fluxes and consumption. Divide your balance by $dx$ and take the limit. Give units and volume or area basis for $C,\phi C,F,q,R$. Explain both signs and the three initial and boundary conditions in words.
 
-Reading: chapter opening and "The porewater profile, explained". Dependency: units and gradient signs. Outcome: O2-LO1.
+Show where $\phi$ cancels and name two reported quantities that still need it. Differentiate O2-Q03 and check the steady equation and both ends. What happens as $k$ tends to zero? What would you change by setting $C(L)=0$?
 
-For this exercise, sketch oxygen as f(z) = exp(-z/1.4), where z is depth in cm and f is dimensionless relative concentration. Sulfate and methane are drawn from separate illustrative functions on relative scales, not from a coupled simulation or measurements. The first figure of Chapter 8 is drawn the same way, but its depth axis has no units.
+## O2-E03. Does the calculation work? (20 points) {#o2-e03}
 
-1. Make a three-row table of f at z = 0, 1.4 and 2.8 cm. State which axis increases downward.
-2. Infer oxygen's diffusive flux direction. Explain what a change in slope with depth can tell you under a steady diffusion-only assumption, and what a profile alone cannot identify about the sink.
-3. Write a two-sentence caption for this sketch that states how the curves were drawn and avoids calling the sulfate/methane graphical crossing a measured transition.
-4. Name two measurements you would need to turn this sketch into a testable field balance. Do not estimate an actual field respiration rate from the relative axes.
+Open [oxygen.xlsx](../../tables/oxygen.xlsx), sheets **Profile**, **Grid**, **Time** and **Start**. The saved calculation used Python 3.9.6 and `python3 oxygen_model.py --out results` in `model`, with `D` for $D_s$. To repeat it, use [oxygen_model.py](model/oxygen_model.py) and run `python3 oxygen_model.py --out my-run > run.txt`. Compare `my-run/profiles.csv` with the sheet. Leave the log closed until E05.
 
-## O2-E02: make the bookkeeping explicit (15 points)
+Submit your inputs, their origin, command, version, a plot and three checks. Say whose run you used.
 
-Reading: "Conservation: the framework for the model", "What moves: transport", Appendix B "The diagenetic equation". Dependency: E01 and diagnostic. Outcome: O2-LO2.
+1. Plot all three startup profiles against the steady solution at the same cell centres. Give each maximum absolute difference and divide it by $C_0$. The scheme balances each cell using end-of-step rates and half a cell to the top face.
+2. Compare two error sequences. **Grid** solves directly for steady state at 20, 40, 80 and 160 cells. **Time** starts 100 cells at their discrete steady state plus $0.02\sin(\pi x/(2L))$ and compares with the exact decay on that grid after 20000 s. Report errors and orders $\log_2(e_{\mathrm{coarse}}/e_{\mathrm{fine}})$. Check $1.8<p<2.2$ for space and $0.95<p<1.05$ for time. Explain the difference from a continuum reference and from switching on the top boundary.
+3. Integrate $\phi k C_{ss}$ over depth and compare with $F(0)-F(L)$. During startup include the change in storage. Check **Start** against absolute balance limits of $10^{-17}\,\mathrm{mol\,m^{-2}\,s^{-1}}$ instantaneously and $10^{-13}\,\mathrm{mol\,m^{-2}}$ cumulatively. Check the range $0\le C\le C_0+10^{-14}$ in concentration units. With $k=0$ the steady check at 20 cells found every value within $10^{-12}$ of $C_0$. What errors could these tests catch? What do stability and these checks leave untested in the field?
 
-1. Draw a slab of unit sediment area between x and x + dx. Define stored oxygen, upper/lower fluxes and total consumption. Derive O2-Q01 by dividing by dx and taking the limit. State units and volume basis for C, phi C, F, q and R.
-2. Show why constant porosity cancels from O2-Q02, and identify two reported quantities from which it must not disappear.
-3. Explain the sign of F when oxygen decreases downward, and of R when oxygen is consumed. Translate the three initial/boundary conditions into words.
-4. Differentiate O2-Q03 to verify its steady equation and both boundary conditions. State what happens as k tends to zero and why setting C(L)=0 would define a different problem.
+Compare the three curves with your sketch. Which part of the layer fills last?
 
-## O2-E03: reproduce and verify a simulation (20 points)
+## O2-E04. Does the bottom matter? (15 points) {#o2-e04}
 
-Reading: chapter "Start with one species", model README and verification report. Dependency: E02. Outcome: O2-LO3.
+Use O2-Q03. Predict how each change below affects $\ell$, $C(L)/C_0$ and $F(0)$ before opening [oxygen.xlsx](../../tables/oxygen.xlsx), **Depth**. Rebuild the baseline row and fill the other six. Hand in predictions and results side by side. Holding $D_s$ fixed while varying $\phi$ isolates one effect. In real mud the paths through the pores might change too.
 
-The numerical functions in `model/oxygen_model.py` are unchanged from the verified model code. The current code requires a new or empty output directory and rejects optimized verification; it is not byte-identical to the historical executed copy. It requires Python 3 and the standard library. Use normal Python without `-O`/`-OO` and with `PYTHONOPTIMIZE` unset. From the student bundle directory run:
+First double $k$, double $D_s$, double $C_0$, then set $\phi=0.6$ with $D_s$ fixed. Return to baseline before each change. Include baseline, $\ell$, $C(L)/C_0$, the direction of each change and $F(0)$ in both $\mathrm{mol\,m^{-2}\,s^{-1}}$ and $\mathrm{mmol\,m^{-2}\,d^{-1}}$.
 
-```bash
-python3 --version
-python3 model/oxygen_model.py --out my-run
-```
+Now change only $L$ to 0.01 m, then to 0.06 m. Compare $C$ at the same depth of 0.01 m and the surface flux with baseline. Explain the effect of bringing the closed bottom closer.
 
-Choose a fresh output directory so prior evidence stays intact. The command runs the checks and saves `verification.json`, `profiles.csv` and `synthetic-profile.csv`. The profile columns are `t_s`, `x_m`, `C_simulated_mol_m3_porewater`, `C_analytic_steady_mol_m3_porewater`. Positions are cell centres. Profiles are exported at t = 10000, 100000 and 1000000 s. The verification report has separate `grid`, `grid_orders`, `time_dt_s`, `time_max_errors` and `time_orders` fields. Read the supplied `verification-methods.md` before interpreting them.
+In every case look for the first $C/C_0=0.05$. Test the bottom value before narrowing the interval by halves. Report your method and any missing crossings. Would a detector with a fixed concentration limit respond the same way to changing $C_0$? Distinguish either limit from zero.
 
-The main script also reports a synthetic fit used as a benchmark in E05. Credit requires its objective, residuals and identifiability reasoning, not simply copying its fitted number.
+For the surface flux use $F(0)=\phi C_0\sqrt{D_s k}\tanh(L/\ell)$. In **Depth** enter lengths in mm and concentration at 10 mm in mol/m³ of water. Write “none” for a missing crossing.
 
-Without Python, use the archived `model/results/profiles.csv` and `model/results/verification.json` in a spreadsheet for E03, with `model/verification-report.md` and `verification-methods.md` as interpretation guides. Record that you analysed supplied outputs, not a run of your own. Record the archived command, inputs and Python version from the report, then compute profile errors and inspect spatial/time checks. Use `data/synthetic-profile.csv` and spreadsheet formulas for E05. The exported verification JSON includes the same fit benchmark that the code reports, but contains no completed E04 sensitivity or E05 residual answer tables. The numerical-source `model/README.md` describes a wider snapshot; only its oxygen-model command is part of this core student bundle. For the optional measured data, see the handout in Part I of *Modeling*.
+## O2-E05. Can one profile give two coefficients? (20 points) {#o2-e05}
 
-1. Save the exact inputs, command and software version. Explain the origin of the synthetic inputs. Plot numerical and analytic steady concentrations at the same positions, with units. Record the maximum error and its normalization.
-2. Inspect the direct discrete-steady spatial study at N = 20, 40, 80 and 160. It solves the discrete steady equations without a finite final time. Separately compare the startup outputs with the steady reference, then inspect the smooth-eigenmode time-step study, whose initial condition differs from the zero-interior startup. Report the actual sequence of errors and the tolerances used by the scientist, without asserting that stability implies accuracy.
-3. At steady state integrate consumption over the domain and compare it with upper flux minus lower flux. During startup explain how accumulation changes that equality. Use bulk units and distinguish instantaneous from integrated-in-time balances.
-4. Inspect the k = 0 and positivity checks. Explain why these checks can reveal implementation errors but cannot establish that first-order demand is an adequate field mechanism.
+Open [oxygen.xlsx](../../tables/oxygen.xlsx), **Fit**. Plot the ten synthetic concentrations. They come from O2-Q03 at 0.003 m intervals through 0.030 m with $\alpha=k/D_s=10000\,\mathrm{m^{-2}}$, baseline $C_0,L$ and independent Gaussian errors of standard deviation $0.002\,\mathrm{mol/m^3}$ (seed 20261010). Explain the scatter.
 
-If you cannot run Python, use the frozen exported profiles and check report plus a spreadsheet for the analytic solution and budget. Clearly state that you inspected supplied results rather than independently running the solver. Both routes require calculations and interpretation; only the execution claim differs.
+Hold $C_0,L$ fixed. Use $\ell=1/\sqrt{\alpha}$. Vary the trial value in B3 between $100$ and $10^6\,\mathrm{m^{-2}}$. Start with powers of ten, then subdivide around the smallest sum of squared concentration differences. If you ran the model in E03, you can now open your run.txt and use its fit. Submit the objective, estimate, all signed residuals (model minus data), losses at the estimate and generating value, and recovery error or a perturbation and refit. Which uncertainties did you include? If using the program's 200 simulated refits, state what the percentile interval assumes. Search spacing alone gives no confidence interval.
 
-## O2-E04: predict, perturb and test the domain (15 points)
+Double both $D_s$ and $k$. Show what happens to normalized steady profiles, physical flux and timing. Propose an independent measurement to separate the two parameters. Explain how porosity, surface concentration, geometry and a boundary layer might affect that test.
 
-Reading: "Start with one species" and "What we sacrificed". Dependency: E03. Outcome: O2-LO4.
+In **Fit**, copy D5:F5 through row 14. Sum F5:F14 for each trial, keeping a record of the trial value and sum before changing B3.
 
-Write predictions before evaluating O2-Q03. Change one baseline input at a time: double k; double D_s; double C_0; set phi = 0.6 holding D_s fixed. For each, report ell, C(L)/C_0, the downward upper flux F(0) in mol/m2/s and mmol/m2/day, and the direction of the change. Do not assume porosity changes leave real tortuosity unchanged: this is a controlled mathematical experiment.
+## O2-E06. What if the surface is rough? (15 points) {#o2-e06}
 
-Then change only L to ell_baseline = 0.01 m, and separately to 2L_baseline = 0.06 m. Compare C at the fixed depth x = ell_baseline and F(0) to baseline. Explain why a shallower no-flux boundary can alter a near-surface interpretation.
+Use the abstract summary here. At a Danish coastal site, researchers mapped the sediment surface and diffusive boundary layer with microelectrodes. Their three-dimensional estimate of diffusive flux was about 2.5 times the simple one-dimensional estimate.[^surface]
 
-Finally, find the first depth where C/C_0 falls to 0.05, if it exists in each domain. Give your method, and state explicitly when the threshold is not reached. Contrast this relative threshold with a fixed instrument concentration threshold if C_0 changes. No case has an exact zero-concentration front under the accepted first-order steady model.
+Hand in a critique. Which assumption is at risk? Could you multiply all estimates by 2.5? Design a local observation and give outcomes that would justify keeping or changing the geometry. How could a boundary layer upset fixed $C_0$? Propose a simple test.
 
-## O2-E05: recover only what the data can identify (20 points)
+Assess this claim. “Our code matches the analytical solution and fits the synthetic profile, so aerobic respiration explains the oxygen loss here.” Separate checking the code, fitting, testing a field prediction and identifying the sink. Name a field measurement to reserve from fitting and the prediction you would compare with it.
 
-Reading: model synthetic-data provenance, chapter "Start with one species" and "What we sacrificed". Dependency: E04. Outcome: O2-LO5.
+[^surface]: J. K. Gundersen and B. B. Jørgensen, [*Nature* 345 (1990), 604 to 607, abstract](https://doi.org/10.1038/345604a0). [@GundersenJorgensen1990]
 
-Use `data/synthetic-profile.csv`, or the byte-identical CSV generated in E03. Ten positions x = 0.003, 0.006, ..., 0.030 m were generated from O2-Q03 with alpha_true = 10000 m^-2, C_0 = 0.2 mol/m3 and L = 0.03 m, then perturbed using independent Gaussian draws with sigma = 0.002 mol/m3 and seed 20261010. The known seed and generating value make this a transparent recovery experiment.
+## O2-E07. The supply falls (5 points) {#o2-e07}
 
-The code's `synthetic_fit` uses a one-parameter least-squares search over alpha in [100, 1e6] m^-2 and reports a 200-replicate parametric bootstrap. The function evaluates the formula with D = 1 and k = alpha as an algebraic ratio parameterization; these are not new physical diffusivity or rate inputs. If you use the reported conditional percentile interval, state its model/noise assumptions. You may instead show point-recovery error and a controlled perturbation/refit.
+Use your own results from E01 to E06. Write the memo before opening any worked answers. At $t^*$ the surface concentration halves. All other inputs stay fixed. In at most 150 words predict the eventual profile and upper flux relative to the old steady state. What can you say before then? Compare the 5% depth with an absolute threshold. Give one observation that would overturn an assumption. Separate exact consequences of the equation from expectations in real mud.
 
-1. Plot the supplied synthetic concentrations at their documented positions, using the documented units. State how the values were generated and what the known perturbations mean. Do not present them as instrument readings.
-2. Estimate only alpha = k/D_s (m^-2) with C_0 and L fixed as documented. Use the verified model's fitting command or a transparent one-parameter spreadsheet search. Write the objective and report the fitted value with concentration residuals. Compare its loss with the documented generating value, if the dataset identifies it.
-3. Construct another pair (D_s,k) by multiplying both by two. Demonstrate why the normalized steady profiles coincide. Identify what changes in the physical flux or transient behavior despite the same steady profile shape.
-4. Explain which uncertainties the synthetic exercise includes and which it does not. If a noise scale is provided, evaluate one sensible perturbation/refit or report the release's recovery error. Do not call a numerical search grid or a noise-free fit a statistical confidence interval.
-5. Propose an independent transport or transient measurement that could separate D_s and k. Explain how it adds information and which nuisance quantities (phi, surface C_0, geometry, boundary layer) would still matter.
-
-## O2-E06: critique an inference from a field study (15 points)
-
-Reading: chapter "What we sacrificed"; inspected publisher abstract of Gundersen and Jorgensen (1990), *Nature* 345, 604-607.[^gundersen]
-
-Dependency: E05. Outcome: O2-LO6.
-
-The inspected abstract describes in situ microelectrode and surface/DBL mapping at a Danish coastal sediment. In that particular geometry, their three-dimensional diffusive-flux estimate was about 2.5 times the simple one-dimensional estimate. This statement comes from the abstract; the full methods have not been inspected for this task.
-
-1. Identify which baseline assumption this finding challenges. State why multiplying every oxygen uptake estimate by 2.5 would not be justified.
-2. Design one additional observation that could test the one-dimensional approximation at your study site. Say what outcome would support retaining it, and what outcome would require revising the geometry or transport closure.
-3. Evaluate the claim "Our code matches the analytic profile and fitted synthetic data, so the model validates aerobic microbial respiration in this sediment." Separate code verification, fitting, field validation and sink attribution. Name a field datum reserved from fitting and a comparison that would test an actual prediction.
-4. Give one plausible failure of the fixed-surface-C_0 condition when a diffusive boundary layer is present. Propose how to test it without immediately adding a more complex model.
-
-[^gundersen]: Jens K. Gundersen and Bo Barker Jorgensen, "Microstructure of diffusive boundary layers and the oxygen uptake of the sea floor," *Nature* 345 (1990): 604-607, https://doi.org/10.1038/345604a0. Publisher abstract inspected 10 October 2026: https://www.nature.com/articles/345604a0 . This reference is included in the book bibliography. [@GundersenJorgensen1990]
-
-Optional E06 extension (ungraded, approximately 20 to 30 additional minutes, not part of the nominal module budget): inspect the separate handout `optional-observed-data/data-comparison-task.md` in the companion source bundle for Beck and Maiti's archived measured station summaries. This is a separate observational-provenance task, not a replacement for the synthetic concentration-profile fit. The summaries contain flux and penetration-depth values, not raw profiles. Use the pinned versioned DOIs and preserve missing values. The handout and its worked answers are in Part I of *Modeling*. No extension is required to earn the core 100 points.
-
-## O2-E07: an independent transfer memo (5 points)
-
-Dependency: E01 through E06. Outcome: O2-LO7. Complete without the instructor solution packet.
-
-At time t*, surface oxygen halves while D_s, k, phi and L remain unchanged. In at most 150 words, predict (a) the eventual concentration profile and upper flux relative to the old steady values, (b) what you can say about the response before the new steady state, (c) whether a relative 5% detection depth and a fixed absolute detection threshold behave the same way, and (d) one observation that would expose a failed assumption. State which of your claims is exact in the accepted linear model and which is conditional about the field system. No simulation result for this event is supplied.
+After your memo you can try the optional station comparison. It carries no points.

@@ -22,10 +22,12 @@ def main():
     for name in [f'modeling-guide-{args.lang}.md', 'guide-format.json', 'guide.css']:
         shutil.copyfile(source / name, stage / name)
     shutil.copyfile(source.parents[1] / 'sources/bibliograph.bib', stage / 'bibliograph.bib')
+    shutil.copyfile(source.parents[1] / 'filters/notes.lua', stage / 'notes.lua')
     shutil.copytree(source / 'figures' / args.lang, stage / 'figures' / args.lang)
     for fmt in (['html', 'pdf'] if args.to == 'all' else [args.to]):
         command = [args.quarto, 'render', f'modeling-guide-{args.lang}.md',
-                   '--to', fmt, '--metadata-file', 'guide-format.json', '--no-execute']
+                   '--to', fmt, '--metadata-file', 'guide-format.json', '--no-execute',
+                   '--bibliography=bibliograph.bib', '--lua-filter=notes.lua', '--citeproc']
         if fmt == 'pdf':
             command += ['-M', 'pdf-auto-install:false']
         with (output / f'{fmt}.log').open('w') as log:

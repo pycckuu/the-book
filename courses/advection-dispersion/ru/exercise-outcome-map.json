@@ -1,6 +1,7 @@
 {
-  "revision": "AD-RU-ALIGNED-1",
-  "status": "Russian language/alignment source handoff; EIC integration and rendered review pending",
+  "scope": "Workbook destinations and inherited assessment criteria",
+  "prior_revision": "AD-RU-ALIGNED-1",
+  "prior_status": "Russian language/alignment source handoff; EIC integration and rendered review pending",
   "brief": {
     "path": "/Users/openclaw/.bloks/artifacts/905503ed-d35e-4b52-9d0f-d8993b09bcf1/advection-dispersion-module-v0.1/MODULE-BRIEF.md",
     "sha256": "4b2e4e00791c06a726baccc5d7b484c90f3b4660e48e76ddced1a5e251c14364"
@@ -24,7 +25,7 @@
       },
       "student_reading": "student-packet-ru.qmd",
       "worked_answer": "worked-answers-ru.qmd",
-      "reading_locator": "AD-E01 / AD-LO1"
+      "reading_locator": "#ad-e01"
     },
     {
       "id": "AD-E02",
@@ -45,7 +46,7 @@
       },
       "student_reading": "student-packet-ru.qmd",
       "worked_answer": "worked-answers-ru.qmd",
-      "reading_locator": "AD-E02 / AD-LO2"
+      "reading_locator": "#ad-e02"
     },
     {
       "id": "AD-E03",
@@ -67,7 +68,7 @@
       },
       "student_reading": "student-packet-ru.qmd",
       "worked_answer": "worked-answers-ru.qmd",
-      "reading_locator": "AD-E03 / AD-LO3"
+      "reading_locator": "#ad-e03"
     },
     {
       "id": "AD-E04",
@@ -89,7 +90,7 @@
       },
       "student_reading": "student-packet-ru.qmd",
       "worked_answer": "worked-answers-ru.qmd",
-      "reading_locator": "AD-E04 / AD-LO4"
+      "reading_locator": "#ad-e04"
     },
     {
       "id": "AD-E05",
@@ -111,7 +112,7 @@
       },
       "student_reading": "student-packet-ru.qmd",
       "worked_answer": "worked-answers-ru.qmd",
-      "reading_locator": "AD-E05 / AD-LO5"
+      "reading_locator": "#ad-e05"
     },
     {
       "id": "AD-E06",
@@ -136,7 +137,7 @@
       },
       "student_reading": "student-packet-ru.qmd",
       "worked_answer": "worked-answers-ru.qmd",
-      "reading_locator": "AD-E06 / AD-LO6"
+      "reading_locator": "#ad-e06"
     }
   ],
   "total_points": 100,
@@ -148,7 +149,7 @@
     "optional_bridge_extra": 20
   },
   "open_answers": true,
-  "no_python_route": "Spreadsheet calculations on owner-pinned cell averages, face fluxes, update-consistent budget increments and refinement summaries; never claimed as an independent solver run.",
+  "no_python_route": "../../tables/pulse.xlsx",
   "not_claimed": [
     "independent solver execution by Learning Designer",
     "rendered integration acceptance",

@@ -5,24 +5,32 @@ Each release contains two volumes per language, each in PDF and EPUB:
 | Volume | English basename | Russian basename | Contents |
 | --- | --- | --- | --- |
 | Book | `the-invisible-architects` | `the-invisible-architects-ru` | Chapters 1-10, Epilogue, Appendices A-E |
-| Modeling | `modeling-en` | `modeling-ru` | Guide, four complete modules, exercises, public answers, curricula, unexecuted pilot protocols |
+| Modeling | `modeling-en` | `modeling-ru` | Four modules, optional station and feed comparisons, worked answers, graph examples and teaching notes |
 
-This is eight document files, plus `translation-assets.json` with language, volume and SHA256 for every file. Individual module and guide helpers remain available for local work; CI does not add their separate downloads to new releases. Source, data and worksheet paths remain in the repository and staged resource trees. PDF/EPUB text names those companion resources; download the repository source archive to use them offline.
+The eight documents and their SHA256 values appear in `translation-assets.json`. The [four spreadsheets](courses/tables/) and the [feed comparison tables](courses/modeling-guide/feed-pause/) are site resources. For offline work use these folders from the matching release source archive. The models, full data, curricula, verification records and pilot plans remain in the repository. Local module and guide builds are previews.
 
 ## Build
 
-The normal root Quarto project builds the English Book and site:
+Start in a clean checkout. Keep the site in a new directory while rendering the English Book.
 
 ```sh
-quarto render
-python3 scripts/build-release-translations.py --output _book
+# Preserve the site while rendering the two English documents.
+test ! -e _book_site || exit 1
+quarto render --to html
+cp -R _book _book_site
+for fmt in pdf epub
+do
+  quarto render --to "$fmt"
+  cp "_book/the-invisible-architects.$fmt" _book_site/
+done
+python3 scripts/build-release-translations.py --output _book_site
 ```
 
 The Russian site has the same page addresses under `ru/`. Its builder takes the chapter list and options from `_quarto.yml` and fails when a page has no Russian version. The last command fails on any broken local link:
 
 ```sh
-python3 scripts/build-site-ru.py --output _book/ru
-python3 scripts/check-site.py _book
+python3 scripts/build-site-ru.py --output _book_site/ru
+python3 scripts/check-site.py _book_site
 ```
 
 The covers, preview images and icon come from `sources/figures/fig_cover.py`.
@@ -35,7 +43,9 @@ For one volume:
 python3 translations/ru/build-chapters.py --output /tmp/book-ru
 python3 scripts/build-modeling.py --lang en --output /tmp/modeling-en
 python3 scripts/build-modeling.py --lang ru --output /tmp/modeling-ru
+python3 scripts/check_workbook.py
 python3 scripts/test_release_translations.py
+node --test scripts/test_interactive.cjs
 ```
 
 Use `--to pdf` or `--to epub` to render one format. Choose new output directories outside the repository. Quarto, XeLaTeX, PT Serif/PT Sans and `hyphen-russian` are required; workflows install them and rebuild the XeLaTeX format.

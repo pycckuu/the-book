@@ -1,6 +1,6 @@
 # Reading dependencies and scope
 
-[Saturation without growth](scientific-reading.md) supplies the declared dissolved-substrate equation, enzyme/Monod distinction, units, ledger, analytical limits and verified-default scope. The model, saved data and both worksheets must accompany rendered readings.
+Start with [the bottle experiment](student-packet.md) and [saturation.xlsx](../../tables/saturation.xlsx). The [longer reading](scientific-reading.md) gives the derivation and numerical checks.
 
 Use the companion book passages by title: **The First City**, “The speed limit of life: why enzymes matter” and “What we sacrificed”; **Modeling the Invisible**, conservation and rate expressions; **Energy Toolkit**, reciprocal algebra; **Model Toolkit**, “Growth, yield, and decay” and “Hydrolysis (effective saturation closure)”. These contextual passages require the saturation qualification source revision. A standalone module does not imply that every book claim has received new scientific acceptance.
 

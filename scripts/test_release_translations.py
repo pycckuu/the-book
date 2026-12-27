@@ -127,9 +127,8 @@ def check_reading_headings(case, repo, lang, readings):
 
     # Losing a quote syntax or an entire reading list must not turn this green.
     for module in ('oxygen-diffusion', 'advection-dispersion', 'saturation-kinetics', 'energy-constraints'):
-        for role in (['curriculum'] if module == 'energy-constraints' else ['student', 'curriculum']):
-            if (module, role) not in checked:
-                errors.append(f'{lang} {module} {role}: no book section checked')
+        if (module, 'curriculum') not in checked:
+            errors.append(f'{lang} {module}: no book section checked')
     case.assertFalse(errors, '\n'.join(errors))
 
 
@@ -206,61 +205,122 @@ class TwoVolumeRelease(unittest.TestCase):
             with self.assertRaises(subprocess.CalledProcessError):
                 release.build(repo, root / 'failed', 'quarto')
 
+    def test_site_downloads(self):
+        repo = Path(__file__).resolve().parents[1]
+        with tempfile.TemporaryDirectory() as tmp:
+            site = Path(tmp)
+            for path in release.downloads(repo):
+                target = site / path.relative_to(repo)
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes(path.read_bytes())
+            release.check_downloads(repo, site)
+            for path in release.downloads(repo):
+                target = site / path.relative_to(repo)
+                target.write_bytes(b'old')
+                with self.assertRaisesRegex(SystemExit, path.name):
+                    release.check_downloads(repo, site)
+                target.write_bytes(path.read_bytes())
+
+    def test_workbook_data_and_marks(self):
+        subprocess.run([sys.executable, '-B', str(Path(__file__).with_name('check_workbook.py'))],
+                       check=True)
+
+    def test_module_previews(self):
+        repo = Path(__file__).resolve().parents[1]
+        for lang in ('en', 'ru'):
+            for module, prefix in zip(modeling.MODULES, modeling.PREFIXES):
+                with self.subTest(lang=lang, module=module), tempfile.TemporaryDirectory() as tmp:
+                    stage = Path(tmp) / 'project'
+                    modeling.prepare(repo, stage, lang, module)
+                    config = json.loads((stage / '_quarto.yml').read_text())
+                    self.assertFalse(config['execute']['enabled'])
+                    self.assertEqual(len(config['project']['resources']), 1)
+                    rubric = (stage / f'courses/teacher-{lang}.md').read_text()
+                    self.assertEqual(set(re.findall(r'^\| (\w+)-E', rubric, re.M)), {prefix})
+
     def test_complete_modeling_readings_and_no_execution(self):
         repo = Path(__file__).resolve().parents[1]
-        self.assertIn(r'\KOMAoptions{numbers=noenddot}', (repo / '_quarto.yml').read_text())
         for lang in ['en', 'ru']:
             with self.subTest(lang=lang), tempfile.TemporaryDirectory() as temporary:
                 stage = Path(temporary) / 'project'
                 readings = modeling.prepare(repo, stage, lang)
                 config = json.loads((stage / '_quarto.yml').read_text())
                 self.assertFalse(config['execute']['enabled'])
-                self.assertIn(r'\KOMAoptions{numbers=noenddot}', config['format']['pdf']['include-in-header']['text'])
+                self.assertIn('numbers=noenddot', config['format']['pdf']['classoption'])
                 self.assertEqual(len(readings), len(set(readings)))
-                # Compare with the independently maintained module source inventories.
-                for module in ['oxygen-diffusion', 'advection-dispersion',
-                               'saturation-kinetics', 'energy-constraints']:
-                    folder = repo / 'courses' / module / lang
-                    for source in folder.iterdir():
-                        if source.suffix in ['.md', '.qmd'] and any(
-                                word in source.name for word in ['student-packet', 'instructor-packet',
-                                'worked-answers', 'curriculum', 'pilot-protocol', 'verification-methods',
-                                'scientific-reading', 'module-reading']):
-                            self.assertIn(str(source.relative_to(repo)), readings)
+                suffix = '-ru' if lang == 'ru' else ''
+                comparison = 'courses/oxygen-diffusion/optional-observed-data/data-comparison-'
+                tasks = [f'courses/oxygen-diffusion/{lang}/student-packet-{lang}.md',
+                         comparison + 'task' + suffix + '.md',
+                         f'courses/advection-dispersion/{lang}/student-packet-{lang}.qmd',
+                         f'courses/saturation-kinetics/{lang}/student-packet.md',
+                         f'courses/energy-constraints/{lang}/student-packet.md',
+                         f'courses/modeling-guide/feed-pause/reading-{lang}.md']
+                keys = [f'courses/oxygen-diffusion/{lang}/instructor-packet-{lang}.md',
+                        comparison + 'solutions' + suffix + '.md',
+                        f'courses/advection-dispersion/{lang}/worked-answers-{lang}.qmd',
+                        f'courses/saturation-kinetics/{lang}/OPEN-worked-answers.md',
+                        f'courses/energy-constraints/{lang}/OPEN-worked-answers.md',
+                        f'courses/modeling-guide/modeling-guide-{lang}.md']
+                teacher = [f'courses/teacher-{lang}.md']
+                chapters = config['book']['chapters']
+                self.assertEqual(chapters[0], 'index.md')
+                self.assertEqual([p['chapters'] for p in chapters[1:]], [tasks, keys, teacher])
+                self.assertEqual(readings, tasks + keys + teacher)
+                curricula = [str(p.relative_to(repo)) for p in repo.glob(f'courses/*/{lang}/curriculum*.md')]
+                check_reading_headings(self, repo, lang, tasks + teacher + curricula)
+                self.assertEqual((stage / 'index.md').read_bytes(),
+                                 (repo / f'courses/start-{lang}.md').read_bytes())
+                student = '\n'.join((stage / p).read_text() for p in ['index.md'] + tasks)
+                self.assertNotRegex(student.lower(),
+                    r'\b(accepted|pinned|predeclared|owner|pilot|p0[23]|пилот\w*|владел\w*)\b')
+                self.assertNotRegex(student, r'!\[|worked-answers|instructor-packet|verification\.json')
+                self.assertLess(student.index('## O2-E01'), 6500)
+                outcomes = [('O2', [10,15,20,15,20,15,5]), ('AD', [10,20,25,20,15,10]),
+                            ('SK', [15,20,25,25,15]), ('ENERGY', [15,20,20,30,15])]
+                for i, (prefix, points) in zip([0,2,3,4], outcomes):
+                    packet = (stage / tasks[i]).read_text()
+                    key = (stage / keys[i]).read_text()
+                    exercise = r'^## (' + prefix + r'-E\d\d)\b'
+                    ids = [f'{prefix}-E{j:02}' for j in range(1,len(points)+1)]
+                    self.assertEqual(re.findall(exercise, key, re.M), ids)
+                    self.assertEqual(re.findall(exercise + r'.*?\((\d+) (?:points|баллов)\)', packet, re.M),
+                                     list(zip(ids, map(str, points))))
+                    for eid in ids:
+                        self.assertIn('{#' + eid.lower() + '}', packet)
+                        self.assertIn('{#' + eid.lower().replace('-', '-answer-') + '}', key)
+                    for body in re.split(exercise, packet, flags=re.M)[2::2]:
+                        links = set(re.findall(r'\]\(([^)]+)\)', body))
+                        self.assertLessEqual(len(links), 3)
+                self.assertEqual(set(config['project']['resources']),
+                                 {str(p.relative_to(repo)) for p in release.downloads(repo)})
+                for file in config['project']['resources']:
+                    self.assertIn(modeling.SITE + file, student)
+                    self.assertEqual((stage / file).read_bytes(), (repo / file).read_bytes())
                 for name in readings:
                     self.assertTrue((stage / name).is_file(), name)
                 combined = '\n'.join((stage / name).read_text() for name in readings)
+                self.assertNotRegex(combined, '[—–]')
+                self.assertLess(len(combined.split()), 20000)
+                self.assertLess(len(student.split('## O2-E01')[0].split()), 700)
+                self.assertIn('numbers=noenddot', (repo / '_quarto.yml').read_text())
                 notes = re.findall(r'^\[\^([^\]]+)\]:', combined, re.MULTILINE)
                 anchors = re.findall(r'\{#([\w-]+)', combined)
                 self.assertEqual(len(notes), len(set(notes)), 'ambiguous note definitions')
                 self.assertEqual(len(anchors), len(set(anchors)), 'ambiguous explicit destinations')
-                self.assertTrue(any('modeling-guide' in name for name in readings))
-                # Each volume carries the live Chapter 8 and Appendix B, not a module's pinned copy.
-                prefix = 'translations/ru/' if lang == 'ru' else ''
-                for source in [f'{prefix}chapters/08-the-equation.md', f'{prefix}appendices/b-model-toolkit.md']:
-                    self.assertIn(source, config['book']['chapters'][2]['chapters'])
-                    # A stale copy staged under the current name must fail too.
-                    live = (repo / source).read_text().split('---\n', 2)[2].lstrip()
-                    staged = (stage / source).read_text().split('\n\n', 1)[1]
-                    live = modeling.link_files(repo, source, live, readings)
-                    self.assertEqual(live, re.sub(r'\[\^volume-\d+-', '[^', staged))
-                    # A caption may hold links of its own, so the image path follows the last bracket.
-                    images = re.findall(r'!\[(?:[^\[\]]|\[[^\]]*\](?:\([^)]*\))?)*\]\(([^)]+)\)',
-                                        (stage / source).read_text())
-                    self.assertEqual(len(images), (stage / source).read_text().count('!['))
-                    for image in images:
-                        target = stage / image[1:] if image.startswith('/') else (stage / source).parent / image
-                        self.assertTrue(target.is_file(), image)
+                guide = stage / keys[-1]
+                figures = re.findall(r'^!\[.*\]\(([^)]+\.png)\)', guide.read_text(), re.M)
+                self.assertEqual(len(figures), 6)
+                for image in figures:
+                    self.assertTrue((guide.parent / image).is_file(), image)
+                self.assertFalse(any(stage.rglob('*pilot-protocol*')))
+                self.assertFalse(any(stage.rglob('provenance.json')))
                 # Every relative link in the volume leads to one of its readings.
                 self.assertEqual(re.findall(r'(?<!!)\[[^\[\]]+\]\((?!https?:|#)[^()\s]+\)(?!\{reading=)', combined), [])
                 for place in re.findall(r'\{reading="([^"]+)"', combined):
                     self.assertIn(place, anchors)
-                self.assertFalse(any(name.endswith(('08-the-equation.ru.md', 'b-model-toolkit.ru.md'))
-                                     for name in readings))
-                check_reading_headings(self, repo, lang, readings)
-                self.assertEqual(sum('optional-observed-data/' in name for name in readings), 2)
 
-    @unittest.skipUnless(shutil.which('quarto'), 'needs the Quarto command')
+    @unittest.skipUnless(shutil.which('quarto') or shutil.which('pandoc'), 'needs Pandoc')
     def test_notes_print_once_and_cited_works_reach_the_references(self):
         repo = Path(__file__).resolve().parents[1]
         text = """---
@@ -283,7 +343,8 @@ Again.[^a]
         with tempfile.TemporaryDirectory() as temporary:
             Path(temporary, 'work.bib').write_text(bib)
             def convert(fmt):
-                return subprocess.run(['quarto', 'pandoc', '--from', 'markdown', '--to', fmt, '--lua-filter',
+                command = ['quarto', 'pandoc'] if shutil.which('quarto') else ['pandoc']
+                return subprocess.run(command + ['--from', 'markdown', '--to', fmt, '--lua-filter',
                                        str(repo / 'filters/notes.lua'), '--citeproc'], input=text, text=True,
                                       cwd=temporary, check=True, capture_output=True).stdout
             latex, page = convert('latex'), convert('html')

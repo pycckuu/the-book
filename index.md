@@ -14,7 +14,7 @@ They are too small to see, too numerous to count and too ancient to fully trace.
 
 [Start with Chapter 1](chapters/01-budget-of-the-universe.md){.btn .btn-primary}
 
-To read offline: [PDF](the-invisible-architects.pdf) or [EPUB](the-invisible-architects.epub). For those who want to build the models: the [Modeling volume](modeling-en.pdf).
+Read offline in [PDF](the-invisible-architects.pdf) or [EPUB](the-invisible-architects.epub). For the exercises, download [Modeling](modeling-en.pdf).
 :::
 
 ![](sources/img/cover.png){.front-cover alt="Cover: layers of mud, each in its own color, full of cells"}
@@ -41,10 +41,10 @@ The book is organized in four parts.
 
 **Part IV: The Hidden World and the Future** opens by turning that machinery into a practical language for reading hidden systems: porewater profiles, transport, rate laws, and the conservation logic that lets us ask why a boundary sits where it does. It then moves into the deep biosphere, groundwater contamination and microbial recovery, wetland carbon and warming, lake phosphorus budgets, and the open questions that define the frontier of the field.
 
-Throughout, *Sidebar* callouts offer the mathematical machinery for readers who want to see the derivations, check the units, and run their own back-of-the-envelope estimates. You can skip them without losing the narrative thread. Appendices A to E hold the deeper technical scaffolding: an energy toolkit, a model toolkit, a reaction gallery, quantum and energy derivations, and a field guide to the organisms. The separate Modeling volume holds the guide, exercises, scientific readings and openly available worked answers. You can leave it aside while following the story.
+Throughout, *Sidebar* callouts offer the mathematical machinery for readers who want to see the derivations, check the units, and run their own back-of-the-envelope estimates. You can skip them without losing the narrative thread. Appendices A to E hold the deeper technical scaffolding: an energy toolkit, a model toolkit, a reaction gallery, quantum and energy derivations, and a field guide to the organisms.
 
 This book is meant to be read straight through as narrative first. It can also be used as a technical companion, but the appendices and sidebars are there so the main text does not have to behave like a textbook every time it wants to be precise.
 
-For hands-on modeling, begin with the observations and balances in Chapter 8 and the toolkit in Appendix B. The separate [Modeling volume](https://pycckuu.github.io/the-book/modeling-en.pdf) includes the optional guide and four modules. Follow oxygen, advection and dispersion, saturation, then energy, returning to Chapter 1 and Appendix A for the energy foundations. The oxygen measured-data comparison is optional. Try the exercises before opening the worked answers, and record what help you used. This route follows the prerequisites; it does not require completing every earlier solver.
+How far does oxygen reach into the mud? Start with a sketch in [Modeling](https://pycckuu.github.io/the-book/modeling-en.pdf). Then follow a pulse through a column, watch a substrate disappear and work out how much energy a reaction leaves available. Write down what you expect before opening each table. After your first attempt, compare it with the worked answers at the back.
 
 My hope is simple: that by the last page, you will look at the ground beneath your feet and see not dirt, but a reactor. Not silence, but metabolism. Not emptiness, but the invisible architects, still at work.

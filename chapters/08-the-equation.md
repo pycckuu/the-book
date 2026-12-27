@@ -235,7 +235,7 @@ What can a curve tell us? Three answers, and each needs something measured besid
 
 The balance itself is the same everywhere, from a pore to an ocean: what comes in, minus what goes out, plus what the reactions make, minus what they use, is what the stock gains.
 
-Would you like to do the calculations yourself? The separate [Modeling volume](https://pycckuu.github.io/the-book/modeling-en.pdf) has exercises on oxygen with worked answers. Try each one before you look. It also shows how to check a numerical solution and how to match a measured flux to the model.
+Where would you draw the 5% oxygen level? In [Modeling](https://pycckuu.github.io/the-book/modeling-en.pdf), try it for a layer with a closed bottom. Then let the water move and follow a pulse to the outlet. You can use a spreadsheet for both. The worked answers are at the back.
 
 [^rasmussen1992_eq]: Hanne Rasmussen and Bo Barker Jørgensen, "Microelectrode Studies of Seasonal Oxygen Uptake in a Coastal Sediment: Role of Molecular Diffusion," *Marine Ecology Progress Series* 81 (1992): 289-303, [doi:10.3354/meps081289](https://doi.org/10.3354/meps081289): methods pp. 290-291, depths and bottom water pp. 295-296, total and diffusive uptake pp. 296-297 and 300, spring flux and Table 3 p. 301. In the abstract the 1.2 mm stands under "summer"; the results place it in spring and early fall. [@RasmussenJorgensen1992]
 

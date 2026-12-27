@@ -1,5 +1,6 @@
-"""Build the complete modeling volume from existing readings, without executing models."""
+"""Build the bilingual workbook or one local preview without executing models."""
 import argparse
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -20,56 +21,70 @@ def link_files(repo, name, text, readings):
             return match[0]
         path = ((repo / name).parent / file).resolve()
         if not path.is_relative_to(repo) or not path.exists():
-            return match[0]
+            raise ValueError(f'{name}: missing link {target}')
         path = path.relative_to(repo)
         if str(path) in readings:
             place = place or f'reading-{readings.index(str(path))}'
             return f'{match[0]}{{reading="{place}"}}'
-        if path.suffix == '.html':  # GitHub would show the source of a worksheet, not the page.
+        feed_table = path.parent == Path('courses/modeling-guide/feed-pause') and path.suffix == '.csv'
+        if path.suffix in ('.html', '.xlsx') or feed_table:
             return f'[{label}]({SITE}{path})'
         return f'[{label}]({SOURCE}{"tree" if (repo / path).is_dir() else "blob"}/main/{path})'
     return re.sub(r'(?<!!)\[([^\[\]]+)\]\(([^()\s]+)\)(?!\{)', link, text)
 
 
-def prepare(repo, stage, lang):
-    """Stage one language's guide and four modules with their original relative paths."""
-    for name in ['courses', 'sources/img', 'filters']:
-        shutil.copytree(repo / name, stage / name,
-                        ignore=shutil.ignore_patterns('__pycache__', '.quarto', '_book'))
-    references = 'translations/ru/references.md' if lang == 'ru' else 'references.md'
-    for name in ['sources/bibliograph.bib', 'translations/ru/chapter-callouts.lua', references]:
+MODULES = ('oxygen-diffusion', 'advection-dispersion', 'saturation-kinetics', 'energy-constraints')
+
+
+PREFIXES = ('O2', 'AD', 'SK', 'ENERGY')
+
+
+def prepare(repo, stage, lang, focus=None):
+    """Select the text explicitly. Keep exercises and keys in separate parts."""
+    def copy(name):
         target = stage / name
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(repo / name, target)
-    guide = f'courses/modeling-guide/modeling-guide-{lang}.md'
-    oxygen = f'courses/oxygen-diffusion/{lang}'
-    observed = 'courses/oxygen-diffusion/optional-observed-data'
-    # Reproduce the current book chapters; the module's own Russian copies are pinned pilot records.
-    prefix = 'translations/ru/' if lang == 'ru' else ''
-    prerequisites = [f'{prefix}chapters/08-the-equation.md', f'{prefix}appendices/b-model-toolkit.md']
-    images = sorted(str(path.relative_to(repo)) for path in (repo / 'translations/ru/img').glob('*.png')) \
-        if lang == 'ru' else []
-    for name in prerequisites + images:
-        (stage / name).parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(repo / name, stage / name)
-    sections = [
-        ('Oxygen diffusion and consumption' if lang == 'en' else 'Диффузия и потребление кислорода',
-         prerequisites + [f'{oxygen}/{p}' for p in [f'student-packet-{lang}.md',
-             f'instructor-packet-{lang}.md', f'curriculum-{lang}.md', 'verification-methods.md',
-             f'pilot-protocol-{lang}.md']] + [f'{observed}/{p}' for p in
-             (['data-comparison-task.md', 'data-comparison-solutions.md'] if lang == 'en' else
-              ['data-comparison-task-ru.md', 'data-comparison-solutions-ru.md'])]),
-        ('Advection, dispersion and parent loss' if lang == 'en' else 'Адвекция, дисперсия и потери',
-         [f'courses/advection-dispersion/{lang}/{p}' for p in [f'module-reading-{lang}.qmd',
-          f'student-packet-{lang}.qmd', f'worked-answers-{lang}.qmd', f'curriculum-{lang}.md',
-          f'pilot-protocol-{lang}.md']]),
-        ('Saturation kinetics' if lang == 'en' else 'Кинетика насыщения',
-         [f'courses/saturation-kinetics/{lang}/{p}' for p in ['scientific-reading.md',
-          'student-packet.md', 'OPEN-worked-answers.md', 'curriculum.md', 'pilot-protocol.md']]),
-        ('Energy constraints' if lang == 'en' else 'Энергетические ограничения',
-         [f'courses/energy-constraints/{lang}/{p}' for p in ['scientific-reading.md',
-          'student-packet.md', 'OPEN-worked-answers.md', 'curriculum.md', 'pilot-protocol.md']])]
-    readings = [guide] + [p for _, paths in sections for p in paths]
+
+    ru = lang == 'ru'
+    references = 'translations/ru/references.md' if ru else 'references.md'
+    filters = ['translations/ru/chapter-callouts.lua', 'filters/companion-links.lua',
+               'filters/modeling-layout.lua', 'filters/notes.lua', 'filters/delayed-footnotes.lua']
+    for name in ['sources/bibliograph.bib', references] + filters:
+        copy(name)
+    packets, answers, tables = [], [], []
+    for module, packet, key, table in [
+            (MODULES[0], f'student-packet-{lang}.md', f'instructor-packet-{lang}.md', 'oxygen'),
+            (MODULES[1], f'student-packet-{lang}.qmd', f'worked-answers-{lang}.qmd', 'pulse'),
+            (MODULES[2], 'student-packet.md', 'OPEN-worked-answers.md', 'saturation'),
+            (MODULES[3], 'student-packet.md', 'OPEN-worked-answers.md', 'energy')]:
+        if focus and focus != module:
+            continue
+        base = f'courses/{module}/{lang}/'
+        packets.append(base + packet)
+        answers.append(base + key)
+        tables.append(f'courses/tables/{table}.xlsx')
+        if module == MODULES[0]:
+            base = 'courses/oxygen-diffusion/optional-observed-data/data-comparison-'
+            suffix = '-ru.md' if ru else '.md'
+            packets.append(base + 'task' + suffix)
+            answers.append(base + 'solutions' + suffix)
+    if not focus:
+        packets.append(f'courses/modeling-guide/feed-pause/reading-{lang}.md')
+        answers.append(f'courses/modeling-guide/modeling-guide-{lang}.md')
+        for image in (repo / 'courses/modeling-guide/figures' / lang).glob('*.png'):
+            copy(image.relative_to(repo))
+        tables.extend('courses/modeling-guide/feed-pause/' + name
+                      for name in ('summary.csv', 'outlet-and-cells.csv'))
+    start = f'courses/start-{lang}.md'
+    teacher = f'courses/teacher-{lang}.md'
+    sections = [('Задания' if ru else 'Exercises', packets),
+                ('Решения' if ru else 'Worked answers', answers),
+                ('Преподавателю' if ru else 'Teaching notes', [teacher])]
+    readings = [p for _, paths in sections for p in paths]
+    for name in readings + tables:
+        copy(name)
+    (stage / 'index.md').write_text((repo / start).read_text(encoding='utf-8'), encoding='utf-8')
     seen_ids = set()
     for index, name in enumerate(readings):
         path = stage / name
@@ -82,6 +97,14 @@ def prepare(repo, stage, lang):
                 body = '# ' + title[1] + '\n\n' + body
             text = body
         text = link_files(repo, name, text, readings)
+        if focus and name == teacher:
+            # Keep only this module's timing and rubric in a preview.
+            intro, *rubrics = re.split(r'^## ', text, flags=re.M)
+            index_in_course = MODULES.index(focus)
+            prefix = PREFIXES[index_in_course]
+            intro = re.sub(r'^\| (O2|AD|SK|ENERGY) \|.*\n',
+                           lambda m: m[0] if m[1] == prefix else '', intro, flags=re.M)
+            text = intro + '## ' + rubrics[index_in_course]
         text = re.sub(r'\A(# [^\n{]+?) *\n', rf'\1 {{#reading-{index}}}\n', text, count=1)
         # Each source retains its own note definitions when combined with overlapping readings.
         text = re.sub(r'\[\^([^\]]+)\]', lambda m: f'[^volume-{index}-{m[1]}]', text)
@@ -94,37 +117,19 @@ def prepare(repo, stage, lang):
                 seen_ids.add(anchor)
         path.write_text(text, encoding='utf-8')
     title = 'Modeling' if lang == 'en' else 'Моделирование'
-    intro = (
-        'Read the optional guide, then oxygen, advection-dispersion, saturation and energy. '
-        'Chapter 8 and Appendix B are reproduced for reference. Return to Chapter 1 and Appendix A '
-        'in the [Book](https://pycckuu.github.io/the-book/the-invisible-architects.pdf) for energy foundations. '
-        'Attempt exercises before consulting open answers and record help used. The measured-data comparison '
-        'is optional. Linked data, code and worksheets open online; '
-        'they are kept in the [courses folder](https://github.com/pycckuu/the-book/tree/main/courses) of the book\'s repository. '
-        'Learner pilots are unexecuted; durations are planned, not measured.' if lang == 'en' else
-        'Начните с необязательного руководства, затем проходите модули по порядку: кислород, '
-        'адвекция и дисперсия, насыщение, энергия. Глава 8 и приложение B повторены для справки. '
-        'Основы энергетики изложены в главе 1 и приложении A '
-        '[книги](https://pycckuu.github.io/the-book/the-invisible-architects-ru.pdf). '
-        'Сначала сохраните собственную попытку, затем сравните её с открытыми решениями '
-        'и запишите использованную помощь. Сравнение с измерениями необязательно. '
-        'Данные, программы и рабочие листы открываются по ссылкам; все они лежат в '
-        '[папке courses](https://github.com/pycckuu/the-book/tree/main/courses) репозитория книги. '
-        'Учебные пилоты пока не проведены; длительность занятий является плановой.')
-    (stage / 'index.md').write_text(f'# {title} {{.unnumbered}}\n\n{intro}\n', encoding='utf-8')
     config = {
-        'project': {'type': 'book', 'output-dir': '_book', 'resources': ['courses']},
-        'book': {'title': title, 'author': 'Igor Markelov', 'output-file': f'modeling-{lang}',
-                 'chapters': ['index.md', guide] + [dict(part=t, chapters=p) for t, p in sections],
+        'project': {'type': 'book', 'output-dir': '_book', 'resources': tables},
+        'book': {'title': title, 'author': 'Игорь Маркелов' if ru else 'Igor Markelov', 'output-file': f'{focus}-module-{lang}' if focus else f'modeling-{lang}',
+                 'chapters': ['index.md'] + [dict(part=t, chapters=p) for t, p in sections],
                  'appendices': [references]},
-        'execute': {'enabled': False},
-        'filters': ['translations/ru/chapter-callouts.lua', 'filters/companion-links.lua',
-                    'filters/modeling-layout.lua', 'filters/notes.lua', 'filters/delayed-footnotes.lua'],
+        'execute': {'enabled': False}, 'number-sections': False,
+        'filters': filters,
         'bibliography': 'sources/bibliograph.bib',
         'lang': lang, 'format': {'html': {'toc': True}, 'epub': {'toc': True},
         'pdf': {'documentclass': 'scrbook', 'pdf-engine': 'xelatex', 'mainfont': 'PT Serif',
-                'sansfont': 'PT Sans', 'toc': True, 'toc-depth': 2,
-                'include-in-header': {'text': r'\KOMAoptions{numbers=noenddot}\sloppy\interfootnotelinepenalty=10000\def\UrlBreaks{\do\/\do\-\do\_\do\.}'
+                'sansfont': 'PT Sans', 'toc': True, 'toc-depth': 1, 'classoption': ['oneside', 'open=any', 'numbers=noenddot'], 'fontsize': '11pt', 'papersize': 'b5',
+                'geometry': ['left=18mm', 'right=18mm', 'top=23mm', 'bottom=23mm'],
+                'include-in-header': {'text': r'\makeatletter\renewcommand{\@pnumwidth}{2.8em}\renewcommand{\@tocrmarg}{3.4em}\makeatother\sloppy\interfootnotelinepenalty=10000\def\UrlBreaks{\do\/\do\-\do\_\do\.}'
                     + '\n' + r'\renewcommand{\chaptermark}[1]{\markboth{' + title + '}{' + title
                     + r'}}\renewcommand{\sectionmark}[1]{}'}}}}
     (stage / '_quarto.yml').write_text(json.dumps(config, ensure_ascii=False, indent=2) + '\n')
@@ -137,6 +142,7 @@ def main():
     parser.add_argument('--to', choices=['html', 'pdf', 'epub', 'all'], default='all')
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--quarto', default='quarto')
+    parser.add_argument('--module', choices=MODULES, help='local module preview only')
     args = parser.parse_args()
     repo = Path(__file__).resolve().parents[1]
     output = args.output.resolve()
@@ -144,7 +150,11 @@ def main():
         parser.error('Choose a new output directory outside the source repository.')
     output.mkdir(parents=True, exist_ok=False)
     stage = output / 'project'
-    prepare(repo, stage, args.lang)
+    prepare(repo, stage, args.lang, args.module)
+    if args.module:
+        inputs = {str(p.relative_to(stage)): hashlib.sha256(p.read_bytes()).hexdigest()
+                  for p in sorted(stage.rglob('*')) if p.is_file()}
+        (output / 'inputs.json').write_text(json.dumps(inputs, indent=2) + '\n')
     for fmt in ['html', 'pdf', 'epub'] if args.to == 'all' else [args.to]:
         command = [args.quarto, 'render', '--to', fmt]
         if fmt == 'pdf':

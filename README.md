@@ -44,18 +44,6 @@ My hope is simple: that by the last page, you will look at the ground beneath yo
 
 ## Modeling course
 
-[The modeling course](courses/README.md) offers four modules with separate English and Russian files:
+Start with the oxygen questions in [Modeling](courses/README.md). The course page links to each module in English and Russian and to the four spreadsheets. The exercises lead from oxygen in mud to flow, saturation and energy. Worked answers and five graph examples follow the exercises. Teaching notes come last.
 
-1. Oxygen diffusion and consumption: [English](courses/oxygen-diffusion/en/README.md), [Russian](courses/oxygen-diffusion/ru/README.md).
-2. Advection, dispersion and parent loss: [English](courses/advection-dispersion/en/README.md), [Russian](courses/advection-dispersion/ru/README.md).
-3. Saturation kinetics: [English](courses/saturation-kinetics/en/README.md), [Russian](courses/saturation-kinetics/ru/README.md).
-4. Energy constraints: [English](courses/energy-constraints/en/README.md), [Russian](courses/energy-constraints/ru/README.md).
-
-The [English modeling guide](courses/modeling-guide/modeling-guide-en.md) and [Russian modeling guide](courses/modeling-guide/modeling-guide-ru.md) walk through all four models with equations, worked calculations and saved-data graphs. Each module includes a verified model, supplied outputs for work without Python and separately titled public worked answers. Start with Chapter 8's observations, units and balances; the course home page explains the remaining prerequisites.
-
-Releases contain two volumes per language, each in PDF and EPUB:
-
-- **Book**: Chapters 1-10, the Epilogue and Appendices A-E (`the-invisible-architects`, `the-invisible-architects-ru`).
-- **Modeling**: the guide and all four modules, including exercises, open answers, curricula and unexecuted pilot protocols (`modeling-en`, `modeling-ru`).
-
-Individual module downloads remain available through their local build helpers, but are not separate release assets. The modeling volume follows oxygen, advection-dispersion, saturation and energy; it repeats Chapter 8 and selected Appendix B material for reference. Numerical verification does not establish learner outcomes or validity in a natural system. See [release build instructions](RELEASES.md).
+Each language has two volumes in PDF and EPUB. The Book contains Chapters 1 to 10, the Epilogue and Appendices A to E. Modeling contains the workbook. See [release instructions](RELEASES.md) for filenames and local builds.

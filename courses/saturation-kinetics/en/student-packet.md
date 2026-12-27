@@ -1,93 +1,68 @@
 ---
-title: "Saturation kinetics: student packet"
+title: "Which bottle loses half its substrate first?"
 lang: en
 ---
 
-This module studies a synthetic dissolved substrate in a closed, well-mixed liquid of constant volume. It uses a **constant-capacity substrate-depletion closure**. An enzyme mechanism and empirical Monod growth can share its hyperbolic shape while describing different observables.
+## Before you read
 
-There are five tasks, worth 100 points. The planned workload is 210 minutes plus an optional 15-minute prerequisite refresher, not measured completion time. Read the [curriculum](curriculum.md) for prerequisites and the [file guide](README.md) before opening data. [OPEN worked answers](OPEN-worked-answers.md) are public. Attempt first, save your prediction, then record any consultation or substantive hint and your revision. Revised self-marking does not establish unaided mastery.
+A solute disappears from a sealed bottle. On paper, give units for the amount lost per volume per second. How would you turn concentration into amount? What sign belongs on a term that removes solute? If two answers give you trouble, label a bottle with its volume and draw its contents a second later. Try again.
 
-## Model and accepted teaching inputs
+## One curve, three experiments
 
-$S$ is substrate concentration per modeled liquid volume; $K$ is the positive half-saturation concentration. $q_{\max}$ is fixed volumetric depletion capacity. $V_\ell$ is liquid volume, a different quantity. The synthetic input values accepted for this bounded numerical example are
+What was measured to draw the vertical axis? An enzyme experiment might follow product formation with a fixed amount of active enzyme. A growth experiment might follow biomass $X$ and ask for its fractional rate of increase $d\ln X/dt$. Both can give a curve that levels off.[^shape] Our third experiment follows dissolved substrate $S$ in a well-mixed liquid. We keep the capacity to consume substrate fixed.
 
-$$
-\begin{gathered}
-K=0.1\,\mathrm{mol\,m^{-3}},\qquad q_{\max}=10^{-5}\,\mathrm{mol\,m^{-3}\,s^{-1}},\\
-V_\ell=10^{-3}\,\mathrm{m^3},\qquad \Delta t=100\,\mathrm{s}.
-\end{gathered}
-$$
+Consider the enzyme experiment more closely. Free substrate binds to the enzyme with rate constant $k_1$. The complex can release the substrate unchanged ($k_{-1}$) or form product ($k_{\mathrm{cat}}$). If the concentration of the complex changes slowly enough, we can balance formation against both exits. Which two rate constants determine the binding equilibrium if no product forms?[^binding]
 
-All concentration/rate units refer to liquid volume. No porosity factor, spatial flux, growth, maintenance or energy correction is added. The equations are
+For growth the Monod relation is empirical. Its half-saturation concentration refers to a growth rate. Our bottle contains no information about how many cells grew.
 
-$$
-\begin{gathered}
-q(S)=q_{\max}\frac{S}{K+S},\qquad \dot S=-q(S),\\
-\dot Z=q(S),\qquad Z(0)=0.
-\end{gathered}
-$$
+Write $q$ for the rate of disappearance per liquid volume. In this example
 
-$Z$ accumulates depleted substrate equivalents per liquid volume. $M=V_\ell S$ is remaining amount and $B=V_\ell Z$ is depleted amount, both in $\mathrm{mol}$. $B$ is not measured product or biomass.
+$$q(S)=q_{\max}\frac{S}{K+S},\qquad \dot S=-q(S),\qquad \dot Z=q(S),\qquad Z(0)=0.$$
 
-Only low/high are compulsory comparisons: $S_0=0.001$ and $10\,\mathrm{mol\,m^{-3}}$, respectively. Capacity, $K$ and volume stay fixed. The transition case is owner verification support. Each case's trajectory ends at its own analytical one-percent-remaining time, not a common-duration experiment. A separate fixed event horizon permits numerical threshold bracketing. Read [case metadata](../model/saved-results.zip) and the [support guide](README.md); archive-only JSON and snapshot tables must be extracted first; see the file guide for exact member names.
+$Z$ counts substrate consumed per liquid volume. We have no measurements of product or biomass. The remaining and consumed amounts are $M=V_\ell S$ and $B=V_\ell Z$.
 
-## Use supplied outputs with or without Python
+Use synthetic inputs $K=0.1\,\mathrm{mol/m^3}$, $q_{\max}=10^{-5}\,\mathrm{mol\,m^{-3}\,s^{-1}}$, $V_\ell=10^{-3}\,\mathrm{m^3}$ and a 100 s step. Start one bottle at $S_0=0.001$ and the other at $10\,\mathrm{mol/m^3}$. Only the initial concentration changes.
 
-The no-Python route is complete: open the directly supplied CSVs in a spreadsheet, extract the immutable [numerical companion ZIP](../model/saved-results.zip) for complete interval ledgers, and fill the two assigned worksheet rows. CSVs use comma separators, decimal point and a header row. Keep saved precision; preserve blank cells as null, not zero. Report **analysed supplied outputs**, not an independent solver run. The full owner checking suite and auxiliary cases are not compulsory work.
+[^binding]: K. Srivastava et al., [*Bulletin of Mathematical Biology* 87 (2025), 73](https://doi.org/10.1007/s11538-025-01451-z). [@Srivastava2025QSSA]
 
-For the Python route, from `courses/saturation-kinetics/en/`, use the owner's canonical command with a fresh empty output directory:
+[^shape]: K. A. Johnson and R. S. Goody, [“The Original Michaelis Constant”](https://doi.org/10.1021/bi201284u), 2011 [@JohnsonGoody2011]. J. Monod, [“The Growth of Bacterial Cultures”](https://doi.org/10.1146/annurev.mi.03.100149.002103), 1949 [@Monod1949].
 
-```sh
-cd ../model
-python3 saturation.py new-results
-```
+## SK-E01. What is on the axis? (15 points) {#sk-e01}
 
-This runs the unchanged new model and its owner checks, producing all owner cases. Interpret only the assigned tasks below. Optional owner saved-file reconstruction is `python3 check_saved_csv.py new-results`; it reads exported arithmetic and does not execute the solver. For `saturation.py`, use normal Python without `-O`/`-OO` and with `PYTHONOPTIMIZE` unset. Keep its matched bundled `pre-run-plan.json`; the original executed source and plan identities remain historical.
+Submit three rows for a reduced single-enzyme model, an empirical Monod growth curve and our bottle. Give the response, its units and one assumption needed to interpret each row. Why would a fitted hyperbola fail to distinguish these explanations?
 
-## SK-E01 / SK-LO01: same shape, different meanings (15 points)
+## SK-E02. Where can you simplify? (20 points) {#sk-e02}
 
-Classify these three descriptions: (a) a reduced single-enzyme rate experiment, (b) an empirical response of biomass-specific growth to substrate, (c) the present constant-capacity substrate-depletion closure. Name the measured response and units for each, state one assumption needed for its interpretation, and explain why a fitted hyperbola does not establish the other two descriptions. You need no biomass equation or microscopic constants.
+Sketch $q$ against $S$ before opening [saturation.xlsx](../../tables/saturation.xlsx), **Rate**. Mark half capacity and derive the low and high limits. Give dimensions of $K,q_{\max},V_\ell$. At $S=K$ convert the rate to mol/s.
 
-Use **The First City**, “The speed limit of life: why enzymes matter” and “What we sacrificed”; use the contextual growth expression in **Model Toolkit**, “Growth, yield, and decay”. Read [Saturation without growth](scientific-reading.md) for the distinct enzyme, growth and depletion observables; see [reading dependencies](DEPENDENCIES.md).
+Hand in your sketch and the ranges of $S/K$ where the linear and constant approximations each miss the instantaneous rate by at most 5% of the exact positive rate. Check against the sheet. Does that limit the error in a whole history? What else would you need before calling $K$ a binding affinity?
 
-Rubric: response/observable 6; mechanism versus empirical claim 6; fixed-capacity scope 3.
+For each approximation divide its excess over $q(S)$ by $q(S)$. What happens to that comparison at $S=0$?
 
-## SK-E02 / SK-LO02: curve, limits and units (20 points)
+## SK-E03. What stays in the bottle? (25 points) {#sk-e03}
 
-Before opening [rate-curve.csv](../model/results/rate-curve.csv), sketch $q$ against $S$. Identify half-saturation and low/high limits; state the dimensions of $K$, $q_{\max}$ and $V_\ell$. Convert the rate at $S=K$ to amount per second. Use the table to check which substrate ratios allow the linear or constant-rate approximation within five percent in **instantaneous rate**. Explain why these criteria alone do not bound trajectory error, and why $K$ is not automatically a binding-affinity measurement.
+Draw the closed inventory and derive $\dot M$, $\dot B$ and $M+B=M_0$. What exactly does this count? Predict the histories of rate and fraction remaining for both starts. Save both predictions.
 
-Read **Modeling the Invisible**, “What reacts: rate expressions”, and **Model Toolkit**, “Reaction rate expressions”. The reciprocal identity in **Energy Toolkit** is context only; no reciprocal regression is assigned.
+Open [saturation.xlsx](../../tables/saturation.xlsx), **Low**, **High** and **Events**. Submit the drawing, derivation and a plot of $S/S_0$ against time for each start. Use separate time axes or label $t/T$ with each bottle's own $T$, the analytical time to 1% remaining. Interpret $q/q_{\max}$ along each curve.
 
-Rubric: curve/half-saturation 5; limits 6; units/basis 6; parameter meaning 3.
+Separate variables. Start by collecting $(K+S)/S$ with $dS$. Obtain the relation between concentration and time. Compare analytical and numerical times in seconds to 50% and 1% remaining, identifying the intervals that contain the crossings. Can $S$ reach zero in finite time for positive $K$? Does the concentrated bottle enter the 5% linear range by its own $T$?
 
-## SK-E03 / SK-LO03: depletion and its ledger (25 points)
+In **Events**, columns G and H bracket the numerical crossing. The independent solution finds a concentration at a given time by solving the integrated equation directly.
 
-Draw the closed inventory and derive $\dot M$, $\dot B$ and $M+B=M_0$. State the scope of this identity. Predict the low/high rate and relative-depletion histories before consulting the [low snapshots](../model/saved-results.zip) and [high snapshots](../model/saved-results.zip). Plot $S/S_0$ on each case's declared physical time axis, or label a comparison axis $t/T$ with each case's own $T$; do not call that normalized axis common elapsed time. Interpret the change in $q/q_{\max}$ using the supplied rate law. One plot may have two panels; no transition plot is required.
+## SK-E04. Can the balance close at the wrong time? (25 points) {#sk-e04}
 
-Separate variables to obtain an implicit concentration-time relation. Use it to interpret the half-remaining and one-percent times in [thresholds.csv](../model/results/thresholds.csv), including fraction, units and analytical versus numerical support. Explain why positive $K$ gives no exact finite-time exhaustion. Explain whether high-start reaches the five-percent linear-rate regime within its trajectory window. Retain remaining substrate; do not invent product, biomass or elemental balances.
+Open [saturation.xlsx](../../tables/saturation.xlsx), **Steps**, **Low**, **Events** and **Check**. To repeat the calculation if you wish, run `python3 saturation.py new-results` in the model directory with [saturation.py](../model/saturation.py) beside [pre-run-plan.json](../model/pre-run-plan.json).
 
-Read **Modeling the Invisible**, “Conservation: the framework for the model”.
+Submit the first two consecutive low steps only. Reconstruct the example, then complete the next row. In step one the endpoint rate times 100 s gives $\Delta Z=9.804864072151698\times10^{-6}\,\mathrm{mol/m^3}$. Multiply by liquid volume for $\Delta B$. Sum both increments independently. Find remaining $M$ from the supplied state. Report signed $M_{\mathrm{new}}+\Delta B-M_{\mathrm{old}}$ and $M_{\mathrm{new}}+B-M_0$. Use the actual step length and a tolerance of $10^{-17}\,\mathrm{mol}$.
 
-Rubric: signed inventory 9; cumulative accounting 6; controlled predictions 7; ledger limits 3.
+In **Steps**, check E5:K5 and finish E6:K6. Calculate total consumption from the increments so that the comparison with the remaining amount is independent.
 
-## SK-E04 / SK-LO04: assess supplied computation (25 points)
+Add a short comparison of 400, 200, 100, 50 and 25 s. Which checks hold at 100 s and which fail on coarser steps? Compare linearly interpolated concentrations against the independent solution at the same 401 times. Distinguish errors divided by $S_0$ from those divided by the shrinking reference. Use limits of 0.5% of $S_0$ for trajectory errors and 1% of reference time for events. When you halve the step, allow a change of 0.25% of $S_0$ in concentration and 0.5% in threshold times. On **Check**, compare I to K with the event limit. Column H and columns L to N compare a step with half that step. All these differences are fractions. Check positivity and balance separately. Leave missing comparisons blank.
 
-Fill **only the low case steps 1 and 2** in the [blank worksheet](worksheets/blank-step-worksheet.csv). The unchanged owner worksheet also contains selected nonconsecutive final rows and other cases; those are reference support, not additional tasks. Reconstruct $\Delta Z=\Delta t\,q(S_{n+1})$, $\Delta B=V_\ell\Delta Z$, their sums through step 2, remaining $M$, and signed step/cumulative residuals. Use the actual interval width. Do not derive accumulated $B$ solely as $M_0-M$.
+Explain the last low snapshot and the numerical 1% crossing. Extra steps to find a crossing stay outside the trajectory comparison. Snapshot rates add no steps to the balance. Why might a positive, balanced solution still need a shorter step? Keep negative values visible and physical inputs fixed.
 
-From [time-refinement.csv](../model/results/time-refinement.csv), assess the **low-case** series at $400,200,100,50,25\,\mathrm{s}$. Report which accepted default checks pass and which coarse checks fail. Compare numerical snapshots with the independently computed reference at the same times. Distinguish initial-concentration-normalized error, shrinking-tail relative error, threshold-time error, positivity and ledger closure. Explain why a closing ledger and a positive state do not prove time accuracy; do not repair a failure by clipping or changing physical parameters.
+## SK-E05. From bottle to mat (15 points) {#sk-e05}
 
-Use the last low trajectory snapshot and the first numerical one-percent threshold to explain why the trajectory end differs from the threshold crossing. Snapshot concentrations are piecewise-linear interpolants; their instantaneous rates are not extra budget updates. Event-extension intervals are labeled separately and excluded from trajectory-error norms.
+Use your E02 limits. In about 150 words assess “A fitted depletion curve proves Monod growth, identifies the enzyme mechanism and applies to a natural mat.” Name the observable and capacity assumptions. What combination can low concentrations constrain? How much does a plateau tell you about $K$? Propose an independent measurement to distinguish explanations. Separate solving this equation correctly from testing it in a mat.
 
-Rubric: saved update/ledger 8; analytical comparison 7; refinement 6; positivity/failures 4.
-
-## SK-E05 / SK-LO05: inference and natural applicability (15 points)
-
-In about 150 words critique: “A fitted saturating depletion curve proves Monod growth, identifies an enzyme mechanism and transfers to a natural mat.” Identify the observable and fixed-capacity assumptions. Explain what low-substrate-only rate information mainly constrains and why a plateau gives weak information about $K$. Propose one independent measurement that would distinguish the claimed mechanism or applicability. Verification of this reduced equation is not natural validation.
-
-Use E02's limiting algebra. No static three-$K$ table, residual fit, optimizer, confidence interval, extra case or research-paper reproduction is assigned.
-
-Rubric: mechanism/growth 5; parameter information 5; discriminating measurement 3; natural validity 2.
-
-## Submit and revise
-
-Retain your first attempt, score by component, answer/hint consultation, revised reasoning and elapsed times by stage. Total 100 points. Proposed mastery is at least 70 plus all three conceptual gates: correct volume/rate basis and depletion sign; mechanism/empirical/fixed-capacity distinction; verification versus natural validity. A failed gate requires a targeted revision despite a high score. First-attempt and revised scores stay separate. No learner performance or workload has yet been measured.
+Record how long each stage took. Score each part before and after revising.

@@ -1,65 +1,26 @@
----
-title: "Saturation kinetics: OPEN worked answers"
-lang: en
----
+# Saturation. Worked answers
 
-These answers are openly available for self-study. [Attempt the student tasks first](student-packet.md), retain that attempt and record consultations/revisions. The component rubric rewards justified reasoning; a critique can have several correct responses. Self-marking after consultation is not evidence of unaided mastery.
+The entry check gives mol/(m³ s), $M=V_\ell S$ and a negative source $-q$.
 
-All displayed numerical values below come from the unchanged SAT-NUMERICS-1 exports accepted by the Editor. Display rounding is for reading, not a new verification tolerance. Raw tables retain full precision. Numerical acceptance covers a synthetic constant-capacity reduced equation, not mechanism-reduction accuracy, natural validation or learner outcomes. The [file guide](README.md) explains the shared model and companion ZIP.
+## SK-E01 (15 points) {#sk-answer-e01}
 
-## SK-E01 / SK-LO01
+With fixed active enzyme and an approximately stationary complex, product formation can be measured in mol/(m³ s). A Monod curve gives fractional biomass growth per second under the chosen growth conditions. The bottle gives disappearance in mol/(m³ s) at fixed capacity. A shape alone cannot identify what was measured.
 
-An enzyme interpretation concerns a reaction/depletion rate, typically amount per liquid volume per time, and needs a declared enzyme mechanism, constant active enzyme and an applicable reduction/observation map. Free substrate differs from enzyme-bound substrate; an assay of total free-plus-bound substrate needs its own observation map. The present synthetic cases have no microscopic enzyme states and do not test reduction accuracy.
+## SK-E02 (20 points) {#sk-answer-e02}
 
-Monod uses a biomass-specific growth response $\mu$ in $\mathrm{s^{-1}}$, with a substrate concentration scale $K_s$. Substrate consumption requires biomass and yield accounting before it can be related to growth. An empirical Monod shape does not identify an enzyme $K_m$.
+$K$ is a concentration, $q_{\max}$ a concentration per time and $V_\ell$ a volume. At $S=K$ the rate is $5\times10^{-6}$ mol/(m³ s), or $5\times10^{-9}$ mol/s. For $S>0$, divide $q_{\max}S/K$ and $q_{\max}$ by the exact rate and subtract one. The relative excesses are $S/K$ and $K/S$. Thus the linear limit works up to $S/K=0.05$, the constant limit from 20. The solution may move out of either range. Under the enzyme approximation $K_m=(k_{-1}+k_{\mathrm{cat}})/k_1$ includes turnover whereas the dissociation constant is $k_{-1}/k_1$.[^enzyme]
 
-Our $q$ is substrate depletion per liquid volume per time, with constant $q_{\max}$. It has no changing biomass, maintenance, feed or transport. Matching algebraic shape does not demonstrate either a microscopic mechanism or growth.
+Even slow turnover gives only an approximation to $K_d$ when $k_{\mathrm{cat}}\ll k_{-1}$. In the bottle the relative error at $S=0$ is undefined because the rate vanishes.
 
-Rubric: correct three observables and units 6; evidence/assumption distinction 6; constant-capacity scope 3.
+[^enzyme]: K. Srivastava et al., [*Bulletin of Mathematical Biology* 87 (2025), 73](https://doi.org/10.1007/s11538-025-01451-z). [@Srivastava2025QSSA]
 
-## SK-E02 / SK-LO02
+## SK-E03 (25 points) {#sk-answer-e03}
 
-$q(0)=0$, $q(K)=q_{\max}/2$ and $q$ tends to $q_{\max}$ at high $S/K$. The low-substrate limit is $q\simeq(q_{\max}/K)S$; the high-substrate limit is $q\simeq q_{\max}$. $K$ has concentration units, $q_{\max}$ volumetric-rate units and $V_\ell$ volume units.
+Since $\dot M=-V_\ell q=-\dot B$, the sum stays at $M_0$, respectively $10^{-6}$ and $10^{-2}$ mol of substrate equivalents. No yield follows. Integrating from $S$ to $S_0$ gives the time to fraction $f=S/S_0$.
 
-At $S=K=0.1\,\mathrm{mol\,m^{-3}}$, the supplied rate is $5\times10^{-6}\,\mathrm{mol\,m^{-3}\,s^{-1}}$ and the amount rate is $V_\ell q=5\times10^{-9}\,\mathrm{mol\,s^{-1}}$. Multiplying by liquid volume converts basis; inserting porosity would change the declared batch.
+$$q_{\max}t=\int_S^{S_0}(1+K/s)\,ds=S_0(1-f)+K\ln(1/f).$$
 
-For positive $S$, the linear rate's relative excess over the saturation law is $S/K$; the constant rate's excess is $K/S$. Five-percent rate criteria therefore require $S/K\leq0.05$ or $S/K\geq20$, respectively. At zero substrate relative rate error is undefined, represented by a blank, although $q=0$ is defined. These are instantaneous-rate comparisons; integrating an approximate rate does not inherit the same trajectory-error guarantee.
-
-For the stated single-enzyme mechanism, $K_m=(k_{-1}+k_{\mathrm{cat}})/k_1$ differs from the binding dissociation constant $K_d=k_{-1}/k_1$. Their approximation to each other needs additional rapid-equilibrium assumptions. The phenomenological $K$ here is not an independently observed binding constant.
-
-Rubric: curve 5; limits/rate domains 6; units/conversion 6; conditional parameter meaning 3.
-
-## SK-E03 / SK-LO03
-
-The fixed-volume balance gives
-
-$$
-\dot M=-V_\ell q,\qquad \dot B=V_\ell q,\qquad
-M+B=M_0,
-$$
-
-with $M_0=10^{-6}\,\mathrm{mol}$ for low and $10^{-2}\,\mathrm{mol}$ for high. $B$ records substrate equivalents; it does not identify products or prove elemental conservation.
-
-Separating the scalar law gives
-
-$$
-\int_{S}^{S_0}\left(1+\frac{K}{s}\right)\,ds=q_{\max}t,
-\qquad S_0-S+K\ln(S_0/S)=q_{\max}t.
-$$
-
-For $0<f<1$,
-
-$$
-t_f=\frac{S_0(1-f)+K\ln(1/f)}{q_{\max}}.
-$$
-
-The logarithm diverges as positive $S$ approaches zero, so there is no exact finite exhaustion. Zero-substrate/zero-capacity controls have undefined fractional events, represented by null with reasons, not computed zero times.
-
-Low begins at $S_0/K=0.01$, inside the five-percent proportional-rate domain, and remains there. High begins at 100, near the plateau, but ends analytically at $S=0.1\,\mathrm{mol\,m^{-3}}=K$ in its one-percent trajectory window. It leaves near saturation and never reaches $S/K\leq0.05$ in that window. It is a high-start case, not evidence for its eventual proportional tail. Low supplies that interpretation; transition remains owner support.
-
-The low/high starting rates are $9.900990099\times10^{-8}$ and $9.900990099\times10^{-6}\,\mathrm{mol\,m^{-3}\,s^{-1}}$. The initial absolute high rate is much greater, but initial amount is also much greater; a faster absolute rate need not give faster fractional depletion. Plot relative substrate on declared time axes. A normalized $t/T$ axis permits a shape comparison without implying equal elapsed time.
-
-The following threshold times are in $\mathrm{s}$, displayed to six decimal places. Each row compares the same fraction; all six numerical events are reached within their separate fixed event horizons.
+The logarithm grows without bound as $f$ approaches zero. The dilute bottle stays in the linear range. The concentrated one starts at $100K$ and reaches $K$ when 1% remains. Its absolute initial rate is higher but it takes longer to halve. Compare the times in seconds.
 
 | Case | Fraction remaining | Analytical time | Numerical time |
 | --- | --- | ---: | ---: |
@@ -70,71 +31,33 @@ The following threshold times are in $\mathrm{s}$, displayed to six decimal plac
 | high | $0.1$ | $923025.850930$ | $923030.120451$ |
 | high | $0.01$ | $1036051.701860$ | $1036085.873868$ |
 
-Full precision, brackets and separate horizons are in [thresholds.csv](../model/results/thresholds.csv). Low trajectory ends at $46150.701860\,\mathrm{s}$; high at $1036051.701860\,\mathrm{s}$. The numerical one-percent events occur after those trajectory ends and use the explicitly labeled event extension. They do not change the physical support of trajectory norms.
+The times to half the initial concentration in the dilute and concentrated bottles lie between 7000 and 7100 s and between 506900 and 507000 s. For 1% the dilute bottle crosses between 46350.702 and 46450.702 s. The interval for the concentrated bottle is 1036051.702 to 1036151.702 s. Both 1% crossings come after the analytical end of the plot.
 
-Rubric: signs/equation 9; accounting/units 6; controlled prediction/time interpretation 7; balance limits 3.
+## SK-E04 (25 points) {#sk-answer-e04}
 
-## SK-E04 / SK-LO04
-
-Backward Euler solves
-
-$$
-S_{n+1}+h q_{\max}\frac{S_{n+1}}{K+S_{n+1}}=S_n.
-$$
-
-The endpoint rate $q(S_{n+1})$ is used by the numerical update; it is not a measured interval-average rate. Set $\Delta Z=hq(S_{n+1})$, $\Delta B=V_\ell\Delta Z$ and independently sum these increments. This preserves the method's accounting. A trapezoidal integral of diagnostic snapshot rates would be a different calculation.
-
-The [OPEN worked-step CSV](worksheets/OPEN-worked-step-values.csv) is byte-identical to the owner's selected-row table. For the two assigned low rows:
+Use the endpoint $q$ because the update solves $S_{n+1}+hq(S_{n+1})=S_n$. Keep adding $V_\ell hq$ even when the remaining amount is available independently.
 
 | Quantity | Step 1 | Step 2 |
 | --- | ---: | ---: |
-| $S_{n+1}$ ($\mathrm{mol\,m^{-3}}$) | $0.000990195135927848$ | $0.0009804854828384393$ |
-| $\Delta Z$ ($\mathrm{mol\,m^{-3}}$) | $9.804864072151698\times10^{-6}$ | $9.709653089408767\times10^{-6}$ |
-| $\Delta B$ ($\mathrm{mol}$) | $9.804864072151698\times10^{-9}$ | $9.709653089408767\times10^{-9}$ |
-| Cumulative $B$ ($\mathrm{mol}$) | $9.804864072151698\times10^{-9}$ | $1.9514517161560465\times10^{-8}$ |
-| Remaining $M$ ($\mathrm{mol}$) | $9.90195135927848\times10^{-7}$ | $9.804854828384392\times10^{-7}$ |
+| $\Delta Z$ ($10^{-6}$ mol/m³) | 9.804864072151698 | 9.709653089408767 |
+| $\Delta B$ ($10^{-9}$ mol) | 9.804864072151698 | 9.709653089408767 |
+| Cumulative $B$ ($10^{-8}$ mol) | 0.9804864072151698 | 1.9514517161560465 |
+| Remaining $M$ ($10^{-7}$ mol) | 9.90195135927848 | 9.804854828384392 |
 
-The saved cumulative amount residual is $-2.117582368135751\times10^{-22}\,\mathrm{mol}$ at both rows. The first saved step residual has that value; the second is zero. The low amount tolerance is $10^{-17}\,\mathrm{mol}$. Saved floating arithmetic and a spreadsheet's evaluation order may produce slightly different last digits; retain signed residuals and judge against the declared tolerance, not exact textual equality. No concentration-update calculation is required beyond reconstructing the saved increment.
+The step residuals are $-2.117582368135751\times10^{-22}$ mol and zero. The cumulative residual stays at the first value, within tolerance. The table compares errors relative to $S_0$. The last column gives the results for timing and for halving the step, in that order.
 
-The independent analytical reference solves the integrated relation by log-root bisection rather than the production quadratic. Numerical snapshots are linearly interpolated onto 401 fixed trajectory times; reference concentrations use those same times. Reference quality itself is checked by its residual and bracket, not presumed exact by its name.
-
-The following low-case snapshot errors are **percent of initial $S_0$**, with a $0.5\%$ trajectory limit. Event errors have a separate $1\%$ limit; refinement includes both concentration and threshold comparisons.
-
-| Step ($\mathrm{s}$) | Snapshot error (% of $S_0$) | Trajectory pass | Event / refinement pass |
+| Step ($\mathrm{s}$) | Snapshot error (% of $S_0$) | Curve | Time / step |
 | --- | ---: | --- | --- |
-| $400.0$ | $0.723460$ | False | False / False |
-| $200.0$ | $0.362901$ | True | True / True |
-| $100.0$ | $0.181822$ | True | True / True |
-| $50.0$ | $0.090969$ | True | True / True |
-| $25.0$ | $0.045509$ | True | True /  |
+| $400.0$ | $0.723460$ | No | No / No |
+| $200.0$ | $0.362901$ | Yes | Yes / Yes |
+| $100.0$ | $0.181822$ | Yes | Yes / Yes |
+| $50.0$ | $0.090969$ | Yes | Yes / Yes |
+| $25.0$ | $0.045509$ | Yes | Yes /  |
 
-At $100\,\mathrm{s}$, low endpoint error is $0.181373\%$ of $S_0$, snapshot error $0.181822\%$, and the half-step concentration difference $0.090951\%$ against its $0.25\%$ limit. Maximum fractional-time error is $0.496995\%$ against $1\%$. The first default candidate passed. The low $400\,\mathrm{s}$ run failed trajectory, event and refinement gates; positivity/accounting still passed. Transition coarse failures are owner evidence, not an extra calculation. The last two low snapshot orders are approximately $0.999077$ and $0.999211$, consistent with first order. Missing edge-of-series comparisons remain null, not passes.
+At 400 s the state stays positive and the balance closes, but concentration, event times and refinement miss their targets. At 100 s the half-step concentration difference is 0.090951% against 0.25% and the largest fractional time error is 0.496995% against 1%. There is no finer comparison for 25 s.
 
-Maximum reported pointwise relative error for low reference values at least one percent of $S_0$ is $2.305926\%$. This uses a different denominator. At the final low trajectory snapshot, $S_{\mathrm{ref}}=9.999999999999349\times10^{-6}$ and $S_{\mathrm{num}}=1.023072369985967\times10^{-5}\,\mathrm{mol\,m^{-3}}$; its pointwise relative error is approximately $2.307237\%$. The slight distinction comes from the reported diagnostic's inclusion cutoff at reference $0.01S_0$, and both support definitions must remain explicit. Neither result is a small-tail accuracy guarantee.
+At 46150.701860 s the reference is nearly $10^{-5}$ mol/m³ and the calculation gives $1.023072369985967\times10^{-5}$. That difference is about 2.307237% of the small final value. The extra steps locate the crossing beyond the plot. Interpolated points on the plot add no consumption to the balance.
 
-The trajectory ends analytically at $46150.701860\,\mathrm{s}$; the low numerical one-percent event is $46380.068748\,\mathrm{s}$ in the bracket $[46350.701860,46450.701860]\,\mathrm{s}$. The later crossing is separately recorded, not forced onto the trajectory endpoint. Half-step comparisons use the union of endpoint grids plus the fixed snapshots, restricted to the trajectory window, with labeled interpolation. Positivity and a small ledger residual remain separate from these accuracy checks.
+## SK-E05 (15 points) {#sk-answer-e05}
 
-Owner auxiliary runs request nominal $h/\tau=10$ but boundaries shorten actual intervals: low maximum is about $4.615$, transition about $5.595$, and only high includes ten full nominal steps. They establish the reported positivity/update/accounting checks, not default trajectory accuracy. No full large step for low/transition or auxiliary accuracy is claimed.
-
-Rubric: reconstructed increments/cumulative ledger 8; reference/support distinction 7; correct failures/norms/refinement 6; positivity and honest scope 4.
-
-## SK-E05 / SK-LO05
-
-One full-credit response is:
-
-> A saturating substrate-depletion curve identifies a useful closure only on its declared liquid-volume and observation basis. It does not demonstrate growth, because no biomass or yield balance was observed, and it does not identify an enzyme mechanism, because different processes can give a similar shape. Here capacity is held constant; changing active enzyme or biomass could invalidate that assumption. At low substrate, the rate mainly informs the ratio $q_{\max}/K$; at high substrate, the plateau mainly informs capacity and weakly constrains $K$. These are practical information limits, not proof of exact nonidentifiability of an ideal full hyperbola. Measuring biomass change alongside uptake could test a growth interpretation; measuring active enzyme and free versus bound substrate could test an enzyme interpretation. Independent observations on the claimed natural setting are needed to assess applicability. Numerical verification establishes agreement with the reduced equation, not either mechanism or transfer to a mat.
-
-The conditional logarithmic sensitivities are
-
-$$
-\frac{\partial\ln q}{\partial\ln q_{\max}}=1,\qquad
-\frac{\partial\ln q}{\partial\ln K}=-\frac{K}{K+S}.
-$$
-
-These support the limiting reasoning without fitting a three-$K$ table. Other measurements earn credit if they discriminate the stated claim. No uncertainty estimate follows without actual observations and an observation/error model.
-
-Rubric: mechanism/growth 5; information limits 5; relevant measurement 3; natural validity 2.
-
-## Overall assessment
-
-Total 100 points, with proposed threshold 70 and all three gates from the [curriculum](curriculum.md). Preserve component feedback and first/revised scores. Do not repeatedly penalize downstream propagation of one disclosed arithmetic error. Use the [pilot protocol](pilot-protocol.md) only for a later authorized pilot; no participant data or outcomes currently exist.
+Here we follow the disappearance of dissolved substrate and assume fixed capacity. We never counted cells or measured active enzyme. At low concentrations the slope mainly constrains $q_{\max}/K$. A change in one factor can compensate for a change in the other. On the plateau the rate hardly responds to $K$. A good fit across both regimes might constrain both numbers, yet tell us little about growth. I would measure biomass independently as the substrate falls and compare its fractional growth with substrate uptake. If biomass changes substantially, I would check whether the capacity per liquid volume really stayed constant. A natural mat adds another question. Did the organisms experience the concentration measured in the overlying water? A depth profile could test that assumption. Agreement with the integrated equation checks the calculation alone.

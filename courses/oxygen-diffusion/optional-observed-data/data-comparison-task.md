@@ -1,29 +1,15 @@
-# Measured data comparison: student task
+# Optional comparison at eight station visits
 
-This exercise uses archived measured station summaries, not the synthetic fitting observations. It tests whether an observable and its provenance support a comparison before a parameter fit is attempted.
+How much of the oxygen uptake measured in a chamber could diffusion account for? Compare Beck and Maiti's two versions of the station table.[^data] Allow another 20 to 30 minutes. This extension of O2-E06 carries no points.
 
-Sources: Beck and Maiti, *Sediment oxygen flux in the NGOM hypoxic zone*, Zenodo [v1, DOI 10.5281/zenodo.12536642](https://zenodo.org/records/12536642) and [v2, DOI 10.5281/zenodo.15367775](https://zenodo.org/records/15367775). CC BY 4.0. Article: [Beck and Maiti (2025), DOI 10.3389/fmars.2025.1532999](https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1532999/full).
+Open [oxygen.xlsx](../../tables/oxygen.xlsx), **Files** and **Stations**, and [the article](https://doi.org/10.3389/fmars.2025.1532999). The eight rows pair stations with sampling dates in the northern Gulf of Mexico. Chamber uptake and diffusive uptake are in mmol/(m² d), penetration in mm. A missing measurement stays missing. The first row shows a ratio. Try the next one before filling the others.
 
-Downloaded 2026-10-10. Files under `data/` are byte-preserved originals. The unprefixed spreadsheet is v1; `latest-Beck.Oxygen.Data.xlsx` is the pinned v2 record, not an automatically refreshed file. Metadata for each version is saved. Both spreadsheets contain one sheet, `Table`, with headers in row 1 and units in row 2. Rows 3 to 10 contain eight station-season summaries. They contain TOU, DOU and oxygen penetration depth, not raw depth-concentration profiles. Missing values are the text `n/d`.
+Hand in a short comparison covering five questions.
 
-1. From `optional-observed-data/`, create a fresh working copy containing only the comparison script and byte-preserved `data/` directory. Do not copy the archived `results/`. Run the existing model into the working copy, then run the copied comparison script; it reads and writes `results/` beside its own file: These verification commands require normal Python without `-O`/`-OO` and with `PYTHONOPTIMIZE` unset; archived evidence remains historical.
+1. Which version does the article link? Record both DOIs and file hashes. Are the files identical?
+2. At C6 in July 2019 compare diffusive uptake (DOU), total uptake (TOU) and penetration depth (OPD) across versions. Explain each flux and calculate v2 DOU/TOU.
+3. Convert the analytical surface flux from the oxygen model to $\mathrm{mmol\,m^{-2}\,d^{-1}}$. Compare with C6 DOU in v2. Can a discrepancy identify a calculation error or give $k$?
+4. For the seven v2 pairs compare the mean of DOU/TOU with the ratio of sums and the published mean. Explain the weights. Keep missing entries missing. Check the chamber correction in section 4.1 and the caution for D5 in 2019. Keep the archived values even if the means disagree. Can you attribute the entire difference to animals?
+5. What is missing for a profile fit and a test of first-order loss? Propose the minimum extra measurements and an independent test.
 
-   ```bash
-   work_dir=$(mktemp -d \
-     "${TMPDIR:-/tmp}/oxygen-work.XXXXXX")
-   cp compare_measured.py "$work_dir/"
-   cp -R data "$work_dir/data"
-   python3 ../en/model/oxygen_model.py \
-     --out "$work_dir/results"
-   python3 "$work_dir/compare_measured.py"
-   ```
-
-   Inspect `$work_dir/results/measured-version-comparison.csv`; keep this working directory for your answers. The original inputs and archived outputs remain in `optional-observed-data/`. Identify which record the article links and whether its file equals the latest record. Record the DOI and file hashes used in your answer.
-2. For C6 in July 2019 (row 4), compare DOU, TOU and penetration depth between versions. Compute DOU/TOU from v2, explaining what each flux measures. Never treat missing DOU as zero.
-3. Convert the illustrative model's analytic surface flux to mmol $m^{-2} d^{-1}$. Compare it descriptively with v2 C6 DOU. Explain why a discrepancy does not by itself identify a faulty solver or provide a fitted value for k.
-4. Compute the mean station DOU/TOU for the seven rows with paired fluxes, and the ratio of their summed DOU to summed TOU. Explain the distinction. Compare them with the article's reported mean ratio without altering the archived table to make it match. Inspect article Section 4.1 for the chamber water-respiration correction.
-5. State why these summaries are insufficient to fit a depth profile or validate the first-order closure. Specify a minimum additional dataset and a genuinely independent validation design.
-
-The article and archived versions do not agree in every aggregate or input description. Detecting this is an outcome of the exercise. The archive descriptions retain an older reciprocal ratio. Do not silently substitute that description for the spreadsheet calculation. The reported article D5 2019 profile has a disturbance caveat; the B5 2019 DOU/OPD are absent. Do not infer a faunal fraction as an exact 1 − DOU/TOU biological measurement.
-
-The worked answers are open in Part I of *Modeling*. Try the calculations and record your reasoning before consulting them.
+[^data]: H. Beck, K. Maiti, *Sediment oxygen flux in the NGOM hypoxic zone*, Zenodo, [v1](https://doi.org/10.5281/zenodo.12536642) [@BeckDataset2024v1], [v2](https://doi.org/10.5281/zenodo.15367775) [@BeckDataset2025v2], CC BY 4.0, Table A1:L10. [*Frontiers in Marine Science* (2025)](https://doi.org/10.3389/fmars.2025.1532999) [@BeckMaiti2025].

@@ -1,44 +1,32 @@
-# Modeling course
+# Modeling / Моделирование
 
-The course turns selected questions from the narrative into small models whose assumptions, units and accounting can be inspected. Read the book for the story; use the modules to make predictions, check calculations and test what a simplified model can support.
+Open [Modeling](https://pycckuu.github.io/the-book/modeling-en.pdf) or the [EPUB](https://pycckuu.github.io/the-book/modeling-en.epub). Begin with the oxygen questions. Use one spreadsheet per module. The worked answers and graphs come after all four modules. Teaching notes follow.
 
-## Available modules
+Откройте [«Моделирование»](https://pycckuu.github.io/the-book/modeling-ru.pdf) или [EPUB](https://pycckuu.github.io/the-book/modeling-ru.epub). Начните с вопросов о кислороде. Для каждого модуля нужен один файл с таблицами. После четырёх модулей идут решения и разбор графиков, затем заметки для преподавателя.
 
-1. **Oxygen diffusion and consumption**: read a steady porewater profile, account for diffusive supply and aggregate consumption, and distinguish an identifiable ratio from separate rate and diffusivity parameters. [English](oxygen-diffusion/en/README.md), [Russian](oxygen-diffusion/ru/README.md).
-2. **Advection, dispersion and parent loss**: follow a finite-column pulse, separate physical and numerical spreading, and account for input, export, parent loss and retained storage. [English](advection-dispersion/en/README.md), [Russian](advection-dispersion/ru/README.md).
-3. **Saturation kinetics**: distinguish a mechanistic Michaelis-Menten approximation from an empirical Monod response and track substrate depletion under stated capacity assumptions. [English](saturation-kinetics/en/README.md), [Russian](saturation-kinetics/ru/README.md).
-4. **Energy constraints**: connect a reversible batch reaction to its declared basis, gross and net conversion, Gibbs availability and power, including boundary and empty-state domains. [English](energy-constraints/en/README.md), [Russian](energy-constraints/ru/README.md).
+Use these files for offline work. Для работы без сети скачайте нужные таблицы.
 
-Use the separate [English modeling guide](modeling-guide/modeling-guide-en.md) or [Russian modeling guide](modeling-guide/modeling-guide-ru.md) to orient yourself before the exercises. It explains the four module examples, and a fifth on microbes that starve, with equations, worked calculations, saved-data graphs and the limits of each model. The guide adds no assessment workload.
+| English | По-русски | Data / Данные |
+|---|---|---|
+| [Oxygen](oxygen-diffusion/en/student-packet-en.md) | [Кислород](oxygen-diffusion/ru/student-packet-ru.md) | [oxygen.xlsx](tables/oxygen.xlsx) |
+| [Flow](advection-dispersion/en/student-packet-en.qmd) | [Перенос](advection-dispersion/ru/student-packet-ru.qmd) | [pulse.xlsx](tables/pulse.xlsx) |
+| [Saturation](saturation-kinetics/en/student-packet.md) | [Насыщение](saturation-kinetics/ru/student-packet.md) | [saturation.xlsx](tables/saturation.xlsx) |
+| [Energy](energy-constraints/en/student-packet.md) | [Энергия](energy-constraints/ru/student-packet.md) | [energy.xlsx](tables/energy.xlsx) |
 
-Each module supplies English and Russian readings, exercises, separately titled public worked answers, a verified model and saved outputs. The supplied tables support a route without Python. Attempt the exercises before consulting the answers and record what help you used. Access to answers does not establish unaided mastery.
+For a class, see [teaching notes](teacher-en.md). Для занятия откройте [заметки преподавателя](teacher-ru.md).
 
-## Entry skills and reading order
+## Reviewing a spreadsheet / Проверка таблиц
 
-Start with Chapter 8's observations, units and signed balances, supported by Appendix B's model toolkit. Use the guide, then oxygen, advection-dispersion, saturation and energy in that order. Completing every previous solver is not a prerequisite: each module's diagnostic and existing optional bridge help you check preparation.
+[formulas.json](tables/formulas.json) lists each worked formula, its address and its stored result. The digest covers the values of all occupied cells on each sheet. Review formula changes alongside their numerical sources before updating this record. The test reads the XLSX files with the Python standard library.
 
-- **Transport:** distinguish concentration from amount, identify the volume basis and track flux signs.
-- **Saturation:** distinguish rate from accumulation; use elementary derivatives and exponential decay.
-- **Energy:** use dimensionless logarithms and a declared reaction basis, with the selected Gibbs passages in Chapter 1.
+В [formulas.json](tables/formulas.json) для каждой формулы приведены адрес ячейки и сохранённый результат. Контрольная сумма учитывает значения всех заполненных ячеек листа. Прежде чем обновлять этот файл, сверьте изменения с исходными данными. Для проверки XLSX достаточно стандартной библиотеки Python.
 
-The guide and worksheet instructions supply the worked modeling steps. Appendix D contains quantum and energy derivations; it is not the elementary units, logarithms and differential-equation refresher needed to enter these modules. All existing exercise IDs, points and planned durations remain unchanged.
+## Repository records
 
-## Delivery and evidence
+Each language directory retains earlier planning and delivery records. Numerical sources and results remain with their models. Earlier teaching receipts, translation freezes, file inventories, pilot plans and their references to file names or hashes describe the revisions that produced them. They do not certify the current text. No pilot results are reported. The current workbook selection is tested by `scripts/test_release_translations.py`. See [release instructions](../RELEASES.md).
 
-The guide and all four modules form the separate **Modeling** volume in each language. Exercises, scientific readings, public answers, curricula, verification methods and unexecuted pilot protocols stay together in that volume. The main **Book** contains Chapters 1-10, the Epilogue and Appendices A-E. Previous teaching appendix letters F-Q refer to the same readings now grouped by module.
+В папках модулей хранятся прежние учебные планы, материалы проверки перевода и расчётов, списки файлов и планы пробных занятий. Записи относятся к тем версиям, для которых их составили. Результатов пробных занятий нет. Состав текущей тетради проверяет `scripts/test_release_translations.py`. См. [порядок сборки](../RELEASES.md).
 
-Releases provide `modeling-en.pdf` / `.epub` and `modeling-ru.pdf` / `.epub`. Build either language with `python3 scripts/build-modeling.py --lang en|ru --output /tmp/modeling-volume`. Individual module helpers remain available for focused local work, without adding separate files to releases.
+Try the [last sketch](modeling-guide/feed-pause/reading-en.md) before the [five comparisons](modeling-guide/modeling-guide-en.md). For classes using a particular release, use its source archive, including the two CSV files in [feed-pause](modeling-guide/feed-pause/). Run `python3 scripts/check_workbook.py` from the repository root to check scores, worked examples and numerical sources. Solver and data checks are separate. Treat even `current_pins` in old integration records as historical.
 
-Numerical verification concerns the declared equations and illustrative or synthetic scenarios. It does not establish validity in a natural system, biological mechanism or learner performance. Learner-pilot protocols remain unexecuted; their durations are planned rather than observed.
-
-## Planned extensions
-
-The following blocks are a development sequence, not available or verified modules:
-
-1. **Growth, yield and maintenance:** start from the feed-pause example in the guide; couple substrate accounting to biomass, distinguish growth from maintenance and decay, and examine what observations can identify.
-2. **Coupled redox processes:** combine a bounded set of donor and acceptor balances and test when supply or inhibition changes the predicted ordering.
-3. **Mineral and methane applications:** add selected reaction closures only after their accounting and prerequisite models are established.
-
-The proposed order adds one dependency at a time. It is not a promise that one simple rate law transfers unchanged to every metabolism. Community interactions, general calibration and uncertainty, and speciation/mineral applications extend beyond the four accepted companions. Each new block needs a declared model contract, checked sources, numerical verification, exercises and public answers, aligned Russian materials and rendered review before joining the available modules.
-
-The accepted modules do not certify every inherited equation or claim in the book.
+Перед [разбором пяти примеров](modeling-guide/modeling-guide-ru.md) сделайте [последний рисунок](modeling-guide/feed-pause/reading-ru.md). Для занятий берите исходные файлы того же выпуска, что и тетрадь, включая обе таблицы CSV из папки [feed-pause](modeling-guide/feed-pause/). Из корня репозитория запустите `python3 scripts/check_workbook.py` для проверки баллов, примеров и исходных чисел. Программы расчёта проверяются отдельно. В прежних записях даже поле `current_pins` относится к моменту проверки.

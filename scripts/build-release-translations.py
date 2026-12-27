@@ -9,6 +9,20 @@ import sys
 import tempfile
 
 
+def downloads(repo):
+    for stem in ('oxygen', 'pulse', 'saturation', 'energy'):
+        yield repo / f'courses/tables/{stem}.xlsx'
+    for name in ('summary.csv', 'outlet-and-cells.csv'):
+        yield repo / 'courses/modeling-guide/feed-pause' / name
+
+
+def check_downloads(repo, output):
+    for source in downloads(repo):
+        asset = source.relative_to(repo)
+        if not (output / asset).is_file() or source.read_bytes() != (output / asset).read_bytes():
+            raise SystemExit(f'Missing or outdated workbook download: {asset}')
+
+
 def build(repo, output, quarto):
     targets = [(repo / 'translations/ru/build-chapters.py', None, 'book'),
                (repo / 'scripts/build-modeling.py', 'en', 'modeling'),
@@ -33,6 +47,10 @@ def build(repo, output, quarto):
                 if destination.exists():
                     raise SystemExit(f'Refusing to overwrite release asset {destination.name}.')
                 shutil.copyfile(files[0], destination)
+    # When assembling the website, check the downloads linked from both workbooks.
+    # Release-only destinations have no HTML and still contain eight documents.
+    if (output / 'index.html').is_file():
+        check_downloads(repo, output)
     expected = {f'{name}.{fmt}': (lang, scope) for name, lang, scope in [
         ('the-invisible-architects', 'en', 'book'), ('the-invisible-architects-ru', 'ru', 'book'),
         ('modeling-en', 'en', 'modeling'), ('modeling-ru', 'ru', 'modeling')]
