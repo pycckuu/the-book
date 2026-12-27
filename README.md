@@ -44,6 +44,6 @@ My hope is simple: that by the last page, you will look at the ground beneath yo
 
 ## Modeling course
 
-Start with the oxygen questions in [Modeling](courses/README.md). The course page links to each module in English and Russian and to the four spreadsheets. The exercises lead from oxygen in mud to flow, saturation and energy. Worked answers and five graph examples follow the exercises. Teaching notes come last.
+Start with the oxygen questions in [Modeling](courses/README.md). The course page links to each module in English and Russian and to the four spreadsheets. The exercises lead from oxygen in mud to flow, saturation and energy, and end with a final assignment on a published experiment. Worked answers and four graph examples follow the exercises. Teaching notes come last.
 
 Each language has two volumes in PDF and EPUB. The Book contains Chapters 1 to 10, the Epilogue and Appendices A to E. Modeling contains the workbook. See [release instructions](RELEASES.md) for filenames and local builds.

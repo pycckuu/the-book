@@ -1,8 +1,8 @@
 # Reading the graphs / Разбор графиков
 
-After your first attempt, compare your predictions with [five examples](modeling-guide-en.md). The six graphs use saved calculations.
+After your first attempt, compare your predictions with [four examples](modeling-guide-en.md). The five graphs use saved calculations.
 
-После первой попытки сравните прогнозы с [пятью примерами](modeling-guide-ru.md). Шесть графиков построены по сохранённым расчётам.
+После первой попытки сравните прогнозы с [четырьмя примерами](modeling-guide-ru.md). Пять графиков построены по сохранённым расчётам.
 
 ## Build either language
 
@@ -17,4 +17,4 @@ python3 courses/modeling-guide/build.py --lang ru --output /tmp/model-guide-ru
 
 Choose new output directories. Use `--to html` for standalone HTML with embedded figures and native MathML, or `--to pdf` for PDF. The helper explicitly supplies `guide-format.json`. It does not run a numerical model.
 
-Figure inputs are documented in [figure-sources.json](figure-sources.json). The column calculation and tables are in [feed-pause](feed-pause/).
+Figure inputs are documented in [figure-sources.json](figure-sources.json). The model behind [the final assignment](../final-assignment/assignment-en.md) and its full results are in [feed-pause](feed-pause/). Run `python3 courses/final-assignment/make_data.py --check` from the repository root to compare the student tables with those results.

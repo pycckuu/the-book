@@ -95,7 +95,7 @@ Four questions to ask before promising clean water.
 3. What did the pollutant become? Look for the products.
 4. What can the microbes still do when the pollutant returns?
 
-Imagine two bottles on the last day without toluene. One holds water from our column, the other from clean, sterile sand. Neither contains detectable toluene. Which column would you want tomorrow?
+Imagine two bottles on the last day without toluene. One holds water from our column, the other from clean, sterile sand. Neither contains detectable toluene. Which column would you want tomorrow?[^first-bottle]
 
 We began this book with a bacterium in the dark and asked what it costs a cell to stay alive. Now we have a reason to want the answer by morning.
 
@@ -131,3 +131,5 @@ How would the answer change if only the fen’s CO$_2$ uptake weakened by one st
 [^shunt10]: A bacterium bursts. Has the water gained phosphorus? In the sea a virus can split a cell open, leaving fragments and releasing dissolved material that other microbes can use. This detour is called the viral shunt. Dissolved phosphorus can rise even though every atom was already in our sample. See Curtis A. Suttle, "Marine viruses - major players in the global ecosystem," *Nature Reviews Microbiology* 5 (2007): 801-812, [doi:10.1038/nrmicro1750](https://doi.org/10.1038/nrmicro1750), pp. 804-805. [@Suttle2007]
 
 [^bocaniov2023]: S. A. Bocaniov, D. Scavia, and P. Van Cappellen, "Long-Term Phosphorus Mass-Balance of Lake Erie (Canada-USA) Reveals a Major Contribution of In-Lake Phosphorus Loading," *Ecological Informatics* 77 (2023): 102131, [doi:10.1016/j.ecoinf.2023.102131](https://doi.org/10.1016/j.ecoinf.2023.102131), Table 8 (both lakes together) and Section 4.4 (eastern basin). The estimate depends on how fast particles settle, and those rates already include some of the phosphorus that comes back from the bottom. [@Bocaniov2023; @Bocaniov2023Data]
+
+[^first-bottle]: In [*The first bottle*](https://github.com/pycckuu/the-book/blob/main/courses/final-assignment/assignment-en.md), the final assignment in [*Modeling*](https://pycckuu.github.io/the-book/modeling-en.pdf), calculate how much toluene leaves this column in the first six hours after the supply resumes.

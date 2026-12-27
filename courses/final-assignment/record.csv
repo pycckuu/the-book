@@ -1,0 +1,8 @@
+part,kind,source,EN,RU
+water,observation,Eckert p. 119 / Mellage SI p. 6,The column regained its earlier capacity to remove toluene within 0.25 d.,Не позднее чем через четверть суток (0.25 d) колонка снова удаляла толуол с прежней скоростью.
+water,observation,Mellage SI p. 7 Fig. SI 1 (top right),On the scale from zero to the feed concentration the outlet rose visibly above its earlier level and fell again.,"На шкале от нуля до входной концентрации хорошо видно, как концентрация на выходе поднялась выше прежнего уровня и снова упала."
+cells,observation,Eckert p. 119,During the pause the attached count at the bottom held steady.,За время перерыва число клеток на зёрнах в нижнем слое практически не изменилось.
+cells,observation,Eckert p. 119,Attached counts in the middle and at the top fell by roughly 30 to 70% (one range for both layers).,В среднем и верхнем слоях число прикреплённых клеток уменьшилось примерно на 30-70%. Для двух слоёв указан один диапазон.
+control,observation,Mellage SI pp. 5-6,Cells arrived with the water. In a parallel column fed the same water without prior inoculation with F1 there was no significant toluene loss.,"Вода приносила клетки. В контрольную колонку подавали ту же воду, но бактерии F1 туда не вносили. Заметной убыли толуола в ней не было."
+fit,published model,Eckert p. 119 / Mellage SI p. 4,The researchers fitted both rates of switching between activity and rest to these data.,По данным этого опыта исследователи подобрали скорости перехода в покой и обратно.
+fit,published model,Eckert p. 120,The fitted model predicted a small increase in attached counts in the middle and at the top.,По расчёту в среднем и верхнем слоях число прикреплённых клеток должно было немного вырасти.

@@ -15,6 +15,9 @@ project:
     - courses/tables
     - courses/modeling-guide/feed-pause/summary.csv
     - courses/modeling-guide/feed-pause/outlet-and-cells.csv
+    - courses/final-assignment/water.csv
+    - courses/final-assignment/cells.csv
+    - courses/final-assignment/record.csv
     - "!courses/oxygen-diffusion/**"
     - "!courses/advection-dispersion/**"
     - courses/saturation-kinetics/model
