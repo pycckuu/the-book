@@ -175,7 +175,7 @@ def render(lang):
         x=pos(key)
         rule(x,48,x+dx,39,TEXT['o2'],.7)
     a=rows['afternoon']
-    depth='≈'+a['penetration_low_mm']+'–'+a['penetration_high_mm']+' mm'
+    depth='≈'+a['penetration_low_mm']+('-' if ru else '–')+a['penetration_high_mm']+' mm'
     details=[(45,'Кислород проникает\nна глубину '+depth,'Oxygen reaches\na depth of '+depth),
              (138,'Кислорода в мате\nпочти не осталось','Oxygen nearly gone\nfrom the mat'),
              (274,'Кислород расходуется быстрее,\nчем образуется','The mat uses oxygen faster\nthan it makes it')]

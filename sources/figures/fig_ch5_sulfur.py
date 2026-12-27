@@ -236,7 +236,7 @@ def render(lang):
     dots(ax)
     line(ax,[(START,177),(START,182),(END,182),(END,177)],'#8E5917',.88,8)
     a,b=GUIDES['transition']
-    label(ax,END+7,182,f'≈ {b}–{a} Ga',8.7,'#824B0A',weight='bold')
+    label(ax,END+7,182,f"≈ {b}{'-' if ru else '–'}{a} Ga",8.7,'#824B0A',weight='bold')
     label(ax,END+7,168,'Сильные отклонения исчезают' if ru else 'Large anomalies disappear',8.5)
     x=249
     line(ax,[(x,72),(x,84),(x+8,84)],'#21667B',.8,7)

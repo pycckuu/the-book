@@ -35,7 +35,7 @@ def draw(ru):
             line(ax,[(c,139),(c,151)],SOFT,.65,z=2)
             folded_rock(ax,c,h)
             center(ax,c,188,"Исуа, породы с графитом" if ru else "Isua, rocks with graphite",HEAD,INK,True)
-            center(ax,c,130,"3.8–3.7",BODY,SOFT)
+            center(ax,c,130,"3.8-3.7" if ru else "3.8–3.7",BODY,SOFT)
         if k=="reef":
             reef(ax,c,h)
             center(ax,c,180,"Стрелли-Пул" if ru else "Strelley Pool",HEAD,INK,True)
@@ -46,7 +46,7 @@ def draw(ru):
         line(ax,[(u,42),(u,32)],RUST,1.2)
     line(ax,[(l,37),(r,37)],RUST,2.2,style=(0,(2.3,1.6)))
     center(ax,(l+r)/2,52,"LUCA",10,RUST,True)
-    center(ax,(l+r)/2,23,"4.33–4.09",HEAD,RUST,True)
+    center(ax,(l+r)/2,23,"4.33-4.09" if ru else "4.33–4.09",HEAD,RUST,True)
     label(ax,170,34,"Возраст общего предка по различиям\nв генах современных организмов\nи геологическим датировкам" if ru else "Age of the common ancestor inferred\nfrom differences in living organisms’ genes\nand dates from the geological record",BODY,INK)
     return fig
 if __name__=="__main__":

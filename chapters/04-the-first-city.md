@@ -92,7 +92,7 @@ In the third drawing the same grains lie under a crust, and the living surface i
 
 Among the oldest well-preserved examples interpreted as microbial are those of the roughly 3.43-billion-year-old Strelley Pool Formation in the Pilbara.[^oldest_stromatolites] The case rests on their shapes, sedimentary setting, and traces of organic matter in the layers. A layered form alone is not proof of life. And even where a band was once the surface of a mat, it does not tell us which microbes lived there.[^stromatolite_biosignatures]
 
-Living stromatolites still grow in Shark Bay, Western Australia. Very salty water and other stresses keep many grazers and competitors in check.[^sharkbay_modern] Cyanobacteria help build these domes. The builders vary from mat to mat. Even if the stripes look just like ancient ones, how could we tell whether the same microbes lived there or how much sulfur came back on each turn?
+Living stromatolites still grow in Shark Bay, Western Australia. Very salty water and swings in temperature help keep large algae from overgrowing the mats.[^sharkbay_modern] Cyanobacteria help build these domes. The builders vary from mat to mat. Even if the stripes look just like ancient ones, how could we tell whether the same microbes lived there or how much sulfur came back on each turn?
 
 Stromatolites stand out in rocks laid down in shallow water over more than two billion years of the Precambrian.[^mat_dominance][^stromatolite_record] That is a long record for the shallows. How much of all the living matter on Earth belonged to mats? Think of all the places our count would miss, from the open ocean to the mud below the mats themselves. In a living mat we can follow exchanges that the rock has lost.
 
@@ -213,7 +213,7 @@ Approximate depths measured by [Pierson et al. 1990, Table 1](https://doi.org/10
 
 [^mat_dominance]: David J. Des Marais, "Microbial Mats and the Early Evolution of Life," *Trends in Ecology and Evolution* 5 (1990): 140--144, [DOI:10.1016/0169-5347(90)90219-4](https://doi.org/10.1016/0169-5347(90)90219-4). [@DesMarais1990]
 
-[^stromatolite_record]: Stromatolites provide one of the longest continuous records of biological activity on Earth, with morphological and geochemical signatures spanning from the Archean to the present. See J. William Schopf, "Fossil Evidence of Archaean Life," *Philosophical Transactions of the Royal Society B* 361 (2006): 869--885. [@Schopf2006]
+[^stromatolite_record]: J. William Schopf, "Fossil Evidence of Archaean Life," *Philosophical Transactions of the Royal Society B* 361 (2006): 869--885, lists 48 Archean rock units with reported stromatolites, from about 3.5 to 2.5 billion years old, and calls stromatolites widespread and abundant in the younger Precambrian. [@Schopf2006]
 
 [^carbon_fixation_pathways]: Georg Fuchs, "Alternative Pathways of Carbon Dioxide Fixation: Insights into the Early Evolution of Life?" *Annual Review of Microbiology* 65 (2011): 631--658. [@Fuchs2011]
 

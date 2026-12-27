@@ -171,7 +171,7 @@ $$4\text{H}_2 + \text{CO}_2 \longrightarrow \text{CH}_4 + 2\text{H}_2\text{O}$$
 
 [^ch01_genome]: Dylan Chivian et al., [Environmental Genomics Reveals a Single-Species Ecosystem Deep Within Earth](https://doi.org/10.1126/science.1155495), *Science* 322 (2008), 275-278. По ДНК в пробе воды восстановили геном бактерии. [@Chivian2008]
 
-[^ch01_upkeep]: Tori M. Hoehler и Bo Barker Jørgensen, [Microbial life under extreme energy limitation](https://doi.org/10.1038/nrmicro2939), *Nature Reviews Microbiology* 11 (2013), 83-94, врезка 1. [@HoehlerJorgensen2013]
+[^ch01_upkeep]: Tori M. Hoehler и Bo Barker Jørgensen, [Microbial life under extreme energy limitation](https://doi.org/10.1038/nrmicro2939), *Nature Reviews Microbiology* 11 (2013), 83-94. О затратах на поддержание жизни см. врезку 1, об утечке ионов с. 91. [@HoehlerJorgensen2013]
 
 [^gibbs1873]: Willard Gibbs, "A Method of Geometrical Representation of the Thermodynamic Properties of Substances by Means of Surfaces" (1873). [@Gibbs1873]
 
