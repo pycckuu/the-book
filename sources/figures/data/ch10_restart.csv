@@ -1,0 +1,17 @@
+# Source: D. Eckert, In-Situ Biodegradation of Organic Groundwater Contaminants (Tübingen, oral examination 2015), pp. 105-106 and 119-120. https://publikationen.uni-tuebingen.de/xmlui/handle/10900/59851
+# PDF: https://tobias-lib.uni-tuebingen.de/xmlui/bitstream/handle/10900/59851/Dissertation%20Dominik%20Eckert.pdf?isAllowed=y&sequence=1
+# Same study: A. Mellage et al. (2015) https://doi.org/10.1021/es5058538 (© American Chemical Society). No open licence assumed for either text. Only facts from the thesis prose. Original art.
+# Inlet at bottom. Counts are attached cells on sediment from dismantled parallel columns. The approximate decrease is a joint description of two regions, not separate values or an error interval.
+# Fit is the chapter 7 dormancy model with zero detachment during starvation. No curve readings. A quarter day is an upper bound on the time to recover prior capacity, not a percent removed.
+id,value,unit,qualifier,page
+length,1.6,cm,inner,105
+diameter,1.34,cm,inner,105
+stop,3,d,experiment day,119
+resume,133,d,experiment day,119
+pause,130,d,without toluene,119
+recovery,0.25,d,within,119
+drop_low,30,%,approximate middle and top,119
+drop_high,70,%,approximate middle and top,119
+bottom,steady,trend,attached cell counts,119
+fit_upper,slight increase,trend,middle and top,120
+fit_bottom,good fit,trend,bottom,120

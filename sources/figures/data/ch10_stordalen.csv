@@ -1,0 +1,8 @@
+# Source: M. E. Holmes et al. (2022), https://doi.org/10.1029/2021GB007113 Table 1, first two mean and s.d. pairs. 2012 to 2018. Sections 2.1 and 2.3 for habitats and methods.
+# Data record: B. Holmes and P. Crill, https://emerge-db.asc.ohio-state.edu/datasources/144 (0138_DailyFlux_20122018). Table values used as printed, not recomputed. Public listing, no separate reuse licence assumed.
+# Published version: https://onlinelibrary.wiley.com/termsAndConditions#vor . Only factual numbers used. All drawing original. No copied or digitized graphics.
+# Autochambers, annual fluxes with gaps filled by averaging the same day of other years. Positive to air, negative into peatland. Mass of C, not mass of gas or CO2 equivalent. SD is not a confidence interval.
+site,co2_mean_gC_m2_yr,co2_sd_gC_m2_yr,ch4_mean_gC_m2_yr,ch4_sd_gC_m2_yr
+palsa,-12.8,8.0,0.3,0.2
+bog,-53.3,15.8,3.9,1.3
+fen,-110.4,44.5,19.2,3.7
