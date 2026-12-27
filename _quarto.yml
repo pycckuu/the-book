@@ -3,6 +3,9 @@ project:
   output-dir: _book
   resources:
     - sources/img
+    - courses/tables
+    - courses/modeling-guide/feed-pause/summary.csv
+    - courses/modeling-guide/feed-pause/outlet-and-cells.csv
     - "!courses/oxygen-diffusion/**"
     - "!courses/advection-dispersion/**"
     - courses/saturation-kinetics/model

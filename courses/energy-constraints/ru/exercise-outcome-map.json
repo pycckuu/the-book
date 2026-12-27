@@ -1,8 +1,9 @@
 {
-  "revision": "ENERGY-TEACHING-1.0-RU-SOURCE-CANDIDATE",
+  "scope": "Workbook destinations and inherited assessment criteria",
+  "prior_revision": "ENERGY-TEACHING-1.0-RU-SOURCE-CANDIDATE",
   "lang": "ru",
   "title": "Ограничения энергии: русская карта упражнений и результатов",
-  "source_status": "INTEGRATED_SOURCE_SCOPED_ACCEPTANCE_RENDERED_REVIEW_PENDING",
+  "prior_source_status": "INTEGRATED_SOURCE_SCOPED_ACCEPTANCE_RENDERED_REVIEW_PENDING",
   "numeric_default_s": 100,
   "numeric_acceptance_id": "ENERGY-NUMERICAL-DEFAULT-ACCEPTANCE-R1",
   "exercises": [
@@ -133,7 +134,7 @@
   "compulsory_ledger_arithmetic": "forward:100s native times100/200 s only",
   "student_route": "student-packet.md",
   "OPEN_route": "OPEN-worked-answers.md",
-  "no_python_route": "worksheets/blank-worksheet.html",
+  "no_python_route": "../../tables/energy.xlsx",
   "learner_outcomes": null,
   "_note_ru": "Идентификаторы, пути, баллы, минуты, компоненты рубрики и зависимости идентичны английскому источнику; переведены только label, measurable_outcome, title."
 }

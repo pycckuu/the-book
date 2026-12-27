@@ -1,6 +1,4 @@
 {
-  "revision": "SK-TEACHING-1.0-EN-SOURCE-CANDIDATE",
-  "status": "NUMERICAL_INPUTS_ACCEPTED_ENGLISH_INTEGRATION_RENDERING_PENDING",
   "source_base": "c7593acde2386107fc85105df54ee9f493e03e6f",
   "exercises": [
     {
@@ -15,8 +13,8 @@
       },
       "dependencies": [],
       "session_minutes": 20,
-      "student_path": "student-packet.md",
-      "answer_path": "OPEN-worked-answers.md",
+      "student_path": "student-packet.md#sk-e01",
+      "answer_path": "OPEN-worked-answers.md#sk-answer-e01",
       "required_cases": []
     },
     {
@@ -34,8 +32,8 @@
         "SK-E01"
       ],
       "session_minutes": 25,
-      "student_path": "student-packet.md",
-      "answer_path": "OPEN-worked-answers.md",
+      "student_path": "student-packet.md#sk-e02",
+      "answer_path": "OPEN-worked-answers.md#sk-answer-e02",
       "required_cases": []
     },
     {
@@ -53,8 +51,8 @@
         "SK-E02"
       ],
       "session_minutes": 25,
-      "student_path": "student-packet.md",
-      "answer_path": "OPEN-worked-answers.md",
+      "student_path": "student-packet.md#sk-e03",
+      "answer_path": "OPEN-worked-answers.md#sk-answer-e03",
       "required_cases": [
         "low",
         "high"
@@ -75,8 +73,8 @@
         "SK-E03"
       ],
       "session_minutes": 30,
-      "student_path": "student-packet.md",
-      "answer_path": "OPEN-worked-answers.md",
+      "student_path": "student-packet.md#sk-e04",
+      "answer_path": "OPEN-worked-answers.md#sk-answer-e04",
       "required_cases": [
         "low"
       ]
@@ -96,8 +94,8 @@
         "SK-E04"
       ],
       "session_minutes": 15,
-      "student_path": "student-packet.md",
-      "answer_path": "OPEN-worked-answers.md",
+      "student_path": "student-packet.md#sk-e05",
+      "answer_path": "OPEN-worked-answers.md#sk-answer-e05",
       "required_cases": []
     }
   ],
@@ -133,5 +131,7 @@
   "open_answers": true,
   "numerical_keys": "BOUND_TO_ACCEPTED_SAT_NUMERICS_1",
   "learner_evidence": "NONE; pilot not executed",
-  "numerical_acceptance_sha256": "1389a73c043b00bcd8094e8ea755f0b7252fa9a78d0458f37a28c71bca6fa181"
+  "numerical_acceptance_sha256": "1389a73c043b00bcd8094e8ea755f0b7252fa9a78d0458f37a28c71bca6fa181",
+  "prior_revision": "SK-TEACHING-1.0-EN-SOURCE-CANDIDATE",
+  "prior_status": "NUMERICAL_INPUTS_ACCEPTED_ENGLISH_INTEGRATION_RENDERING_PENDING"
 }

@@ -4,7 +4,7 @@ title: "Model Toolkit"
 
 This appendix collects the mathematical machinery behind the reaction--transport models discussed in "Modeling the Invisible" and "Cities Without Sunlight". It gathers the full framework in one place and can also serve as a concise reference.
 
-For the first oxygen example, read the solute balance and then “Oxygen pilot: sign and volume conventions”. Continue with “Advection, dispersion and parent loss” for flowing water. The other rate laws, growth equations, mineral closures and software list are references to consult when needed, not prerequisites to complete before those examples. The four teaching companions cover bounded parts of this toolkit, not the full coupled framework.
+For the first oxygen example, read the solute balance and then “Oxygen example: sign and volume conventions”. Continue with “Advection, dispersion and parent loss” for flowing water. The other rate laws, growth equations, mineral closures and software list are references to consult when needed, not prerequisites to complete before those examples. The four modules in Modeling use selected parts of this toolkit.
 
 ## The diagenetic equation
 
@@ -160,9 +160,9 @@ For readers who want to build and run their own reaction--transport simulations 
 The frontier is moving again. Machine-learning methods are entering reactive-transport work: trained surrogates can stand in for repeated chemical calculations inside existing codes, and physics-informed neural networks offer a mesh-free way to solve the governing equations, as in a recent study of fast bimolecular reactions in porous media [@Adhikari2026]. These approaches do not replace conservation laws; physics-informed networks build them into the training objective.
 
 
-## Oxygen pilot: sign and volume conventions
+## Oxygen example: sign and volume conventions
 
-For the pilot, use $C$ [mol m$^{-3}$ porewater], $\phi$ [dimensionless], $D_s$ [m$^2$ s$^{-1}$, tortuosity corrected, excluding porosity], $k$ [s$^{-1}$] and depth $x$ [m, downward]. The bulk inventory is $\phi C$, the positive porewater consumption rate is $q=kC$, the signed bulk source is $R=-\phi kC$, and the downward flux is $F=-\phi D_s C_x$. The general conservative balance is:
+For this example, use $C$ [mol m$^{-3}$ porewater], $\phi$ [dimensionless], $D_s$ [m$^2$ s$^{-1}$, tortuosity corrected, excluding porosity], $k$ [s$^{-1}$] and depth $x$ [m, downward]. The bulk inventory is $\phi C$, the positive porewater consumption rate is $q=kC$, the signed bulk source is $R=-\phi kC$, and the downward flux is $F=-\phi D_s C_x$. The general conservative balance is:
 
 $$
 \frac{\partial(\phi C)}{\partial t}
@@ -213,7 +213,7 @@ A deficit in export can remain in storage. The disappearance ledger records loss
 
 The illustrative reference uses $L=1$ m, $\phi=0.30$, $u=10^{-5}$ $\mathrm{m\,s^{-1}}$, $D_L=10^{-6}$ $\mathrm{m^2\,s^{-1}}$, $C_{\mathrm{ref}}=1$ $\mathrm{mol\,m^{-3}}$ and $T_p=20000$ s. Compare $k=0$ and $k=10^{-5}$ $\mathrm{s^{-1}}$. The advective scale is $\tau_a=L/u=100000$ s; $\mathrm{Pe}=uL/D_L=10$ and $\mathrm{Da}=kL/u$ is zero or one. These dimensionless ratios describe the whole column.
 
-The [four-case table](../courses/advection-dispersion/model/results/scenario-summary.csv) also compares conservative cases with $2u$ or $2D_L$, holding the physical pulse duration fixed. Doubling $u$ doubles the input from $0.06$ to $0.12$ $\mathrm{mol\,m^{-2}}$. Each fraction uses its own dose. At fixed $u$, changing $\phi$ scales all amount ledgers while leaving $C$ unchanged. At fixed Darcy flux, changing $\phi$ changes $u$ and can change the concentration history.
+The [four-case table](https://github.com/pycckuu/the-book/blob/main/courses/advection-dispersion/model/results/scenario-summary.csv) also compares conservative cases with $2u$ or $2D_L$, holding the physical pulse duration fixed. Doubling $u$ doubles the input from $0.06$ to $0.12$ $\mathrm{mol\,m^{-2}}$. Each fraction uses its own dose. At fixed $u$, changing $\phi$ scales all amount ledgers while leaving $C$ unchanged. At fixed Darcy flux, changing $\phi$ changes $u$ and can change the concentration history.
 
 ### Finite-volume update and its ledger
 
@@ -266,7 +266,7 @@ $$
 \qquad r_-e^{r_-L}a+r_+b=0.
 $$
 
-The exponents stay bounded on the domain and the expression for $r_-$ avoids subtraction of nearly equal numbers. Compare true analytic cell averages with numerical averages. For $k=0$, the steady solution is uniform. [Steady profiles](../courses/advection-dispersion/model/results/steady-reference-profiles.csv) and [spatial errors](../courses/advection-dispersion/model/results/steady-spatial.csv) are separate from pulse results. The reactive spatial orders approach one (about 0.981, 0.990 and 0.995).
+The exponents stay bounded on the domain and the expression for $r_-$ avoids subtraction of nearly equal numbers. Compare true analytic cell averages with numerical averages. For $k=0$, the steady solution is uniform. [Steady profiles](https://github.com/pycckuu/the-book/blob/main/courses/advection-dispersion/model/results/steady-reference-profiles.csv) and [spatial errors](https://github.com/pycckuu/the-book/blob/main/courses/advection-dispersion/model/results/steady-spatial.csv) are separate from pulse results. The reactive spatial orders approach one (about 0.981, 0.990 and 0.995).
 
 Auxiliary tests deliberately change the problem. At $D_L=0$, characteristics give $C(x,t)=C_{\mathrm{in}}(t-x/u)e^{-kx/u}$, with zero feed before switch-on. No independent outflow gradient is imposed on this hyperbolic equation. Its time-integrated survival is $e^{-kL/u}$. A smooth periodic mode separately checks translation, dispersion and decay without the pulse boundaries. With $\beta=2\pi/L$ and $0\leq a_0<C_b$, its continuum solution is
 
@@ -281,7 +281,7 @@ $$
 -\frac{u(1-\cos\theta)}h-i\frac{u\sin\theta}h.
 $$
 
-Its initial cell-average amplitude includes $\sin(\beta h/2)/(\beta h/2)$. Time refinement uses the mode evolving as $\exp(\lambda_h t)$ and the background evolving as $\exp(-kt)$, at fixed grid. Comparison with the continuum solution instead plateaus at fixed spatial error. [Periodic time checks](../courses/advection-dispersion/model/results/periodic-time.csv) report both errors. Closed zero-flow tests check decay and conservation, not delivery through the finite-column inlet.
+Its initial cell-average amplitude includes $\sin(\beta h/2)/(\beta h/2)$. Time refinement uses the mode evolving as $\exp(\lambda_h t)$ and the background evolving as $\exp(-kt)$, at fixed grid. Comparison with the continuum solution instead plateaus at fixed spatial error. [Periodic time checks](https://github.com/pycckuu/the-book/blob/main/courses/advection-dispersion/model/results/periodic-time.csv) report both errors. Closed zero-flow tests check decay and conservation, not delivery through the finite-column inlet.
 
 For smooth pure advection, the leading long-wave numerical spreading is
 
@@ -291,7 +291,7 @@ $$
 
 The positive time term is specific to backward Euler. This is an auxiliary diagnostic, not a universal error formula for dispersive reacting pulses. Keep physical $D_L$ fixed during refinement.
 
-The finite-volume reference and its refinement checks are documented in the separate Modeling volume. Spatial and time refinement, conservation, nonnegativity and the observation window test different aspects of a calculation; passing one does not establish the others. The [verification methods and results](../courses/advection-dispersion/model/verification-report.md) give the declared tolerances and exported evidence for the teaching scenarios.
+The finite-volume reference and its refinement checks are documented in the separate Modeling volume. Spatial and time refinement, conservation, nonnegativity and the observation window test different aspects of a calculation; passing one does not establish the others. The [verification methods and results](https://github.com/pycckuu/the-book/blob/main/courses/advection-dispersion/model/verification-report.md) give the declared tolerances and exported evidence for the teaching scenarios.
 
 An observation window must be long enough for the amounts being compared to stabilize. Material still stored in the column belongs in the balance, even when its concentration is small. The companion records input, export, parent disappearance and remaining storage separately.
 
@@ -299,11 +299,11 @@ An observation window must be long enough for the amounts being compared to stab
 
 The outlet peak is the maximum sampled right-endpoint concentration. Reported $t_{10}$, $t_{50}$ and $t_{90}$ are quantiles of exported mass within the chosen window, reconstructed with constant flux in each update interval. They are not quantiles of injected dose or sharp first-arrival times. Temporal width is the standard deviation of that exported-mass distribution. Resident spatial width describes only material still in the finite column and includes the cell-internal $h^2/12$ contribution. It is a different quantity. Both widths are undefined when their conditioning amount is zero.
 
-Eight [synthetic observations](../courses/advection-dispersion/model/results/observations-synthetic.csv) are interval-average outlet flux-normalized concentrations generated at $N=800$, $\Delta t=50$ s with $k=10^{-5}$ $\mathrm{s^{-1}}$. There is no added noise or measurement uncertainty. Candidates at the reference resolution vary only $k$ among $0$, $10^{-5}$ and $2\times10^{-5}$ $\mathrm{s^{-1}}$, with all transport and feed inputs known. Equal-weight RMSE uses prediction minus observation on the same intervals. The [open comparison table](../courses/advection-dispersion/model/results/candidate-scores-open-answers.csv) gives about 0.07453, 0.0002667 and 0.03143 $\mathrm{mol\,m^{-3}}$, respectively. The matching-$k$ score is nonzero because the generating grid is finer. No optimizer, confidence interval or independent natural-data validation is implied.
+The eight [synthetic observations](https://github.com/pycckuu/the-book/blob/main/courses/advection-dispersion/model/results/observations-synthetic.csv) average the outlet concentration $F/v_D$ over collection intervals. The calculation used 800 cells and 50 s steps. No noise was added. Compare predictions over the same intervals with the same feed and transport. Even the right loss constant can give a nonzero error on a coarser grid. The worked answers to AD-E05 give the [three scores](https://github.com/pycckuu/the-book/blob/main/courses/advection-dispersion/model/results/candidate-scores-open-answers.csv).
 
 At steady state, multiplying $u$, $D_L$ and $k$ by the same positive factor preserves concentrations under these boundaries. A steady concentration profile alone cannot identify all three absolute rates. Transient timing provides another observable, but any inference still depends on transport, feed, measurement support and the chosen closure. This exercise demonstrates conditional consistency among three candidates, not general identifiability.
 
-Pore-scale numerical evidence also cautions against transferring a constant $D_L$ to every scale or medium.[^ad_gouze_app] Generated sandstone-like geometries are not a field validation dataset for this column. The companion model, exported tables and [readback instructions without Python](../courses/advection-dispersion/model/no-python-readback.md) allow verification of a transparent reference before asking which assumptions natural observations support.
+Pore-scale numerical evidence also cautions against transferring a constant $D_L$ to every scale or medium.[^ad_gouze_app] Generated sandstone-like geometries are not a field validation dataset for this column. The companion model, exported tables and [readback instructions without Python](https://github.com/pycckuu/the-book/blob/main/courses/advection-dispersion/model/no-python-readback.md) allow verification of a transparent reference before asking which assumptions natural observations support.
 
 [^ad_boundary_app]: M. Th. van Genuchten and J. C. Parker, "Boundary Conditions for Displacement Experiments through Short Laboratory Soil Columns," *Soil Science Society of America Journal* 48 (1984): 703-708, equations 3, 16, 22 and 27. The study compares closures, including practical effluent alternatives. The selected closure here is a teaching assumption. [@vanGenuchtenParker1984]
 

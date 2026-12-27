@@ -7,11 +7,21 @@ end
 
 function Table(tbl)
   if not FORMAT:match('latex') then return nil end
-  -- This syllabus table otherwise becomes three unwrapped natural-width columns.
-  if #tbl.colspecs == 3 and pandoc.utils.stringify(tbl):find('Planned minutes', 1, true) then
+  local text = pandoc.utils.stringify(tbl.head)
+  local function has(a, b)
+    return text:find(a, 1, true) or text:find(b, 1, true)
+  end
+  local widths
+  if #tbl.colspecs == 3 and has('Components', 'За что') then
+    widths = {0.24, 0.62, 0.14}
+  elseif #tbl.colspecs == 5 and has('Session', 'В классе') then
+    widths = {0.2, 0.14, 0.3, 0.14, 0.22}
+  elseif #tbl.colspecs == 3 and has('Planned minutes', 'Плановое время') then
+    widths = {0.33, 0.2, 0.47}
+  end
+  if widths then
     local specs = tbl.colspecs
-    local widths = {0.33, 0.20, 0.47}
-    for index, spec in ipairs(specs) do spec[2] = widths[index] end
+    for i, spec in ipairs(specs) do spec[2] = widths[i] end
     tbl.colspecs = specs
     return tbl
   end
