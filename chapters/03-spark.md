@@ -164,7 +164,7 @@ Suppose only water escapes and everything dissolved stays in solution. The table
 
 Measurements by [Haas et al. 2024](https://doi.org/10.1038/s43247-023-01192-8) ([data](https://doi.org/10.6084/m9.figshare.23907951)).[^haas2024]
 
-[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch3_lake_phosphate.csv) · [Modeling (PDF), answer to Chapter 3](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-03)
+[Table (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch3_lake_phosphate.csv) · [Answer to Chapter 3](https://pycckuu.github.io/the-book/workbook.html#answer-03), also in [*Modeling* (PDF)](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-03)
 
 [^ch03-cech-lecture]: Thomas R. Cech, "Self-Splicing and Enzymatic Activity of an Intervening Sequence RNA from Tetrahymena," [Nobel Lecture](https://www.nobelprize.org/uploads/2018/06/cech-lecture.pdf), December 8, 1989. He tells how the search for the protein went. [@CechLecture1989]
 

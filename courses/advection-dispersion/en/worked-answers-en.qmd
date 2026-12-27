@@ -68,7 +68,7 @@ Use the dose for each run. Peak refers to concentration, time statistics to the 
 | Fast | 40371.2945 | 82077.9301 | 16776.72 |
 | Spread | 52527.7408 | 184432.249 | 57047.8305 |
 
-Faster flow doubles the dose. Dispersion alone broadens the pulse and lowers its peak. Loss favours shorter trips among survivors and shifts their median earlier at unchanged velocity. Even an export fraction rounded to one leaves some material inside. Width tells us nothing directly about contact between reactants.
+Faster flow doubles the dose. Dispersion alone broadens the pulse and lowers its peak. Loss favors shorter trips among survivors and shifts their median earlier at unchanged velocity. Even an export fraction rounded to one leaves some material inside. Width tells us nothing directly about contact between reactants.
 
 ## AD-E05 (15 points) {#ad-answer-e05}
 

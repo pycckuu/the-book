@@ -127,7 +127,7 @@ $$
 
 Расчёт [Bethke и др. 2011, табл. 2](https://doi.org/10.2475/03.2011.01).[^budget-acetate]
 
-[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch9_acetate.csv) · [«Моделирование» (PDF), ответ к главе 1](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-01)
+[Таблица (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch9_acetate.csv) · [Ответ к главе 1](https://pycckuu.github.io/the-book/ru/workbook.html#answer-01), также [в тетради (PDF)](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-01)
 
 ## Если вы хотите проверить расчёт
 

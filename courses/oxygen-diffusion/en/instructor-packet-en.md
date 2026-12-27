@@ -1,6 +1,6 @@
 # Oxygen. Worked answers
 
-The entry check gives $0.200\,\mathrm{mol/m^3}$ of water, $-50\,\mathrm{mol/m^4}$, arrows down at both faces and $0.16\,\mathrm{mol/m^3}$ of sediment. One cubic metre holds 1000 litres. Only 800 litres here contain dissolved oxygen.
+The entry check gives $0.200\,\mathrm{mol/m^3}$ of water, $-50\,\mathrm{mol/m^4}$, arrows down at both faces and $0.16\,\mathrm{mol/m^3}$ of sediment. One cubic meter holds 1000 liters. Only 800 liters here contain dissolved oxygen.
 
 ## O2-E01 (10 points) {#o2-answer-e01}
 
@@ -24,7 +24,7 @@ Since $D_s/\ell^2=k$, diffusion balances reaction. The top stays at $C_0$ and th
 
 ## O2-E03 (20 points) {#o2-answer-e03}
 
-Compare **Grid**, **Time** and **Profile** in that order. The first table halves cell width, the second halves the step and the third waits longer after startup. Orders here refer to the next finer row.
+Compare **Grid**, **Time** and **Profile** in that order. The first table halves cell width, the second halves the step and the third waits longer after startup. Each $p$ here compares its row with the row below. In the sheets it stands beside the finer of the two.
 
 | $N$ | max $\Delta C$ (mol/m³) | $\Delta C/C_0$ | $p$ |
 |---:|---:|---:|---:|
@@ -46,7 +46,7 @@ Compare **Grid**, **Time** and **Profile** in that order. The first table halves
 | 100000 | 0.01351627898 | 0.06758139489 |
 | 1000000 | 3.427809325e-05 | 0.0001713904663 |
 
-Both orders lie inside the requested ranges. The continuum comparison levels off near $2.20\times10^{-5}$ mol/m³ because the mesh stays fixed. The startup differences also include real filling time.
+Both orders lie inside the requested ranges. In column C the error levels off near $2.20\times10^{-5}$ mol/m³. A shorter step cannot remove the error of dividing the mud into 100 cells. The startup differences also include real filling time.
 
 Integrating O2-Q03 gives
 
@@ -54,7 +54,7 @@ $$\begin{gathered}M_{ss}=\phi C_0\ell\tanh a,\\ kM_{ss}=F(0)-F(L)=1.59208761\tim
 
 At startup the excess of input over consumption accumulates. The longest run gives maximum instantaneous and final cumulative residuals of $2.9977\times10^{-21}$ mol/(m² s) and $3.8164\times10^{-16}$ mol/m². Both pass. Values stay between zero and $C_0$. With no sink the steady solution is uniform. A leaky bottom or reversed sign could fail these checks. A stable calculation could still use the wrong sink.
 
-The grid test solves a steady problem directly. It has no final time. Only the time test needs the same elapsed time for every step size. The first cell centre lies below the surface, and the deepest cells fill last.
+The grid test solves a steady problem directly. It has no final time. Only the time test needs the same elapsed time for every step size. The first cell center lies below the surface, and the deepest cells fill last.
 
 ## O2-E04 (15 points) {#o2-answer-e04}
 

@@ -187,7 +187,7 @@ Cover the last column and predict the depths in millimeters (mm). Suppose the li
 
 Approximate depths measured by [Pierson et al. 1990, Table 1](https://doi.org/10.1128/aem.56.8.2327-2340.1990).[^spectral_niche]
 
-[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch4_mat_light.csv) · [Modeling (PDF), answer to Chapter 4](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-04)
+[Table (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch4_mat_light.csv) · [Answer to Chapter 4](https://pycckuu.github.io/the-book/workbook.html#answer-04), also in [*Modeling* (PDF)](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-04)
 
 [^spectral_niche]: Beverly K. Pierson, Vicki M. Sands, and Judith L. Frederick, "Spectral Irradiance and Distribution of Pigments in a Highly Layered Marine Microbial Mat," *Applied and Environmental Microbiology* 56 (1990): 2327--2340, [DOI:10.1128/aem.56.8.2327-2340.1990](https://doi.org/10.1128/aem.56.8.2327-2340.1990). See Table 1 for depths, p. 2339 for the layers and their absorption bands, and Figure 9 for the peak at 748 nm. [@Pierson1990]
 

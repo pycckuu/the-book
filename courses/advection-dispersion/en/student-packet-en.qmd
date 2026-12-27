@@ -34,13 +34,13 @@ Define $u,v_D,Q/A$ with units. Change $\phi$ once at fixed $u,D_L,k$ and once at
 
 Save that explanation and sketch. With the file still closed, record the predictions for E04 too. What peak, timing, width and recovery do you expect for the tracer, for removal, for twice $u$ and for twice $D_L$? Change one thing at a time from the tracer run.
 
-Now open [pulse.xlsx](../../tables/pulse.xlsx), **Profiles** and **Tracer**. Plot the tracer cell averages against cell centres and the outlet against time. The last cell at the end of each step approximates the exit. Annotate your sketch with what you found.
+Now open [pulse.xlsx](../../tables/pulse.xlsx), **Profiles** and **Tracer**. Plot the tracer cell averages against cell centers and the outlet against time. The last cell at the end of each step approximates the exit. Annotate your sketch with what you found.
 
 Check which area enters the Darcy flux in [D.1](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-units).
 
 ## AD-E02. What crosses each face? (20 points) {#ad-e02}
 
-Hand in a labelled slice, derivation and units. Mark input, output, storage and removal. Build $F$, obtain the balance per bulk volume, then the equation for $C$ with constant coefficients. Explain every $\phi$. Give the initial and boundary conditions. Why can't you also impose $C(0,t)=C_{\mathrm{in}}(t)$? What would you have to measure for a reservoir that fixes concentration instead?
+Hand in a labeled slice, derivation and units. Mark input, output, storage and removal. Build $F$, obtain the balance per bulk volume, then the equation for $C$ with constant coefficients. Explain every $\phi$. Give the initial and boundary conditions. Why can't you also impose $C(0,t)=C_{\mathrm{in}}(t)$? What would you have to measure for a reservoir that fixes concentration instead?
 
 Integrate per unit column area. Define storage $M$, cumulative input $I$, export $O$ and disappearance $B$. Derive the finite-time balance and total injected dose. Does a zero outlet gradient seal the column? Can a shortfall in recovery establish disappearance? Can this balance account for all elements?
 
@@ -58,7 +58,7 @@ Hand in one annotated sheet with a balance and two refinement comparisons. Work 
 2. In **Steady** compare cell averages with the finite-column solution under constant feed, first for a uniform tracer, then with removal. Use **Space** and **Time** to calculate three successive orders each, $\log_2(e_{\mathrm{coarse}}/e_{\mathrm{fine}})$. The steady calculation removes time error. For time alone use the smooth periodic test at $k=0$ on 64 cells against exact evolution on that grid. Explain any flattening against the continuum solution. Compare with first order for upstream transport and backward Euler. In **Refine** compare each change from refining just the grid or just the time step with the limit in the last column.
 3. In **Wave** compare amplitude decay when only grid or only time step changes for periodic transport at $D_L=0$. Compare **Delay**, a pulse without physical dispersion. Explain the different boundaries and why a sharp edge changes the convergence question. Report minima and any negatives. Can positivity or balance establish accuracy? Keep physical spreading fixed. Never divide by zero dispersion.
 
-Compare the cell average with the centre reading in [D.3](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-cell).
+Compare the cell average with the center reading in [D.3](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-cell).
 
 ## AD-E04. What changes the pulse? (20 points) {#ad-e04}
 

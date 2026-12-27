@@ -6,6 +6,8 @@ import re
 import runpy
 import tempfile
 import unittest
+import xml.etree.ElementTree as ET
+from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://pycckuu.github.io/the-book/'
@@ -13,6 +15,23 @@ FILES = dict(zip(('01', '02', '03', '04', '05', '06', '07', '09', '10'), (
     'ch9_acetate', 'ch2_zircon_oxygen', 'ch3_lake_phosphate', 'ch4_mat_light',
     'ch5_spring', 'ch6_myxococcus', 'ch7_hydrogen', 'ch9_drops', 'ch10_stordalen')))
 PREPARE = runpy.run_path(str(ROOT / 'scripts/build-modeling.py'))['prepare']
+TABLES = runpy.run_path(str(ROOT / 'scripts/build-problem-tables.py'))
+PAGES = runpy.run_path(str(ROOT / 'scripts/build-web-pages.py'))
+
+
+def cells(path):
+    """Read the values of every sheet by row and column, counting columns from zero."""
+    result = {}
+    with ZipFile(path) as book:
+        for i, tab in enumerate(ET.fromstring(book.read('xl/workbook.xml')).iterfind('.//{*}sheet'), 1):
+            values = result[tab.get('name')] = {}
+            for cell in ET.fromstring(book.read(f'xl/worksheets/sheet{i}.xml')).iterfind('.//{*}c'):
+                number = cell.findtext('{*}v')
+                text = ''.join(t.text for t in cell.iterfind('.//{*}t'))  # Text is stored in its cell.
+                if number or text:
+                    letter, row = re.fullmatch(r'([A-Z])(\d+)', cell.get('r')).groups()
+                    values[int(row), ord(letter) - 65] = float(number) if number else text
+    return result
 
 
 def expected(n, file):
@@ -68,12 +87,33 @@ class ChapterProblems(unittest.TestCase):
                     body = body.split('\n[^', 1)[0]
                     file = f'sources/figures/data/{name}.csv'
                     self.assertIn(f'[CSV]({SITE}{file})', body)
+                    self.assertIn(f']({SITE}courses/tables/problems.xlsx)', body)
+                    page = 'ru/workbook.html' if lang == 'ru' else 'workbook.html'
+                    self.assertIn(f']({SITE}{page}#answer-{n})', body)
                     self.assertIn(f']({SITE}modeling-{lang}.pdf#nameddest=book-answer-{n})', body)
                     self.assertEqual(re.findall(r'\\hypertarget\{book-answer-(\d+)\}', answer), [n])
                     rows = re.findall(r'^\|.*\|$', body, re.M)[2:]
                     printed = [values(re.findall(r'C\d+|\d+:\d+|-?\d+(?:\.\d+)?', r.replace('40 000 000', '40000000')))
                                for r in rows]
                     self.assertEqual(printed, list(map(values, expected(n, file))))
+
+    def test_spreadsheets_match_the_csv_files(self):
+        found = {}
+        for file, sheet, *_, rows in TABLES['tables'](ROOT):
+            if file not in found:
+                found[file] = cells(ROOT / f'courses/tables/{file}.xlsx')
+            with self.subTest(file=file, sheet=sheet):
+                wanted = {(i, j): TABLES['value'](text, rows[0][j]) for i, row in enumerate(rows, 4)
+                          for j, text in enumerate(row) if text}
+                self.assertEqual({k: v for k, v in found[file][sheet].items() if k[0] >= 4}, wanted)
+
+    def test_answers_on_the_website(self):
+        for lang, up in [('en', ''), ('ru', '../')]:
+            page = PAGES['workbook'](ROOT, lang)
+            self.assertEqual(re.findall(r'<details id="answer-(\d+)"', page), list(FILES))
+            self.assertEqual(re.findall(r'\.html#book-problem-(\d+)\) \| \[CSV\]\(([^)]+)\)', page),
+                             [(n, f'{up}sources/figures/data/{name}.csv') for n, name in FILES.items()])
+            self.assertNotIn('hypertarget', page)
 
 
 if __name__ == '__main__':

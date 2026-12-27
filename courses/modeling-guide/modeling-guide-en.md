@@ -6,7 +6,7 @@ Keep your sketches beside these calculations. If the curves disagree with yours,
 
 In O2-E03 the water at the top changes first. Deeper layers are still filling while oxygen is already being consumed above. That is why the early inflow cannot all be counted as respiration.
 
-![Calculated concentrations in porewater at three times, at cell centres. The dashed curve gives the steady solution for the finite layer at the same depths. The first point lies below the surface.](figures/en/oxygen-depth-profiles.png)
+![Calculated concentrations in porewater at three times, at cell centers. The dashed curve gives the steady solution for the finite layer at the same depths. The first point lies below the surface.](figures/en/oxygen-depth-profiles.png)
 
 ## Collecting the pulse
 

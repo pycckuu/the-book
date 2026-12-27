@@ -114,7 +114,7 @@ How would the answer change if only the fen’s CO$_2$ uptake weakened by one st
 
 [Holmes et al. 2022](https://doi.org/10.1029/2021GB007113) ([data](https://emerge-db.asc.ohio-state.edu/datasources/0138_DailyFlux_20122018)).[^mire10]
 
-[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch10_stordalen.csv) · [Modeling (PDF), answer to Chapter 10](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-10)
+[Table (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch10_stordalen.csv) · [Answer to Chapter 10](https://pycckuu.github.io/the-book/workbook.html#answer-10), also in [*Modeling* (PDF)](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-10)
 
 [^mellage2015]: Adrian Mellage, Dominik Eckert, Michael Grösbacher, Ayse Z. Inan, Olaf A. Cirpka, and Christian Griebler, "Dynamics of Suspended and Attached Aerobic Toluene Degraders in Small-Scale Flow-through Sediment Systems under Growth and Starvation Conditions," *Environmental Science & Technology* 49 (2015): 7161-7169, [doi:10.1021/es5058538](https://doi.org/10.1021/es5058538). The recovery time, the cell counts and the model are described in Dominik Eckert, *In-Situ Biodegradation of Organic Groundwater Contaminants* (dissertation, University of Tübingen, 2015), pp. 105-106 and 119-120, [open copy](https://publikationen.uni-tuebingen.de/xmlui/handle/10900/59851). The rates at which cells go dormant and wake were fitted to this same experiment. [@Mellage2015; @Eckert2015]
 
@@ -132,4 +132,4 @@ How would the answer change if only the fen’s CO$_2$ uptake weakened by one st
 
 [^bocaniov2023]: S. A. Bocaniov, D. Scavia, and P. Van Cappellen, "Long-Term Phosphorus Mass-Balance of Lake Erie (Canada-USA) Reveals a Major Contribution of In-Lake Phosphorus Loading," *Ecological Informatics* 77 (2023): 102131, [doi:10.1016/j.ecoinf.2023.102131](https://doi.org/10.1016/j.ecoinf.2023.102131), Table 8 (both lakes together) and Section 4.4 (eastern basin). The estimate depends on how fast particles settle, and those rates already include some of the phosphorus that comes back from the bottom. [@Bocaniov2023; @Bocaniov2023Data]
 
-[^first-bottle]: In [*The first bottle*](https://github.com/pycckuu/the-book/blob/main/courses/final-assignment/assignment-en.md), the final assignment in [*Modeling*](https://pycckuu.github.io/the-book/modeling-en.pdf), calculate how much toluene leaves this column in the first six hours after the supply resumes.
+[^first-bottle]: In [*The first bottle*](https://pycckuu.github.io/the-book/workbook.html#final-assignment), the final assignment in [*Modeling*](https://pycckuu.github.io/the-book/modeling-en.pdf), calculate how much toluene leaves this column in the first six hours after the supply resumes.

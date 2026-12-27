@@ -4,6 +4,8 @@ Open [Modeling](https://pycckuu.github.io/the-book/modeling-en.pdf) or the [EPUB
 
 Откройте [«Моделирование»](https://pycckuu.github.io/the-book/modeling-ru.pdf) или [EPUB](https://pycckuu.github.io/the-book/modeling-ru.epub). Начните с вопросов о кислороде. Для каждого модуля нужен один файл с таблицами. После четырёх модулей идут решения и разбор графиков, затем заметки для преподавателя.
 
+The page [Modeling: files and answers](https://pycckuu.github.io/the-book/workbook.html) lists every file and the answers to the chapter problems. Its text is in [files-en.md](files-en.md). Страница [«Моделирование: файлы и ответы»](https://pycckuu.github.io/the-book/ru/workbook.html) собрана из [files-ru.md](files-ru.md).
+
 Use these files for offline work. Для работы без сети скачайте нужные таблицы.
 
 | English | По-русски | Data / Данные |
@@ -17,9 +19,9 @@ For a class, see [teaching notes](teacher-en.md). Для занятия откр
 
 ## Reviewing a spreadsheet / Проверка таблиц
 
-[formulas.json](tables/formulas.json) lists each worked formula, its address and its stored result. The digest covers the values of all occupied cells on each sheet. Review formula changes alongside their numerical sources before updating this record. The test reads the XLSX files with the Python standard library.
+[formulas.json](tables/formulas.json) lists each worked formula, its address and its stored result. The digest covers the values of all occupied cells on each sheet. Review formula changes alongside their numerical sources before updating this record. The test reads the XLSX files with the Python standard library. [problems.xlsx](tables/problems.xlsx) and [first-bottle.xlsx](tables/first-bottle.xlsx) are written from their CSV files by `scripts/build-problem-tables.py`.
 
-В [formulas.json](tables/formulas.json) для каждой формулы приведены адрес ячейки и сохранённый результат. Контрольная сумма учитывает значения всех заполненных ячеек листа. Прежде чем обновлять этот файл, сверьте изменения с исходными данными. Для проверки XLSX достаточно стандартной библиотеки Python.
+В [formulas.json](tables/formulas.json) для каждой формулы приведены адрес ячейки и сохранённый результат. Контрольная сумма учитывает значения всех заполненных ячеек листа. Прежде чем обновлять этот файл, сверьте изменения с исходными данными. Для проверки XLSX достаточно стандартной библиотеки Python. Файлы [problems.xlsx](tables/problems.xlsx) и [first-bottle.xlsx](tables/first-bottle.xlsx) создаёт из CSV программа `scripts/build-problem-tables.py`.
 
 If units or signs give you trouble, try the first three questions in Appendix D ([English](../appendices/d-math-without-pain.md), [Russian](../translations/ru/appendices/d-math-without-pain.md)), then repeat the self-check of the module. Если путаетесь в единицах или знаках, начните с первых трёх вопросов приложения D, затем повторите проверку в начале модуля.
 

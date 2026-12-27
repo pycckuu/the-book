@@ -208,7 +208,7 @@ Compare the percentages above 5.9‰ in two groups of dated crystal regions. One
 
 Measurements compiled by [Ge 2026](https://doi.org/10.5281/zenodo.25382213). Mantle range from [Valley et al. 2005](https://doi.org/10.1007/s00410-005-0025-8).[^ch02_zircon_data]
 
-[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch2_zircon_oxygen.csv) · [Modeling (PDF), answer to Chapter 2](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-02)
+[Table (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch2_zircon_oxygen.csv) · [Answer to Chapter 2](https://pycckuu.github.io/the-book/workbook.html#answer-02), also in [*Modeling* (PDF)](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-02)
 
 [^wilde2001_hadean]: Simon A. Wilde et al., "Evidence from Detrital Zircons for the Existence of Continental Crust and Oceans on the Earth 4.4 Gyr Ago," *Nature* 409 (2001): 175–178. [@Wilde2001]
 

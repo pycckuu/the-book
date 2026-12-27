@@ -47,6 +47,11 @@ book:
   search: true
   output-file: the-invisible-architects
   downloads: [pdf, epub]
+  sidebar:
+    tools:
+      - icon: table
+        text: "Modeling: files and answers"
+        href: https://pycckuu.github.io/the-book/workbook.html
   chapters:
     - index.md
     - part: "Part I: The Rules of the Game"

@@ -130,7 +130,7 @@ How much faster, in percent, would the other colony have to consume acetate to d
 
 Model values from [Bethke et al. 2011, Table 2](https://doi.org/10.2475/03.2011.01).[^budget-acetate]
 
-[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch9_acetate.csv) · [Modeling (PDF), answer to Chapter 1](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-01)
+[Table (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch9_acetate.csv) · [Answer to Chapter 1](https://pycckuu.github.io/the-book/workbook.html#answer-01), also in [*Modeling* (PDF)](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-01)
 
 ## If you want to check the calculation
 

@@ -187,7 +187,7 @@ Give the night a head start. Let the evening peak last until 06:30. In the morni
 
 Measurements by [Steunou et al. 2008, Fig. 1](https://doi.org/10.1038/ismej.2007.117).[^steunou2006]
 
-[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch5_spring.csv) · [Modeling (PDF), answer to Chapter 5](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-05)
+[Table (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch5_spring.csv) · [Answer to Chapter 5](https://pycckuu.github.io/the-book/workbook.html#answer-05), also in [*Modeling* (PDF)](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-05)
 
 [^archean_atmosphere]: The opening is a reconstructed scene, not a measured gas mixture. Kasting, "Earth's Early Atmosphere," *Science* 259 (1993): 920-926, discusses atmospheric models and geological constraints; Archean gas abundances remain uncertain. Low oxygen implies weak ozone screening, but the scene should not be read as one composition shared by all Archean times. [doi:10.1126/science.11536547](https://doi.org/10.1126/science.11536547). [@Kasting1993]
 

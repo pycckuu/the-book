@@ -54,7 +54,7 @@ The step residuals are $-2.117582368135751\times10^{-22}$ mol and zero. The cumu
 | $50.0$ | $0.090969$ | Yes | Yes / Yes |
 | $25.0$ | $0.045509$ | Yes | Yes /  |
 
-At 400 s the state stays positive and the balance closes, but concentration, event times and refinement miss their targets. At 100 s the half-step concentration difference is 0.090951% against 0.25% and the largest fractional time error is 0.496995% against 1%. There is no finer comparison for 25 s.
+At 400 s the state stays positive and the balance closes, but concentration, event times and refinement miss their targets. At 100 s the half-step concentration difference is 0.090951% against 0.25% and the largest fractional time error is 0.496995% against 1%. There is no finer comparison for 25 s. On **Low** the largest difference is $1.8182\times10^{-6}$ mol/m³ in row 93. Divided by $S_0$ it gives 0.0018182, the value in C7 on **Check**.
 
 At 46150.701860 s the reference is nearly $10^{-5}$ mol/m³ and the calculation gives $1.023072369985967\times10^{-5}$. That difference is about 2.307237% of the small final value. The extra steps locate the crossing beyond the plot. Interpolated points on the plot add no consumption to the balance.
 

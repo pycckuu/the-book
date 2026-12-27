@@ -81,6 +81,7 @@ def prepare(repo, stage, lang, focus=None):
         tables.extend('courses/modeling-guide/feed-pause/' + name
                       for name in ('summary.csv', 'outlet-and-cells.csv'))
         tables.extend(final + name for name in ('water.csv', 'cells.csv', 'record.csv'))
+        tables.extend(f'courses/tables/{name}.xlsx' for name in ('first-bottle', 'problems'))
     start = f'courses/start-{lang}.md'
     teacher = f'courses/teacher-{lang}.md'
     sections = [('Задания' if ru else 'Exercises', packets),

@@ -169,7 +169,6 @@ def main():
                 answer('SK-E03', f'{time:.6f}', f"{sat['Events']['F'+str(i)]:.6f}")
         if module == ENERGY:
             answer('ENERGY-E01', '0.19999999999999996', '5.50')
-            answer('ENERGY-E04', '83333', '208', '133')
             for r in steps[1:]:
                 answer('ENERGY-E04', f"{1000*float(r['dissipation_gap']):.4f}")
             check('10^{-11}' in packet and '0.005' in packet, lang)

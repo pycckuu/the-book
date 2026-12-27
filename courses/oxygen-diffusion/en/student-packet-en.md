@@ -2,14 +2,14 @@
 
 ## Before you read
 
-Water touches mud. Oxygen is scarce a few millimetres down. Which way does oxygen move? Try four checks on paper. They carry no points.
+Water touches mud. Oxygen is scarce a few millimeters down. Which way does oxygen move? Try four checks on paper. They carry no points.
 
 1. Express $200\,\mu\mathrm{mol/L}$ in $\mathrm{mol/m^3}$.
 2. Depth $x$ increases downwards. Find the slope from $C=0.20$ at the surface to $0.10\,\mathrm{mol/m^3}$ at $0.002\,\mathrm m$.
 3. Draw arrows at both faces of a thin horizontal slice if concentration keeps falling with depth.
-4. A cubic metre of sediment contains $0.8\,\mathrm{m^3}$ of water. At $C=0.20\,\mathrm{mol/m^3}$ of water, how much oxygen is there per cubic metre of sediment?
+4. A cubic meter of sediment contains $0.8\,\mathrm{m^3}$ of water. At $C=0.20\,\mathrm{mol/m^3}$ of water, how much oxygen is there per cubic meter of sediment?
 
-Stuck twice? Draw the water inside the box. Mark a litre, then the whole water volume. Redo the conversion and the arrows before E02.
+Stuck twice? Draw the water inside the box. Mark a liter, then the whole water volume. Redo the conversion and the arrows before E02.
 
 Worked examples are in [D.1](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-units) and the next two sections of Appendix D in the book.
 
@@ -57,12 +57,14 @@ For the floor condition, follow both derivatives in [D.6](https://pycckuu.github
 
 ## O2-E03. Does the calculation work? (20 points) {#o2-e03}
 
-Open [oxygen.xlsx](../../tables/oxygen.xlsx), sheets **Profile**, **Grid**, **Time** and **Start**. The saved calculation used Python 3.9.6 and `python3 oxygen_model.py --out results` in `model`, with `D` for $D_s$. To repeat it, use [oxygen_model.py](model/oxygen_model.py) and run `python3 oxygen_model.py --out my-run > run.txt`. Compare `my-run/profiles.csv` with the sheet. Leave the log closed until E05.
+Open [oxygen.xlsx](../../tables/oxygen.xlsx), sheets **Profile**, **Grid**, **Time** and **Start**. They hold a finished calculation. With the inputs listed above E01 you need nothing else. The model ran in Python 3.9.6, with `D` for $D_s$.
 
-Submit your inputs, their origin, command, version, a plot and three checks. Say whose run you used.
+Submit the inputs, their origin, a plot and three checks. Say whose run you used.
 
-1. Plot all three startup profiles against the steady solution at the same cell centres. Give each maximum absolute difference and divide it by $C_0$. The scheme balances each cell using end-of-step rates and half a cell to the top face.
-2. Compare two error sequences. **Grid** solves directly for steady state at 20, 40, 80 and 160 cells. **Time** starts 100 cells at their discrete steady state plus $0.02\sin(\pi x/(2L))$ and compares with the exact decay on that grid after 20000 s. Report errors and orders $\log_2(e_{\mathrm{coarse}}/e_{\mathrm{fine}})$. Check $1.8<p<2.2$ for space and $0.95<p<1.05$ for time. Explain the difference from a continuum reference and from switching on the top boundary.
+If you want to repeat the run, use [oxygen_model.py](model/oxygen_model.py) and `python3 oxygen_model.py --out my-run > run.txt`. Compare `my-run/profiles.csv` with the sheet and hand in the command and version. Leave run.txt closed until E05.
+
+1. Plot all three startup profiles against the steady solution at the same cell centers. Give each maximum absolute difference and divide it by $C_0$. The scheme balances each cell using end-of-step rates and half a cell to the top face.
+2. Compare two error sequences. **Grid** solves directly for steady state at 20, 40, 80 and 160 cells. **Time** keeps 100 cells and halves the step. It starts them at their discrete steady state plus $0.02\sin(\pi x/(2L))$ and stops after 20000 s. Column B compares two answers on the same cells. Column C uses a reference solution that never divides the mud into cells. Report errors and orders $\log_2(e_{\mathrm{coarse}}/e_{\mathrm{fine}})$ from **Grid** and from column B. Check $1.8<p<2.2$ for space and $0.95<p<1.05$ for time. Now follow B and C down the sheet. Which column still includes the error from dividing the mud up? What else goes into the startup differences you found in the first check?
 3. Integrate $\phi k C_{ss}$ over depth and compare with $F(0)-F(L)$. During startup include the change in storage. Check **Start** against absolute balance limits of $10^{-17}\,\mathrm{mol\,m^{-2}\,s^{-1}}$ instantaneously and $10^{-13}\,\mathrm{mol\,m^{-2}}$ cumulatively. Check the range $0\le C\le C_0+10^{-14}$ in concentration units. With $k=0$ the steady check at 20 cells found every value within $10^{-12}$ of $C_0$. What errors could these tests catch? What do stability and these checks leave untested in the field?
 
 Compare the three curves with your sketch. Which part of the layer fills last?

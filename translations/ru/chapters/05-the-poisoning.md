@@ -188,7 +188,7 @@ PSII отдаёт электроны небольшим переносчикам
 
 Время приблизительное. Измерения [Steunou и др. 2008, рис. 1](https://doi.org/10.1038/ismej.2007.117).[^steunou2006]
 
-[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch5_spring.csv) · [«Моделирование» (PDF), ответ к главе 5](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-05)
+[Таблица (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch5_spring.csv) · [Ответ к главе 5](https://pycckuu.github.io/the-book/ru/workbook.html#answer-05), также [в тетради (PDF)](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-05)
 
 [^archean_atmosphere]: Открывающая сцена реконструирована, а не измерена как газовая смесь. Kasting, "Earth's Early Atmosphere," *Science* 259 (1993): 920-926, обсуждает атмосферные модели и геологические ограничения; обилие газов в архее остаётся неопределённым. Низкое содержание кислорода означает слабое озоновое экранирование, но сцену не следует читать как один состав, общий для всех времён архея. [doi:10.1126/science.11536547](https://doi.org/10.1126/science.11536547). [@Kasting1993]
 

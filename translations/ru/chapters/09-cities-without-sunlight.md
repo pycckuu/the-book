@@ -136,7 +136,7 @@ $$
 
 Подсчёт и оценки [Lin и др. 2006, с. 482](https://doi.org/10.1126/science.1127376) по [лабораторным данным](https://doi.org/10.1007/BF00402310).[^turnover9]
 
-[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch9_drops.csv) · [«Моделирование» (PDF), ответ к главе 9](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-09)
+[Таблица (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch9_drops.csv) · [Ответ к главе 9](https://pycckuu.github.io/the-book/ru/workbook.html#answer-09), также [в тетради (PDF)](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-09)
 
 [^lin2006]: Li-Hung Lin et al., "Long-Term Sustainability of a High-Energy, Low-Diversity Crustal Biome," *Science* 314 (2006): 479-482, [doi:10.1126/science.1127376](https://doi.org/10.1126/science.1127376). Таблица 1 определяет образцы воды 2002 года; с. 481 и таблица 2 охватывают состав сообщества, интерпретации возраста флюидов и энергетику реакций; с. 482 содержит интерпретации минеральных источников и условную оценку оборота от 45 до 300 лет. Судя по изотопному составу, лёгкие углеводороды могли образоваться без участия живых организмов. Если водород и сульфат поступали из породы и воды, микробы могли обходиться без притока продуктов фотосинтеза. Происхождение остальных органических веществ ещё предстоит выяснить. [@Lin2006]
 
