@@ -29,7 +29,7 @@ Years later, I realized that the story hiding inside those notes was bigger than
 
 That is the story this book tells.
 
-The approach is chronological, story-driven, and quantitatively serious. Every equation earns its place by answering a question that the narrative raises. If a formula appears, it is because the words ran out of precision and the math picked up where they left off. The source material spans geomicrobiology, biogeochemistry, thermodynamics, quantum physics, and environmental science -- fields that rarely share a bookshelf but that describe different views of the same system.
+The approach is chronological, story-driven, and quantitatively serious. Every equation earns its place by answering a question that the narrative raises. If a formula appears, it is because the words ran out of precision and the math picked up where they left off. The source material spans geomicrobiology, biogeochemistry, thermodynamics, and environmental science -- fields that rarely share a bookshelf but that describe different views of the same system.
 
 The book is organized in four parts.
 

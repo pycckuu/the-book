@@ -14,20 +14,20 @@ $$
 \frac{\partial \hat{C}}{\partial t} = -\frac{\partial F}{\partial x} + \sum R
 $$
 
-where $\hat{C}$ is the bulk concentration (averaged over a volume larger than several grain diameters but smaller than the macroscopic gradient), $F$ is the flux, and $\sum R$ is the net source or sink from all reactions.
+where $\hat{C}$ is the bulk concentration (averaged over a region several grain diameters across, but small compared with the distance over which the concentration changes noticeably), $F$ is the flux, and $\sum R$ is the net source or sink from all reactions.
 
 For a **solute** in porewater:
 
 $$
-\hat{C} = \varphi\, C
+\hat{C} = \phi\, C
 $$
 
-where $\varphi$ is porosity and $C$ is concentration per unit volume of porewater.
+where $\phi$ is porosity and $C$ is concentration per unit volume of porewater.
 
 For a **solid species**:
 
 $$
-\hat{C} = (1 - \varphi)\, B
+\hat{C} = (1 - \phi)\, B
 $$
 
 where $B$ is the amount per unit volume of solids [@Boudreau1997Diagenetic].
@@ -49,13 +49,13 @@ where $w$ is the burial velocity of solids and $D/Dt$ is the material derivative
 Solute advective flux:
 
 $$
-F_A = \varphi\, u\, C
+F_A = \phi\, u\, C
 $$
 
 Solid advective flux:
 
 $$
-F_A = (1 - \varphi)\, w\, B
+F_A = (1 - \phi)\, w\, B
 $$
 
 where $u$ is porewater velocity and $w$ is solid burial velocity.
@@ -67,10 +67,10 @@ During compaction, porewater moves upward relative to sediment grains but usuall
 ### Externally impressed flow (Darcy)
 
 $$
-u_x = -\frac{k}{\varphi\,\mu}\,\frac{\partial p'}{\partial x}
+u_x = -\frac{k_{\mathrm{perm}}}{\phi\,\mu}\,\frac{\partial p'}{\partial x}
 $$
 
-where $k$ is permeability, $\mu$ is dynamic viscosity, and $p'$ is the reduced pressure [@Boudreau1997Diagenetic].
+where $k_{\mathrm{perm}}$ is permeability, $\mu$ is dynamic viscosity, and $p'$ is the reduced pressure [@Boudreau1997Diagenetic].
 
 ## Reaction rate expressions
 
@@ -80,7 +80,7 @@ $$
 R_{\text{resp}} = k_{\text{resp}} \cdot [B] \cdot \frac{[\text{TED}]}{[\text{TED}] + K_m^{\text{TED}}} \cdot \frac{[\text{TEA}]}{[\text{TEA}] + K_m^{\text{TEA}}}
 $$
 
-where TED denotes the electron donor and TEA the terminal electron acceptor; TED is retained as the equation identifier [@Jin2005; @Thullner2007].
+where TED denotes the electron donor and TEA the terminal electron acceptor [@Jin2005; @Thullner2007].
 
 Here $[B]$ is biomass per modeled volume and $k_{\text{resp}}$ is the maximum specific rate (electron donor per unit biomass per time), so $R_{\text{resp}}$ is donor consumed per modeled volume per time. As for hydrolysis below, declare whether the modeled volume is porewater or bulk sediment; biomass reported per mass of sediment must be converted with porosity and solid density before it enters a porewater balance.
 
@@ -90,7 +90,7 @@ $$
 R_{\text{hydr}} = k_{\text{cat}} \cdot [E] \cdot \frac{[\text{POM}]}{[\text{POM}] + K_m^{\text{POM}}}
 $$
 
-where $k_{\text{cat}}$ is the turnover number, $[E]$ is enzyme concentration, and POM is particulate organic matter [@Dale2006; @Thullner2007]. For use as an effective hydrolysis closure, declare the POM amount and phase-volume basis, the enzyme amount per modeled volume, and the assumed accessible fraction. $K_m^{\text{POM}}$ must share the POM concentration units. The resulting rate has the enzyme amount units per modeled volume per time; a POM conversion requires a consistent substrate-equivalent basis. Particulate POM is not free dissolved substrate in a homogeneous enzyme assay. This closure does not resolve accessibility or enzyme adsorption, so neither an assay $K_m$ nor the batch example's $K$ can be transferred without separate justification.
+where $k_{\text{cat}}$ is the turnover number, $[E]$ is enzyme concentration, and POM is particulate organic matter [@Dale2006; @Thullner2007]. For use as an effective hydrolysis closure, declare the POM amount and phase-volume basis, the enzyme amount per modeled volume, and the assumed accessible fraction. $K_m^{\text{POM}}$ must share the POM concentration units. The resulting rate has the enzyme amount units per modeled volume per time; a POM conversion requires a consistent substrate-equivalent basis. Particulate POM is not free dissolved substrate in a homogeneous enzyme assay. This closure does not resolve accessibility or enzyme adsorption, so neither an assay $K_m$ nor a half-saturation constant from another system can be transferred without separate justification.
 
 ### Thermodynamic factor
 
@@ -175,7 +175,7 @@ At steady state, $C_*=C_0\cosh((L-x)/\ell)/\cosh(L/\ell)$ with $\ell=\sqrt{D_s/k
 
 ## Advection, dispersion and parent loss {#advection-dispersion-and-parent-loss}
 
-This reference extends the oxygen example to a single dissolved species in a saturated, rigid column. It uses one mobile water region, constant coefficients and a flow coordinate $0\leq x\leq L$. All parameters and observations below are illustrative or synthetic. The coefficient $k$ here is a loss constant, not the permeability denoted by $k$ in the earlier Darcy expression. Write $\phi$ for the porosity denoted by $\varphi$ elsewhere in this appendix.
+This reference extends the oxygen example to a single dissolved species in a saturated, rigid column. It uses one mobile water region, constant coefficients and a flow coordinate $0\leq x\leq L$. All parameters and observations below are illustrative or synthetic. The coefficient $k$ is a loss constant.
 
 ### State, flux and boundary conditions
 
@@ -207,7 +207,7 @@ $$
 \qquad M(t)-M(0)=I(t)-O(t)-B(t).
 $$
 
-A deficit in export can remain in storage. The disappearance ledger records loss of the tracked parent; products and elemental balances are not represented. It does not establish mineralization, microbial causation or water safety. Sorption, immobile exchange, biomass dynamics and energetic regulation are absent.
+Material missing from the export may still be in the column. The disappearance ledger records loss of the tracked parent; products and elemental balances are not represented. It does not establish mineralization, microbial causation or water safety. Sorption, immobile exchange, biomass dynamics and energetic regulation are absent.
 
 ### Scales and controlled scenarios
 
@@ -281,7 +281,7 @@ $$
 -\frac{u(1-\cos\theta)}h-i\frac{u\sin\theta}h.
 $$
 
-Its initial cell-average amplitude includes $\sin(\beta h/2)/(\beta h/2)$. Time refinement uses the mode evolving as $\exp(\lambda_h t)$ and the background evolving as $\exp(-kt)$, at fixed grid. Comparison with the continuum solution instead plateaus at fixed spatial error. [Periodic time checks](https://github.com/pycckuu/the-book/blob/main/courses/advection-dispersion/model/results/periodic-time.csv) report both errors. Closed zero-flow tests check decay and conservation, not delivery through the finite-column inlet.
+Its initial cell-average amplitude includes $\sin(\beta h/2)/(\beta h/2)$. Time refinement uses the mode evolving as $\exp(\lambda_h t)$ and the background evolving as $\exp(-kt)$, at fixed grid. Comparison with the continuum solution instead plateaus at fixed spatial error. The [time-step checks for the periodic problem](https://github.com/pycckuu/the-book/blob/main/courses/advection-dispersion/model/results/periodic-time.csv) report both errors. Closed zero-flow tests check decay and conservation, not delivery through the finite-column inlet.
 
 For smooth pure advection, the leading long-wave numerical spreading is
 
@@ -299,7 +299,7 @@ An observation window must be long enough for the amounts being compared to stab
 
 The outlet peak is the maximum sampled right-endpoint concentration. Reported $t_{10}$, $t_{50}$ and $t_{90}$ are quantiles of exported mass within the chosen window, reconstructed with constant flux in each update interval. They are not quantiles of injected dose or sharp first-arrival times. Temporal width is the standard deviation of that exported-mass distribution. Resident spatial width describes only material still in the finite column and includes the cell-internal $h^2/12$ contribution. It is a different quantity. Both widths are undefined when their conditioning amount is zero.
 
-The eight [synthetic observations](https://github.com/pycckuu/the-book/blob/main/courses/advection-dispersion/model/results/observations-synthetic.csv) average the outlet concentration $F/v_D$ over collection intervals. The calculation used 800 cells and 50 s steps. No noise was added. Compare predictions over the same intervals with the same feed and transport. Even the right loss constant can give a nonzero error on a coarser grid. The worked answers to AD-E05 give the [three scores](https://github.com/pycckuu/the-book/blob/main/courses/advection-dispersion/model/results/candidate-scores-open-answers.csv).
+The eight [synthetic observations](https://github.com/pycckuu/the-book/blob/main/courses/advection-dispersion/model/results/observations-synthetic.csv) average the outlet concentration $F/v_D$ over collection intervals. The calculation used 800 cells and 50 s steps. No noise was added. Compare predictions over the same intervals with the same feed and transport. Even the right loss constant can give a nonzero error on a coarser grid. In the workbook, the worked answers to problem AD-E05 give the [three scores](https://github.com/pycckuu/the-book/blob/main/courses/advection-dispersion/model/results/candidate-scores-open-answers.csv).
 
 At steady state, multiplying $u$, $D_L$ and $k$ by the same positive factor preserves concentrations under these boundaries. A steady concentration profile alone cannot identify all three absolute rates. Transient timing provides another observable, but any inference still depends on transport, feed, measurement support and the chosen closure. This exercise demonstrates conditional consistency among three candidates, not general identifiability.
 

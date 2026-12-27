@@ -78,7 +78,7 @@ What would it take to hand it down? A single cell in the sea has an answer. The 
 
 The guest divides on the host's timetable, and no daughter leaves empty-handed. The second clue was in its proteins. The genes for some of them are in the nucleus of the alga: like a mitochondrion, UCYN-A gets part of its machinery delivered from outside. With that, the researchers stopped calling it a guest. It is an organelle, the **nitroplast**.[^coale2024][^massana2024] The bond is still young enough to come apart: in laboratory cultures, some strains of the alga lost it and lived on without.[^suzuki_unstable]
 
-Now you see where the line runs. Living together is common, and so is losing genes. What turns a lodger into a part of the body is that the host supplies it and hands it on. We know of only a few cases, and the nitroplast shows that they did not all happen at the dawn of time.
+Now you see where the researchers drew the line. Living together is common, and so is losing genes. What made this lodger a part of the body is that the host supplies some of its proteins and, when it divides, hands it on to both daughters. We know of only a few cases, and the nitroplast shows that they did not all happen at the dawn of time.
 
 Notice what natural selection is doing here. Suppose some change in the alga's genes lets it feed its nitroplast a little better, and it leaves more descendants. They inherit both the nitroplast and the way to feed it. From then on the two rise or fall together. Competition has not gone away; it now runs between teams. In a book she wrote with Dorion Sagan, Margulis put it this way: "Life did not take over the globe by combat, but by networking."[^margulis_networking]
 
@@ -112,7 +112,7 @@ What the mergers have left us:
 - The host of the first lodger was an archaeon, probably from the Asgard clan. How the bacterium got inside is not known.
 - Many of the lodger's genes moved to the nucleus, and their proteins are carried back in. That made the partnership almost impossible to dissolve.
 - Clam, insect, lichen and slug share work with their partners in four different ways. None of them is a stage on the way to another.
-- A partner becomes an organelle when the host supplies it with proteins and passes it on at division. The nitroplast shows that this did not happen only in the distant past.
+- Researchers call the nitroplast an organelle because its host supplies it with proteins and passes it on at division. It shows that such mergers did not happen only in the distant past.
 
 ## Check the numbers {#book-problem-07 .unnumbered}
 

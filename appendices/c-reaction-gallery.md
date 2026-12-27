@@ -152,10 +152,10 @@ Energetically generous. Sulfide-oxidizing bacteria thrive at redox interfaces wh
 
 ### Oxygenic photosynthesis
 
-Water-splitting reaction (Chapter 5):
+Net reaction (Chapter 5 shows the step that splits water):
 
 $$
-6\text{CO}_2 + 6\text{H}_2\text{O} + \text{light} \rightarrow \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2
+6\text{CO}_2 + 6\text{H}_2\text{O} \xrightarrow{h\nu} \text{C}_6\text{H}_{12}\text{O}_6 + 6\text{O}_2
 $$
 
 The reaction that oxygenated the atmosphere. The electron donor is water; the waste product is molecular oxygen (Chapter 5) [@Buick2008; @Blankenship2010].
@@ -165,7 +165,7 @@ The reaction that oxygenated the atmosphere. The electron donor is water; the wa
 Using hydrogen sulfide as electron donor (Chapter 4):
 
 $$
-\text{CO}_2 + 2\text{H}_2\text{S} + \text{light} \rightarrow \text{CH}_2\text{O} + 2\text{S}^0 + \text{H}_2\text{O}
+\text{CO}_2 + 2\text{H}_2\text{S} \xrightarrow{h\nu} \text{CH}_2\text{O} + 2\text{S}^0 + \text{H}_2\text{O}
 $$
 
 Anoxygenic photosynthesis is widely thought to have preceded the oxygenic kind, but the dates and the size of the gap remain inferences (Chapters 4 and 5). No oxygen is produced; elemental sulfur is the waste product [@Blankenship2010].
