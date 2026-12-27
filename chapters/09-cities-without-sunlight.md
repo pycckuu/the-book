@@ -116,9 +116,9 @@ The brave traveler descended into the dark and found a way to live there. The eq
 
 What did one fracture teach us about living without sunlight? Five things, in the order we met them.
 
-1. **Who was there.** One species made up over 99.9 percent of the microbes caught on the filter. Of those that clung to the rock or slipped through we know little.
+1. **Who was there.** The DNA suggests that one species made up over 99.9 percent of the microbes caught on the filter. Of those that clung to the rock or slipped through we know little.
 2. **What they could live on.** Hydrogen and sulfate, which the rock and the water could supply. Other dark places still live on food made in daylight.
-3. **How fast the population was replaced.** In 45 to 300 years, if it grew as efficiently as a laboratory relative. This is an average for the population. It does not tell us the age of any cell.
+3. **How long it might take to replace the population.** 45 to 300 years, if it grew as efficiently as a laboratory relative. This is an average for the population. It does not tell us the age of any cell.
 4. **What staying alive costs.** At the laboratory price the reaction could keep only 200 to 1,600 of the 40 million cells in a liter. Before we use such a price underground, we have to measure it there.
 5. **Who stays.** A reaction with energy to spare is not enough. New cells must also replace the lost ones.
 

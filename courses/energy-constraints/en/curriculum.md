@@ -3,7 +3,7 @@ title: "Energy constraints: curriculum and component rubric"
 lang: en
 ---
 
-The module follows **Saturation without growth** and precedes growth, yield and maintenance. It uses a fixed-$T,p$ synthetic reversible batch with one conserved A/B equivalent. Use the supplied [scientific reading](scientific-reading.md), verified model and data. The [source guide](DEPENDENCIES.md) identifies the prerequisite readings and boundaries of this module. No learner outcomes have been measured.
+The module follows **Saturation without growth**. It uses a fixed-$T,p$ synthetic reversible batch with one conserved A/B equivalent. Use the supplied [scientific reading](scientific-reading.md), verified model and data. The [source guide](DEPENDENCIES.md) identifies the prerequisite readings and boundaries of this module. No learner outcomes have been measured.
 
 ## Prerequisite map
 
@@ -15,8 +15,8 @@ Prerequisites $\rightarrow$ ENERGY-E01 $\rightarrow$ ENERGY-E02 $\rightarrow$ EN
 
 | Selected reading | Purpose |
 | ------------------------------------------- | --------------------------------------------------------- |
-| **The Budget of the Universe**, “The budget: Gibbs free energy”, “Real conditions, not standard ones”, “Why favorable reactions still stall” | Use accepted corrected chemical/transformed, work-bound and favorability/rate distinctions. |
-| **Modeling the Invisible**, “Conservation: the only law you need”, “What reacts: rate expressions” | Signed rates and volume basis; coupled remaining drive is not simply uncoupled chemical equilibrium. |
+| **The Budget of the Universe**, “How much work can a reaction supply?”, “Why the same reaction can give different returns”, “Why a favorable energy balance is not enough” and the fixed-pH paragraph in “Sidebar: what enters the energy balance” | Use accepted corrected chemical/transformed, work-bound and favorability/rate distinctions. |
+| **Modeling the Invisible**, “Conservation: the framework for the model”, “What reacts: rate expressions” | Signed rates and volume basis; coupled remaining drive is not simply uncoupled chemical equilibrium. |
 | **Model Toolkit**, “Thermodynamic factor” | Qualified context only; no ATP calculation or rate-law transfer. |
 | **Saturation without growth**, “One shape, distinct observables”, “Declare the liquid and the ledger”, “A synthetic calculation, with a separate reference” | Distinguish closure, observable, balance and verification. |
 | **Energy, rates, and a reversible batch** (scientific-reading.md) | Isolates reaction basis, gross/net accounting, Gibbs availability and finite-domain meanings. The student reminder uses the same closure; this is no additional task. |

@@ -1,6 +1,6 @@
 # Oxygen: worked answers and rubric
 
-These worked answers are openly included in the book. Try the exercises before consulting them. Solutions below refer to the same model and synthetic inputs as the student packet. This packet supplies the answer key and point allocation; it does not report any learner attempt or outcome.
+These worked answers are open in the Modeling volume. Try the exercises before consulting them. Solutions below refer to the same model and synthetic inputs as the student packet. This packet supplies the answer key and point allocation; it does not report any learner attempt or outcome.
 
 ## Scoring and scientific gates
 
@@ -86,7 +86,7 @@ $$M_{ss}=\phi C_0\ell\tanh(L/\ell).$$
 
 The integrated consumption is S = integral_0^L phi kC dx = k M_ss = F(0). In startup the correct instantaneous identity is dM/dt = F(0,t) - F(L,t) - S(t). The cumulative identity integrates all three rates over elapsed time. A small cumulative mass residual demonstrates discrete bookkeeping, not temporal accuracy or mechanism validity. Units for M are mol/m2, for F and S mol/m2/s.
 
-Accept numerical/reference comparisons at identical cell locations, with the reported normalization. A cell-centred FV concentration must not be mislabeled as a boundary sample at x = 0. Require spatial refinement with the same physical final time and control of temporal/equilibration error; require a separate time-step comparison to an appropriate transient reference. Backward Euler can be stable with a time step that is too large for accurate dynamics.
+Accept numerical/reference comparisons at identical cell locations, with the reported normalization. A cell-centred FV concentration must not be mislabeled as a boundary sample at x = 0. For the spatial study, refine the grid and compare the direct steady solution with the analytic steady profile. Test the time step separately against the transient reference at matching physical times. Backward Euler can be stable with a time step that is too large for accurate dynamics.
 
 A k = 0 check should tend to uniform C_0 with this fixed-top, no-flux-bottom configuration. Positivity is expected for nonnegative inputs and these conditions. Finite k generates a smooth positive tail, not an exact anoxic front. Explain that analytic-limit and convergence checks verify the solver; independent field observations address model validity.
 
@@ -181,13 +181,13 @@ Optional E06 measured-summary extension is ungraded in the core 100-point module
 
 ## O2-E07 expected response (5 points)
 
-At the new steady state, linearity with fixed k, D_s, phi and L makes C and the downward surface flux exactly one-half of their old steady values. The normalized profile and its relative 5% depth are unchanged. A fixed absolute threshold corresponds to a larger fraction of the new C_0 and may cross at a shallower depth, or be exceeded nowhere if the new interface is already below it. Immediately after the boundary step, the interior has not halved. The transient must redistribute stored oxygen; the top flux need not be half or even downward during the earliest adjustment. The old steady profile is not an initial zero profile for this event.
+At the new steady state, linearity with fixed k, D_s, phi and L makes C and the downward surface flux exactly one-half of their old steady values. The normalized profile is unchanged, so any relative threshold is reached at the same depth if it is reached at all. In the baseline layer $C(L)/C_0=1/\cosh(3)\approx 9.93\%$ at both steady states. Neither profile reaches 5%. A fixed absolute threshold corresponds to a larger fraction of the new C_0 and may cross at a shallower depth, or be exceeded nowhere if the new interface is already below it. Immediately after the boundary step, the interior has not halved. The transient must redistribute stored oxygen; the top flux need not be half or even downward during the earliest adjustment. The old steady profile is not an initial zero profile for this event.
 
 Relevant timescales include 1/k and L2/D_s, with the finite-domain slowest linear relaxation time [k + D_s(pi/(2L))2]^-1. This is an optional stronger answer, not required for the five-point memo. Distinguish rough scales from a statement that the system reaches exact steady state in one such interval. Repeated oxygen profiles and independently logged interface supply could reveal variable demand, advection/irrigation or an incorrect boundary forcing.
 
 Rubric: eventual exact scaling 2; transient distinguished 1; threshold contrast 1; conditional observation/limit 1. Do not require a new solver run. Prompt after scoring: "Which stored oxygen has changed at the instant the boundary changes?"
 
-For continued modeling practice, the next core module is “Flowing water, spreading and loss”, in Appendices P and Q. Then continue to saturation in J-L and energy in M-O. The measured-data comparison in H and I is optional. This is the learning route, not the printed appendix order; use the existing entry diagnostic rather than repeating every earlier solver.
+For continued modeling practice in the Modeling volume, the next core module is Part II, Advection, dispersion and parent loss. Then continue to Part III, Saturation kinetics, and Part IV, Energy constraints. The measured-data comparison at the end of Part I is optional. Use each module's entry diagnostic rather than repeating every earlier solver.
 
 ## Evidence and teaching revision
 

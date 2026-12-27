@@ -66,7 +66,7 @@ Draw the closed inventory and derive $\dot M$, $\dot B$ and $M+B=M_0$. State the
 
 Separate variables to obtain an implicit concentration-time relation. Use it to interpret the half-remaining and one-percent times in [thresholds.csv](../model/results/thresholds.csv), including fraction, units and analytical versus numerical support. Explain why positive $K$ gives no exact finite-time exhaustion. Explain whether high-start reaches the five-percent linear-rate regime within its trajectory window. Retain remaining substrate; do not invent product, biomass or elemental balances.
 
-Read **Modeling the Invisible**, “Conservation: the only law you need”.
+Read **Modeling the Invisible**, “Conservation: the framework for the model”.
 
 Rubric: signed inventory 9; cumulative accounting 6; controlled predictions 7; ledger limits 3.
 

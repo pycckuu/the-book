@@ -72,13 +72,13 @@ Rewrite the same physical process as $2A\rightleftharpoons2B$. Show how the quot
 
 ## ENERGY-E02 {#energy-e02}
 
-**Gross conversion, signed net progress and equilibrium. 20 points.** Interpret these initial modeled rates, all in $\mathrm{mol\,m^{-3}\,s^{-1}}$. Tiny equilibrium residuals are retained floating-point values, not a second equilibrium mechanism.
+**Gross conversion, signed net progress and equilibrium. 20 points.** Interpret these initial modeled rates, all in $\mathrm{mol\,m^{-3}\,s^{-1}}$. The equilibrium row gives the exact model values. The saved files retain roundoff.
 
 | Case, $t=0$ | $r_+$ | $r_-$ | $r$ |
 | --- | --- | --- | --- |
 | forward | 6.4e-5 | 4e-6 | 6e-5 |
 | reverse | 4e-6 | 1.9e-5 | -1.5e-5 |
-| equilibrium | 1.6e-5 | 1.6e-5 | -3.39e-21 |
+| equilibrium | 1.6e-5 | 1.6e-5 | 0 |
 
 
 Distinguish the nonnegative gross throughputs $\Xi_+=V_\ell\int r_+dt$ and $\Xi_-=V_\ell\int r_-dt$ from signed net extent $\xi=\Xi_+-\Xi_-$. Describe their signs and the changes in both inventories for forward and reverse relaxation. Explain why equilibrium can have ongoing gross exchange with zero net conversion and no continuing net available work.
@@ -110,7 +110,7 @@ Interpret the forward values below. Explain why $G_{\mathrm{ex}}(t)$ bounds rema
 | 200 | 0.788 | 0.212 | 1.98 | 0.000394 |
 
 
-Concentrations in this table have units $\mathrm{mol\,m^{-3}}$. Values come from native `forward:100s` endpoints at the listed times. Use the supplied stable Gibbs and power values for E04 differences; implementing their stable evaluation is not an assigned task.
+Concentrations in this table have units $\mathrm{mol\,m^{-3}}$. Values come from native `forward:100s` endpoints at the listed times. Use the full-precision values of `G_ex` and `P_diss` from the blank worksheet for E04. Subtracting the rounded entries above reverses the sign of the first gap $g$. You need not implement the stable evaluation of these inputs.
 
 ## ENERGY-E04 {#energy-e04}
 
@@ -137,7 +137,7 @@ W_{\mathrm{end}}=hP_{\mathrm{diss,new}},\quad
 g=\Delta D_{\mathrm{state}}-W_{\mathrm{end}}.
 $$
 
-Interpret $\Delta D_{\mathrm{state}}\geq W_{\mathrm{end}}\geq0$ with the supplied roundoff limits. The endpoint proxy is not asserted equal to the continuous dissipation integral. A telescoping sum of state drops is not independent energy-accuracy evidence.
+Interpret $\Delta D_{\mathrm{state}}\geq W_{\mathrm{end}}\geq0$. For roundoff, B05 allows $\Delta D_{\mathrm{state}}/(RTN)$, $g/(RTN)$ and $P_{\mathrm{diss}}\tau/(RTN)$ down to $-10^{-12}$, with $\tau=1/\lambda$. Keep the signed values. The endpoint proxy is not asserted equal to the continuous dissipation integral. A telescoping sum of state drops is not independent energy-accuracy evidence.
 
 Read this matched excerpt from `comparison.csv`. Both runs are synthetic, `support_id=snapshots-401`, $t=200\,\mathrm{s}$, `candidate_interpolated=false`. Concentration has units $\mathrm{mol\,m^{-3}}$ and Gibbs availability has units $\mathrm{J}$.
 

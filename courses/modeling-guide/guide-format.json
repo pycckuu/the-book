@@ -2,6 +2,7 @@
   "project": {
     "type": "default"
   },
+  "bibliography": "bibliograph.bib",
   "author": "Igor Markelov",
   "toc": true,
   "toc-depth": 2,

@@ -17,12 +17,12 @@ Prerequisite chain: oxygen inventory/flux (O2-LO1/2) then AD-E01 then AD-E02; ox
 
 | Outcome and exercise | Measurable evidence | Reading connection |
 | --- | --- | --- |
-| AD-LO1 / AD-E01 | Define both velocities with units and predict a transport-only pulse before viewing output; distinguish the two porosity controls. | “Modeling the Invisible”, “What moves: transport”; appendix “Advection” and “Externally impressed flow (Darcy)”. |
-| AD-LO2 / AD-E02 | Derive consistent storage, total flux and bulk loss; specify IC/inlet/outlet and retain finite-time storage. | “Modeling the Invisible”, “Conservation: the only law you need”; accepted model interface. |
+| AD-LO1 / AD-E01 | Define both velocities with units and predict a transport-only pulse before viewing output; distinguish the two porosity controls. | “Modeling the Invisible”, “What moves: transport”. In “Model Toolkit”, “Advection” and “Externally impressed flow (Darcy)”. |
+| AD-LO2 / AD-E02 | Derive consistent storage, total flux and bulk loss; specify IC/inlet/outlet and retain finite-time storage. | “Modeling the Invisible”, “Conservation: the framework for the model”; accepted model interface. |
 | AD-LO3 / AD-E03 | Reconstruct one step/cumulative ledger, identify the correct references and explain selected grid/time orders and artificial spreading. | “Modeling the Invisible”, “What we sacrificed”; accepted verification/export definitions. |
-| AD-LO4 / AD-E04 | Compare the four fixed-duration cases using own-dose fractions, outlet median and temporal width; explain retained storage and parent loss. | “Let the water move” and appendix “Advection, dispersion and parent loss”; pinned scenario inputs. |
-| AD-LO5 / AD-E05 | Calculate eight compatible residuals and three equal-weight RMSE scores; state known controls and the steady scaling ambiguity. | “The Water Planet”, “The modeling challenge”; synthetic observation support. |
-| AD-LO6 / AD-E06 | Write a supported 150-word closure critique with a section locator and a discriminating observation, retaining numerical-evidence limits. | “The Water Planet”, “The modeling challenge”; P02 Gouze2021Dispersion methods 2.1 to 2.3 and conclusion 4. |
+| AD-LO4 / AD-E04 | Compare the four fixed-duration cases using own-dose fractions, outlet median and temporal width; explain retained storage and parent loss. | “Modeling the Invisible”, “Let the water move”. In “Model Toolkit”, “Advection, dispersion and parent loss”; pinned scenario inputs. |
+| AD-LO5 / AD-E05 | Calculate eight compatible residuals and three equal-weight RMSE scores; state known controls and the steady scaling ambiguity. | “The Water Planet”, “Where fuel meets oxygen”; synthetic observation support. |
+| AD-LO6 / AD-E06 | Write a supported 150-word closure critique with a section locator and a discriminating observation, retaining numerical-evidence limits. | “The Water Planet”, “The bottle closed too soon”; P02 Gouze2021Dispersion methods 2.1 to 2.3 and conclusion 4. |
 
 These are intended observable performances, not achieved student outcomes. Students need the integrated book readings alongside this packet. Broader book claims are not newly verified by this course.
 

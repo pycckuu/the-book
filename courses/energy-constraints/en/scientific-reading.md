@@ -38,7 +38,7 @@ r_+=k_fc_A,\qquad r_-=k_rc_B,\qquad r=r_+-r_-,\\
 \end{gathered}
 $$
 
-The coefficients are s$^{-1}$ and the rates are mol m$^{-3}$ s$^{-1}$. Set $\lambda=k_f+k_r>0$. Changing $\lambda$ at fixed $K_{\mathrm{eq}}$ changes the relaxation speed, not the equilibrium ratio or energy per reaction. For this closure, net forward conversion has negative $\Delta_rG$; net reverse conversion has positive $\Delta_rG$ for the written forward reaction. Detailed balance connects kinetics to the thermodynamic reference; its sign alone does not supply a rate law.[^energy_science_balance]
+The coefficients are s$^{-1}$ and the rates are mol m$^{-3}$ s$^{-1}$. Set $\lambda=k_f+k_r>0$. Changing $\lambda$ at fixed $K_{\mathrm{eq}}$ changes the relaxation speed. The equilibrium ratio stays the same, as does $\Delta_rG$ at equal composition. For this closure, net forward conversion has negative $\Delta_rG$; net reverse conversion has positive $\Delta_rG$ for the written forward reaction. Detailed balance connects kinetics to the thermodynamic reference; its sign alone does not supply a rate law.[^energy_science_balance]
 
 Signed net extent is $\xi=V_l\int r\,dt$. Gross forward and reverse throughputs are $\Xi_+=V_l\int r_+\,dt$ and $\Xi_-=V_l\int r_-\,dt$, both nonnegative, with $\xi=\Xi_+-\Xi_-$. At nonempty equilibrium, gross rates remain positive and equal while the net rate is zero. These throughputs are model quantities. Equilibrium concentrations alone do not identify $\lambda$ or measure gross exchange; additional tracer or exchange observations would be needed.
 

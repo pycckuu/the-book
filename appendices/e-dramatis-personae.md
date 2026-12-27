@@ -30,7 +30,7 @@ A field guide to the organisms that appear in this book.
 - **Metabolism**: Oxygenic photosynthesis (H$_2$O as electron donor, CO$_2$ fixation via Calvin cycle)
 - **Claim to fame**: Oxygen from ancient cyanobacteria made the Great Oxidation Event possible; its atmospheric accumulation also depended on oxygen sinks (Chapter 5). Chloroplasts derive from cyanobacterial endosymbiosis, discussed in Chapter 7.
 - **Key citation**: @Blankenship2010, *Plant Physiology*
-- **Appears in**: Chapters 4, 5, 7
+- **Appears in**: *Synechococcus* in Chapter 5, cyanobacteria more generally in Chapters 4, 5 and 7
 
 ---
 

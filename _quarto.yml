@@ -82,6 +82,7 @@ format:
     pdf-engine: xelatex
     include-in-header:
       text: |
+        \KOMAoptions{numbers=noenddot}
         % The part titles carry their own numbers.
         \renewcommand*{\partformat}{}
         \renewcommand*{\addparttocentry}[2]{\addtocentrydefault{part}{}{#2}}

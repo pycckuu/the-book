@@ -40,12 +40,12 @@ Provisional mastery rule: at least 70/100, plus correct flux sign/reaction basis
 
 ## Reading alignment
 
-- Observation and motivation: chapter8 opening and "The porewater profile, explained". The archived upstream generator declares a schematic; the current chapter corrects the upstream opening. E01 uses the archived generator as an explicitly schematic case, without implying that the corrected chapter retains the measured-data error.
-- Conservation: chapter8 "Conservation: the only law you need"; Appendix B "The diagenetic equation" (solute bulk concentration). E02.
-- Diffusion and timescale: chapter8 "What moves: transport". E02 through E04.
-- Reaction closure: chapter8 "What reacts: rate expressions"; Appendix B "Reaction rate expressions". The accepted q = kC oxygen sink is a deliberate aggregate-demand reduction, not the full dual-Monod mechanism and not uniquely organic-carbon respiration. E02, E04, E06.
-- Data, portability and limits: chapter8 "One equation, all scales" and "What we sacrificed". E05 through E07.
-- Coupled models: chapter8 "Coupling: one organism's waste is another's substrate", extension reading only. The oxygen-only pilot does not solve sulfate or methane.
+- Observation and motivation for E01. Read the opening of Chapter 8 and "The porewater profile, explained". The exercise uses a sketch.
+- Conservation: Chapter 8 "Conservation: the framework for the model"; Appendix B "The diagenetic equation" (solute bulk concentration). E02.
+- Diffusion and timescale: Chapter 8 "What moves: transport". E02 through E04.
+- Reaction closure: Chapter 8 "What reacts: rate expressions"; Appendix B "Reaction rate expressions". The accepted q = kC oxygen sink is a deliberate aggregate-demand reduction, not the full dual-Monod mechanism and not uniquely organic-carbon respiration. E02, E04, E06.
+- Data, portability and limits: Chapter 8 "One equation, all scales" and "What we sacrificed". E05 through E07.
+- Coupled models: Chapter 8 "Coupling: one organism's waste is another's substrate", extension reading only. The oxygen-only pilot does not solve sulfate or methane.
 
 ## Teaching sequence
 

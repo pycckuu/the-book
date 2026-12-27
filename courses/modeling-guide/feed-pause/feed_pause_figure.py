@@ -27,13 +27,13 @@ LABELS = {
         cells="Attached cells near the inlet, % of the number before the pause", x2="days without toluene (logarithmic cell scale)",
         fixed="constant number", slow="decay 0.04 per day", fast="decay 0.5 per day", dormant="dormancy",
         both="grey: constant number; dashes: decay 0.04 per day\n(they differ by at most 0.06 percentage points)",
-        seen="experiment: full removal\nwas back within 6 h"),
+        seen="experiment: prior rate\nrestored within 6 h"),
     "ru": dict(
         outlet="Толуол на выходе, % от подачи", x1="часы после возвращения толуола",
         cells="Прикреплённые клетки у входа, % от числа до паузы", x2="дни без толуола (шкала клеток логарифмическая)",
         fixed="постоянное число", slow="отмирание 0.04 в день", fast="отмирание 0.5 в день", dormant="покой",
         both="серая: постоянное число; штрихи: отмирание 0.04 в день\n(расходятся не более чем на 0.06 процентного пункта)",
-        seen="опыт: очистка полностью\nвернулась не позже чем через 6 h"),
+        seen="опыт: прежняя скорость\nвернулась за 6 h или быстрее"),
 }
 
 STOP, RETURN = 3, 133                            # days

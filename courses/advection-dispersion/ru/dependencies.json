@@ -34,29 +34,29 @@
   ],
   "external_readings": [
     {
-      "title": "Modeling the Invisible",
+      "title": "Моделируя невидимое",
       "headings": [
-        "Conservation: the only law you need",
-        "What moves: transport",
-        "What we sacrificed"
+        "Сохранение вещества: основа модели",
+        "Что движется: перенос",
+        "Пусть вода движется",
+        "Чем мы пожертвовали"
       ],
-      "book_base": "b6f5fd80c963e8cd5b739e930893a0c7ec7c871a",
       "delivery": "Accepted rendered book reading required with learner assets; external to this teaching package"
     },
     {
-      "title": "The Water Planet",
+      "title": "Планета воды",
       "headings": [
-        "What microbes have to do with it",
-        "The modeling challenge"
+        "Где топливо встречает кислород",
+        "Бутылку закрыли слишком рано"
       ],
-      "book_base": "b6f5fd80c963e8cd5b739e930893a0c7ec7c871a",
       "delivery": "Accepted rendered book reading required with learner assets; external to this teaching package"
     },
     {
-      "title": "Appendix B context",
+      "title": "Инструментарий моделирования",
       "headings": [
-        "Advection",
-        "Externally impressed flow (Darcy)"
+        "Адвекция",
+        "Течение под действием внешнего давления (Дарси)",
+        "Адвекция, дисперсия и потеря исходного вещества"
       ],
       "delivery": "Final accepted appendix reading required; external to this teaching package"
     }
@@ -64,12 +64,7 @@
   "external_scientific_narrative_handoff": {
     "status": "Accepted and integrated locally; rendered destination checks pending",
     "editor_receipt_sha256": "1feea623e39a3e3c7af20e15bb7b642ad8e7f8f5a56a31ca5673647f4fec4372",
-    "accepted_reading_headings": [
-      "Let the water move",
-      "The modeling challenge",
-      "Advection, dispersion and parent loss"
-    ],
-    "instruction": "Use supplied rendered book readings by title/heading. This source acceptance does not certify PDF/EPUB routes."
+    "instruction": "Use external_readings for current titles and sections. The earlier acceptance receipt does not certify PDF/EPUB routes."
   },
   "E06_primary": {
     "id": "P02",

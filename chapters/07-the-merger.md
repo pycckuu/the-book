@@ -125,7 +125,7 @@ What the mergers have left us:
 
 [^timmis_transfer]: Timmis et al. (2004) review the passage of genes from organelles to the nucleus, which still goes on today, and the kinship of mitochondria with alpha-proteobacteria. In one later analysis the ancestor of mitochondria branched off before all alpha-proteobacteria known today; see Martijn et al. (2018). [@Timmis2004; @Martijn2018]
 
-[^keeling_plastids]: Keeling (2010) reviews the origin and diversification of plastids via primary and secondary endosymbiosis; the primary plastids of plants, green algae, red algae and glaucophytes trace back to one cyanobacterial ancestor. The amoeba *Paulinella* acquired its photosynthetic organelle separately (Chapter 5). [@Keeling2010]
+[^keeling_plastids]: Keeling (2010) reviews the origin and diversification of plastids via primary and secondary endosymbiosis; the primary plastids of plants, green algae, red algae and glaucophytes trace back to one cyanobacterial ancestor. [Nowack et al. (2008)](https://doi.org/10.1016/j.cub.2008.02.051) describe the separate acquisition in the amoeba *Paulinella*. [@Keeling2010; @Nowack2008]
 
 [^spang_loki]: Spang et al. (2015) reported the discovery of *Lokiarchaeota* from deep-sea sediments about 15 km from Loki's Castle hydrothermal vent field; the genome revealed eukaryotic signature proteins (ESPs) including actin homologs involved in membrane remodeling in eukaryotes. [@Spang2015]
 

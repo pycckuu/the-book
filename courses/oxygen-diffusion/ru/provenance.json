@@ -7,18 +7,18 @@
   "learner_pilot": "prepared, not executed",
   "model_sha256": "1c9e7e17bfdf5423def1b445a1f99c2b1b20eb11eea83a6dce5cb152e873c08d",
   "files": {
-    "README.md": "ecf668206dfe5955d00c1911e7180d42fc2bf2c4cb3da24bf55d752f248bb001",
+    "README.md": "b8783a23aa90dbd503254190e0a8db5406260d7ddfb23b332cd0783c1d219a03",
     "appendices/b-model-toolkit.ru.md": "1092ada99b498fda307976c0866597cc9c49c598cd14bac0a4f2c2a5f5d384ab",
     "chapters/08-the-equation.ru.md": "0b34fcf21ef6528a44ec8f0255cdacc7941b87db1643bf2809b115ad7bfd6f25",
     "course-references.bib": "9ae9952aa26758db89293bf73a0955e433e9f68cd0f0db040282bfcbf70be827",
-    "curriculum-ru.md": "aa1a28d2b6e446de0bc26be8eb6465b6af6904d343715ec5add2975ef3a7708a",
+    "curriculum-ru.md": "427c5a0fcdea52f9b126bd39340685f520209b312c74e0f2b943576cad75796a",
     "data/synthetic-profile.csv": "b8e56c78c459e0292905b043b0494be16f7417b6d2796cbfc224c0adb2952ebd",
     "evidence/fit-residuals.csv": "7db901f01e07fc1c36c7ba549f29a7e6fd0154d08f829f1a5df49127e7bdf48a",
     "evidence/profiles.csv": "24e95fb0fe0b44484fc479cc17dc904ab70b5cd3e6dad31ed7e7ca30857c9ded",
     "evidence/sensitivity.csv": "14abe80e8c81f579da42a4ff0f94238d30f80503c1874f1773dc05dfe2b5f0c2",
     "evidence/teaching-checks.json": "962c859800cc13300d427ab32634d91ad088716c99192b6db05ee143d11f4b8f",
     "evidence/verification.json": "e49735eaca2669430e975a507e445eb1ca24c1138c0f589423a74d24e59027b5",
-    "instructor-packet-ru.md": "1b89bdbcec1d45cbc564123ff81962916708cfbfa87f021af8febd1753cb6abd",
+    "instructor-packet-ru.md": "9ef0396986f435abf630c1592a8a608618e5206bd40fde7f23a583ac33ef881c",
     "model/README.md": "aa029c90d379f97128b2705d4be239cc411ac255477697e9a2ceac308bf73c5e",
     "model/model-contract.md": "c32fae949f07a137fe652188fe3e8bdf78b7ab152dbdacd0860c3918b889bd67",
     "model/oxygen_model.py": "1c9e7e17bfdf5423def1b445a1f99c2b1b20eb11eea83a6dce5cb152e873c08d",
@@ -29,7 +29,7 @@
     "sources/figures/fig_ch8_porewater_profile.ru.py": "f0889d9f023b535fd3e19fca44dd70376aa7593a7ecd6f55195e480cafb38695",
     "sources/img/ch8_porewater_profile.pdf": "1ba0b2e018d35f6f08cd4a2f75afb158174f8c005ee2613122bb24e203a5ee6f",
     "sources/img/ch8_porewater_profile.png": "22898bd251f2509bc4c8004a0aa199970ec2037ceb3446d7864db9937e670822",
-    "student-packet-ru.md": "5b7dd063f7f31de24836bc126dafff61a0c7fbff6102947704d9694999bae42b",
+    "student-packet-ru.md": "4078295c264241b162089ea1b087b00f97a4f2c052db17259ab6c4ed0a1761cd",
     "verification-methods.md": "5798301daab5c09e553ccf0e554f9fbdd595f6404b1d61f32026fca2cefbee61"
   },
   "answer_access": "open book and public companion source",
@@ -79,7 +79,7 @@
     "current_root_course_README": {
       "path": "courses/oxygen-diffusion/README.md",
       "path_basis": "repository_root",
-      "sha256": "05a61a0a028c10aecaefa6b0a5dd33f69122bf92f2f3208be03cd1866f1106cc"
+      "sha256": "5d1072a0bf4f6837c42a9fe65f6febf38aeb5f5f20c8d82544eaa17e3fa9cbec"
     },
     "identity_rule": "The recorded 20 destination controls exercised tested_guard_model_sha256, not the docstring-only successor. Removing the module docstring gives an identical executable AST and all executable source lines are byte-exact. Current model_sha256 and affected file pins identify this successor; original numerical and teaching run identities remain unchanged. No solver or regression replay."
   },
@@ -131,12 +131,12 @@
     "current_pins": {
       "courses/oxygen-diffusion/ru/model/oxygen_model.py": "1c9e7e17bfdf5423def1b445a1f99c2b1b20eb11eea83a6dce5cb152e873c08d",
       "courses/oxygen-diffusion/ru/model/README.md": "aa029c90d379f97128b2705d4be239cc411ac255477697e9a2ceac308bf73c5e",
-      "courses/oxygen-diffusion/ru/student-packet-ru.md": "5b7dd063f7f31de24836bc126dafff61a0c7fbff6102947704d9694999bae42b",
+      "courses/oxygen-diffusion/ru/student-packet-ru.md": "4078295c264241b162089ea1b087b00f97a4f2c052db17259ab6c4ed0a1761cd",
       "courses/test_optimized_mode_guards.py": "58c4124b92d1147c1d379809299312e7fa5740c9287d66e537c4a9e40feec454",
       "courses/oxygen-diffusion/en/check_teaching.py": "40506d66c7becac9f6837d29ae707b6315114698d364d32475f0b7fc812e3573",
       "courses/oxygen-diffusion/optional-observed-data/compare_measured.py": "686309f19d9b9afbebdfb2abde70485ba16d1ac73fb993122b64bc57a8950cd6",
-      "courses/oxygen-diffusion/README.md": "05a61a0a028c10aecaefa6b0a5dd33f69122bf92f2f3208be03cd1866f1106cc",
-      "courses/oxygen-diffusion/ru/README.md": "ecf668206dfe5955d00c1911e7180d42fc2bf2c4cb3da24bf55d752f248bb001",
+      "courses/oxygen-diffusion/README.md": "5d1072a0bf4f6837c42a9fe65f6febf38aeb5f5f20c8d82544eaa17e3fa9cbec",
+      "courses/oxygen-diffusion/ru/README.md": "b8783a23aa90dbd503254190e0a8db5406260d7ddfb23b332cd0783c1d219a03",
       "courses/oxygen-diffusion/optional-observed-data/data-comparison-task-ru.md": "08e1a5a0542ab2751fa0ce3897c3b04f4f46abab136764f47ec000a94e28b622"
     },
     "developer_regression": {

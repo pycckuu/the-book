@@ -7,18 +7,18 @@
   "learner_pilot": "prepared, not executed",
   "model_sha256": "1c9e7e17bfdf5423def1b445a1f99c2b1b20eb11eea83a6dce5cb152e873c08d",
   "files": {
-    "README.md": "50df2ea5b7646a821eedb5029e4a14fd4afc43e4ed0d63c810669fd24b984d49",
+    "README.md": "82b680fbcf6d979a26502661088554d7c229f4c5a4e395b4bb5823ca99706503",
     "check_teaching.py": "40506d66c7becac9f6837d29ae707b6315114698d364d32475f0b7fc812e3573",
     "course-references.bib": "9ae9952aa26758db89293bf73a0955e433e9f68cd0f0db040282bfcbf70be827",
-    "curriculum-en.md": "f21d8a34424a1c822c7657130c9f3cfae2de3a95dbe5bd1bddb5a27d2cd13d18",
+    "curriculum-en.md": "e2bf3d6489e8502fdf783b98cf5fa13d2747e30553da38d589bdbae5748b7180",
     "data/synthetic-profile.csv": "b8e56c78c459e0292905b043b0494be16f7417b6d2796cbfc224c0adb2952ebd",
     "evidence/fit-residuals.csv": "7db901f01e07fc1c36c7ba549f29a7e6fd0154d08f829f1a5df49127e7bdf48a",
     "evidence/profiles.csv": "24e95fb0fe0b44484fc479cc17dc904ab70b5cd3e6dad31ed7e7ca30857c9ded",
     "evidence/sensitivity.csv": "14abe80e8c81f579da42a4ff0f94238d30f80503c1874f1773dc05dfe2b5f0c2",
     "evidence/teaching-checks.json": "962c859800cc13300d427ab32634d91ad088716c99192b6db05ee143d11f4b8f",
     "evidence/verification.json": "e49735eaca2669430e975a507e445eb1ca24c1138c0f589423a74d24e59027b5",
-    "exercise-map.csv": "4c9e1b32cb51fcac596a0f8a254a113d58f3da29fb744bdfaeae44804a02b6b3",
-    "instructor-packet-en.md": "172eff67afcf901ed17a97fb3a0172480ecf30fc7a68e1a322a0ecbd628889ef",
+    "exercise-map.csv": "5ae477f5445d813fd701bf677eb47b1961bbf5a8f5c539090a84f2e16a89bcf2",
+    "instructor-packet-en.md": "14eddd61882d67f410d5ef8348cdd9695d20fbc5ce227019b0881c7178bdd0f5",
     "model/README.md": "58aa181c3eb15ea12b68e24248d34c216b551e43ebda0c1a904ed35715633f92",
     "model/model-contract.md": "c32fae949f07a137fe652188fe3e8bdf78b7ab152dbdacd0860c3918b889bd67",
     "model/oxygen_model.py": "1c9e7e17bfdf5423def1b445a1f99c2b1b20eb11eea83a6dce5cb152e873c08d",
@@ -30,7 +30,7 @@
     "model-snapshot/results/synthetic-profile.csv": "b8e56c78c459e0292905b043b0494be16f7417b6d2796cbfc224c0adb2952ebd",
     "model-snapshot/results/verification.json": "e49735eaca2669430e975a507e445eb1ca24c1138c0f589423a74d24e59027b5",
     "pilot-protocol-en.md": "222e1783c61f1516905d82a70eafac032352dc00ff6486eb78bd4a98b8b61860",
-    "student-packet-en.md": "d39025cd0ba2289ee193414b3c87f8f69e68956698d9823323b57c907c22f8d0",
+    "student-packet-en.md": "319be774b7846ac5d8ec81f5322dd558c6be272ddf00e08971fdd649b1cb77dc",
     "verification-methods.md": "6b79e04da1083b0bd4be29e46bcb17e39b7a80c78e6b00d2680ff53a19d3629d"
   },
   "answer_access": "open book and public companion source",
@@ -64,7 +64,7 @@
     "original_optional_task_sha256": "7c3b7418205df10574d9be59806063455a3051710dadc75cc54f94a42927134c",
     "current_optional_task": {
       "path": "../optional-observed-data/data-comparison-task.md",
-      "sha256": "78377a714f7d4313d6a57e0cd5c265381f0aef758ca844f59184f53831ea9a58"
+      "sha256": "708888c6c2ed61817978bef7f0e3bd4812d060fdbc642e32c2bb951cca2f06e5"
     },
     "identity_rule": "Only the affected student document file pin is updated from r1. All other r1 fields and historical identities are preserved. The new optional-task pin identifies fresh working-copy guidance, not executed numerical or comparison results."
   },
@@ -80,7 +80,7 @@
     "current_root_course_README": {
       "path": "courses/oxygen-diffusion/README.md",
       "path_basis": "repository_root",
-      "sha256": "05a61a0a028c10aecaefa6b0a5dd33f69122bf92f2f3208be03cd1866f1106cc"
+      "sha256": "5d1072a0bf4f6837c42a9fe65f6febf38aeb5f5f20c8d82544eaa17e3fa9cbec"
     },
     "identity_rule": "The recorded 20 destination controls exercised tested_guard_model_sha256, not the docstring-only successor. Removing the module docstring gives an identical executable AST and all executable source lines are byte-exact. Current model_sha256 and affected file pins identify this successor; original numerical and teaching run identities remain unchanged. No solver or regression replay."
   },
@@ -124,12 +124,12 @@
     "current_pins": {
       "courses/oxygen-diffusion/en/model/oxygen_model.py": "1c9e7e17bfdf5423def1b445a1f99c2b1b20eb11eea83a6dce5cb152e873c08d",
       "courses/oxygen-diffusion/en/model/README.md": "58aa181c3eb15ea12b68e24248d34c216b551e43ebda0c1a904ed35715633f92",
-      "courses/oxygen-diffusion/en/student-packet-en.md": "d39025cd0ba2289ee193414b3c87f8f69e68956698d9823323b57c907c22f8d0",
+      "courses/oxygen-diffusion/en/student-packet-en.md": "319be774b7846ac5d8ec81f5322dd558c6be272ddf00e08971fdd649b1cb77dc",
       "courses/test_optimized_mode_guards.py": "58c4124b92d1147c1d379809299312e7fa5740c9287d66e537c4a9e40feec454",
       "courses/oxygen-diffusion/en/check_teaching.py": "40506d66c7becac9f6837d29ae707b6315114698d364d32475f0b7fc812e3573",
       "courses/oxygen-diffusion/optional-observed-data/compare_measured.py": "686309f19d9b9afbebdfb2abde70485ba16d1ac73fb993122b64bc57a8950cd6",
-      "courses/oxygen-diffusion/README.md": "05a61a0a028c10aecaefa6b0a5dd33f69122bf92f2f3208be03cd1866f1106cc",
-      "courses/oxygen-diffusion/optional-observed-data/data-comparison-task.md": "78377a714f7d4313d6a57e0cd5c265381f0aef758ca844f59184f53831ea9a58"
+      "courses/oxygen-diffusion/README.md": "5d1072a0bf4f6837c42a9fe65f6febf38aeb5f5f20c8d82544eaa17e3fa9cbec",
+      "courses/oxygen-diffusion/optional-observed-data/data-comparison-task.md": "708888c6c2ed61817978bef7f0e3bd4812d060fdbc642e32c2bb951cca2f06e5"
     },
     "developer_regression": {
       "path": "courses/test_optimized_mode_guards.py",

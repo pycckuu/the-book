@@ -130,13 +130,13 @@ We have now surveyed the mat from the outside: its layers, its cycles, its geolo
 
 ## The speed limit of life: why enzymes matter
 
-We have been describing metabolisms -- reactions that microbes catalyze to earn a living. But there is a question we have deferred since Chapter 1: *why* do these reactions need catalysis at all?
+We have been describing metabolisms -- reactions that microbes catalyze to earn a living. Why do these reactions need catalysis at all?
 
 The thermodynamic answer is clear enough. Many of the reactions that life depends on are spontaneous -- they have negative $\Delta G$ under environmental conditions. Hydrogen and CO$_2$ "want" to become methane in the same way that a ball at the top of a hill "wants" to roll down. The free energy is there.
 
-But spontaneity says nothing about speed. Take one step on the way to the letters of RNA, the removal of a CO$_2$ group from a substance called orotic acid. In water at room temperature, half of the molecules would need about 78 million years for it. Nobody waited: the time was calculated from experiments in hot sealed tubes.[^enzyme_acceleration] Other reactions of life are faster, but many are still far too slow for a cell.[^catalytic_necessity]
+But spontaneity says nothing about speed. Consider how slowly orotic acid loses CO$_2$. In neutral water at room temperature, half of the molecules would need about 78 million years for it. Nobody waited: the time was calculated from experiments in hot sealed tubes.[^enzyme_acceleration] Other reactions of life are faster, but many are still far too slow for a cell.[^catalytic_necessity]
 
-This is why enzymes exist. The enzyme that carries out this step in cells makes it about 10$^{17}$ times faster. Tens of millions of years shrink to a few hundredths of a second.
+On the way to making RNA, the cell removes CO$_2$ from a related molecule, orotidine 5'-phosphate. Its enzyme speeds up that reaction about 10$^{17}$ times.[^enzyme_acceleration]
 
 Most enzymes are protein catalysts; catalytic RNAs are another class, as Chapter 3 described. An enzyme is not consumed by the reaction and does not change its equilibrium; how much it speeds things up differs from reaction to reaction. Catalysis happens at the **active site**, often assisted by **cofactors** such as metal ions or organic molecules. Further details on active-site mechanisms and inhibition types are in Appendix A.
 

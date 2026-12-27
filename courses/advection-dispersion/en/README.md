@@ -4,7 +4,7 @@ Start with [scientific reading](module-reading-en.qmd) and [exercises](student-p
 
 Use the shared [model](../model/README.md) and [supplied-output guide](../model/no-python-readback.md), with the three [worksheets](worksheets/). From this directory, `cd ../model` then `python3 advection_model.py --out my-reactive-case --k 0.00001`. Python uses the standard library. The spreadsheet route analyses supplied outputs; it is not an independent solver execution.
 
-Read the book sections “Modeling the Invisible”, including “Let the water move”, “The Water Planet”, and appendix “Advection, dispersion and parent loss” alongside these assets. [Dependencies](dependencies.json) pin accepted inputs. Answers and numerical tables are openly available.
+Read the book sections “Modeling the Invisible”, including “Let the water move”, “The Water Planet”, and Appendix B, “Advection, dispersion and parent loss” alongside these assets. [Dependencies](dependencies.json) pin accepted inputs. Answers and numerical tables are openly available.
 
 English scientific and teaching sources are accepted and frozen for translation. Russian source alignment and bounded language-format checks are complete; final independent acceptance remains pending. The [numerical acceptance](evidence/editor-numerical-acceptance-r1.json) and [chronology](evidence/editor-numerical-chronology-reconciliation-r1.json) govern the unchanged model package; predecessor pending statements are historical. [Integrated provenance](provenance.json) binds these sources.
 

@@ -32,7 +32,7 @@ So the alarm is not an empty purse. A cell can stop building while it still has 
 
 In 1970 Kenneth Nealson, Terry Platt and Woody Hastings watched bacteria that glow grow in flasks. The cells multiplied, but where was the light? In fresh medium they made almost none of the enzyme that produces it. Then, in a short burst, they made a great deal.[^nealson_light] Something in the broth had changed.
 
-Soon Anatol Eberhard found out what. The bacteria themselves release a substance that sets the enzyme off.[^eberhard_activator] While there are few cells, it is too thin to notice. Once enough has gathered, many cells respond at the same moment. Each cell that releases the substance adds its "vote," and the light comes on when the votes are in. Biologists call this way of acting together **quorum sensing**.[^quorum_sensing_review]
+Soon Anatol Eberhard found out what. The bacteria themselves release a substance that triggers cells to make the enzyme.[^eberhard_activator] While there are few cells, it is too thin to notice. Once enough has gathered, many cells respond at the same moment. Each cell that releases the substance adds its "vote," and the light comes on when the votes are in. Biologists call this way of acting together **quorum sensing**.[^quorum_sensing_review]
 
 Where in the sea would bacteria crowd together like that? Inside a small squid, for one. Years later researchers watched one of the glowing species, *Vibrio fischeri*, settle in the light organ of newly hatched squid.[^squid_light]
 
@@ -88,7 +88,7 @@ The cells lived in the same broth, but they remembered different pasts. A system
 
 And our cannibals? Arnaud Chastanet and his colleagues made cells light up in response to Spo0A. They saw every shade from dim to bright, and no clear line between two groups.[^spo0a_heterogeneity] So the colony can divide into killers and victims without a two-way switch. Slightly different cells meet the same hunger, and one crosses a threshold that its neighbor does not reach. Tomorrow you can count the spores and learn how many cells went to the end of the road. That will not tell you how many stable states Spo0A has.
 
-Perhaps the mixture is even an advantage. When nobody can tell whether food will return, a colony that does several things at once always has someone who guessed right. Biologists call this bet-hedging; in these experiments nobody measured whether it pays. But anyone who builds a model has been warned. Behind a single number for "biomass" there may be growing cells, poisoners and future spores, and the same hunger will push each of them a different way.
+Perhaps the mixture is even an advantage. When nobody can tell whether food will return, a colony that does several things at once may have someone who guessed right. Biologists call this bet-hedging; in these experiments nobody measured whether it pays. But anyone who builds a model has been warned. Behind a single number for "biomass" there may be growing cells, poisoners and future spores, and the same hunger will push each of them a different way.
 
 ## Hunters
 
@@ -129,7 +129,7 @@ One bacterium kills another, and the contents of the dead cell feed the survivor
 What the hungry colony has shown us:
 
 - A cell can sense a shortage before its energy runs out. In *B. subtilis* a drop in GTP, not in ATP, cuts back the building of ribosomes.
-- Quorum sensing lets many cells act at once. The signal tells a cell how many neighbors it has and also how fast the water carries things away.
+- Quorum sensing lets many cells act at once. A weak signal could mean few neighbors or fast washout. The signal alone cannot tell us which.
 - Turning into a spore is a one-way road soon after the uneven division. *B. subtilis* can put it off by killing its unprotected sisters and feeding on them.
 - Different fates do not prove that there is a switch with two stable states. For that you have to take the signal away and see whether the cells remember it.
 - *Myxococcus* can kill alone, but a swarm makes more of the kill. In its fruiting bodies some cells become spores, many burst, and some stay rods.

@@ -3,7 +3,7 @@ title: "Energy constraints: prerequisite readings and scope"
 lang: en
 ---
 
-Use the [scientific reading](scientific-reading.md), [student packet](student-packet.md), separate [OPEN answers](OPEN-worked-answers.md) and [curriculum](curriculum.md). This is a synthetic fixed-temperature, fixed-pressure reversible batch with one conserved A/B equivalent. It follows saturation without growth and precedes growth, yield and maintenance.
+Use the [scientific reading](scientific-reading.md), [student packet](student-packet.md), separate [OPEN answers](OPEN-worked-answers.md) and [curriculum](curriculum.md). This is a synthetic fixed-temperature, fixed-pressure reversible batch with one conserved A/B equivalent. It follows saturation without growth.
 
 ## Selected prerequisite passages
 
