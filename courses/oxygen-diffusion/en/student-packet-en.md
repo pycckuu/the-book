@@ -11,6 +11,8 @@ Water touches mud. Oxygen is scarce a few millimetres down. Which way does oxyge
 
 Stuck twice? Draw the water inside the box. Mark a litre, then the whole water volume. Redo the conversion and the arrows before E02.
 
+Worked examples are in [D.1](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-units) and the next two sections of Appendix D in the book.
+
 ## Oxygen in the pores
 
 At first there is no oxygen inside our layer. At time zero we expose its top to water at concentration $C_0$. We hold that value there. At the bottom $x=L$ the slope is zero. How will the profile change as oxygen enters the layer? Sketch the curves at 10000, 100000 and 1000000 s. Keep the sketch for E03.
@@ -43,11 +45,15 @@ Sketch relative oxygen $f(z)=\exp(-z/1.4)$ with depth $z$ in cm. Tabulate $f$ at
 
 Submit the table and sketch. Mark the direction of diffusive flux. Under steady diffusion alone, what could changing slope tell you about the sink? What would remain unknown? Write a two-sentence caption explaining how the curves were drawn and what their crossing means. Name two measurements needed for a field balance. Leave field rates uncalculated.
 
+Use the two arrows in [D.2](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-slope) to check your flux direction.
+
 ## O2-E02. Where does porosity belong? (15 points) {#o2-e02}
 
 Use the balance above. Hand in a drawing and derivation. Take unit area from $x$ to $x+dx$. Mark storage, both fluxes and consumption. Divide your balance by $dx$ and take the limit. Give units and volume or area basis for $C,\phi C,F,q,R$. Explain both signs and the three initial and boundary conditions in words.
 
 Show where $\phi$ cancels and name two reported quantities that still need it. Differentiate O2-Q03 and check the steady equation and both ends. What happens as $k$ tends to zero? What would you change by setting $C(L)=0$?
+
+For the floor condition, follow both derivatives in [D.6](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-floor).
 
 ## O2-E03. Does the calculation work? (20 points) {#o2-e03}
 
@@ -61,6 +67,8 @@ Submit your inputs, their origin, command, version, a plot and three checks. Say
 
 Compare the three curves with your sketch. Which part of the layer fills last?
 
+Add the cell balances as in [D.3](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-cell) and see which fluxes remain.
+
 ## O2-E04. Does the bottom matter? (15 points) {#o2-e04}
 
 Use O2-Q03. Predict how each change below affects $\ell$, $C(L)/C_0$ and $F(0)$ before opening [oxygen.xlsx](../../tables/oxygen.xlsx), **Depth**. Rebuild the baseline row and fill the other six. Hand in predictions and results side by side. Holding $D_s$ fixed while varying $\phi$ isolates one effect. In real mud the paths through the pores might change too.
@@ -73,6 +81,8 @@ In every case look for the first $C/C_0=0.05$. Test the bottom value before narr
 
 For the surface flux use $F(0)=\phi C_0\sqrt{D_s k}\tanh(L/\ell)$. In **Depth** enter lengths in mm and concentration at 10 mm in mol/m³ of water. Write “none” for a missing crossing.
 
+Check the fraction at the floor in [D.6](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-floor) before looking for a depth.
+
 ## O2-E05. Can one profile give two coefficients? (20 points) {#o2-e05}
 
 Open [oxygen.xlsx](../../tables/oxygen.xlsx), **Fit**. Plot the ten synthetic concentrations. They come from O2-Q03 at 0.003 m intervals through 0.030 m with $\alpha=k/D_s=10000\,\mathrm{m^{-2}}$, baseline $C_0,L$ and independent Gaussian errors of standard deviation $0.002\,\mathrm{mol/m^3}$ (seed 20261010). Explain the scatter.
@@ -82,6 +92,8 @@ Hold $C_0,L$ fixed. Use $\ell=1/\sqrt{\alpha}$. Vary the trial value in B3 betwe
 Double both $D_s$ and $k$. Show what happens to normalized steady profiles, physical flux and timing. Propose an independent measurement to separate the two parameters. Explain how porosity, surface concentration, geometry and a boundary layer might affect that test.
 
 In **Fit**, copy D5:F5 through row 14. Sum F5:F14 for each trial, keeping a record of the trial value and sum before changing B3.
+
+Compare sums of squared residuals for trial values as in [D.8](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-compare).
 
 ## O2-E06. What if the surface is rough? (15 points) {#o2-e06}
 
@@ -96,5 +108,7 @@ Assess this claim. “Our code matches the analytical solution and fits the synt
 ## O2-E07. The supply falls (5 points) {#o2-e07}
 
 Use your own results from E01 to E06. Write the memo before opening any worked answers. At $t^*$ the surface concentration halves. All other inputs stay fixed. In at most 150 words predict the eventual profile and upper flux relative to the old steady state. What can you say before then? Compare the 5% depth with an absolute threshold. Give one observation that would overturn an assumption. Separate exact consequences of the equation from expectations in real mud.
+
+Compare the two ways of specifying a threshold in [D.6](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-floor).
 
 After your memo you can try the optional station comparison. It carries no points.

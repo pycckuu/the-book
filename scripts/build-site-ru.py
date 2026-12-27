@@ -11,6 +11,7 @@ from pathlib import Path
 import re
 import shutil
 import subprocess
+import sys
 import tempfile
 
 WORDS = {
@@ -96,6 +97,8 @@ def main():
         config = prepare(repo, stage, english)
         (stage / '_quarto.yml').write_text(json.dumps(config, ensure_ascii=False, indent=2), encoding='utf-8')
         subprocess.run([args.quarto, 'render', '--to', 'html'], cwd=stage, check=True)
+        subprocess.run([sys.executable, str(repo / 'scripts/build-energy-note.py'), '--lang', 'ru',
+                        '--output', str(stage / '_book'), '--quarto', args.quarto], check=True)
         shutil.copytree(stage / '_book', args.output)
 
 

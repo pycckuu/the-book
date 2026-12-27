@@ -21,6 +21,8 @@ For a class, see [teaching notes](teacher-en.md). Для занятия откр
 
 В [formulas.json](tables/formulas.json) для каждой формулы приведены адрес ячейки и сохранённый результат. Контрольная сумма учитывает значения всех заполненных ячеек листа. Прежде чем обновлять этот файл, сверьте изменения с исходными данными. Для проверки XLSX достаточно стандартной библиотеки Python.
 
+If units or signs give you trouble, try the first three questions in Appendix D ([English](../appendices/d-math-without-pain.md), [Russian](../translations/ru/appendices/d-math-without-pain.md)), then repeat the self-check of the module. Если путаетесь в единицах или знаках, начните с первых трёх вопросов приложения D, затем повторите проверку в начале модуля.
+
 ## Repository records
 
 Each language directory retains earlier planning and delivery records. Numerical sources and results remain with their models. Earlier teaching receipts, translation freezes, file inventories, pilot plans and their references to file names or hashes describe the revisions that produced them. They do not certify the current text. No pilot results are reported. The current workbook selection is tested by `scripts/test_release_translations.py`. See [release instructions](../RELEASES.md).

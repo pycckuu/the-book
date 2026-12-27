@@ -7,6 +7,8 @@ lang: en
 
 Water keeps flowing after the feed stops. Where might the solute be? On paper, distinguish $C$ from $\phi C$, give the sign of diffusive flux along a falling profile, give units for a first-order $k$ and explain what a successful test on synthetic data tells you about groundwater. If two answers are uncertain, revisit the oxygen slice and the difference between checking a calculation and testing a field prediction.
 
+Worked examples are in [D.1](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-units) and D.3 of Appendix D in the book.
+
 ## Follow the water
 
 A saturated column of constant area $A$ is initially free of solute. Water flows from $x=0$ to $L=1\,\mathrm m$. For $0\le t<T_p=20000\,\mathrm s$ the feed contains $C_{\mathrm{ref}}=1\,\mathrm{mol/m^3}$ of water. Then we supply clean water.
@@ -34,11 +36,15 @@ Save that explanation and sketch. With the file still closed, record the predict
 
 Now open [pulse.xlsx](../../tables/pulse.xlsx), **Profiles** and **Tracer**. Plot the tracer cell averages against cell centres and the outlet against time. The last cell at the end of each step approximates the exit. Annotate your sketch with what you found.
 
+Check which area enters the Darcy flux in [D.1](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-units).
+
 ## AD-E02. What crosses each face? (20 points) {#ad-e02}
 
 Hand in a labelled slice, derivation and units. Mark input, output, storage and removal. Build $F$, obtain the balance per bulk volume, then the equation for $C$ with constant coefficients. Explain every $\phi$. Give the initial and boundary conditions. Why can't you also impose $C(0,t)=C_{\mathrm{in}}(t)$? What would you have to measure for a reservoir that fixes concentration instead?
 
 Integrate per unit column area. Define storage $M$, cumulative input $I$, export $O$ and disappearance $B$. Derive the finite-time balance and total injected dose. Does a zero outlet gradient seal the column? Can a shortfall in recovery establish disappearance? Can this balance account for all elements?
+
+Draw one slice as in [D.3](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-cell) and include both kinds of transport.
 
 ## AD-E03. What spreads in the calculation? (25 points) {#ad-e03}
 
@@ -52,6 +58,8 @@ Hand in one annotated sheet with a balance and two refinement comparisons. Work 
 2. In **Steady** compare cell averages with the finite-column solution under constant feed, first for a uniform tracer, then with removal. Use **Space** and **Time** to calculate three successive orders each, $\log_2(e_{\mathrm{coarse}}/e_{\mathrm{fine}})$. The steady calculation removes time error. For time alone use the smooth periodic test at $k=0$ on 64 cells against exact evolution on that grid. Explain any flattening against the continuum solution. Compare with first order for upstream transport and backward Euler. In **Refine** compare each change from refining just the grid or just the time step with the limit in the last column.
 3. In **Wave** compare amplitude decay when only grid or only time step changes for periodic transport at $D_L=0$. Compare **Delay**, a pulse without physical dispersion. Explain the different boundaries and why a sharp edge changes the convergence question. Report minima and any negatives. Can positivity or balance establish accuracy? Keep physical spreading fixed. Never divide by zero dispersion.
 
+Compare the cell average with the centre reading in [D.3](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-cell).
+
 ## AD-E04. What changes the pulse? (20 points) {#ad-e04}
 
 Return to your four predictions from E01. If you start here, record them before opening the file. List the fixed inputs, including the feed duration in seconds.
@@ -64,6 +72,8 @@ For timing, weight each interval $[l,r]$ by its export $w=\Delta O$. Put $W=\sum
 
 For width, treat flux as constant within each interval. Average the midpoints with weights $w$ to get $\mu$. In a second column weight $(l^2+lr+r^2)/3$ the same way. Subtract $\mu^2$ from that weighted mean and take the square root. In the sheet, sum columns K and L separately and divide each sum by the final cumulative export in J. With zero export neither statistic exists. Distance spread inside the column has different units.
 
+For the median, see what gives an interval its weight in [D.8](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-compare).
+
 ## AD-E05. Can the bottle tell us the rate? (15 points) {#ad-e05}
 
 Open [pulse.xlsx](../../tables/pulse.xlsx), **Bottles** and **Series**. The eight bottle averages are synthetic, generated without noise at 800 cells and 50 s. Candidates use 400 cells and 100 s, with $k$ equal to $0$, $10^{-5}$ or $2\times10^{-5}\,\mathrm{s^{-1}}$.
@@ -73,6 +83,8 @@ Match each collection interval $[a,b]$. Weight each right-end $C_F$ by the durat
 Explain what you took from the tracer and what you assumed known about flow, geometry and feed. At steady feed multiply $u,D_L,k$ together by one positive factor. Show what cancels in the equation and both boundaries. Could timing or absolute flux distinguish the cases? Propose one independent observation. Explain what remains uncertain about rates and mechanism.
 
 Keep the same feed and transport in all three trials. In **Bottles**, copying the first formula down by one row shifts the range by one step. Move it by 100 steps instead.
+
+Match the sampling interval before subtracting, as in [D.8](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-compare).
 
 ## AD-E06. How far will one coefficient travel? (10 points) {#ad-e06}
 

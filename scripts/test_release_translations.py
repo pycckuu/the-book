@@ -156,10 +156,12 @@ name = 'modeling-' + a.lang if Path(__file__).name == 'build-modeling.py' else '
 
 
 class TwoVolumeRelease(unittest.TestCase):
-    def test_russian_chapters_keep_decimal_points_and_latin_units(self):
+    def test_russian_pages_keep_decimal_points_and_latin_units(self):
         # "2,600" reads as 2.6 in Russian, so numbers never contain a comma here.
-        folder = Path(__file__).resolve().parents[1] / 'translations/ru/chapters'
-        for chapter in sorted(folder.glob('*.md')):
+        root = Path(__file__).resolve().parents[1] / 'translations/ru'
+        pages = sorted((root / 'chapters').glob('*.md')) + sorted((root / 'appendices').glob('*.md'))
+        pages.append(root / 'notes/molecular-energy-levels.md')
+        for chapter in pages:
             for number, line in enumerate(chapter.read_text(encoding='utf-8').splitlines(), 1):
                 if line.startswith('[^'):
                     continue  # Notes quote English titles such as "A 3,800-million-year record".
@@ -291,7 +293,7 @@ class TwoVolumeRelease(unittest.TestCase):
                         self.assertIn('{#' + eid.lower().replace('-', '-answer-') + '}', key)
                     for body in re.split(exercise, packet, flags=re.M)[2::2]:
                         links = set(re.findall(r'\]\(([^)]+)\)', body))
-                        self.assertLessEqual(len(links), 3)
+                        self.assertLessEqual(sum('d-math-without-pain' not in x for x in links), 3)
                 self.assertEqual(set(config['project']['resources']),
                                  {str(p.relative_to(repo)) for p in release.downloads(repo)})
                 for file in config['project']['resources']:

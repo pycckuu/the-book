@@ -12,4 +12,6 @@ Hand in a short comparison covering five questions.
 4. For the seven v2 pairs compare the mean of DOU/TOU with the ratio of sums and the published mean. Explain the weights. Keep missing entries missing. Check the chamber correction in section 4.1 and the caution for D5 in 2019. Keep the archived values even if the means disagree. Can you attribute the entire difference to animals?
 5. What is missing for a profile fit and a test of first-order loss? Propose the minimum extra measurements and an independent test.
 
+Check the conversion to daily flux in [D.2](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-slope).
+
 [^data]: H. Beck, K. Maiti, *Sediment oxygen flux in the NGOM hypoxic zone*, Zenodo, [v1](https://doi.org/10.5281/zenodo.12536642) [@BeckDataset2024v1], [v2](https://doi.org/10.5281/zenodo.15367775) [@BeckDataset2025v2], CC BY 4.0, Table A1:L10. [*Frontiers in Marine Science* (2025)](https://doi.org/10.3389/fmars.2025.1532999) [@BeckMaiti2025].
