@@ -174,7 +174,7 @@ Anoxygenic photosynthesis is widely thought to have preceded the oxygenic kind, 
 
 ### Silicate weathering
 
-The long-term thermostat of Earth's climate (Chapter 10):
+The long-term thermostat of Earth's climate:
 
 $$
 \text{CaSiO}_3 + \text{CO}_2 \rightarrow \text{CaCO}_3 + \text{SiO}_2

@@ -1,0 +1,8 @@
+# Source: Lin et al. 2006, Science 314, p. 479 and Table 1, https://doi.org/10.1126/science.1127376 . Depth as in abstract (2.825 km in text). Days since the fracture was intersected. Borehole temperatures, not isotope equilibrium temperatures.
+# Sources for interpretation: Lin pp. 481-482 (mixed waters, pyrite oxidation and barite dissolution), Chivian et al. 2008 https://doi.org/10.1126/science.1155495 pp. 275-277 and supplement pp. 5-7 and Fig. S2 (level, radiolysis, rod morphology).
+# Science, AAAS, standard copyright, no open licence assumed. Individual facts only. Entirely original artwork. No survey geometry, mineral proportions or cell dimensions encoded.
+sample,day,temperature_C,depth_km
+MP104E65XC-091602,4,>60,2.8
+MP104E65XC-091902,7,52,2.8
+MP104E65XC-092702,15,52,2.8
+MP104E65XC-110902,58,52,2.8

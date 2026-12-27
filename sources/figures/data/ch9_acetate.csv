@@ -1,0 +1,7 @@
+# Source: Bethke, Sanford, Kirk, Jin and Flynn 2011. The thermodynamic ladder in geomicrobiology. American Journal of Science 311, 183-210. https://doi.org/10.2475/03.2011.01 . Table 2 p. 188, first three acetate rows. Table 1 note b, eq. 6 and Table 3.
+# Published model example at 25 °C and pH 7, not reactor measurements or Mponeng conditions. Positive available energy = negative reaction Gibbs energy. Usable energy drives the coupled reaction. Units kJ per mol of acetate. Stored energy shown by subtraction of the printed rounded values, not recomputed from ATP stoichiometry.
+# Publisher copyright, pre-2023 terms https://www.ajsonline.org/policies/permissions/ . Individual numerical facts only, no source graphic or table layout reused.
+process,available_kJ_mol,drive_kJ_mol
+goethite,61,5
+sulfate,66,21
+methane,32,21
