@@ -51,7 +51,7 @@ def draw(ru):
     shore(ax, ru, 188)
     shape(ax, [(LEFT, y(100)), (RIGHT, y(100)), (RIGHT, y(1000)), (LEFT, y(1000))], "#FBEFD1", z=1)
     label(ax, LEFT + 6, (y(100) + y(1000)) / 2, say("used in experiments that attach phosphate: 100 to 1000",
-          "столько берут в опытах, где присоединяют фосфат: 100–1000"), BODY, GOLD, weight="bold")
+          "столько берут в опытах, где присоединяют фосфат: от 100 до 1000"), BODY, GOLD, weight="bold")
     for power in range(-3, 4):
         value = 10.0 ** power
         line(ax, [(LEFT - 3, y(value)), (LEFT, y(value))], SOFT)
@@ -73,9 +73,8 @@ def draw(ru):
         ends = value in (rows[0][0], rows[-1][0])
         dot(ax, x(salt), y(value), 3.6 if ends else 2.8, BLUE if ends else mix(WATER, amount=0.25), "white", 0.6, z=9)
     low, high = rows[0], rows[-1]
-    shape(ax, [(x(low[1]) - 8, y(0.1) - 3), (x(low[1]) + 72, y(0.1) - 3), (x(low[1]) + 72, y(0.1) + 3), (x(low[1]) - 8, y(0.1) + 3)], "white", z=3)
-    line(ax, [(x(low[1]), y(low[0]) + 11), (x(low[1]), y(low[0]) + 5)], SOFT, 0.6)
-    label(ax, x(low[1]) - 6, y(low[0]) + 24, say("nearly fresh water\nat the shore: 0.0057", "почти пресная вода\nу берега: 0.0057"), BODY, INK, weight="bold")
+    line(ax, [(x(low[1]), y(low[0]) + 9.5), (x(low[1]), y(low[0]) + 5)], SOFT, 0.6)
+    label(ax, x(low[1]) - 6, y(low[0]) + 14.5, say("spring water: 0.0057", "вода из родника: 0.0057"), BODY, INK, weight="bold")
     label(ax, x(high[1]) - 34, y(high[0]) + 5, say("brine: 37", "рассол: 37"), BODY, INK, weight="bold", ha="right")
     line(ax, [(x(high[1]) - 31, y(high[0]) + 4), (x(high[1]) - 5, y(high[0]) + 1)], SOFT, 0.6)
     return fig

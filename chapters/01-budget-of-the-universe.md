@@ -174,7 +174,7 @@ To find the hydrogen activity at which a cell just earns enough per reaction, we
 
 [^ch01_genome]: Dylan Chivian et al., [Environmental Genomics Reveals a Single-Species Ecosystem Deep Within Earth](https://doi.org/10.1126/science.1155495), *Science* 322 (2008), 275-278. The team assembled the bacterium's genome from DNA in the water sample. [@Chivian2008]
 
-[^ch01_upkeep]: Tori M. Hoehler and Bo Barker Jørgensen, [Microbial life under extreme energy limitation](https://doi.org/10.1038/nrmicro2939), *Nature Reviews Microbiology* 11 (2013), 83-94, Box 1. [@HoehlerJorgensen2013]
+[^ch01_upkeep]: Tori M. Hoehler and Bo Barker Jørgensen, [Microbial life under extreme energy limitation](https://doi.org/10.1038/nrmicro2939), *Nature Reviews Microbiology* 11 (2013), 83-94. See Box 1 on maintenance and p. 91 on ion leakage. [@HoehlerJorgensen2013]
 
 [^gibbs1873]: Willard Gibbs, "A Method of Geometrical Representation of the Thermodynamic Properties of Substances by Means of Surfaces" (1873). [@Gibbs1873]
 
