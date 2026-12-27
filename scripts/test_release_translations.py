@@ -120,7 +120,11 @@ class TwoVolumeRelease(unittest.TestCase):
                     staged = (stage / source).read_text().split('\n\n', 1)[1]
                     live = modeling.link_files(repo, source, live, readings)
                     self.assertEqual(live, re.sub(r'\[\^volume-\d+-', '[^', staged))
-                    for image in re.findall(r'!\[[^\]]*\]\(([^)]+)\)', (stage / source).read_text()):
+                    # A caption may hold links of its own, so the image path follows the last bracket.
+                    images = re.findall(r'!\[(?:[^\[\]]|\[[^\]]*\](?:\([^)]*\))?)*\]\(([^)]+)\)',
+                                        (stage / source).read_text())
+                    self.assertEqual(len(images), (stage / source).read_text().count('!['))
+                    for image in images:
                         target = stage / image[1:] if image.startswith('/') else (stage / source).parent / image
                         self.assertTrue(target.is_file(), image)
                 # Every relative link in the volume leads to one of its readings.
