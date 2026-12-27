@@ -2,25 +2,25 @@
 title: "The Stage"
 ---
 
-Venus's surface today is uninhabitable for life as we know it. Surface temperature: about 460 degrees Celsius. Surface pressure: about 92 bar, roughly the pressure 900 meters underwater on Earth. Near the surface, the atmosphere is 96.5 percent carbon dioxide by volume, with sulfuric-acid clouds above.[^ch02_venus_facts] No stable surface bodies of liquid water are known. Cloud droplets contain water mixed with sulfuric acid. Under representative atmospheric-equilibrium assumptions, the availability of water in these droplets is too low for known active terrestrial life.[^ch02_venus_water_activity]
+At Mponeng a liter bottle would fill in a second and a half. Where on Venus could we fill it? At the surface the pressure is about 92 bar, as it is 900 meters down in our ocean, and the temperature is about 460 °C, hot enough to melt lead.[^ch02_venus_facts] Water cannot stay liquid there. Higher up, the clouds hold droplets of sulfuric acid with some water mixed in. By calculation, too little of that water is available for any microbe we know to grow.[^ch02_venus_water_activity]
 
-On Earth, water remains liquid at the surface, and organisms use it for the reactions described in Chapter 1. A cell needs a continuing supply of reactants and somewhere to release its products. Before asking how the first cells arose, we need to ask how a planet could sustain such conditions.
+On Earth water stays liquid at the surface. In Chapter 1 it brought a cell its hydrogen and sulfate and carried the waste away. Before we ask how the first cells arose, let us ask how a planet holds on to water like that.
 
-Earth, Venus, and Mars formed around the same young star from related materials. Their initial supplies of water and carbon need not have been equal. Today their surfaces differ sharply, and only Earth has confirmed life. What allowed Earth to keep liquid water and a supply of chemicals over geological time?
+Venus, Earth, and Mars formed around the same young star and from related materials, though perhaps not with equal shares of water and carbon. Today we know of life on only one of them. What happened to the water on the other two?
 
 ## The violence that built the world
 
-The planets assembled from a disk of gas and dust around the young Sun. Growth need not have followed a single ladder from grains to boulders: models also allow concentrations of solids to collapse under their own gravity into planetesimals. Collisions among larger bodies could then produce accretion, fragmentation, or hit-and-run encounters. The inner planets are rocky.[^ch02_accretion_routes]
+The planets came together from a disk of gas and dust around the young Sun. Not every step had to be a collision. In one model a whole swarm of boulders collapses under its own gravity into a planetesimal, a building block of planets. The blocks then collided. Some merged, some broke each other up, and some struck a glancing blow and went their separate ways.[^ch02_accretion_routes]
 
-Earth accreted over tens of millions of years, with impacts supplying heat. Large impacts could produce extensive melting and magma oceans, but their depth, duration, and associated atmosphere depend on the impact and thermal model. Coupled magma-ocean and atmosphere models permit cooling and water condensation between impacts.[^ch02_magma_ocean]
+Earth took tens of millions of years to assemble, and the impacts heated it. A large one could melt the rock far down and cover the planet with an ocean of magma. How deep, and for how long, depends on the model. When the magma and the air above it are calculated together, the planet can cool between impacts far enough for water to condense.[^ch02_magma_ocean]
 
-Venus and Mars went through the same process. So did a number of other bodies that no longer exist as independent planets, because they were absorbed or ejected. The differences that would later matter emerged both from their initial supplies of water and carbon and from the physics of what happened next.
+Venus and Mars grew from impact to impact too. So did other bodies that are no longer there: they were swallowed or thrown out. The planets that survived may have begun with different amounts of water and carbon. What happened to them next set them further apart.
 
 The Hadean, the earliest eon of Earth's history, left a sparse crustal record. Much of the early crust was reworked or erased by later geological activity. The oldest dated piece of Earth is a tiny crystal of zircon from Western Australia, about 4.4 billion years old.[^wilde2001_hadean] Slightly younger crystals keep a trace of water. Look at how wide the gaps are between the marks on the timeline.[^ch02_timeline]
 
 ![Data. The line covers a little more than a billion years. Filled marks are dated minerals and rocks; the drop marks the first clear trace of water. The open diamond is one model's age for the impact that made the Moon. The dashed bracket shows when rivers cut valleys on Mars. The drawings are symbols, not reconstructions. Sources: [Connelly et al. 2012](https://doi.org/10.1126/science.1226919), [Jacobson et al. 2014](https://doi.org/10.1038/nature13172), [Wilde et al. 2001](https://doi.org/10.1038/35051550), [Cameron et al. 2024](https://doi.org/10.2138/am-2023-9180), [Rosing 1999](https://doi.org/10.1126/science.283.5402.674), [Schidlowski 1988](https://doi.org/10.1038/333313a0), [Allwood et al. 2006](https://doi.org/10.1038/nature04764), [Carr and Head 2010](https://doi.org/10.1016/j.epsl.2009.06.042).](../sources/img/ch2_timeline.png){#fig-early-timeline}
 
-The Moon provides one example. A collision could alter the young Earth's rotation, surface and atmosphere, changing the conditions under which water might later persist.
+One of the last great collisions left its mark in our sky. The blow could have changed the young Earth's spin, its surface and its air, and with them the chances of keeping water.
 
 ## The blow that made the Moon
 
@@ -40,39 +40,37 @@ Third, a giant impact can rework the surface and remove atmosphere. How much atm
 
 ## The divergence: Venus, Earth, and Mars
 
-To understand whether water can persist, we need to follow how it condenses, reaches the upper atmosphere, or escapes. Venus, Earth, and Mars let us compare those processes.
+Back to the bottle we could not fill. Where did the water go? Some may never have been there. The rest could rise to the top of the air and leave for space. We will follow it up, first on Venus, then on Earth and on Mars.
 
 ### Venus: tracing water loss
 
-Venus is nearly Earth's twin in size and mass. It formed from the same part of the solar nebula. Its initial water inventory is uncertain.
+Venus is nearly Earth's twin in size and mass, and it formed from the same part of the solar nebula. How much water it began with, nobody knows. How can we investigate water that is gone?
 
-How can we investigate that missing water?
+One clue is in the hydrogen that stayed behind. Hydrogen has a heavy isotope, deuterium (D, or $^2$H). It behaves almost exactly like ordinary hydrogen ($^1$H) in chemistry but has twice the mass. In the air of Venus there is roughly 100 to 150 times as much deuterium for each ordinary hydrogen atom as on Earth.[^fig_donahue]
 
-One clue is written in hydrogen isotopes. Venus's atmosphere has a deuterium-to-hydrogen ratio roughly 100 to 150 times the terrestrial value.[^fig_donahue]
+How could that come about? High in the atmosphere, ultraviolet light breaks water molecules apart. The light $^1$H escapes to space more easily than the heavier D, so the hydrogen that remains grows richer in deuterium. As long as no new hydrogen arrives and the light kind keeps leaving faster, the D/H ratio climbs as water is lost.
 
-That enrichment supports substantial water loss. Deuterium (D, or $^2$H) is the heavy isotope of hydrogen. It is chemically almost identical to ordinary hydrogen ($^1$H) but twice as massive. When water molecules are broken apart in the upper atmosphere by ultraviolet radiation, the lighter $^1$H escapes to space more easily than the heavier D. Over time, preferential loss of light hydrogen enriches the remaining hydrogen in deuterium. As long as no new hydrogen arrives, the more water you lose, the higher the D/H ratio climbs.
+So Venus has probably lost a great deal of water. To say how much, we would need to know the ratio it started with, what arrived later and how the hydrogen got away.
 
-How much of the original water was lost? That depends on its initial isotope ratio, replenishment, and the escape process.
+What sends water up there in the first place? Heat. In a **moist greenhouse** there is still liquid water on the ground, but the upper air is so wet that over geological time the planet can lose a whole ocean. A **runaway greenhouse** goes further. The planet absorbs more energy than it can radiate away for as long as it has liquid water, and it keeps warming.[^water_loss_models] Follow one possible path in six steps.
 
-A runaway greenhouse is one possible route to a dry surface. A **moist greenhouse** is different: the upper atmosphere becomes wet enough for appreciable water loss while surface liquid water can still remain. A **runaway greenhouse** occurs when absorbed energy cannot be balanced by outgoing thermal radiation in the liquid-water climate.[^water_loss_models] Follow one possible path in six steps.
+1. Venus is closer to the Sun, at 0.72 of Earth's distance. Today about 2,600 W/m$^2$ of sunlight reaches the top of its atmosphere, against 1,361 W/m$^2$ for Earth, nearly twice as much. The young planets absorbed some other amount. No single temperature starts a runaway. It depends on the air, the clouds, the planet's rotation and how much water there is.
 
-1. Venus is closer to the Sun than Earth (0.72 AU versus 1.00 AU). Today, by the inverse-square law, it receives about 2,600 W/m$^2$ of solar flux compared to Earth's 1,361 W/m$^2$, nearly twice as much at the top of the atmosphere. These are present-day fluxes, not the absorbed energy of the young planets. A runaway threshold depends on atmospheric composition, clouds, rotation, and water inventory; it is not a universal surface temperature.
-
-2. In a sufficiently hot scenario, surface water evaporates into the atmosphere:
+2. If the surface gets hot enough, its water evaporates:
 
 $$\text{H}_2\text{O}(\ell) \longrightarrow \text{H}_2\text{O}(g)$$
 
-3. Water vapor is a powerful greenhouse gas. More of it in the atmosphere would trap more infrared radiation, warm the surface further, and evaporate still more water. This is positive feedback.
+3. Water vapor is a powerful greenhouse gas. The more of it there is in the air, the more infrared radiation it traps, the warmer the surface gets and the more water evaporates. This is positive feedback.
 
-4. Water reaching the upper atmosphere is exposed to solar ultraviolet radiation. The net result of UV photolysis can be written as:
+4. High up, the water meets the Sun's ultraviolet light. The net result can be written as:
 
 $$2\,\text{H}_2\text{O}(g) \xrightarrow{UV} 2\,\text{H}_2(g) + \text{O}_2(g)$$
 
-(This is the net stoichiometry; the actual mechanism proceeds through OH and H radicals in multiple steps.)
+(Only the start and the finish are shown. On the way there are several steps, with OH and H radicals.)
 
-5. Hydrogen can escape from the upper atmosphere. Oxygen can react with surface rocks and volcanic gases, or itself be lost. The balance among these processes depends on the atmospheric and surface history.
+5. The hydrogen can escape to space. The oxygen reacts with rock and volcanic gases, or is lost as well.
 
-6. Escaped hydrogen is no longer available to make water on the planet. Whether later delivery or outgassing replenishes water is a separate part of the inventory.
+6. Hydrogen that has left cannot make water here again. Only new water could refill the planet, brought from outside or released by volcanoes.
 
 Did Venus ever have an ocean? One set of models starts with an ocean already there. In another, the planet starts hot and clouds can keep water from condensing.[^fig_way]
 
@@ -176,17 +174,17 @@ None of this proves life beyond Earth. It tells us where water, energy and the r
 
 Back on Earth, where could we find liquid water, reactants and a continuing supply of energy together?
 
-At hydrothermal vents, water-rock reactions can supply hydrogen and other reduced compounds, creating local energy and carbon sources for chemistry. Calculations also predict HCN under specified conditions, though its natural supply and reaction rates remain to be established.[^hcn_vents] This brings us to a question that no list of conditions can answer: how could molecules copy information and sustain the reactions needed to make more copies? Chapter 3 takes up that problem.
+Beneath some hydrothermal vents water reacts with iron-rich rock and releases hydrogen, which readily gives up its electrons. That still leaves a question no list of conditions can answer: how could molecules copy information and sustain the reactions needed to make more copies? Chapter 3 takes up that problem.
 
 ## Takeaway
 
 What have we learned about water on three planets and the first traces of life?
 
-- Earth, Venus, and Mars formed in the same solar system, but their initial volatile inventories need not have been equal.
-- Venus's deuterium enrichment supports water loss without uniquely establishing an earlier ocean. Moist and runaway greenhouse regimes are distinct, and their thresholds depend on conditions.
+- Earth, Venus, and Mars formed around the same star, though perhaps not with equal shares of water and carbon.
+- The extra deuterium on Venus says that water was lost. It does not say whether there was an ocean. A planet can lose water in a moist greenhouse or in a runaway one, and where each begins depends on conditions.
 - The magnetism of the Martian crust and the isotopes in the air tell different parts of the story. They leave open whether losing the field caused Mars to lose air.
 - Modern metal cofactors provide clues to biochemical history, not a direct concentration inventory of Hadean seawater.
-- Isotopically light ancient carbon can be consistent with life, but the oldest Greenland records remain debated. Younger stromatolite assemblages offer a different line of evidence.
+- Unusually light carbon in an ancient rock may be a trace of life. How to read it in the oldest rocks of Greenland is still debated. The younger stromatolites of Australia rest on their shapes and setting, not on carbon alone.
 - Resurrected proteins measure thermal stability. Environmental temperatures inferred from them depend on evolutionary and physiological assumptions.
 - The young Sun was dimmer, yet water stayed liquid. Greenhouse gases made up the difference, and the slow exchange of carbon dioxide between air, rock and volcanoes helps to steady the climate.
 
@@ -253,8 +251,6 @@ Measurements compiled by [Ge 2026](https://doi.org/10.5281/zenodo.25382213). Man
 [^fig_allwood]: Abigail C. Allwood et al., "Stromatolite Reef from the Early Archaean Era of Australia," *Nature* 441 (2006): 714–718. Evidence of microbial communities at 3.43 Ga. [@Allwood2006]
 
 [^canup_moon]: Robin M. Canup and Erik Asphaug, "Origin of the Moon in a Giant Impact Near the End of the Earth's Formation," *Nature* 412 (2001): 708–712. [@CanupAsphaug2001]
-
-[^hcn_vents]: Nils G. Holm and Anna Neubeck, "Reduction of Nitrogen Compounds in Oceanic Basement and Its Implications for HCN Formation and Abiotic Organic Synthesis," *Geochemical Transactions* 10 (2009): 9 [@HolmNeubeck2009], reviews thermodynamic predictions and experimental context. For broader prebiotic chemistry context, see John D. Sutherland, "The Origin of Life: Out of the Blue," *Angewandte Chemie International Edition* 55 (2016): 104--121 [@Sutherland2016].
 
 [^postberg2023]: Frank Postberg et al., "Detection of phosphates originating from Enceladus's ocean," *Nature* 618 (2023): 489--493, [DOI](https://doi.org/10.1038/s41586-023-05987-9). [@Postberg2023]
 
