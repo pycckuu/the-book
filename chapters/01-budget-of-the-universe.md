@@ -108,13 +108,29 @@ How does a whole planet hold on to it at the surface?
 
 ## Takeaway
 
-Five things to remember about the two pores.
+Four things to remember about the two pores.
 
 1. Even a cell that puts on no weight needs energy.
 2. A reaction with $\Delta G < 0$ can supply work. As products collect, other things equal, it pays less.
 3. An enzyme lowers the barrier. It can still be kept waiting for supplies.
-4. Multiply energy per mole by moles used per second to get power.
-5. Neighbors change the water for one another. To test how they choose a food, watch when they change it.
+4. Neighbors change the water for one another. To test how they choose a food, watch when they change it.
+
+## Check the numbers {#book-problem-01 .unnumbered}
+
+Two colonies feed on acetate. One passes electrons to the iron in a mineral called goethite. The other passes them to sulfate. If they use up acetate at the same rate, which colony stores more energy each second?
+
+In this model some of the energy released drives the reaction forward. The cells store the rest. Both columns give kilojoules per mole of acetate (kJ/mol).
+
+How much faster, in percent, would the other colony have to consume acetate to draw level?
+
+| Electron acceptor | Released | Left to drive the reaction |
+|:---|---:|---:|
+| Goethite | 61 | 5 |
+| Sulfate | 66 | 21 |
+
+Model values from [Bethke et al. 2011, Table 2](https://doi.org/10.2475/03.2011.01).[^budget-acetate]
+
+[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch9_acetate.csv) · [Modeling (PDF), answer to Chapter 1](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-01)
 
 ## If you want to check the calculation
 
@@ -151,6 +167,8 @@ Multiply the activities of the products together on top of $Q$ and those of the 
 
 To find the hydrogen activity at which a cell just earns enough per reaction, we have to say how much is enough. In one marine sediment the estimated values of $\Delta G$ at that limit were about $-19$ kJ per mole of sulfate and $-11$ kJ per mole of methane.[^hoehler2001] We also need temperature, pressure, the other activities and standard data for the same substances in the same phases. In estuary mud, methanogens could use methanol or trimethylamine without competing with sulfate reducers for hydrogen.[^oremland1982]
 :::
+
+[^budget-acetate]: C. M. Bethke et al. (2011), Table 2, p. 188. Model groundwater at pH 7 and 25 °C. [@Bethke2011]
 
 [^lin2006_deep]: Li-Hung Lin et al., [Long-Term Sustainability of a High-Energy, Low-Diversity Crustal Biome](https://doi.org/10.1126/science.1127376), *Science* 314 (2006), 479-482, Tables 1 and 2 and p. 482. The growth yield comes from experiments on *Desulfovibrio vulgaris*, [Badziong and Thauer 1978](https://doi.org/10.1007/BF00402310). [@Lin2006; @BadziongThauer1978]
 

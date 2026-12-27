@@ -24,3 +24,23 @@ function Link(link)
   content:insert(pandoc.Str(')'))
   return pandoc.Span(content)
 end
+
+-- In print, a chapter problem keeps its table, source and answer link on one page.
+function Pandoc(doc)
+  if not FORMAT:match('latex') then return nil end
+  local problem = false
+  return doc:walk({traverse = 'topdown', Blocks = function(blocks)
+    local result = pandoc.List()
+    for _, block in ipairs(blocks) do
+      if block.t == 'Header' then problem = block.identifier:match('^book%-problem%-') ~= nil end
+      if problem and block.t == 'Table' then
+        local rows = 7
+        for _, body in ipairs(block.bodies) do rows = rows + #body.body end
+        result:insert(pandoc.RawBlock('latex', '\\par\\ifdim\\dimexpr\\pagegoal-\\pagetotal\\relax<' ..
+          rows .. '\\baselineskip\\newpage\\fi'))
+      end
+      result:insert(block)
+    end
+    return result
+  end})
+end

@@ -166,13 +166,28 @@ And in the mat where we began, everyone now has a neighbor who changes the rules
 
 ## Takeaway
 
-Five things followed from taking electrons from water:
+Four things followed from taking electrons from water:
 
 - Cyanobacteria gained a donor that is found almost everywhere. The price was a waste gas that poisons cells without defenses.
 - Oxygen makers may be much older than oxygen in the air. Iron, volcanic gases, and organic matter used it up until, about 2.4 billion years ago, the balance shifted.
 - Sulfur in old rocks shows that the air changed. How much oxygen there was, and how often it fell back, is far less certain.
 - The gas that poisons also pays. Cells that hand electrons to oxygen can make many times more ATP from the same sugar than by fermenting it.
-- Nitrogenase still has to be hidden from oxygen: in a separate cell, at a certain hour, or behind the pink buffer of a root nodule.
+
+## Check the numbers {#book-problem-05 .unnumbered}
+
+Could nitrogenase do a whole night’s work before the sun reached Mushroom Spring? In September 2005 researchers tested pieces of mat in vials. They measured ethylene production in nanomoles per square centimeter of mat per hour.
+
+Give the night a head start. Let the evening peak last until 06:30. In the morning let the enzyme work at its peak rate or rest. What fraction of the shaded interval would it have to work to match the night’s total?
+
+| Event | Approximate time | Peak rate |
+|:---|:---|---:|
+| Evening peak | 18:30 | 40 |
+| Morning shade | 06:30 to 09:30 | |
+| Morning peak | 08:00 | 187 |
+
+Measurements by [Steunou et al. 2008, Fig. 1](https://doi.org/10.1038/ismej.2007.117).[^steunou2006]
+
+[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch5_spring.csv) · [Modeling (PDF), answer to Chapter 5](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-05)
 
 [^archean_atmosphere]: The opening is a reconstructed scene, not a measured gas mixture. Kasting, "Earth's Early Atmosphere," *Science* 259 (1993): 920-926, discusses atmospheric models and geological constraints; Archean gas abundances remain uncertain. Low oxygen implies weak ozone screening, but the scene should not be read as one composition shared by all Archean times. [doi:10.1126/science.11536547](https://doi.org/10.1126/science.11536547). [@Kasting1993]
 

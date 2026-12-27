@@ -99,7 +99,7 @@ jobs:
           fmtutil-sys --byfmt xelatex
 
       - name: Check two-volume release contract
-        run: python3 scripts/test_release_translations.py
+        run: python3 scripts/test_release_translations.py && python3 scripts/test_chapter_problems.py
 
       - name: Check interactive models against saved results
         run: node --test scripts/test_interactive.cjs

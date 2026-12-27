@@ -112,10 +112,6 @@ def main():
         for appendix, letter in zip(appendices, string.ascii_lowercase):
             text = text.replace('../appendices/' + Path(appendix).name, f'#sec-appendix-{letter}-ru')
         source.write_text(text, encoding='utf-8')
-    # Keep the last Chapter 7 takeaway on its page instead of two orphaned lines.
-    seventh_chapter = stage / chapters[6]
-    seventh_chapter.write_text(seventh_chapter.read_text(encoding='utf-8').replace(
-        '## Главное\n', '```{=latex}\n\\vspace{-\\baselineskip}\n```\n\n## Главное\n\n```{=latex}\n\\enlargethispage{2\\baselineskip}\n\\vspace{-\\baselineskip}\n```\n', 1), encoding='utf-8')
     eighth_chapter = stage / chapters[7]
     shutil.copyfile(russian / 'index.md', stage / 'index.md')
     config = {
@@ -173,10 +169,6 @@ def main():
                 text = re.sub(r'(?<!!)\[([^\]]+)\]\(([^)]+)\)', book_link, text)
             if fmt == 'pdf':
                 text = text.replace('../../../courses/', 'courses/')
-            if fmt == 'pdf' and path.name == '10-the-water-planet.md':
-                # Keep the final takeaway together instead of a four-line final page.
-                text = text.replace('## Главное\n',
-                                    '## Главное\n\n```{=latex}\n\\enlargethispage{4\\baselineskip}\n```\n', 1)
             if fmt == 'pdf' and path.name == 'epilogue.md':
                 # Keep each definition and the two-item summary intact.
                 for pattern in (r'^\*\*Жизнь[^\n]+$', r'^1\. \*\*Генетическая информация[^\n]+\n2\. [^\n]+$'):

@@ -162,15 +162,32 @@ What got lost on the way from wet sand to a drawing and a row of tubes? Three th
 
 ## Takeaway
 
-Five things we found on the way down from the light.
+Four things we found on the way down from the light.
 
-1. Green and purple sulfur bacteria can live on different light at the same depth.
-2. In our mat both need sulfide. Who gets the hydrogen below helps decide how much sulfide comes back up.
-3. The same sulfur can go round many times. Each turn takes fresh light.
-4. Microbes can leave the carbon of their cells and a crust over a grain of sand. To read either trace we need the history of the rock.
-5. Near saturation, doubling the free substrate concentration changes the rate very little. To find out how much reaches a neighbor, measure what crosses the layer.
+1. In our mat green and purple sulfur bacteria both need sulfide. Who gets the hydrogen below helps decide how much sulfide comes back up.
+2. The same sulfur can go round many times. Each turn takes fresh light.
+3. Microbes can leave the carbon of their cells and a crust over a grain of sand. To read either trace we need the history of the rock.
+4. Near saturation, doubling the free substrate concentration changes the rate very little. To find out how much reaches a neighbor, measure what crosses the layer.
 
 Look back at the first arrow, the one with light over it. Both our sulfur bacteria have to wait for sulfide to come up from below. What if a cell could take electrons straight from the water?
+
+## Check the numbers {#book-problem-04 .unnumbered}
+
+You lower a light sensor into a mat of microbes at Great Sippewissett. Only 1% of the light that fell on the surface remains. How much farther would you go to reach 0.1%?
+
+Cover the last column and predict the depths in millimeters (mm). Suppose the light falls tenfold over the same distance at every depth. That distance can vary with wavelength, given in nanometers (nm). Now uncover the column. At which wavelength would you miss by the most, and in which direction?
+
+| Wavelength (nm) | Depth at 1% (mm) | Depth at 0.1% (mm) |
+|---:|---:|---:|
+| 500 | 1.3 | 2.2 |
+| 700 | 2.8 | 4.8 |
+| 800 | 3.6 | 5.2 |
+| 900 | 4.2 | 5.5 |
+| 1000 | 5.0 | 5.9 |
+
+Approximate depths measured by [Pierson et al. 1990, Table 1](https://doi.org/10.1128/aem.56.8.2327-2340.1990).[^spectral_niche]
+
+[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch4_mat_light.csv) · [Modeling (PDF), answer to Chapter 4](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-04)
 
 [^spectral_niche]: Beverly K. Pierson, Vicki M. Sands, and Judith L. Frederick, "Spectral Irradiance and Distribution of Pigments in a Highly Layered Marine Microbial Mat," *Applied and Environmental Microbiology* 56 (1990): 2327--2340, [DOI:10.1128/aem.56.8.2327-2340.1990](https://doi.org/10.1128/aem.56.8.2327-2340.1990). See Table 1 for depths, p. 2339 for the layers and their absorption bands, and Figure 9 for the peak at 748 nm. [@Pierson1990]
 

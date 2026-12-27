@@ -160,10 +160,26 @@ To watch neighbors feed each other, we have to visit a community that is still a
 - RNA can carry a text and also do chemistry. It may have been the first molecule to copy itself.
 - To copy itself, an RNA has to make its negative and then itself from the negative. One ribozyme, 45 letters long, has done both, in separate experiments and with help.
 - Ice, seafloor springs and drying pools each solve a part of the problem. No experiment has gone all the way from rock and water to RNA.
-- Every link in RNA is a phosphate, and calcium takes phosphate out of water. In a lake rich in carbonate it can build up.
 - Many enzymes hold metals where the chemistry happens. The same iron-sulfur cube is found in proteins and in minerals, perhaps a trace of where the chemistry began.
 - LUCA is the last ancestor shared by all living cells, not the first life. Its estimated age is about 4.2 billion years, and it was probably not alone.
 - Matter can go round many times between cells that feed each other. Energy cannot.
+
+## Check the numbers {#book-problem-03 .unnumbered}
+
+Four bottles came back from different parts of Last Chance Lake on 13 September 2022. Could all four samples have started with the same composition and lost different amounts of water to the sun?
+
+Suppose only water escapes and everything dissolved stays in solution. The table gives grams (g) of dissolved solids and millimoles (mmol) of phosphate per liter (L). Compare the amount of phosphate per gram of solids. By what factor do the two most extreme values differ?
+
+| Sample | Dissolved solids (g/L) | Phosphate (mmol/L) |
+|:---|---:|---:|
+| C030 | 364 | 19.82 |
+| C032 | 371.3 | 28.52 |
+| C034 | 358 | 37.19 |
+| C035 | 462.3 | 35.95 |
+
+Measurements by [Haas et al. 2024](https://doi.org/10.1038/s43247-023-01192-8) ([data](https://doi.org/10.6084/m9.figshare.23907951)).[^haas2024]
+
+[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch3_lake_phosphate.csv) · [Modeling (PDF), answer to Chapter 3](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-03)
 
 [^ch03-cech-lecture]: Thomas R. Cech, "Self-Splicing and Enzymatic Activity of an Intervening Sequence RNA from Tetrahymena," [Nobel Lecture](https://www.nobelprize.org/uploads/2018/06/cech-lecture.pdf), December 8, 1989. He tells how the search for the protein went. [@CechLecture1989]
 

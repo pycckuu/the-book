@@ -114,13 +114,28 @@ The brave traveler descended into the dark and found a way to live there. The eq
 
 ## Takeaway
 
-What did one fracture teach us about living without sunlight? Five things, in the order we met them.
+What did one fracture teach us about living without sunlight? Four things, in the order we met them.
 
 1. **Who was there.** The DNA suggests that one species made up over 99.9 percent of the microbes caught on the filter. Of those that clung to the rock or slipped through we know little.
 2. **What they could live on.** Hydrogen and sulfate, which the rock and the water could supply. Other dark places still live on food made in daylight.
 3. **How long it might take to replace the population.** 45 to 300 years, if it grew as efficiently as a laboratory relative. This is an average for the population. It does not tell us the age of any cell.
-4. **What staying alive costs.** At the laboratory price the reaction could keep only 200 to 1,600 of the 40 million cells in a liter. Before we use such a price underground, we have to measure it there.
-5. **Who stays.** A reaction with energy to spare is not enough. New cells must also replace the lost ones.
+4. **Who stays.** A reaction with energy to spare is not enough. New cells must also replace the lost ones.
+
+## Check the numbers {#book-problem-09 .unnumbered}
+
+Imagine the cells in a liter of Mponeng water taking turns. All the energy from sulfate reduction goes to maintenance. A cell on duty costs as much as in the laboratory. A resting cell costs nothing.
+
+Sharing equally, how many seconds a day could each cell afford at each end of the range? If resting does cost energy, what percentage of the laboratory rate would use up the entire budget even if every cell rested all day?
+
+| Per liter | Cells |
+|:---|---:|
+| Counted, approximately | 40 000 000 |
+| Supported continuously, low estimate | 200 |
+| Supported continuously, high estimate | 1600 |
+
+Counts and estimates from [Lin et al. 2006, p. 482](https://doi.org/10.1126/science.1127376) using [culture data](https://doi.org/10.1007/BF00402310).[^turnover9]
+
+[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch9_drops.csv) · [Modeling (PDF), answer to Chapter 9](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-09)
 
 [^lin2006]: Li-Hung Lin et al., "Long-Term Sustainability of a High-Energy, Low-Diversity Crustal Biome," *Science* 314 (2006): 479 to 482, [doi:10.1126/science.1127376](https://doi.org/10.1126/science.1127376). Table 1 identifies the 2002 water samples; p. 481 and Table 2 cover community composition, fluid-age interpretations, and reaction energetics; p. 482 gives mineral-source interpretations and the conditional 45-to-300-year turnover estimate. The isotopes of light hydrocarbons fit a geological origin. Lin's proposed supply of hydrogen and sulfate could support life without a contribution from photosynthesis. How much of the remaining organic matter was also of geological origin is unclear. [@Lin2006]
 

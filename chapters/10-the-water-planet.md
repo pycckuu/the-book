@@ -88,17 +88,33 @@ How long can the mud keep supplying phosphorus? We need to know how much it hold
 
 ## Takeaway
 
-Five questions to ask before promising clean water.
+Four questions to ask before promising clean water.
 
 1. Where did the water go? A well can miss the plume.
 2. How long did we collect it? Half the dose can still be on its way.
 3. What did the pollutant become? Look for the products.
-4. What crosses our boundary? Draw it around the mud as well and try again.
-5. What can the microbes still do when the pollutant returns?
+4. What can the microbes still do when the pollutant returns?
 
 Imagine two bottles on the last day without toluene. One holds water from our column, the other from clean, sterile sand. Neither contains detectable toluene. Which column would you want tomorrow?
 
 We began this book with a bacterium in the dark and asked what it costs a cell to stay alive. Now we have a reason to want the answer by morning.
+
+## Check the numbers {#book-problem-10 .unnumbered}
+
+At Stordalen Mire the chambers measure gases. Water can carry carbon past them. How much more carbon would water have to carry away from the sedge fen than from the moss bog for the two sites to gain the same amount? Count what leaves in water minus what arrives in water.
+
+Both columns give grams of carbon per square meter per year, in carbon dioxide (CO$_2$) and methane (CH$_4$). Positive means a loss to air. The table gives means and standard deviations for 2012 to 2018. Measurements on the same day in other years filled the gaps.
+
+How would the answer change if only the fen’s CO$_2$ uptake weakened by one standard deviation?
+
+| Site | CO$_2$ | CH$_4$ |
+|:---|---:|---:|
+| Moss bog | $-53.3 \pm 15.8$ | $+3.9 \pm 1.3$ |
+| Sedge fen | $-110.4 \pm 44.5$ | $+19.2 \pm 3.7$ |
+
+[Holmes et al. 2022](https://doi.org/10.1029/2021GB007113) ([data](https://emerge-db.asc.ohio-state.edu/datasources/0138_DailyFlux_20122018)).[^mire10]
+
+[CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch10_stordalen.csv) · [Modeling (PDF), answer to Chapter 10](https://pycckuu.github.io/the-book/modeling-en.pdf#nameddest=book-answer-10)
 
 [^mellage2015]: Adrian Mellage, Dominik Eckert, Michael Grösbacher, Ayse Z. Inan, Olaf A. Cirpka, and Christian Griebler, "Dynamics of Suspended and Attached Aerobic Toluene Degraders in Small-Scale Flow-through Sediment Systems under Growth and Starvation Conditions," *Environmental Science & Technology* 49 (2015): 7161-7169, [doi:10.1021/es5058538](https://doi.org/10.1021/es5058538). The recovery time, the cell counts and the model are described in Dominik Eckert, *In-Situ Biodegradation of Organic Groundwater Contaminants* (dissertation, University of Tübingen, 2015), pp. 105-106 and 119-120, [open copy](https://publikationen.uni-tuebingen.de/xmlui/handle/10900/59851). The rates at which cells go dormant and wake were fitted to this same experiment. [@Mellage2015; @Eckert2015]
 
