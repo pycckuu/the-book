@@ -14,6 +14,8 @@ def downloads(repo):
         yield repo / f'courses/tables/{stem}.xlsx'
     for name in ('summary.csv', 'outlet-and-cells.csv'):
         yield repo / 'courses/modeling-guide/feed-pause' / name
+    for name in ('water.csv', 'cells.csv', 'record.csv'):
+        yield repo / 'courses/final-assignment' / name
 
 
 def check_downloads(repo, output):

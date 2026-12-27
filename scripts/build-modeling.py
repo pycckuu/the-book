@@ -70,18 +70,22 @@ def prepare(repo, stage, lang, focus=None):
             packets.append(base + 'task' + suffix)
             answers.append(base + 'solutions' + suffix)
     if not focus:
-        packets.append(f'courses/modeling-guide/feed-pause/reading-{lang}.md')
+        final = 'courses/final-assignment/'
+        packets.append(f'{final}assignment-{lang}.md')
         answers.append(f'courses/modeling-guide/modeling-guide-{lang}.md')
+        answers.append(f'{final}answer-{lang}.md')
         answers.append(f'courses/chapter-problems/answers-{lang}.md')
         for image in (repo / 'courses/modeling-guide/figures' / lang).glob('*.png'):
             copy(image.relative_to(repo))
         tables.extend('courses/modeling-guide/feed-pause/' + name
                       for name in ('summary.csv', 'outlet-and-cells.csv'))
+        tables.extend(final + name for name in ('water.csv', 'cells.csv', 'record.csv'))
     start = f'courses/start-{lang}.md'
     teacher = f'courses/teacher-{lang}.md'
     sections = [('Задания' if ru else 'Exercises', packets),
                 ('Решения' if ru else 'Worked answers', answers),
-                ('Преподавателю' if ru else 'Teaching notes', [teacher])]
+                ('Преподавателю' if ru else 'Teaching notes',
+                 [teacher] + ([] if focus else [f'{final}rubric-{lang}.md']))]
     readings = [p for _, paths in sections for p in paths]
     for name in readings + tables:
         copy(name)

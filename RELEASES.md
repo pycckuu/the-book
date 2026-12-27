@@ -5,9 +5,9 @@ Each release contains two volumes per language, each in PDF and EPUB:
 | Volume | English basename | Russian basename | Contents |
 | --- | --- | --- | --- |
 | Book | `the-invisible-architects` | `the-invisible-architects-ru` | Chapters 1-10, Epilogue, Appendices A-E |
-| Modeling | `modeling-en` | `modeling-ru` | Four modules, optional station and feed comparisons, worked answers, graph examples and teaching notes |
+| Modeling | `modeling-en` | `modeling-ru` | Four modules, an optional station comparison, a final assignment, worked answers, graph examples and teaching notes |
 
-The eight documents and their SHA256 values appear in `translation-assets.json`. The [four spreadsheets](courses/tables/) and the [feed comparison tables](courses/modeling-guide/feed-pause/) are site resources. For offline work use these folders from the matching release source archive. The models, full data, curricula, verification records and pilot plans remain in the repository. Local module and guide builds are previews.
+The eight documents and their SHA256 values appear in `translation-assets.json`. The [four spreadsheets](courses/tables/) and the tables of the [final assignment](courses/final-assignment/) and of [its model](courses/modeling-guide/feed-pause/) are site resources. For offline work use these folders from the matching release source archive. The models, full data, curricula, verification records and pilot plans remain in the repository. Local module and guide builds are previews.
 
 ## Build
 

@@ -227,6 +227,10 @@ class TwoVolumeRelease(unittest.TestCase):
         subprocess.run([sys.executable, '-B', str(Path(__file__).with_name('check_workbook.py'))],
                        check=True)
 
+    def test_final_assignment_handouts(self):
+        folder = Path(__file__).resolve().parents[1] / 'courses/final-assignment'
+        subprocess.run([sys.executable, '-B', str(folder / 'make_data.py'), '--check'], check=True)
+
     def test_module_previews(self):
         repo = Path(__file__).resolve().parents[1]
         for lang in ('en', 'ru'):
@@ -257,15 +261,16 @@ class TwoVolumeRelease(unittest.TestCase):
                          f'courses/advection-dispersion/{lang}/student-packet-{lang}.qmd',
                          f'courses/saturation-kinetics/{lang}/student-packet.md',
                          f'courses/energy-constraints/{lang}/student-packet.md',
-                         f'courses/modeling-guide/feed-pause/reading-{lang}.md']
+                         f'courses/final-assignment/assignment-{lang}.md']
                 keys = [f'courses/oxygen-diffusion/{lang}/instructor-packet-{lang}.md',
                         comparison + 'solutions' + suffix + '.md',
                         f'courses/advection-dispersion/{lang}/worked-answers-{lang}.qmd',
                         f'courses/saturation-kinetics/{lang}/OPEN-worked-answers.md',
                         f'courses/energy-constraints/{lang}/OPEN-worked-answers.md',
                         f'courses/modeling-guide/modeling-guide-{lang}.md',
+                        f'courses/final-assignment/answer-{lang}.md',
                         f'courses/chapter-problems/answers-{lang}.md']
-                teacher = [f'courses/teacher-{lang}.md']
+                teacher = [f'courses/teacher-{lang}.md', f'courses/final-assignment/rubric-{lang}.md']
                 chapters = config['book']['chapters']
                 self.assertEqual(chapters[0], 'index.md')
                 self.assertEqual([p['chapters'] for p in chapters[1:]], [tasks, keys, teacher])
@@ -295,10 +300,11 @@ class TwoVolumeRelease(unittest.TestCase):
                     for body in re.split(exercise, packet, flags=re.M)[2::2]:
                         links = set(re.findall(r'\]\(([^)]+)\)', body))
                         self.assertLessEqual(sum('d-math-without-pain' not in x for x in links), 3)
+                everything = '\n'.join((stage / p).read_text() for p in readings)
                 self.assertEqual(set(config['project']['resources']),
                                  {str(p.relative_to(repo)) for p in release.downloads(repo)})
                 for file in config['project']['resources']:
-                    self.assertIn(modeling.SITE + file, student)
+                    self.assertIn(modeling.SITE + file, everything if 'feed-pause' in file else student)
                     self.assertEqual((stage / file).read_bytes(), (repo / file).read_bytes())
                 for name in readings:
                     self.assertTrue((stage / name).is_file(), name)
@@ -311,9 +317,21 @@ class TwoVolumeRelease(unittest.TestCase):
                 anchors = re.findall(r'\{#([\w-]+)', combined)
                 self.assertEqual(len(notes), len(set(notes)), 'ambiguous note definitions')
                 self.assertEqual(len(anchors), len(set(anchors)), 'ambiguous explicit destinations')
-                guide = stage / keys[-2]
+                guide = stage / keys[-3]
                 figures = re.findall(r'^!\[.*\]\(([^)]+\.png)\)', guide.read_text(), re.M)
-                self.assertEqual(len(figures), 6)
+                self.assertEqual(len(figures), 5)
+                task, answer = [(stage / p).read_text() for p in (tasks[-1], keys[-2])]
+                self.assertEqual(answer.count(f'](../modeling-guide/figures/{lang}/feed-pause.png)'), 1)
+                figures.append(f'../modeling-guide/figures/{lang}/feed-pause.png')
+                # The handout must not reveal the result. Its three tables open in this order.
+                for spoiler in ('91.95', '104.8', '13.88', '30-70%', '30 to 70%', '/summary.csv', 'feed_pause_model'):
+                    self.assertNotIn(spoiler, task)
+                self.assertLess(task.index('water.csv'), task.index('cells.csv'))
+                self.assertLess(task.index('cells.csv'), task.index('record.csv'))
+                self.assertEqual(sum(map(int, re.findall(r'^\d\. \*\*.*?(\d+)\.\*\*',
+                                                         (stage / teacher[-1]).read_text(), re.M))), 100)
+                chapter = repo / ('translations/ru' if lang == 'ru' else '') / 'chapters/10-the-water-planet.md'
+                self.assertIn(modeling.SOURCE + 'blob/main/' + tasks[-1], chapter.read_text())
                 for image in figures:
                     self.assertTrue((guide.parent / image).is_file(), image)
                 self.assertFalse(any(stage.rglob('*pilot-protocol*')))

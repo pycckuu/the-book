@@ -1,5 +1,5 @@
 """
-Model behind "Microbes that grow, starve and wait" in the modeling guide.
+Model for "The first bottle", introduced under "Water and grains" in the modeling guide.
 
 A 1.6 cm sediment column receives toluene and oxygen for 3 days, no toluene for 130 days, then
 toluene again. The setup and constants follow the experiment analysed by Eckert (2015),
@@ -30,13 +30,13 @@ P = dict(
     v=180.0,                # cm/d, seepage velocity of experiment 2 (Table 7.2)
     alpha=0.04,             # cm, dispersivity of about one grain (our choice)
     tol_in=6.45,            # mg/L, 70 umol/L toluene (Table 7.2)
-    ox_in=8.0,              # mg/L (Figure 7.8)
+    ox_in=8.0,              # mg/L, assumed constant inlet (compare Fig. 7.8, p. 120)
     mu=4.5, K=0.1, Kox=0.3, # 1/d, mg/L, mg/L (Table 7.3, experiment 2)
     fox=1.4,                # mg oxygen per mg toluene (same)
     Y=8.8e8,                # cells/mg: 4.4e8, doubled for the starvation experiment (p. 119)
     Xmax=2.0e8,             # attached cells per ml of sediment (Table 7.3, experiment 2)
     katt=50.0,              # 1/d, attachment (same)
-    X_in=2.5e5,             # cells/ml arriving with the water (rounded from p. 119 and Figure 7.8)
+    X_in=2.5e5,             # cells/ml, assumed inflow (compare washout near 2e5, p. 119)
     X0=8e6,                 # cells/ml of sediment on day 0 (read from Figure 7.8)
     decay=0.0, sleep=0.0, wake=0.0,      # 1/d
     threshold=1e-3,         # mg/L toluene below which cells switch off (p. 119)
@@ -45,7 +45,7 @@ P = dict(
 CASES = {
     "fixed": dict(mu=0.0, X0=2.0e8, X_in=0.0, q_mu=4.5),   # a rate that never changes
     "decay 0.5": dict(decay=0.5),        # fitted to another experiment's outlet (Table 5.3, model 2)
-    "decay 0.04": dict(decay=0.04),      # estimated from its final cell counts (pp. 86-87)
+    "decay 0.04": dict(decay=0.04),      # assumes equal starting counts at both fringes (pp. 86-87)
     "decay 0.01": dict(decay=0.01),      # slower loss, for comparison
     "dormant": dict(sleep=2.0, wake=2.0),                  # fitted to this experiment (p. 119)
 }
