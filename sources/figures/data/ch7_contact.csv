@@ -1,0 +1,6 @@
+# Source: Imachi et al. 2020 https://doi.org/10.1038/s41586-019-1916-6 Fig. 3 and accompanying text. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+# Original illustration. Top only: mean body diameter and lower printed protrusion width. Branch paths, lengths, blebs and internal textures illustrative.
+# Unscaled alternatives: Imachi et al. Fig. 5 (E3 model, see discussion) and Martin et al. 2017 https://doi.org/10.1128/MMBR.00008-17 discussion of Fig. 7 (ASM). No images reused.
+feature,drawn_nm,low_nm,high_nm,locator
+body,550,300,750,Fig. 3a and b text
+protrusion,80,80,100,Fig. 3g to i text

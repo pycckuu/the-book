@@ -1,0 +1,8 @@
+# Source: Coale et al. 2024 https://doi.org/10.1126/science.adk1075 p. 218 Fig. 1A-C, especially the text of the legend for B and C. Science, AAAS standard journal terms. Facts only.
+# Linked data: https://doi.org/10.5061/dryad.2z34tmptf (CC0 https://creativecommons.org/publicdomain/zero/1.0/). Counts from the paper, no processing of raw volumes.
+# Selected states in the dark cycle of cultured FR-21. One nucleus per cell at the three stages selected. Nuclear fission and cleavage intervene between rows 2 and 3.
+# Original schematic projections. Only counts and relative order encode data. No areas, colours, separations or elapsed times measured.
+stage,cells,nitroplasts_per_cell,nuclei_per_cell
+onset,1,1,1
+after UCYN-A fission before nuclear fission,1,2,1
+daughters,2,1,1

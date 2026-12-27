@@ -1,0 +1,9 @@
+# Sources: separate HeLa experiments. Printed pH values only. Original drawing, enlarged organelles, no physical size scale.
+# Shi et al. 2020 CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+# Yong et al. 2022 CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/
+# Llopis et al. 1998 PNAS, copyright retained. Only individual numerical facts used, no adaptation of any image.
+id,pH,measurement,source,locator,link
+lysosome,5.06,untreated CSMPP,Shi et al. 2020,Results text for Fig. 6a,https://doi.org/10.1039/c9sc06226b
+cytosol,7.11,nanowire 7.11 ± 0.05 n=15,Yong et al. 2022,text for Fig. 3b,https://doi.org/10.1021/acs.nanolett.2c02185
+matrix,7.98,resting EYFP-mito 7.98 ± 0.07 n=17,Llopis et al. 1998,p. 6805 Fig. 3 discussion,https://doi.org/10.1073/pnas.95.12.6803
+golgi,6.58,resting GT-EYFP medial and trans mean n=30 range 6.4 to 6.81,Llopis et al. 1998,p. 6805 Golgi results,https://doi.org/10.1073/pnas.95.12.6803
