@@ -1,0 +1,12 @@
+# Source: original descriptions and printed dimensions below. No values digitised from images.
+# Copyright remains with the respective publishers or authors. Facts only, no reproduced art or data files.
+# The selected dimension calibrates one view, not a population average unless explicitly indicated.
+# Horizontal spans in the four scenes exclude projecting appendages. Window spans are diameters.
+# No dimensional inference from the spread nymphal bacteriocyte or the lichen section.
+view,taxon,dimension,value,unit,bar,reference,locator,url
+clam,Calyptogena magnifica,approximate specimen length,15,cm,5,Zal2000,p. 415 Haemolymph and Serum collection,https://www.vliz.be/imisdocs/publications/289155.pdf#page=3
+psyllid,Pachypsylla venusta,lower endpoint of adult length to folded wing tips (5.0 to 6.0),5.0,mm,1,Hall2024,p. 1 Description,https://edis.ifas.ufl.edu/publication/IN214/pdf
+lichen,Lobaria pulmonaria,mean thallus length in stage v2b,12.15,cm,2,Ignatenko2020,p. 120 Table 3,https://doi.org/10.1134/S1062360420020046
+slug,Elysia chlorotica,large live animal in the figure legend,6,cm,1,Rumpho2000,pp. 29 to 31 Fig. 1A,https://doi.org/10.1104/pp.123.1.29
+bacterium,Candidatus Ruthia magnifica,lower endpoint of mean cross section diameter (0.6 to 0.7),0.6,µm,2,FialaMedioni1987,p. 65,https://dalspace.library.dal.ca/server/api/core/bitstreams/071efe17-9a57-45cb-8888-b31ad70ad9ab/content#page=3
+plastid,Vaucheria plastids in Elysia chlorotica,mean chloroplast diameter in cell EI,5.4,µm,5,Graves1979,p. 418,https://www.vliz.be/imisdocs/publications/358385.pdf#page=5

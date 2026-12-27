@@ -1,0 +1,15 @@
+# Sources: Scholten & Conrad (2000), Table 1, reactions 1 and 2, https://doi.org/10.1128/AEM.66.7.2934-2942.2000 (copyright ASM). CO2(g), CH4(g), H2(g), liquid water at unit activity. Table already adjusted for pH and temperature.
+# Fixed gas pressures and acetate/propionate settings only: Westerholm, Calusinska & Dolfing (2022), Fig. 5 caption https://doi.org/10.1093/femsre/fuab057 (CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/). Do not use their temperatures, pH or dissolved gas axis.
+# Combination is a reference calculation, not any one measured culture. Ideal gases. Equal activity coefficients of both anions cancel. Thauer et al. (1977), standard pressure convention, https://doi.org/10.1128/br.41.1.100-180.1977 (ASM).
+# R and unit conversions from scipy.constants (SI). https://physics.nist.gov/cuu/Constants/Table/allascii.txt and https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors
+# Independent calculation from individual parameters. No curve digitization, artwork or tables reused.
+id,value,unit,source
+temperature,37,degC,Scholten and Conrad Table 1
+pH,6.9,1,Scholten and Conrad Table 1
+dg_prop,68.4,kJ/mol propionate,Scholten and Conrad Table 1 row 1
+dg_methane,-125.9,kJ/mol methane,Scholten and Conrad Table 1 row 2
+acetate,10,mM,Westerholm et al. Fig. 5
+propionate,10,mM,Westerholm et al. Fig. 5
+carbon_dioxide,1,atm,Westerholm et al. Fig. 5
+methane,1,atm,Westerholm et al. Fig. 5
+p0,1,atm,Thauer et al. standard state
