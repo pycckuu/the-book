@@ -49,7 +49,8 @@ def prepare(repo, stage, lang, focus=None):
     ru = lang == 'ru'
     references = 'translations/ru/references.md' if ru else 'references.md'
     filters = ['translations/ru/chapter-callouts.lua', 'filters/companion-links.lua',
-               'filters/modeling-layout.lua', 'filters/notes.lua', 'filters/delayed-footnotes.lua']
+               'filters/modeling-layout.lua', 'filters/notes.lua', 'filters/delayed-footnotes.lua',
+               'filters/figure-alt.lua']
     for name in ['sources/bibliograph.bib', references] + filters:
         copy(name)
     packets, answers, tables = [], [], []
@@ -134,7 +135,9 @@ def prepare(repo, stage, lang, focus=None):
         'pdf': {'documentclass': 'scrbook', 'pdf-engine': 'xelatex', 'mainfont': 'PT Serif',
                 'sansfont': 'PT Sans', 'toc': True, 'toc-depth': 1, 'classoption': ['oneside', 'open=any', 'numbers=noenddot'], 'fontsize': '11pt', 'papersize': 'b5',
                 'geometry': ['left=18mm', 'right=18mm', 'top=23mm', 'bottom=23mm'],
-                'include-in-header': {'text': r'\makeatletter\renewcommand{\@pnumwidth}{2.8em}\renewcommand{\@tocrmarg}{3.4em}\makeatother\sloppy\interfootnotelinepenalty=10000\def\UrlBreaks{\do\/\do\-\do\_\do\.}'
+                # Links to files and answers must show, on screen and in print.
+                'colorlinks': True, 'urlcolor': 'worklink', 'linkcolor': 'worklink', 'toccolor': 'black',
+                'include-in-header': {'text': r'\definecolor{worklink}{HTML}{1D5C8A}\makeatletter\renewcommand{\@pnumwidth}{2.8em}\renewcommand{\@tocrmarg}{3.4em}\makeatother\sloppy\interfootnotelinepenalty=10000\def\UrlBreaks{\do\/\do\-\do\_\do\.}'
                     + '\n' + r'\renewcommand{\chaptermark}[1]{\markboth{' + title + '}{' + title
                     + r'}}\renewcommand{\sectionmark}[1]{}'}}}}
     (stage / '_quarto.yml').write_text(json.dumps(config, ensure_ascii=False, indent=2) + '\n')

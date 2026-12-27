@@ -25,19 +25,35 @@ function Link(link)
   return pandoc.Span(content)
 end
 
--- In print, a chapter problem keeps its table, source and answer link on one page.
+-- In print, a chapter problem starts a new page unless all of it fits on this one.
+-- The estimate counts lines of text up to the next heading.
+local function need(lines)
+  return pandoc.RawBlock('latex', '\\par\\ifdim\\dimexpr\\pagegoal-\\pagetotal\\relax<' ..
+    lines .. '\\baselineskip\\newpage\\fi')
+end
+
+local function lines_from(blocks, first)
+  local lines = 4  -- heading and the note that names the source
+  for i = first + 1, #blocks do
+    local block = blocks[i]
+    if block.t == 'Header' then break end
+    if block.t == 'Table' then
+      lines = lines + 4
+      for _, body in ipairs(block.bodies) do lines = lines + #body.body end
+    elseif block.t == 'Para' then
+      lines = lines + 0.5 + math.ceil(pandoc.text.len(pandoc.utils.stringify(block)) / 60)
+    end
+  end
+  return lines
+end
+
 function Pandoc(doc)
   if not FORMAT:match('latex') then return nil end
-  local problem = false
   return doc:walk({traverse = 'topdown', Blocks = function(blocks)
     local result = pandoc.List()
-    for _, block in ipairs(blocks) do
-      if block.t == 'Header' then problem = block.identifier:match('^book%-problem%-') ~= nil end
-      if problem and block.t == 'Table' then
-        local rows = 7
-        for _, body in ipairs(block.bodies) do rows = rows + #body.body end
-        result:insert(pandoc.RawBlock('latex', '\\par\\ifdim\\dimexpr\\pagegoal-\\pagetotal\\relax<' ..
-          rows .. '\\baselineskip\\newpage\\fi'))
+    for i, block in ipairs(blocks) do
+      if block.t == 'Header' and block.identifier:match('^book%-problem%-') then
+        result:insert(need(lines_from(blocks, i)))
       end
       result:insert(block)
     end

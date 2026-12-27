@@ -15,6 +15,12 @@ PART_TITLES = '\n' + (r'\KOMAoptions{numbers=noenddot}\RedeclareSectionCommand[t
                       r'\renewcommand*{\partformat}{}\renewcommand*{\addparttocentry}[2]{\addtocentrydefault{part}{}{#2}}')
 
 
+# The page of the English book, and figures that share pages with text.
+PAGE = {'papersize': 'b5', 'geometry': ['left=26mm', 'right=26mm', 'top=22mm', 'bottom=24mm']}
+FLOATS = (r'\renewcommand{\topfraction}{0.9}\renewcommand{\bottomfraction}{0.8}'
+          r'\renewcommand{\textfraction}{0.08}\renewcommand{\floatpagefraction}{0.85}')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--to', choices=['html', 'pdf', 'epub', 'all'], default='all')
@@ -62,7 +68,7 @@ def main():
     references = ['translations/ru/references.md']
     files = chapters + epilogue + appendices + references + resources + images + ['sources/bibliograph.bib',
              'translations/ru/chapter-callouts.lua', 'filters/companion-links.lua', 'filters/notes.lua',
-             'filters/delayed-footnotes.lua', 'courses/README.md']
+             'filters/delayed-footnotes.lua', 'filters/figure-alt.lua', 'courses/README.md']
     for name in files:
         target = stage / name
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -120,14 +126,14 @@ def main():
                  'author': 'Igor Markelov', 'output-file': 'the-invisible-architects-ru',
                  'chapters': ['index.md'] + chapters + epilogue + appendices + references},
         'filters': ['translations/ru/chapter-callouts.lua', 'filters/companion-links.lua', 'filters/notes.lua',
-                    'filters/delayed-footnotes.lua'],
+                    'filters/delayed-footnotes.lua', 'filters/figure-alt.lua'],
         'execute': {'enabled': False},
         'bibliography': 'sources/bibliograph.bib',
         'lang': 'ru', 'format': {
             'html': {'toc': True}, 'epub': {'toc': True},
-            'pdf': {'documentclass': 'scrbook', 'pdf-engine': 'xelatex',
+            'pdf': {'documentclass': 'scrbook', 'pdf-engine': 'xelatex', **PAGE,
                     'mainfont': 'PT Serif', 'sansfont': 'PT Sans', 'toc': True, 'toc-depth': 2,
-                    'include-in-header': {'text': r'\interfootnotelinepenalty=10000'}}}}
+                    'include-in-header': {'text': r'\interfootnotelinepenalty=5000'}}}}
     # The title page is in Russian throughout.
     config['book'].update({'subtitle': 'Как микробы построили мир', 'author': 'Игорь Маркелов'})
     # Group the chapters into the four parts named in the preface and the Epilogue.
@@ -137,7 +143,7 @@ def main():
     config['book']['chapters'] = (['index.md'] + [{'part': title, 'chapters': files} for title, files in parts]
                                   + [name for name in listed if name not in ['index.md'] + story])
     # The part titles carry their own numbers.
-    config['format']['pdf']['include-in-header']['text'] += PART_TITLES
+    config['format']['pdf']['include-in-header']['text'] += FLOATS + PART_TITLES
     (stage / '_quarto.yml').write_text(json.dumps(config, ensure_ascii=False, indent=2) + '\n')
     (output / 'inputs.json').write_text(json.dumps({
         str(p.relative_to(stage)): hashlib.sha256(p.read_bytes()).hexdigest()

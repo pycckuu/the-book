@@ -41,3 +41,18 @@ function Math(math)
     end
   end
 end
+
+-- A bold label such as "O2-Q01" stays on the page of the equation it names.
+function Blocks(blocks)
+  if not FORMAT:match('latex') then return nil end
+  local result = pandoc.List()
+  for i, block in ipairs(blocks) do
+    result:insert(block)
+    local next_block = blocks[i + 1]
+    if block.t == 'Para' and #block.content == 1 and block.content[1].t == 'Strong'
+      and next_block and next_block.t == 'Para' and next_block.content[1].t == 'Math' then
+      result:insert(pandoc.RawBlock('latex', '\\nopagebreak'))
+    end
+  end
+  return result
+end
