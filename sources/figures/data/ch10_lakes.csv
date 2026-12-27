@@ -1,0 +1,8 @@
+# Source: S. A. Bocaniov, D. Scavia and P. Van Cappellen (2023), https://doi.org/10.1016/j.ecoinf.2023.102131 Table 8, p. 12, LES column (not LE), and abstract. Mean annual total phosphorus, water years 2003 to 2016.
+# Data and abstract: S. Bocaniov (2023), https://doi.org/10.20383/102.0695 CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+# Article CC BY-NC-ND 4.0 https://creativecommons.org/licenses/by-nc-nd/4.0/ . Values only. No adaptation of artwork. Basin shapes and both local sections are original schematics.
+# W# includes groundwater and subtracts consumptive use. L is inferred for the water budget. Its possible sources include the shore. No apportionment to processes or budget for water plus sediment is implied.
+term,table_row,tonnes_P_per_year
+external,W# + A + IB,11703
+in_lake,L,3783
+combined,W# + A + IB + L,15486

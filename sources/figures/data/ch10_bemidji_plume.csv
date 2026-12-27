@@ -1,0 +1,15 @@
+# Source: Jaeschke, J. B., Cozzarelli, I. M., Berg, A. M., Trost, J. J., Polite, B. F., Mumford, A. C., Kirr, D. A., & Baesman, S. M. (2024), "Inorganic and organic chemical composition of groundwater collected from monitoring wells located at the National Crude Oil Spill Fate and Natural Attenuation Research Site, Bemidji, Minnesota, USA 2009-2023", U.S. Geological Survey data release, https://doi.org/10.5066/P13XWSBM
+# Licence: U.S. Government Public Domain (USGS data release).
+# Selection: All North Oil Pool (NOP) transect wells with assigned centerline distance (Dist_421, m downgradient from well 421 near the center of the North Oil Pool) sampled during the August 2021 campaign (16-19 Aug 2021), primary PUMPED samples only (excluding field QA duplicates PUMPED.DUP). Fe and Mn converted from ug/L to mg/L (1 mg/L = 1000 ug/L); CH4 reported in ppm (mg/L). Qualifier LT = below reporting limit (plotted at reporting limit as open marker); M = presence verified not quantified; n = below reporting level / estimated.
+well,dist_m,well_depth_ft,date,group,benzene_ug_L,benzene_ug_L_qual,ch4_mg_L,ch4_mg_L_qual,fe_mg_L,fe_mg_L_qual,mn_mg_L,mn_mg_L_qual,so4_mg_L,so4_mg_L_qual,o2_mg_L,o2_mg_L_qual
+310E,-200.13,37.62,2021-08-17,NOP Upgradient,0.1,LT,0.018,n,0.00405,,0.002,LT,4.95,,8.37,
+533B,34.87,37.05,2021-08-19,NOP Downgradient,1160.0,,7.05,,7.96,,0.72,,0.2,LT,0.0,
+533E,38.5,33.43,2021-08-19,NOP Downgradient,2130.0,,13.8,,29.6,,0.39,,0.2,LT,0.0,
+532B,45.42,36.53,2021-08-18,NOP Downgradient,1950.0,,10.7,,28.6,,0.54,,0.2,LT,0.0,
+531C,66.63,36.7,2021-08-17,NOP Downgradient,199.0,,3.88,,20.3,,0.44,,0.26,,0.0,
+531A,67.46,35.27,2021-08-19,NOP Downgradient,752.0,,4.05,,28.7,,0.26,,0.2,LT,0.04,M
+530B,91.26,38.91,2021-08-18,NOP Downgradient,718.0,,4.6,,22.9,,0.59,,0.2,LT,0.0,
+9315B,101.49,35.87,2021-08-18,NOP Downgradient,168.0,,1.09,,27.9,,0.38,,0.2,LT,0.0,
+801A,125.43,37.33,2021-08-17,NOP Downgradient,0.1,LT,0.136,,1.89,,1.94,,2.4,,0.13,
+515B,135.72,41.78,2021-08-17,NOP Downgradient,0.1,LT,0.189,,0.0676,,2.74,,3.63,,0.0,
+9316D,152.53,53.6,2021-08-18,NOP Downgradient,1.23,,0.19,,0.0483,,1.78,,2.85,,0.0,
