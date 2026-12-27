@@ -2,216 +2,154 @@
 title: "Cities Without Sunlight"
 ---
 
-In 2002, water collected 2.8 kilometers below South Africa carried a microbial population with an extraordinary estimated pace of life: decades to centuries for biomass turnover. Lin and colleagues inferred that pace from chemical inventories, water history, and assumptions about growth and death.[^lin2006] This is the energy-rich community we met in Chapter 1. Hydrogen and sulfate offered a favorable reaction, yet long-term activity appeared extremely slow. What can those observations tell us about the cost of staying alive?
+In September 2002 a drill working ahead of a tunnel at the Mponeng gold mine in South Africa struck a water-filled fracture. The water was under high pressure. Four days passed before it was safe to take a sample. Even then the flow was 40 liters a minute.[^lin2006]
 
-The organism at the center of this story is *Candidatus* Desulforudis audaxviator. The fracture-water samples came from the Mponeng gold mine in South Africa, 2.8 kilometers below the surface, in 2002. Lin and colleagues reported the geochemistry and dominant bacterial phylotype in 2006; Chivian and colleagues reconstructed and named its genome in 2008.[^lin2006][^chivian2008]
+At 2.8 km the rock was metabasalt, ancient lava transformed by heat and pressure. Follow the borehole from the end of the tunnel. The water held both ingredients of the reaction we met in Chapter 1, hydrogen and sulfate.
 
-The water was hot, initially above 60 degrees Celsius and later about 52 degrees during sampling, alkaline, and rich in dissolved sulfate, molecular hydrogen, methane, and small organic molecules such as formate and acetate. The enclosing rock was Archean metabasalt. Noble gases and water chemistry pointed to old subsurface fluids whose ages had to be interpreted together with mixing.[^lin2006]
+![Schematic. The days count from the moment the drill struck water. Temperatures were taken at the borehole. In the proposed mechanism, radiation from rock splits water, releasing hydrogen and oxidants. The oxidants can attack pyrite. That reaction and dissolving barite supply sulfate. The cell and the sources are brought together at different scales. Sources: [Lin et al. 2006](https://doi.org/10.1126/science.1127376) and [Chivian et al. 2008](https://doi.org/10.1126/science.1155495) ([genome](https://www.ncbi.nlm.nih.gov/nuccore/169637063)).](../sources/img/ch9_mponeng.png){#fig-ch9-mponeng}
 
-And it was alive.
+The flow was easy to time. Yet the microbes in that torrent seemed to need decades or even centuries to replace their own mass. How could anyone tell? Before we time them, let us see who they were.
 
-Not teeming, not a jungle. But when Li-Hung Lin and colleagues analyzed that fracture water, they found a microbial community dominated by one bacterial phylotype affiliated with thermophilic sulfate reducers.[^lin2006] Isotopes of dissolved light hydrocarbons were consistent with an abiogenic origin. The proposed geological supply included hydrogen from radiolytic chemistry and sulfate associated with mineral sources, including pyrite oxidation and barite dissolution. This was evidence for support by rock and water chemistry, with no apparent reliance on photosynthetically produced substrates, rather than a demonstration that every organic compound was abiotic.
+## The brave traveler
 
+From 27 to 30 September 2002, about 5,600 liters of water passed through a filter in the mine. Dylan Chivian and his colleagues took the DNA caught there and pieced together one complete genome.[^chivian2008]
 
+Was its owner alone? From the DNA sequences the team estimated that one species accounted for over 99.9 percent of the microbes in the filtered sample. The filter tells us little about neighbors clinging to rock or small enough to slip through its 0.2 µm pores.
 
-## The brave wanderer
+In Jules Verne's *Journey to the Center of the Earth*, a hidden message invites a traveler to descend. The researchers borrowed two words from it, *audax viator*, brave traveler, and named the bacterium *Candidatus* Desulforudis audaxviator.[^chivian2008]
 
-One organism dominated Chivian's filtered fracture-water DNA sample. From metagenomic reads, the authors estimated that it represented more than 99.9 percent of the microorganisms in that particular fluid sample. It received one of the more literary names in microbiology: *Candidatus* Desulforudis audaxviator. The name comes from a Latin phrase in Jules Verne's *Journey to the Center of the Earth*: "Descende, audax viator, et terrestre centrum attinges", "Descend, brave traveler, and you will reach the center of the Earth".[^chivian2008]
+Could it live on what the rock provided? The genome carried instructions for using hydrogen to reduce sulfate. Of the reactions Li-Hung Lin and his colleagues compared in this water, that one released the most energy. The cell had the genes to build cell material from inorganic carbon and even to fix nitrogen. Here the water may already have held enough ammonia to spare it that work. The genome gives us the options. To learn how much work the cells did, we have to go back to the water.[^lin2006][^chivian2008]
 
-Chivian's conclusion concerned microorganisms retained when the water was passed through a 0.2-micrometer filter; the authors could not exclude organisms on fracture surfaces or smaller than the filter pores.[^chivian2008]
+A related population also dominated water from a fracture 975 m down in Sweden. There the brave traveler had plenty of company.[^westmeijer2024]
 
-The name was earned. The reconstructed genome encoded a remarkable potential for self-sufficiency: sulfate reduction, hydrogen use, inorganic carbon assimilation, and nitrogen fixation. Genes identify capabilities, not rates measured in the fracture. In particular, the authors noted that available dissolved ammonia could supply nitrogen without nitrogen fixation. Lin's calculations placed hydrogen-driven sulfate reduction ahead of the other reactions they compared under the sampled conditions, with energy yields well above their chosen ATP-coupling threshold. Mponeng was not their example of a reaction barely paying for life.[^lin2006][^chivian2008]
+How many microbes live under the continents in all? Cara Magnabosco and her colleagues gathered cell counts from boreholes around the world and extended them to the rock nobody has drilled. They arrived at $2 \times 10^{29}$ to $6 \times 10^{29}$ cells. The threefold gap between the ends of that range is a measure of how much rock we have yet to see.[^magnabosco2018_deep]
 
-What the genome lacks is also informative. Chivian and colleagues found an incomplete system for oxygen resistance and interpreted it as consistent with a long history away from oxygen.[^chivian2008]
+## Two ways to use a clock
 
-Lin and Chivian used different sampling and DNA-analysis methods, so their abundance estimates describe different views of the fluid. Lin reported minor bacterial and archaeal signals of uncertain ecological status; Chivian filtered a much larger volume from 27 to 30 September 2002.[^lin2006][^chivian2008] These details matter when comparing the samples, while the activity of organisms on the surrounding rock remains a separate question.
+Only 54 days separated the first water sample from the last. How could Lin and his colleagues time a process that might take centuries?
 
-Lin discussed a possible isolation or colonization interval of 3 to 25 million years, based on fluid ages and mixing. That is a geological timescale for the water system, distinct from biomass turnover or the lifetime of a cell.[^lin2006] The setting joins rock, water and heat to an ongoing supply of chemical energy.
+A cell that reduces sulfate leaves sulfide behind. Some of it ends up in the rock. From the different forms of sulfur and their isotope ratios, the team estimated how much sulfide microbes might have made in all. For a clock they turned to noble gases dissolved in the water. Depending on how waters of different ages had mixed, the team could spread the work over roughly 3 million years or 20 million. The longer the water had been there, the less work fell to any one year, on average.[^lin2006]
 
-*D. audaxviator* no longer looks like a South African oddity. Westmeijer and colleagues found a related dominant population in water from a 975-meter-deep fracture in Sweden, sampled in September 2022. Genome-resolved metagenomics and marker-gene analyses placed it within a diverse community.[^westmeijer2024] The organism can now be studied across contrasting subsurface settings.
+With that estimate of yearly sulfate consumption they could ask two questions.
 
-The phrase "single-species ecosystem" describes the striking dominance in the filtered Mponeng fluid, together with the genome's potential for metabolic independence. Its sampling boundary matters: the attached community and organisms smaller than the filter pores were not fully inventoried.[^chivian2008] Sweden shows a related organism in a different ecological setting.[^westmeijer2024]
+**1. How long to replace the population?** Suppose cells kept growing and dying. How much new cell material could they make each year? Borrowing a growth yield from a different sulfate reducer grown in the laboratory, the team arrived at 45 to 300 years to make as much biomass as they found in the water.[^turnover9]
 
-## What counts as "deep"
+So does a single cell take a century to divide? In a laboratory, a strain of *D. audaxviator* from western Siberia doubled in about a day. At the mine we have a long-term average for the whole population. A steady trickle of activity and short bursts separated by long pauses could give the same answer.[^byf9]
 
-The Mponeng discovery is dramatic, but it is not an isolated curiosity. By the mid-1990s, evidence was accumulating that microbial life extends far deeper into the Earth's crust than anyone had assumed. The question was how to think about it systematically.
+**2. How many cells could stay alive?** Even a cell that makes no new biomass has work to do. Ions leak across its membrane. Pumping them back takes energy, second after second. The energy it spends each second on upkeep is its maintenance power.[^upkeep9]
 
-Derek Lovley and Francis Chapelle proposed a framework that remains useful today.[^lovley1995] For microbiological studies of water-saturated systems, they argued that "deep" should not be defined by depth alone. As an illustration, a sample from 500 meters in one geological setting might be more connected to the surface than a sample from 50 meters in another. What matters is the hydrology -- how water moves through the subsurface.
+Lin's team found roughly 40 million cells per liter of fracture water. Suppose each cell costs as much to maintain as a sulfate reducer in the laboratory. How many could the estimated rate of sulfate reduction in that whole liter sustain? Look at the two dots beside the liter.[^turnover9]
 
-Lovley and Chapelle described three scales of groundwater flow, with typical ranges rather than fixed classification thresholds:
+![Calculated. At the laboratory cost, one liter could sustain 200 to 1,600 cells. At the observed density, that many would fit in a drop of about 5 to 40 µL. The dots show those volumes at the cube's scale. Each enlarged drop has one mark per cell. Sources: [Lin et al. 2006](https://doi.org/10.1126/science.1127376) and [Badziong and Thauer 1978](https://doi.org/10.1007/BF00402310).](../sources/img/ch9_drops.png){#fig-ch9-drops}
 
-- **Local flow systems**: typical surface recharge of 1--30 cm/yr and relatively rapid groundwater movement of 1--100 m/yr. Surface influence is strong, although local systems can extend hundreds of meters below ground.
-- **Intermediate flow systems**: weaker connection to the surface, with typical recharge of 0.01--1 cm/yr and groundwater movement of 0.1--1 m/yr.
-- **Regional flow systems**: recharge near the groundwater divide and discharge near the basin bottom, with very low recharge and often sluggish flow. Surface influence is weaker.
+In our calculation, a whole year's worth of sulfate reduction in a liter has barely paid for the inhabitants of a single drop. What about the rest? How many of those cells were reducing sulfate? And how well do we know the cost of keeping even a laboratory cell alive?
 
-For studies of water-saturated systems, Lovley and Chapelle proposed restricting the "deep subsurface" to intermediate and regional flow systems. This is a functional definition, not a geometric one: it emphasizes weaker surface connection rather than a fixed depth. It does not imply zero recharge or independence from buried organic matter.
+Cut off the carbon supply to a culture of *E. coli*. The survivors can feed on their dead neighbors. To infer the cost of staying alive from the death rate, we also need to know how much food each death returns.[^schink_starvation]
 
-Lovley and Chapelle argued that microorganisms dominate most deep subsurface habitats because typical pore spaces restrict larger forms of life.[^lovley1995] A pore throat that admits a bacterium may stop a nematode, let alone anything with a circulatory system. In such pores, smallness is not a limitation. It is the entry ticket.
+In the mine we have another possible source of food to check. What can water bring down from the surface?
 
-And one absence is absolute: "Light is not available in the deep subsurface".[^lovley1995] No photosynthesis. The local energy supply must come from chemical reactions -- from the oxidation of organic matter buried with the sediment, from reduced compounds like Fe(II), Mn(II), ammonia, or sulfide carried in by recharge water, or, potentially, from reduced minerals that supply abiotic electron donors.[^lovley1995_serpentin]
+## Does yesterday's rain get this far?
 
-## The terminal electron acceptor hierarchy
+It depends on the road. Near the surface, where rain soaks in on a hill and comes out in the next valley, groundwater often travels 1 to 100 meters a year. Farther from the surface, on longer paths, 0.1 to 1 meter is typical. At that pace a single kilometer takes one to ten thousand years. Yesterday's rain will be a long time coming.[^lovley1995]
 
-Without sunlight, the deep subsurface runs on the same fundamental principle as the redox ladder we met in earlier chapters -- but stripped to its essentials. Organisms oxidize electron donors (organic carbon, hydrogen, reduced metals) and pass the electrons to whatever acceptor is available. The most common terminal electron acceptors, in order of the energy they typically yield, are:
+A depth in meters will not tell you which road you are on. Water 500 meters down in one place may be in closer touch with the surface than water 50 meters down in another. That is why Derek Lovley and Francis Chapelle proposed to call groundwater deep by its path rather than by its depth.[^lovley1995]
 
-$$
-\text{O}_2 > \text{NO}_3^- > \text{Mn(IV)} > \text{Fe(III)} > \text{SO}_4^{2-} > \text{CO}_2
-$$
+Not everyone can take the road. A pore throat that admits a bacterium may stop a nematode, let alone anything with a circulatory system. In such pores, smallness is not a limitation. It is the entry ticket.
+
+Can food made in daylight get down here? It has two ways. A scrap of a dead plant is buried with the mud, and microbes are still picking at it long after the light has gone. Or water seeping from above carries something dissolved that still has electrons to give, ammonia for instance. So a dark place may still be living on the Sun.[^lovley1995]
+
+At Mponeng Lin's team saw no sign that the sulfate reducers relied on such deliveries. The rock and the water could supply both hydrogen and sulfate.[^lin2006]
+
+## Who takes the electrons?
+
+At Mponeng sulfate can take the electrons that hydrogen gives up. What happens in mud where several substances could take them? Read down the core. Each time one supply runs low, look for the next group of cells to take over.[^lovley1995]
 
 ![Schematic. An idealized redox ladder in sediment. In each zone the most energetically favorable electron acceptor that remains available dominates. Brackets carry the depth range of each zone back to the core; the ranges overlap, as real zone boundaries do. Each arrow leads to one example product: nitrate reduction, for instance, also has pathways that do not end in N$_2$. Zone thicknesses, tints and cells are illustrative, not measured.](../sources/img/ch9_redox_ladder.png){#fig-redox-ladder}
 
-Each acceptor supports a distinct metabolic community: aerobic respirers, denitrifiers, manganese reducers, iron reducers, sulfate reducers, methanogens. These are the Terminal Electron Accepting Processes, or TEAPs, and in an idealized system they appear in sequence as the more energetically favorable acceptors are exhausted. Denitrification to N$_2$ is one of several nitrate-reduction pathways.[^lovley1995] Bethke and colleagues compare energy conserved in ATP per mole of electron donor, rather than reaction Gibbs energies. That comparison does not establish one energy ratio for every field community.[^bethke2011]
+See how the zones overlap. Even a generous reaction can stall in a pore. Who has the enzymes to run it? Can both ingredients get there fast enough? Those were the two supplies in the rate equation in Chapter 8.
 
-In practice, the deep subsurface is messier. Lovley and Chapelle criticized geochemical models that treat microorganisms as catalysts and infer their reactions from thermodynamic favorability -- as if the bugs are just black boxes that speed up whatever chemistry the Gibbs energy landscape demands.[^lovley1995] This shorthand works surprisingly often, but it fails in important cases.
+Remember the pair in Chapter 7. One partner makes hydrogen as it ferments organic matter. The other uses it to make methane. Could two partners pass electrons between them without sending hydrogen across the gap?
 
-The reason is that thermodynamic favorability is necessary but not sufficient. A reaction can be favorable on paper and still not happen because no organism present carries the right enzymes. A reaction can be favorable and fast in a beaker but starved in a pore because transport cannot supply reactants. Lovley and Chapelle argued that equilibrium models alone can fail to explain or predict important geochemical processes, even in comparatively stable ancient subsurface settings.[^lovley1995]
+In a laboratory culture, *Geobacter metallireducens* passed electrons directly to a methane producer, *Methanosarcina barkeri*. Bacteria unable to grow fine filaments called pili failed to establish the partnership. When the researchers added grains of conducting carbon, even those bacteria could share electrons with the methane producer.[^rotaru2014]
 
-The practical consequence is stark: in the groundwater systems they discussed, microbial catalysis and cellular energy conservation constrain the rates and extent of important redox processes.[^lovley1995] In these systems, biology is not a detail layered on top of chemistry. The cells help decide what chemistry actually happens on observable timescales.
+So a neighbor can supply a meal. What if it wants the same meal you do?
 
-## Respiration in the deep
+## Who gets the acetate?
 
-The dual-Monod expressions from Chapter 8 provide one possible starting point for deep-subsurface respiration.[^jin2005_deep][^thullner2007_deep] Their use requires the local donor and acceptor, biomass, parameter basis and transport conditions to be specified.
+Suppose a sulfate reducer and a methane producer can both use the same acetate. The sulfate reducer stores about four times as much energy in ATP per mole of acetate in Craig Bethke's example. What chance does the methane producer have?[^bethke2011]
 
-In well-oxygenated deep-sea surface sediments, where the supply of organic matter is low, aerobic respiration accounts for most of the organic carbon degraded.[^rabouille1991] But oxygen becomes scarce in many deeper settings. In anoxic, nitrate-depleted sedimentary settings, a division of labor can emerge: hydrolysis and fermentation provide small substrates such as acetate and hydrogen, which other microbes can use as electron donors while reducing the remaining acceptors.[^lovley1995] One group's products can feed another's metabolism, even though complementary roles do not rule out competition.
+Remember Chapter 8. If making ATP took all the energy a reaction released, the coupled process would grind to a halt. The more the cell captures, the less remains to drive the reaction forward. Compare the two lower bars, first their full lengths, then just the dark pieces.
 
-Many of the communities described here divide the work of processing organic matter among partners. Mponeng supplies a different caution: dominance by a genome with the potential for metabolic independence does not establish all the reactions occurring throughout a fracture, but minor DNA signals do not establish necessary partners either. We need evidence of activity and exchange before assigning ecological jobs to the organisms a sequence survey detects.[^lin2006][^chivian2008]
+![Calculated. Energy per mole of acetate in model groundwater at pH 7 and 25 °C. Goethite supplies iron(III). The light part is stored in ATP. The dark part drives the reaction coupled to ATP synthesis. Sulfate reduction and methane formation both have 21 kJ/mol of driving energy. Source: [Bethke et al. 2011, Table 2](https://doi.org/10.2475/03.2011.01).](../sources/img/ch9_acetate.png){#fig-ch9-acetate}
 
-## When the electrons move directly
+The methane producer can get by on a smaller release of energy because it captures so little. But can it make enough new cells to replace the ones it loses?
 
-Not every partnership in the subsurface is mediated by a diffusible molecule like hydrogen or acetate. In some communities, the electrons themselves are exchanged directly.
+In one of Matthew Kirk's reactors, even a larger driving force for methane formation failed to keep the methane producers from losing ground. Bethke's team suspected that they were dying faster than they could reproduce.[^reactors9]
 
-Electromicrobiology studies that exchange. *Geobacter* and related lineages can transfer electrons to iron and manganese minerals outside the cell, using conductive pili and cytochromes to push respiration beyond the cell membrane.[^rotaru2014] In mixed communities, that capacity can become a social technology. Rather than releasing hydrogen for a partner to consume, one organism can pass electrons directly to another -- a process called direct interspecies electron transfer, or DIET.[^rotaru2014]
+Here is how I would test the idea of *satisficing* from Chapter 1. Offer a choice of two foods. Give two models the same independently measured costs and supplies. In one, each group keeps using its present food source as long as it can maintain itself and replace its losses. In the other, groups switch to the mix of foods that maximizes total biomass production. Both models pay the cost of switching. Now change the supply until the models disagree about which group will switch first. Then measure which food each group consumes. Simply finding both groups alive would leave us where we started.[^simon1956_deep]
 
-DIET extends the syntrophic logic from Chapters 7 and 8 into literal electrical contact. One organism's waste is still another's fuel, but the handoff can be a current rather than a molecule diffusing through porewater. In sedimentary environments the same principle appears at larger scales in cable bacteria, which link sulfide oxidation at depth to oxygen reduction near the surface by moving electrons across centimeter distances. The old redox ladder is still there. More wires connect it than we once knew.
+## Making methane, losing ground
 
-## Energy yield, power and the cost of persistence
-
-Chapter 1 separated energy per reaction from the rate at which a cell can obtain it. The deep biosphere makes the distinction unavoidable: a favorable reaction can accompany slow substrate turnover, while other reactions operate close to their usable-energy limit. We need both quantities before comparing supply with the cost of survival.
-
-The observed range includes very slow turnover. Douglas LaRowe and Jan Amend compiled estimates from aquifers, sedimentary rocks, marine sediments, and ice cores in which biomass turnover can exceed 1,000 years.[^larowe2015_deep] Their compilation also includes Antarctic photosynthetic communities, a surface example, with turnover estimates up to 19,000 years.
-
-A community can remain metabolically active in aggregate while replacing its biomass once every thousand years. That turnover time does not measure how long any individual cell lives. Whether individual cells are continuously active at vanishing rates or cycling between dormancy and rare bursts of activity remains an open question.
-
-The range of metabolic rates is staggering even within one realm. In the measured and modeled rates that LaRowe and Amend compiled for marine environments at and below the sediment-water interface, catabolic rates vary over twelve orders of magnitude, from approximately $6 \times 10^{-9}$ to $6.66 \times 10^{3}$ nmol cm$^{-3}$ day$^{-1}$.[^larowe2015_deep] Twelve orders of magnitude. The fastest sediment communities process substrate a trillion times faster per unit volume than the slowest. And yet the slowest are still alive.
-
-Slow biomass turnover leaves a separate question: how much energy does a cell need just to stay alive without growing? We call this minimum energy flux maintenance energy. In the laboratory you can starve a culture and track its decline. But the survivors feed on the dead.[^schink_starvation] So the death rate alone does not give the cost of keeping the lights on: we must also know how much energy the living recover from their neighbors.
-
-To compare those requirements with conditions in the deep subsurface, we need energy flux per cell. In deep subsurface settings, these fluxes are "several orders of magnitude lower than maintenance energies predicted from laboratory cultures".[^larowe2015_deep]
-
-The comparison makes laboratory maintenance estimates a question rather than a universal answer. LaRowe and Amend argue that maintenance requirements depend on the growth conditions, temperature and stresses cells face.[^larowe2015_deep] A model must establish whether its chosen maintenance term is appropriate for the subsurface population and timescale it describes.
-
-The implication reshapes how we model deep life. A laboratory maintenance measurement need not transfer unchanged to a fracture. Temperature, chemical stress, and the supply of substrates all matter. But the Mponeng papers did not measure a complete maintenance bill for individual cells or show that most costs had disappeared. Their combination of favorable chemistry and slow inferred activity leaves the limiting processes open.[^lin2006]
-
-This is the satisficing principle as I use the term in this book. Simon coined it for bounded choice, not for microbes.[^simon1956_deep] Ecologists later used the concept against strict optimal-foraging models, and Carmel and Ben-Haim found that a robust-satisficing model matched much of that field literature better than optimization did.[^carmel2005] Brennan and Lo then showed, in a formal evolutionary model, that selection can preserve bounded strategies when information and computation carry costs.[^brennanlo2012] I am extending that vocabulary to microbial communities.
-
-*D. audaxviator* is compatible with a satisficing interpretation, but it does not prove that interpretation. Its encoded sulfate-reducing machinery fits the substrates found in the fracture, and Lin's comparison also favored hydrogen-driven sulfate reduction energetically. Those observations do not identify a measured optimization rule. Nor is the genome a bare minimum: it contains a substantial repertoire, including capabilities acquired through horizontal gene transfer.[^lin2006][^chivian2008]
-
-The genome contains genes for flagellar motility, chemotaxis, and sporulation. Chivian and colleagues proposed that such capabilities could help colonization, persistence, and movement along chemical gradients. Those are plausible roles, not behavior directly observed in the collected fracture water. The genome tells us what to test, not everything the cells were doing.[^chivian2008]
-
-## Competing or cooperating?
-
-One of the persistent questions in deep subsurface microbiology is whether organisms in these communities are competing for scarce resources or somehow cooperating to optimize the overall energy harvest. The answer matters for modeling, because competition and cooperation lead to different predictions about which organisms persist and at what rates.
-
-Craig Bethke and colleagues examined this question through the lens of the thermodynamic ladder.[^bethke2011] They noted an apparent paradox: iron reducers and sulfate reducers conserve four to five times more energy in their ATP pools per mole of electron donor consumed than methanogens do. If competition were purely about energy yield, methanogens should be consistently outcompeted wherever iron or sulfate is available. Yet iron reduction and sulfate reduction have been observed together in aquifer sediments, and the three groups do not fall into a fixed thermodynamic sequence.
-
-Bethke and colleagues resolved the paradox with usable energy, the energy in excess of what a cell must hold in its own stores. In near-neutral groundwater the three groups see roughly equivalent amounts, partly because methanogens trap little energy per mole of donor. In their bioreactors, iron and sulfate reducers balanced their respiration in a mutualistic relationship instead of competing, and the authors concluded that ecologic and physiologic factors, not thermodynamics alone, control where these groups are active.[^bethke2011] Another conceivable resolution is that the community as a whole tends toward a state that maximizes the total usable energy extracted from all available reactions -- a kind of collective optimization. Under this view, the community composition is not determined solely by pairwise competition but by a global optimization problem: given the available electron donors and acceptors, what combination of metabolisms extracts the most energy?
-
-Satisficing offers a way to formulate a further hypothesis: a community may persist through locally adequate strategies without a shared objective to maximize. In that description, a guild must obtain usable energy, cover maintenance and replace lost cells under the actual transport and ecological constraints. Those conditions help organize a model, but viability alone does not distinguish it from optimization. Bethke's bioreactors also show why energetic opportunity need not guarantee population persistence.[^bethke2011]
-
-This is an active area of research, and the models are not yet settled. Critics of satisficing make a fair charge: once you price search and information costs into the objective function, you may have optimization again under another name.[^callebaut2007] Lack of a shared community objective does not rule out optimization of individual or lineage fitness, and selection does not require an organism to survey the whole landscape. The empirical test is whether an explicit satisficing rule predicts observations better than specified optimization models under independently constrained costs, resources, and timescales.[^brennanlo2012] If the framework cannot explain fuzzy coexistence, field rates, and persistent low-yield metabolisms better than the optimization stories do, it does not deserve the name.
-
-## Growth, decay, and the meaning of yield
-
-To connect microbial energetics to quantitative models, we need an equation for biomass:
+Suppose the methane producers are still making methane. Can their population be shrinking all the while? In a fixed volume with no cells entering or leaving, keep track of the biomass concentration $[B]$.
 
 $$
 \frac{d[B]}{dt} = Y \cdot R_{\text{resp}} - \mu_{\text{dec}} \cdot [B]
 $$
 
-Biomass grows in proportion to the respiration rate (scaled by the yield coefficient $Y$) and decays at a rate proportional to the current biomass (scaled by the decay constant $\mu_{\text{dec}}$).[^thullner2007_deep][^dale2010]
+Read the right side as a race. Each day the cells consume $R_{\text{resp}}$ moles of donor per liter. Each mole adds $Y$ grams of dry cells. The model assumes a daily loss rate proportional to the biomass already there, with $\mu_{\text{dec}}$ in inverse days. If losses outpace production, biomass falls even while methane keeps coming.[^thullner2007_deep][^dale2010]
 
-The yield coefficient $Y$, the biomass produced per mole of electron donor consumed when $R_{\text{resp}}$ is in moles of donor per volume per time, is not a constant. Across 123 published yield determinations covering 38 catabolic pathways, Roden and Jin found that yield increases roughly linearly with the catabolic free energy available per mole of donor, with most pathways within a factor of two of the fitted line.[^roden2011_yield] Theoretical frameworks derive yield from thermodynamic first principles;[^rittmann2001][^heijnen1992] LaRowe and Amend relate catabolic power to biomass through an energy-based yield coefficient that depends on the conditions under which biomolecules are synthesized.[^larowe2015_deep]
+Back at Mponeng we counted moles of sulfate reduced. Each takes four moles of hydrogen, so we must match the yield to the units of the rate. Lin used grams per mole of sulfate. Suppose the real yield was half as large. At the same rate of sulfate reduction, replacing the same biomass would take twice as long.[^turnover9]
 
-But in the deep subsurface, growth is only half the story. Much of the biomass at any given time may be dormant -- alive but metabolically inactive. Models that explicitly track dormant and active cell fractions show that the transition between states can dramatically affect community dynamics and apparent geochemical rates.[^stolpovsky2011] Cells do not respond instantaneously to environmental changes; there is a lag phase between perturbation and metabolic response.[^blanch1981_deep] For stable deep subsurface settings, quasi-steady-state assumptions may hold. For perturbed systems, they do not.
+## One liter from the mine
 
-The honest summary: yield, growth rate, and maintenance energy are not constants. They are functions of thermodynamics, environment, and history.
-
-## The scale of the hidden world
-
-How much life is down there? The estimates have been revised repeatedly as sampling improved, and recent compilations are lower than early ones. Current assessments suggest that the deep subsurface -- the rock, the sediments, the aquifers below the reach of sunlight -- may harbor a significant fraction of Earth's total microbial biomass. The numbers are uncertain, but even conservative estimates place billions of tons of carbon in subsurface microorganisms.[^magnabosco2018_deep]
-
-The volume of habitable rock is enormous. Even sparse populations, distributed unevenly through that volume, can add up to substantial biomass. Estimates therefore depend on where samples were taken and how cell abundance is extrapolated across geological settings.
-
-The deep biosphere also represents a different mode of existence. Surface food webs often transfer solar-derived energy rapidly. Some deep populations have very slow inferred biomass turnover, potentially on century or longer timescales, while others receive more active supplies of carbon and energy. Population turnover inferred from chemical budgets is not a stopwatch on individual division. The slow, dark economy still has to balance its books: energy must flow and electrons must move.[^lin2006]
-
-## What the brave wanderer teaches
-
-Return, for a moment, to the Mponeng fracture. A particular water sample, 2.8 kilometers down, was overwhelmingly dominated by one genome. The water carried evidence of a long geological history, and its hydrogen and sulfate could support microbial metabolism. No sunlight in the fracture. But neither the water's age nor the dominance of a fluid sample tells us how long a particular cell lived or how completely the surrounding rock was sampled.[^lin2006][^chivian2008]
-
-*Desulforudis audaxviator* gives the Chapter 1 distinction a field setting: favorable reaction energetics, encoded metabolic capabilities, and slow inferred population turnover occur together.[^lin2006][^chivian2008] The chemistry explains how life can obtain energy without sunlight. Establishing which process limits the rate requires substrate fluxes, active biomass and maintenance costs measured on compatible scales.
-
-Recall from Chapter 1 that reducing one sulfate ion takes four hydrogen molecules. How many moles of hydrogen does sulfate reduction use each second in a liter of fracture water? Divide by four to get moles of sulfate per second. Multiply by the joules available per mole of sulfate, and the answer comes out in joules per second: watts.
+Take one more liter of water from the fracture. Reducing one sulfate ion takes four hydrogen molecules, as we saw in Chapter 1. Suppose we know how many moles of hydrogen this reaction uses in the liter each second. Divide by four to get moles of sulfate per second. Multiply by the joules released per mole of sulfate, and the answer comes out in joules per second: watts.
 
 The reaction can be generous and the power tiny. A stock is not a supply.
 
-Now divide that power among the cells doing the work. If half as many cells do the same work, each has on average twice as much to live on. How much of it can a cell conserve, how much goes on staying alive, and what is left for growth?
+Now divide that power among the cells doing the work. The liter holds about 40 million. How many of them are reducing sulfate? If half as many cells do the same work, each has on average twice as much to live on.
 
-These are answerable questions. The models exist. The parameters are being measured. And the answers, when they come, will tell us something profound not just about life in the deep Earth, but about life anywhere that chemistry and thermodynamics permit it -- including, perhaps, the subsurface oceans of Europa or the ancient aquifers of Mars.
+Try it with Lin's estimates and give every one of the 40 million an equal share. Each cell gets roughly $3 \times 10^{-20}$ to $2 \times 10^{-19}$ watts. A single cell of *E. coli* growing in a laboratory spends at least as much power as three to twenty-two million of them would share.[^power9] How much of so small an income can a cell store, how much goes on staying alive, and what is left for growth?
 
-The brave wanderer descended into the dark and found a way to live there. The equations are our way of following it down.
+The brave traveler descended into the dark and found a way to live there. The equations are our way of following it down.
 
 ## Takeaway
 
-- Some deep microbial communities, including the studied Mponeng fracture-water population, appear supported by geological sources of hydrogen and sulfate without apparent reliance on photosynthetic substrates; this is not a claim about every deep habitat.[^lin2006]
-- For water-saturated systems, Lovley and Chapelle proposed a hydrological definition of "deep": intermediate and regional flow systems with weaker surface connection, rather than a fixed depth.
-- The terminal electron acceptor hierarchy governs energy metabolism in the subsurface, but biology is not a passive catalyst -- organisms determine which thermodynamically favorable reactions actually occur.
-- Electromicrobiology extends syntrophy beyond shared metabolites: in laboratory co-cultures and engineered methanogenic systems, some microbes exchange electrons directly through conductive pili, cytochromes or conductive materials; how widespread this is in the deep subsurface remains open.
-- Catabolic rates in marine sediments span twelve orders of magnitude; some subsurface populations have biomass turnover times exceeding 1,000 years and per-cell energy fluxes far below maintenance energies predicted from laboratory cultures.
-- Quantitative models (dual-Monod kinetics, biomass growth-decay equations, yield coefficients) connect the biology to measurable geochemical processes -- but parameters like yield and maintenance energy must be treated as variables, not constants.
+What did one fracture teach us about living without sunlight? Five things, in the order we met them.
 
-[^lin2006]: Li-Hung Lin et al., "Long-Term Sustainability of a High-Energy, Low-Diversity Crustal Biome," *Science* 314 (2006): 479 to 482, [doi:10.1126/science.1127376](https://doi.org/10.1126/science.1127376). Table 1 identifies the 2002 water samples; p. 481 and Table 2 cover community composition, fluid-age interpretations, and reaction energetics; p. 482 gives mineral-source interpretations and the conditional 45-to-300-year turnover estimate. [@Lin2006]
+1. **Who was there.** One species made up over 99.9 percent of the microbes caught on the filter. Of those that clung to the rock or slipped through we know little.
+2. **What they could live on.** Hydrogen and sulfate, which the rock and the water could supply. Other dark places still live on food made in daylight.
+3. **How fast the population was replaced.** In 45 to 300 years, if it grew as efficiently as a laboratory relative. This is an average for the population. It does not tell us the age of any cell.
+4. **What staying alive costs.** At the laboratory price the reaction could keep only 200 to 1,600 of the 40 million cells in a liter. Before we use such a price underground, we have to measure it there.
+5. **Who stays.** A reaction with energy to spare is not enough. New cells must also replace the lost ones.
 
-[^chivian2008]: Dylan Chivian et al., "Environmental Genomics Reveals a Single-Species Ecosystem Deep Within Earth," *Science* 322 (2008): 275 to 278, [doi:10.1126/science.1155495](https://doi.org/10.1126/science.1155495). Figure 1 and pp. 276 to 277 distinguish metagenomic dominance, fluid/filter coverage, and encoded metabolic capabilities. Supporting Online Material, "Collection of DNA," p. 7, dates collection to 27 to 30 September 2002. [@Chivian2008]
+[^lin2006]: Li-Hung Lin et al., "Long-Term Sustainability of a High-Energy, Low-Diversity Crustal Biome," *Science* 314 (2006): 479 to 482, [doi:10.1126/science.1127376](https://doi.org/10.1126/science.1127376). Table 1 identifies the 2002 water samples; p. 481 and Table 2 cover community composition, fluid-age interpretations, and reaction energetics; p. 482 gives mineral-source interpretations and the conditional 45-to-300-year turnover estimate. The isotopes of light hydrocarbons fit a geological origin. Lin's proposed supply of hydrogen and sulfate could support life without a contribution from photosynthesis. How much of the remaining organic matter was also of geological origin is unclear. [@Lin2006]
 
-[^lovley1995]: Derek R. Lovley and Francis H. Chapelle, "Deep Subsurface Microbial Processes," *Reviews of Geophysics* 33 (1995): 365--381. [@Lovley1995] The proposed hydrological definition and typical flow ranges are on p. 366; pore constraints and light on p. 367; the critique of geochemical models on pp. 365--366; TEAPs and their segregation on pp. 367 and 370--371; fermentation on p. 369.
-
-[^schink_starvation]: Severin J. Schink et al., "Death Rate of *E. coli* during Starvation Is Set by Maintenance Cost and Biomass Recycling," *Cell Systems* 9 (2019): 64-73, [doi:10.1016/j.cels.2019.06.003](https://doi.org/10.1016/j.cels.2019.06.003). [@Schink2019]
-
-[^larowe2015_deep]: Douglas E. LaRowe and Jan P. Amend, "Catabolic rates, population sizes and doubling/replacement times of microorganisms in natural settings," *American Journal of Science* 315 (2015): 167--203. Table 2 compiles catabolic rates in marine environments at and below the sediment-water interface, spanning twelve orders of magnitude (p. 171); long turnover times are reviewed on p. 170 and maintenance energies on pp. 177-178. [@LaRowe:2015dt]
-
-[^bethke2011]: Craig M. Bethke et al., "The thermodynamic ladder in geomicrobiology," *American Journal of Science* 311 (2011): 183--210. [@Bethke2011]
-
-[^lovley1995_serpentin]: Lovley and Chapelle discussed possible abiotic electron donors, including hydrogen generated by reactions with reduced minerals in basalt (p. 375). Their discussion does not establish this mechanism for every deep habitat. [@Lovley1995]
-
-[^jin2005_deep]: Qusheng Jin and Craig M. Bethke, "Predicting the Rate of Microbial Respiration in Geochemical Environments," *Geochimica et Cosmochimica Acta* 69 (2005): 1133--1143. [@Jin2005]
-
-[^thullner2007_deep]: Martin Thullner, Pierre Regnier, and Philippe Van Cappellen, "Modeling Microbially Induced Carbon Degradation in Redox-Stratified Subsurface Environments: Concepts and Open Questions," *Geomicrobiology Journal* 24 (2007): 139--155. [@Thullner2007]
-
-[^rabouille1991]: C. Rabouille and J.-F. Gaillard, "A coupled model representing the deep-sea organic carbon mineralization and oxygen consumption in surficial sediments," *Journal of Geophysical Research* 96 (1991): 2761--2776. [@Rabouille1991]
-
-[^dale2010]: A. W. Dale et al., "Pathways and regulation of carbon, sulfur and energy transfer in marine sediments overlying methane gas hydrates on the Opouawe Bank (New Zealand)," *Geochimica et Cosmochimica Acta* 74 (2010): 5763--5784. [@Dale2010]
-
-[^rittmann2001]: Bruce E. Rittmann and Perry L. McCarty, *Environmental Biotechnology: Principles and Applications* (McGraw-Hill, 2001). [@Rittmann2001]
-
-[^heijnen1992]: J. J. Heijnen and J. P. Van Dijken, "In search of a thermodynamic description of biomass yields for the chemotrophic growth of microorganisms," *Biotechnology and Bioengineering* 39 (1992): 833--858. [@Heijnen1992]
-
-[^roden2011_yield]: Eric E. Roden and Qusheng Jin, "Thermodynamics of Microbial Growth Coupled to Metabolism of Glucose, Ethanol, Short-Chain Organic Acids, and Hydrogen," *Applied and Environmental Microbiology* 77 (2011): 1907--1909, [doi:10.1128/AEM.02425-10](https://doi.org/10.1128/AEM.02425-10). Fig. 1A gives $Y = 2.08 + 0.0211\,(-\Delta G')$ with $r^2 = 0.949$, $Y$ in grams of dry cells per mole of electron donor and $-\Delta G'$ in kJ per mole of electron donor; growth-rate and maintenance effects are not included. [@Roden2011]
-
-[^stolpovsky2011]: Konstantin Stolpovsky et al., "Incorporating dormancy in dynamic microbial community models," *Ecological Modelling* 222 (2011): 3092--3102. [@Stolpovsky2011]
-
-[^blanch1981_deep]: Harvey W. Blanch, "Invited Review: Microbial Growth Kinetics," *Chemical Engineering Communications* 8 (1981): 181--211. [@Blanch1981]
-
-[^magnabosco2018_deep]: Cara Magnabosco et al., "The biomass and biodiversity of the continental subsurface," *Nature Geoscience* 11 (2018): 707--717. [@Magnabosco2018]
+[^chivian2008]: Dylan Chivian et al., "Environmental Genomics Reveals a Single-Species Ecosystem Deep Within Earth," *Science* 322 (2008): 275 to 278, [doi:10.1126/science.1155495](https://doi.org/10.1126/science.1155495). Figure 1 and pp. 276 to 277 distinguish metagenomic dominance, fluid/filter coverage, and encoded metabolic capabilities. Supporting Online Material, "Collection of DNA," p. 7, dates collection to 27 to 30 September 2002. The [MP104C genome](https://www.ncbi.nlm.nih.gov/nuccore/169637063) also carries genes for swimming, sensing chemical gradients and forming spores. Lin used different methods on smaller samples. The roles of other organisms detected in trace amounts remain uncertain. [@Chivian2008; @GenBankCP000860; @Lin2006]
 
 [^westmeijer2024]: George Westmeijer et al., "Candidatus Desulforudis audaxviator dominates a 975 m deep groundwater community in central Sweden," *Communications Biology* 7 (2024): 1332, [doi:10.1038/s42003-024-07027-2](https://doi.org/10.1038/s42003-024-07027-2). Table 1 dates samples to 3 September 2022; community results and the groundwater-sampling/DNA methods distinguish genomic potential and abundance from measured metabolic or division rates. [@Westmeijer2024]
 
+[^magnabosco2018_deep]: Cara Magnabosco et al., "The biomass and biodiversity of the continental subsurface," *Nature Geoscience* 11 (2018): 707-717, [doi:10.1038/s41561-018-0221-6](https://doi.org/10.1038/s41561-018-0221-6). The extrapolation uses heat flow, surface temperature, depth and lithology. The same abstract gives 23 to 31 petagrams of carbon, but for all prokaryotes on Earth, not only those underground. [@Magnabosco2018]
+
+[^turnover9]: Lin et al. (2006), p. 482. Dividing 4.35 mmol/L of inferred sulfide production by about 3 or 20 million years gives a mean sulfate reduction rate of about 1.45 or 0.22 nmol/L per year. Both calculations assume 20 fg dry mass per cell. The turnover estimate uses the extrapolated maximum yield of 12.2 g per mole of sulfate for *Desulfovibrio vulgaris*. The separate maintenance comparison applies 48 moles per gram of dry cells per year. Neither cost nor yield was measured for the mine population. [@Lin2006; @BadziongThauer1978]
+
+[^byf9]: Karnachuk et al. (2019), “Physiology and growth conditions”, strain BYF at 55 °C with formate and acetate. [@Karnachuk2019]
+
+[^upkeep9]: Hoehler and Jørgensen (2013), Box 1 and pp. 91 to 92, discuss maintenance and ion leakage. Temperature and chemical stress can change the cost. LaRowe and Amend (2015), pp. 177 to 178, discuss the limits of transferring culture estimates. [@HoehlerJorgensen2013; @LaRowe:2015dt]
+
+[^schink_starvation]: Severin J. Schink et al., "Death Rate of *E. coli* during Starvation Is Set by Maintenance Cost and Biomass Recycling," *Cell Systems* 9 (2019): 64-73, [doi:10.1016/j.cels.2019.06.003](https://doi.org/10.1016/j.cels.2019.06.003). [@Schink2019]
+
+[^lovley1995]: Derek R. Lovley and Francis H. Chapelle, "Deep Subsurface Microbial Processes," *Reviews of Geophysics* 33 (1995): 365-381, [doi:10.1029/95RG01305](https://doi.org/10.1029/95RG01305). Page 366 describes local flow systems (recharge 1 to 30 cm/yr, groundwater movement 1 to 100 m/yr), intermediate ones (0.01 to 1 cm/yr, 0.1 to 1 m/yr) and regional ones, often slower still. The authors reserve "deep subsurface" for the last two. These are typical ranges, not thresholds. The time for one kilometer is our division. Pores and light are on p. 367, the order of electron acceptors on pp. 367 and 370-371. [@Lovley1995]
+
 [^rotaru2014]: Alexandra-Elena Rotaru et al., "Direct interspecies electron transfer between Geobacter metallireducens and Methanosarcina barkeri," *Applied and Environmental Microbiology* 80 (2014): 4599--4605. A key experimental demonstration of DIET between a metal-reducing bacterium and a methanogen. [@Rotaru2014]
+
+[^bethke2011]: Craig M. Bethke et al., "The thermodynamic ladder in geomicrobiology," *American Journal of Science* 311 (2011): 183-210, [doi:10.2475/03.2011.01](https://doi.org/10.2475/03.2011.01). Table 2, p. 188, gives the energies per mole of acetate. [@Bethke2011]
+
+[^reactors9]: Bethke et al. (2011), pp. 192 and 203 to 205, reanalyzed Kirk's experiments. In another reactor iron and sulfate reducers produced ferrous iron and sulfide in nearly matching amounts. Precipitation of iron sulfide could relieve both groups of inhibitory products. [@Bethke2011; @Kirk2010]
 
 [^simon1956_deep]: Herbert A. Simon, "Rational Choice and the Structure of the Environment," *Psychological Review* 63 (1956): 129--138. Simon introduced satisficing for bounded decision-making under real limits. [@Simon1956]
 
-[^carmel2005]: Yohay Carmel and Yakov Ben-Haim, "Info-gap robust-satisficing model of foraging behavior: do foragers optimize or satisfice?," *The American Naturalist* 166 (2005). Carmel and Ben-Haim tested robust satisficing against optimal foraging predictions across field studies and found stronger support for the satisficing model. [@CarmelBenHaim2005]
+[^thullner2007_deep]: Martin Thullner, Pierre Regnier, and Philippe Van Cappellen, "Modeling Microbially Induced Carbon Degradation in Redox-Stratified Subsurface Environments: Concepts and Open Questions," *Geomicrobiology Journal* 24 (2007): 139--155. [@Thullner2007]
 
-[^brennanlo2012]: Thomas J. Brennan and Andrew W. Lo, "An evolutionary model of bounded rationality and intelligence," *PLOS ONE* 7 (2012): e50310. Brennan and Lo show how bounded strategies can persist under selection when information and computation carry costs. [@BrennanLo2012]
+[^dale2010]: A. W. Dale et al., "Pathways and regulation of carbon, sulfur and energy transfer in marine sediments overlying methane gas hydrates on the Opouawe Bank (New Zealand)," *Geochimica et Cosmochimica Acta* 74 (2010): 5763--5784. [@Dale2010]
 
-[^callebaut2007]: Werner Callebaut, "Herbert Simon's silent revolution," *Biological Theory* 2 (2007): 76--86. Callebaut reviews the attempt to fold bounded rationality back into optimization and argues that the reduction misses what Simon was trying to explain. [@Callebaut2007]
-
+[^power9]: Our calculation. Lin et al. (2006), p. 482, give $5.5 \times 10^{-18}$ to $3.6 \times 10^{-17}$ moles of sulfate per cell per year if every cell takes part, and Table 2 gives 146 to 155 kJ per mole of sulfate for its reduction with hydrogen. The product is 25 to 180 zeptowatts per cell. For *E. coli* in exponential growth Deng et al. (2021), Table 1, estimated 0.57 picowatts from the ATP the cell spends. Its whole energy use is larger. [@Lin2006; @Deng2021]

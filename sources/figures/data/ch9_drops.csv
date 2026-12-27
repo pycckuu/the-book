@@ -1,0 +1,9 @@
+# Source: Lin et al. 2006, Science 314, p. 482, cols. 1-2, https://doi.org/10.1126/science.1127376 . Rounded counts as printed, not a division of rounded rates. Table 1 gives the underlying cell densities in samples 1 and 4.
+# The two modeled counts use the inferred sulfate reduction rate (0.22 to 1.45 nM per year), 20 fg dry mass per cell and the culture maintenance assumption as applied by Lin (48 mol per g dry mass per year, their ref. 29).
+# Culture: Badziong and Thauer 1978, Arch Microbiol 117, 209-214, https://doi.org/10.1007/BF00402310 . Publisher abstract identifies D. vulgaris (Marburg), H2 plus sulfate. The numerical transfer is from Lin p. 482, not read from a culture plot.
+# AAAS and Springer respectively, standard copyright, no open licence assumed. Individual reported facts and original calculation and drawing only.
+# Equivalent volume in microlitres = cells supportable per litre / approximate observed cells per litre * 1e6. Equal mean concentration assumed. Not the volume supporting those cells.
+estimate,cells_per_L
+approx_observed,40000000
+lab_cost_low,200
+lab_cost_high,1600
