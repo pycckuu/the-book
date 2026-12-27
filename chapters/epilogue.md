@@ -1,104 +1,107 @@
 # Epilogue: What Is Life? {#what-is-life .unnumbered}
 
-In 1943, a physicist who had never cultured a bacterium or cored a sediment sat down in Dublin and asked a question that biologists had been circling for centuries: *What is life?*
+```{=latex}
+\setcounter{footnote}{0}
+```
 
-Erwin Schrödinger's little book did not answer its own title. What it did was more lasting. It reframed the question in the language of physics -- order, entropy, free energy, information -- and insisted that the answer, whatever it turned out to be, must not violate the laws that govern everything else.[^schrodinger1944_ep]
+Leave the two bottles we imagined at the end of Chapter 10 on the table overnight.
 
-We began with a bacterium in the dark. Its energy budget brought us to Schrödinger's question: what does staying alive require? We can now connect energy, heredity and the exchange of matter, using the observations and models developed through the book.
+One caught water from sand with bacteria clinging to the grains. The other caught water from sterile sand. Neither held detectable toluene. For 130 days the water had kept coming, with oxygen in it and no toluene.
 
-## `\texorpdfstring{\protect\phantomsection}{}`{=latex}Three complementary definitions {.unnumbered}
+If the labels come off, a test for toluene won't tell the bottles apart. What about the columns? How could we tell them apart in the morning?
 
-Here are three definitions of life. Each one captures something essential. None is complete alone.
+Erwin Schrödinger gave his book a very large question for a title, *What Is Life?*[^schrodinger1944_ep] By the end of ours we can ask a question small enough to fit between two grains of sand. When the last of the food has washed away, what is left?
 
-**Life is the process of maintaining non-equilibrium conditions by extracting energy from the environment.**[^luisi1998]
+## `\texorpdfstring{\protect\phantomsection}{}`{=latex}Once more around {.unnumbered}
 
-In Chapter 1 we used $\Delta G = \Delta G^\circ + RT \ln Q$ to ask how much work a reaction could supply. For the microbes in fracture water, Lin and colleagues estimated how long it might take to replace the population.[^deep-life-epilogue] In Chapter 9 we asked how many cells sulfate reduction could support if each needed as much energy per second as a cell in the laboratory. We learned that "maintaining non-equilibrium" is not a poetic description. It is a quantitative claim. It means spending energy just to keep enzymes folded, membranes intact, and gradients from collapsing. Does each cell pay that bill continuously, or in bursts? We do not know yet. But the bill always comes. That is the first law of microbial existence.[^larowe2015_ep]
+Our first liter of water came from a fracture at Mponeng. Hydrogen could give electrons to sulfate there. In the DNA of *Desulforudis audaxviator* we found instructions for doing just that. Why go on doing it? Ions leak across the membrane. By the time the cell has pumped them back there is more pumping to do.[^deep-life-epilogue]
 
-**Life is inseparable from the concept of the organism -- discrete units that reproduce.**[^cleland2002]
+Even a stone can tell us where water has been. In Western Australia some zircons about 4.3 billion years old carried a little extra heavy oxygen, a sign that water may have worked on the rock before it melted and the crystals grew.[^ep-zircon] Was there anyone here by then who could follow instructions and build another cell?
 
-This definition is the one that keeps biology from dissolving into pure chemistry. A fire also maintains a non-equilibrium state, consumes fuel, and exports entropy. But a fire does not reproduce with variation. It does not evolve. The discreteness of organisms -- bounded, self-replicating, subject to selection -- is what makes microbial communities more than reaction networks. We explored this distinction when we considered possible routes from an abiotic world of mineral-catalyzed reactions to cells with membranes, genomes, and metabolic strategies. That transition remains one of the great unsolved problems in science, but the direction is clear. Somewhere between geochemistry and biology, information began to matter.
+Remember the book that held the instructions for building the machine that copied the book? In ice, given ready-made pieces, a little RNA of 45 letters made its own negative. In another experiment, given the negative, it made itself. You want to put the tubes side by side and pour one into the other. But how do you get the two strands apart when they fit each other so well? How do you get another round to start without you?[^ep-rna]
 
-**Life is the ability of a replicator to copy itself using resources from the environment.**[^joyce1994]
+With an atom of sulfur we managed another round. We put two neighbors in a jar. One turned sulfate into sulfide. The other, given light, brought the sulfur back to sulfate. In our imaginary mat we had to worry about the journey too. Sulfide on its way to the green bacteria might all be eaten by the purple ones.[^ep-mat]
 
-This is the information definition, and it is the one Schrödinger anticipated most clearly with his "aperiodic crystal." In Chapter 3 we compared today's division of labor between DNA and proteins with the RNA world hypothesis. Could RNA once have carried the instructions and copied them too? The replicator definition captures something the other two miss: the arrow of evolution. Non-equilibrium maintenance is necessary but not sufficient. Discrete organisms are necessary but not sufficient. What makes life *life* -- what distinguishes it from a cleverly maintained chemical gradient -- is that the system carries instructions for its own reproduction, and those instructions can change.
+What if the cells could take electrons from water itself? Cyanobacteria can. They give off oxygen, and oxygen disables nitrogenase, the enzyme some of them use to fix nitrogen. When could that enzyme work?
 
-## `\texorpdfstring{\protect\phantomsection}{}`{=latex}Two irreducible properties {.unnumbered}
+Stay up till morning with the researchers at Mushroom Spring in Yellowstone. The sun is up but the mat is still in the shade of the hills. There is light enough to help pay for fixing nitrogen. Oxygen is still being used faster than it is made. That September morning the enzyme was hard at work in the half-light. As the light grew stronger, the work fell off.[^ep-morning]
 
-Strip away the details -- the metabolisms, the redox ladders, the transport equations -- and you are left with two things that cannot be removed without losing the phenomenon entirely:[^szathmary1995]
+How long can you wait if you are hungry? For *Bacillus subtilis* an extra few hours can be worth a sister's life. Some starving cells kill their unprotected sisters and feed on them, putting off the making of a spore. If food returns in time, they can go back to growing.[^ep-sisters]
 
-1. **Genetic information** (DNA, or whatever preceded it). A stable, copyable record of how to build and maintain the system.
-2. **Active implementation of self-maintenance and reproduction**, powered by energy extracted from the environment (proteins, or whatever preceded them).
+How long can a cell remember yesterday? The researchers who built a switch into *E. coli* divided a culture in two and gave one half a chemical that made it light up. Then they washed both halves and gave them the same fresh broth. After 22 hours one was still bright, the other dim.[^ep-wash]
 
-Information without work is a library with no readers. Work without information is a fire. Life is both: a system that reads its own instructions and pays the energy cost of following them.
+For a much older piece of history look inside one of your own cells. Once a bacterium got inside another cell and both stayed alive. How it got in is still a puzzle. Follow one of the genes that moved to the nucleus. The mitochondrion, that bacterium's descendant, still needs the protein. The cell makes it in the cytoplasm and sends it back in.[^ep-genes]
+
+Partners can stay outside too. As hydrogen built up in a pore, the bacterium that made it earned less and less. A methane maker next door took the hydrogen away. In feeding itself it changed the water and made its neighbor's work pay better. Take away too much and the methane maker itself goes hungry.[^ep-pair]
+
+Here is what I would keep from all those encounters. Living cells pass on instructions that can change as they are copied. Building and repairing a cell from those instructions takes energy.[^szathmary1995] And in doing that work a cell changes what the next cell can live on.
 
 ## `\texorpdfstring{\protect\phantomsection}{}`{=latex}Three claims {.unnumbered}
 
-**Getting by may be enough.** Can a population obtain energy fast enough to maintain its cells and replace the ones it loses? I borrowed Simon's term *satisficing*[^simon1956_ep] to ask whether strategies that are good enough for local conditions can explain why different groups persist side by side. Coexistence alone cannot settle it. Optimization models can produce it too.
+Three claims bring us back to the water. What would we measure in each case?
 
-**The books must balance at every scale.** One calculation stays the same from a pore in the mud to an ocean. Start with the amount of a substance that is present. Add what flows in and what reactions produce. Subtract what flows out and what reactions consume. The boundaries change, and so do the ways we describe transport and reactions. The bookkeeping does not.
+**1. Getting by may be enough.** A population with no newcomers has to pay for upkeep and replace its losses. Methane can still be forming while the methane makers are losing ground.
 
-**A forecast about water can hinge on its microbes.** How soon will the water be clean? Under conditions we have tested, a fixed rate constant may serve us well. But suppose the chemistry changes and the community has time to adapt. Then make two forecasts, one that allows for the adaptation and one that does not, and check both against observations kept out of the fit.
+Once those costs are covered, is it worth changing food to grow faster? By the rule we called *satisficing*, the group stays with its old food.[^simon1956_ep] In Chapter 9 we devised a test. Measure the supplies, upkeep and cost of switching independently. Give the same numbers to two models. In one the groups follow our rule. In the other they divide the food to produce as much new biomass as possible. Change the supplies until the models disagree about who switches first. Then look at what each group eats. We have yet to run that test.
 
-## `\texorpdfstring{\protect\phantomsection}{}`{=latex}What we still do not know {.unnumbered}
+**2. One balance holds at every scale.** In a pore or an ocean, start with what was there. Add what came in and what reactions produced. Subtract what left and what reactions used up. How we describe the flow and the reactions changes with the place. Where shall we draw the boundary?
 
-A book that pretends to have all the answers is advertising. Here are questions that remain open, drawn from the same source literature that informed every chapter:
+In late summer the mud under a square meter of Aarhus Bay held 45 µmol of oxygen. In an hour it used 460. Six minutes' worth. The rest had to arrive during that hour.[^ep-mud]
 
-**How did the transition from inorganic catalysts to protein enzymes occur?** Mineral surfaces can catalyze some reactions that enzymes perform today, and Wächtershäuser proposed that the first metabolic cycles ran on such surfaces.[^wachtershauser1988] We know that ribozymes can catalyze a subset of reactions using RNA alone.[^cech1986_ep] But the mechanistic path from mineral-catalyzed chemistry to the protein-dominated metabolism of modern cells remains sketchy. The gap is not just historical curiosity -- it determines how we think about the likelihood of life elsewhere.
+For Lake Erie we drew the line along the bottom. Find the arrow that brings phosphorus up from the mud. Now draw the line around the mud as well. The arrow is still there. It no longer crosses the line.[^ep-lake]
 
-**What would count as convincing evidence of life elsewhere now that ocean worlds and Mars are back on the table?** Enceladus has phosphates, organics, and hydrogen. Mars has begun yielding redox-sensitive minerals and organics in settings that look, to a geomicrobiologist, uncomfortably familiar. But none of these observations is self-interpreting. We still do not know what combination of isotopes, minerals, textures, and disequilibria would amount to a persuasive biosignature rather than an intriguing chemical story.
+**3. Water forecasts can hinge on microbes.** Under conditions we have tested, a fixed rate constant may serve us well. What about after a long fast?
 
-**How far does satisficing take us?** The examples in this book motivate the idea,[^carmel2005_ep][^brennanlo2012_ep] but they do not establish a predictive advantage over optimization. Critics point out that pricing search or information costs into an objective can turn apparent satisficing into constrained optimization.[^callebaut2007_ep] A useful test would compare explicit models under independently constrained resources, costs and timescales.
+In the laboratory, within six hours of the return of toluene, *Pseudomonas putida* was removing it as fast as before. At the inlet about as many cells clung to the grains as before the pause. A model fitted to this experiment let cells go dormant. It matched the count at the inlet. A little farther up it gave a small gain where the researchers found a loss.[^ep-return]
 
-**How do we model the lag phase?** Every microbiologist knows that cells do not respond instantaneously to a new substrate or a new environment. There is a lag -- sometimes minutes, sometimes weeks -- during which gene expression shifts, enzymes are synthesized, and the population adjusts.[^blanch1981_ep] Would allowing for that lag improve the forecast when the supply returns?
+Would allowing the cells to rest improve a forecast? Try a pause of a different length. Before the toluene returns, write down how much will get through in the first few hours according to each model, with and without dormancy. Save the water from those hours to see which came closer.
 
-**What is the mechanistic basis of organic matter degradation?** A rate constant can describe how fast organic matter breaks down.[^arndt2013_ep] But the actual mechanism -- the sequence of enzymatic attacks, the role of mineral protection, the feedback between microbial community composition and degradation rate -- remains poorly understood at a mechanistic level.
+## `\texorpdfstring{\protect\phantomsection}{}`{=latex}In the morning {.unnumbered}
 
-**Can we build predictive reaction-transport models that work across all environmental conditions?** Current RTMs are good at reproducing observations in the environments where they were calibrated.[^steefel2005_ep] Transferring them to new settings -- different temperatures, different organic matter sources, different mineral assemblages -- often requires recalibration. Better mechanistic constraints may help models transfer to new settings. Their predictive performance still requires tests against observations not used for calibration, under stated conditions.
+One last look at our liter from Mponeng. About 40 million cells in it. At the laboratory price of upkeep, the estimated rate of sulfate reduction would support 200 to 1,600. They would fit in a drop. What about the rest?[^ep-drop]
 
-**What does a single cell do deep underground?** By some estimates, the average power available per cell there is tiny. Is the community holding steady, or slowly running down over millions of years? Even a steady average leaves a question. Does one cell work very slowly all the time, or in brief bursts separated by long stretches of dormancy?
+We never did find out how a single bacterium spends its day. Lin and his colleagues spread the work of the population over millions of years. A steady trickle of work and long waits broken by flurries of activity could look alike over that long a time.[^deep-life-epilogue]
 
-## `\texorpdfstring{\protect\phantomsection}{}`{=latex}The invisible architects, still at work {.unnumbered}
+At a well we drink from, a few hours of waiting could decide what reaches our glass.
 
-The title of this book is a statement of fact. Microbes built the oxygen atmosphere. They regulate the carbon cycle. They mediate the transformation of minerals, the cycling of nitrogen, the fate of sulfur. They created the chemical conditions that made complex life possible, and they continue to maintain those conditions today.
+It is morning. Back to our two columns. Set yesterday's bottles aside. Put a clean one under each outlet. The water is still running.
 
-But "invisible architects" is also an invitation to shift perspective. We tend to think of the living world as the part we can see: forests, animals, coral reefs. The actual biological engine of the planet is invisible. It lives in sediment pores, in deep aquifers, in fractured oceanic crust beneath the seafloor, in the thin films of water coating soil grains. By some estimates, the continental subsurface alone harbors on the order of 10$^{29}$ cells -- a substantial fraction of all prokaryotic life on Earth.[^magnabosco2018_ep] These organisms are not waiting to be discovered as curiosities. They are running the geochemistry that makes the surface habitable.[^falkowski2008_ep]
+Before we put the toluene back, stay a moment by a grain of sand. The one at the inlet will do. In one column there are still cells here. The same ones? One cell can take another's place without changing the count.
 
-**Life is a way of harvesting chemical gradients, and the harvesting reshapes the gradients, which reshapes the opportunities for life.**
+For 130 days we have watched what the water carries away.
 
-The invisible architects have not retired. They are still at work -- in every grain of sediment, every drop of groundwater, every square centimeter of your skin. They preceded oxygen, eukaryotes, animals, and thought -- and they will outlast us.
+Let the toluene in.
+
+Now watch what the cells on the sand can do to the water.
 
 [^schrodinger1944_ep]: Erwin Schrödinger, *What Is Life? The Physical Aspect of the Living Cell* (Cambridge University Press, 1944). [@Schrodinger1944]
 
-[^luisi1998]: Pier Luigi Luisi, "About Various Definitions of Life," *Origins of Life and Evolution of the Biosphere* 28 (1998): 613--622. Luisi surveys definitions of life, starting from the NASA working definition; the energetic formulation above is this book's synthesis, not Luisi's wording. [@Luisi1998]
+[^deep-life-epilogue]: [Lin et al. 2006](https://doi.org/10.1126/science.1127376), pp. 481-482, and [Chivian et al. 2008](https://doi.org/10.1126/science.1155495), Fig. 1. On upkeep see [Hoehler and Jørgensen 2013](https://doi.org/10.1038/nrmicro2939), Box 1. [@Lin2006; @Chivian2008; @HoehlerJorgensen2013]
 
-[^cleland2002]: Carol Cleland and Christopher Chyba, "Defining 'Life'," *Origins of Life and Evolution of the Biosphere* 32 (2002): 387--393. Cleland and Chyba argue that, without a general theory of living systems, controversy over definitions of life is inescapable; the organism-centred formulation above is this book's synthesis, not theirs. [@Cleland2002]
+[^ep-zircon]: [Cameron et al. 2024](https://doi.org/10.2138/am-2023-9180). Chapter 2 discusses the repeat measurements on the oldest grain. [@Cameron2024; @Cavosie2005]
 
-[^joyce1994]: Gerald Joyce, "Foreword," in *Origins of Life: The Central Concepts*, ed. David Deamer and Gail Fleischaker (Jones and Bartlett, 1994). Joyce's foreword gives the formulation NASA adopted as its working definition, life as "a self-sustaining chemical system capable of Darwinian evolution"; the replicator wording above is this book's information-centred paraphrase, not a quotation. [@Joyce1994]
+[^ep-rna]: [Gianni et al. 2026](https://doi.org/10.1126/science.adt2760). Both experiments used ready-made pieces of RNA. [@Gianni2026]
+
+[^ep-mat]: [Holkenbrink et al. 2011](https://doi.org/10.1099/mic.0.044669-0) on sulfur oxidation. In the thought experiment we reversed the order found by [Pierson et al. 1990](https://doi.org/10.1128/aem.56.8.2327-2340.1990). [@Holkenbrink2011; @Pierson1990]
+
+[^ep-morning]: [Steunou et al. 2008](https://doi.org/10.1038/ismej.2007.117), Fig. 1. The measurements were made on samples of the mat. [@Steunou2008]
+
+[^ep-sisters]: [González-Pastor et al. 2003](https://doi.org/10.1126/science.1086462) on cannibalism in *Bacillus subtilis*, [Dworkin and Losick 2005](https://doi.org/10.1016/j.cell.2005.02.032) on commitment to sporulation. [@GonzalezPastor2003; @DworkinLosick2005]
+
+[^ep-wash]: Gardner, Cantor and Collins, [Construction of a genetic toggle switch in Escherichia coli](https://doi.org/10.1038/35002131), *Nature* 403 (2000), Fig. 4. [@Gardner2000]
+
+[^ep-genes]: Timmis et al. (2004) on the transfer of genes and [Endo et al. 2003](https://doi.org/10.1242/jcs.00667) on the return of proteins. [@Timmis2004; @Endo2003]
+
+[^ep-pair]: [Scholten and Conrad 2000](https://doi.org/10.1128/AEM.66.7.2934-2942.2000), Table 1. The bacterium breaks down propionate in the calculation in Chapter 7. [@ScholtenConrad2000]
 
 [^szathmary1995]: John Maynard Smith and Eörs Szathmáry, *The Major Transitions in Evolution* (W. H. Freeman, 1995). [@SzathmaryMaynardSmith1995]
 
-[^larowe2015_ep]: Douglas E. LaRowe and Jan P. Amend, "Catabolic Rates, Population Sizes and Doubling/Replacement Times of Microorganisms in Natural Settings," *American Journal of Science* 315 (2015): 167–203. Table 2 compiles volumetric catabolic rates in marine environments at and below the sediment-water interface, spanning twelve orders of magnitude; the paper also treats maintenance power explicitly. [@LaRowe:2015dt]
+[^simon1956_ep]: Herbert A. Simon, "Rational Choice and the Structure of the Environment," *Psychological Review* 63 (1956), 129-138. The food-switching test is proposed in Chapter 9. [@Simon1956]
 
-[^wachtershauser1988]: Günter Wächtershäuser, "Before Enzymes and Templates: Theory of Surface Metabolism," *Microbiological Reviews* 52 (1988): 452–484. The iron-sulfur world hypothesis posits that mineral surfaces catalyzed the first metabolic cycles. [@Wachtershauser1988]
+[^ep-mud]: [Rasmussen and Jørgensen 1992](https://doi.org/10.3354/meps081289), Table 3. Consumption estimated from the oxygen profiles. [@RasmussenJorgensen1992]
 
-[^cech1986_ep]: Thomas R. Cech, "A Model for the RNA-Catalyzed Replication of RNA," *Proceedings of the National Academy of Sciences* 83 (1986): 4360–4363. Cech proposes how an RNA enzyme could replicate RNA; RNA catalysis itself was first reported in 1982 and 1983 (see Chapter 3). [@Cech1986]
+[^ep-lake]: [Bocaniov et al. 2023](https://doi.org/10.1016/j.ecoinf.2023.102131). The budget in Chapter 10 includes both Lake St. Clair and Lake Erie. [@Bocaniov2023]
 
-[^simon1956_ep]: Herbert A. Simon, "Rational Choice and the Structure of the Environment," *Psychological Review* 63 (1956): 129–138. The satisficing framework: organisms find strategies that are good enough, not optimal. [@Simon1956]
+[^ep-drop]: [Lin et al. 2006](https://doi.org/10.1126/science.1127376), p. 482, and [Badziong and Thauer 1978](https://doi.org/10.1007/BF00402310). See the two drops in Chapter 9 for the assumptions. [@Lin2006; @BadziongThauer1978]
 
-[^carmel2005_ep]: Yohay Carmel and Yakov Ben-Haim, "Info-gap robust-satisficing model of foraging behavior: do foragers optimize or satisfice?," *The American Naturalist* 166 (2005): 633--641. Carmel and Ben-Haim compare optimizing and info-gap robust-satisficing foraging models and argue that available field data are consistent with satisficing. [@CarmelBenHaim2005]
-
-[^brennanlo2012_ep]: Thomas J. Brennan and Andrew W. Lo, "An evolutionary model of bounded rationality and intelligence," *PLOS ONE* 7 (2012): e50310. Brennan and Lo show how bounded strategies can persist under selection when cognition and information carry costs. [@BrennanLo2012]
-
-[^callebaut2007_ep]: Werner Callebaut, "Herbert Simon's silent revolution," *Biological Theory* 2 (2007): 76--86. Callebaut reviews the attempt to fold bounded rationality back into optimization and argues that the reduction misses Simon's target. [@Callebaut2007]
-
-[^blanch1981_ep]: Harvey W. Blanch, "Invited Review: Microbial Growth Kinetics," *Chemical Engineering Communications* 8 (1981): 181--211. A review of microbial growth kinetics. [@Blanch1981]
-
-[^arndt2013_ep]: Sandra Arndt et al., "Quantifying the Degradation of Organic Matter in Marine Sediments: A Review and Synthesis," *Earth-Science Reviews* 123 (2013): 53–86. The mechanistic understanding of organic matter degradation remains a major challenge for RTMs. [@Arndt2013]
-
-[^steefel2005_ep]: Carl I. Steefel, Donald J. DePaolo, and Peter C. Lichtner, "Reactive Transport Modeling: An Essential Tool and a New Research Approach for the Earth Sciences," *Earth and Planetary Science Letters* 240 (2005): 539–558. [@Steefel2005]
-
-[^magnabosco2018_ep]: Cara Magnabosco et al., "The Biomass and Biodiversity of the Continental Subsurface," *Nature Geoscience* 11 (2018): 707–717. Estimated 2–6 × 10$^{29}$ cells in the continental subsurface; combined with other estimates, total global prokaryotic biomass of ~23–31 Pg C. [@Magnabosco2018]
-
-[^falkowski2008_ep]: Paul G. Falkowski, Tom Fenchel, and Edward F. DeLong, "The Microbial Engines That Drive Earth's Biogeochemical Cycles," *Science* 320 (2008): 1034–1039. Review of microbial contributions to global biogeochemical cycling. [@Falkowski2008]
-
-[^deep-life-epilogue]: Li-Hung Lin et al., "Long-Term Sustainability of a High-Energy, Low-Diversity Crustal Biome," *Science* 314 (2006): 479 to 482, p. 482, [doi:10.1126/science.1127376](https://doi.org/10.1126/science.1127376). The 45-to-300-year turnover estimate assumes constant growth and death and uses a laboratory substrate-to-biomass yield with an inferred long-term reaction rate. It is not an observation of individual cell division. [@Lin2006]
+[^ep-return]: [Mellage et al. 2015](https://doi.org/10.1021/es5058538) and [Eckert 2015](https://publikationen.uni-tuebingen.de/xmlui/handle/10900/59851), pp. 105-106 and 119-120. The model was fitted to this same experiment. The two bottles and the sterile column belong to the thought experiment at the end of Chapter 10. [@Mellage2015; @Eckert2015]

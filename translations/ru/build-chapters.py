@@ -73,7 +73,7 @@ def main():
     text = re.sub(r'^title:.*\n', '', text, count=1, flags=re.MULTILINE)
     text = text.replace('---\n\n', '---\n\n# Эпилог. Что такое жизнь? {#sec-epilogue-ru .unnumbered}\n\n', 1)
     text = re.sub(r'^(#{2,6}) (.+)$',
-                  r'\1 `\\texorpdfstring{\\phantomsection}{}`{=latex}\2 {.unnumbered}', text, flags=re.MULTILINE)
+                  r'\1 `\\texorpdfstring{\\protect\\phantomsection}{}`{=latex}\2 {.unnumbered}', text, flags=re.MULTILINE)
     epilogue_source.write_text(text, encoding='utf-8')
     # Preserve the five narrative appendices A-E.
     for appendix, letter, title in zip(appendices, string.ascii_uppercase[:5], appendix_titles):
@@ -88,7 +88,7 @@ def main():
                 text = text.replace(heading, f'## {letter}.{number} {heading[3:]}', 1)
         # Give each unnumbered PDF heading its own TOC destination.
         text = re.sub(r'^(#{2,6}) (.+)$',
-                      r'\1 `\\texorpdfstring{\\phantomsection}{}`{=latex}\2 {.unnumbered}', text, flags=re.MULTILINE)
+                      r'\1 `\\texorpdfstring{\\protect\\phantomsection}{}`{=latex}\2 {.unnumbered}', text, flags=re.MULTILINE)
         text = re.sub(r'(\{#[^}\n]+)\} \{\.unnumbered\}', r'\1 .unnumbered}', text)
         if letter == 'B':
             text = text.replace('{#advection-dispersion-and-parent-loss} {.unnumbered}',

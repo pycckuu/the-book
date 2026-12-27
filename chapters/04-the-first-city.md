@@ -10,67 +10,65 @@ Little more than a millimeter down, only a hundredth of the violet and blue-gree
 
 Did the earliest mats have their layers in that order? Stromatolites from about 3.43 billion years ago are interpreted as the work of microbial communities, but they do not tell us who lived in which layer.[^oldest_stromatolites] So we will build a mat of our own from microbes alive today: green on top, purple beneath, dark below. That turns the order of Massachusetts upside down and leaves out the oxygen makers, to picture a mat from before oxygen. We chose it for a thought experiment. What light is left for the purple bacteria under a green layer?
 
-Chapter 3 left us with a material-balance problem: reactants must arrive and products must go somewhere. A sulfur oxidizer paired with a sulfur reducer offers one possible route for recycling. We can use the mat to follow that exchange while keeping track of supplies from outside.
+Look at the two lowest boxes. Between 4 and 6 mm down the team found both green sulfur bacteria and one group of purple sulfur bacteria. Their pigments caught different parts of the light. Below 3 mm there seemed to be enough infrared light for either group to live above the other. What settled the order? Pierson and her colleagues suspected sulfide rising from below and oxygen seeping down from above. Some of these bacteria tolerate more oxygen than others.[^spectral_niche]
 
 ## Three neighborhoods
 
-A bacterial mat is not a uniform film. It is layered, and the layering is not accidental. Light fades with depth. In Massachusetts, though, light did not settle the order: below 3 mm there was enough infrared for the purple and green bacteria to live in any sequence. Pierson and her colleagues suspected oxygen, which seeps down from the cyanobacteria and which some of these bacteria tolerate better than others, and sulfide.[^spectral_niche] Each layer changes the conditions for the one below it, the way a city's infrastructure determines what can be built on each block.
-
-The analogy to a city is more than decorative. A city works because different neighborhoods specialize: one district generates power, another processes waste, a third manufactures goods. A bacterial mat can contain similarly linked districts, defined by wavelength, chemistry, and metabolic strategy rather than zoning laws. How strongly they depend on one another also depends on supplies from outside the mat.
-
-The metaphor has limits. A mat has no mayor, no planner, no hierarchy issuing instructions from the top. Gradients sort the organisms. Metabolism reshapes the gradients. Local interactions build the order.
+In the third jar of Chapter 3 two neighbors passed sulfur back and forth. Now put them on different floors. Let us visit three neighborhoods in turn. One catches the sunlight, another lives on the light that gets through, and the third breaks down what falls from both. What does each send back?
 
 ### The green canopy
 
-In our chosen top layer live green sulfur bacteria. They live on light but give off no oxygen; the technical name for that is anoxygenic phototrophs. Putting them on top is our choice. It does not fix the order in which photosynthetic lineages evolved or date the emergence of oxygenic photosynthesis.[^anoxygenic_evolution]
+What does a green sulfur bacterium need to grow? It can get its carbon from carbon dioxide. Light supplies the energy. Who supplies the electrons?
 
-These surface-dwellers harvest sunlight, but their electron source in this example is not water. It is hydrogen sulfide, H$_2$S -- the same gas that gives rotten eggs their smell.[^h2s_phototrophs] The overall logic is straightforward: capture photons, use their energy to strip electrons from H$_2$S, and feed those electrons into carbon fixation. The displayed balance ends at elemental sulfur; some organisms can oxidize it further to sulfate, depending on their machinery and conditions:
+For those it depends on a delivery from below. Hydrogen sulfide, H$_2$S, the gas that gives rotten eggs their smell, rises through the mat. Follow the sulfur in the first two molecules to reach our green cell.
 
 $$
 \text{CO}_2 + 2\,\text{H}_2\text{S} \xrightarrow{h\nu} \text{CH}_2\text{O} + 2\,\text{S}^0 + \text{H}_2\text{O}
 $$
 
-Here CH$_2$O stands for organic matter. Sunlight supplies the driving energy, while H$_2$S can arrive from hydrothermal sources or reactions deeper in the mat. Its availability is a local condition, not a consequence of anoxia alone. Where sulfide, light, and the other nutrients suffice, the canopy is the city's power plant: it converts the primary energy input into organic carbon that other guilds can consume.
+The little $h\nu$ over the arrow stands for light. On the right we have written CH$_2$O for the organic matter the cell makes. Both sulfur atoms are there too. Hydrogen sulfide has given up electrons and left elemental sulfur, S$^0$. Now look on the right for oxygen gas, O$_2$.
 
-The green or brown color we see does not tell us which light feeds these bacteria. Their main pigments absorb most strongly just beyond the red that we can see; in Massachusetts the peak was at 748 nm.[^bchl_green] So under our canopy the light is no longer the same. How much it has changed also depends on scattering, on the amount of pigment, and on the light that came in.
+There is none. We call this **anoxygenic photosynthesis**.
+
+But in the jar we got sulfate back. Where did we lose it? We stopped partway. Some green sulfur bacteria have a second set of tools that can take more electrons from the sulfur and oxidize it all the way to sulfate.[^h2s_phototrophs]
+
+What light gets through? In Massachusetts one of the pigments of the green bacteria absorbed most strongly at 748 nm, just past the red edge of our vision.[^bchl_green] Slide your finger farther to the right in the drawing.
 
 ### The pink middle
 
-Below our green canopy, the light is different. Some red and far-red light has been absorbed; near-infrared light can remain available. This is one possible filtered environment for a second phototrophic layer.
+Between 800 and 900 nm you come to the purple bacteria. Cross the empty strip and at the far edge you find another kind of purple bacterium.[^spectral_niche] Like the understory of a forest, our pink layer can live on light that gets through the canopy. Here the two are millimeters apart.
 
-These are purple bacteria.[^purple_bacteria] Bacteriochlorophyll *a* or *b* lets different members of this group absorb near-infrared light, often around 800--900 nm, with some peaks beyond that range. This can create spectral niches.[^spectral_niche]
+The longer the wavelength, the less energy each photon carries. Does that mean slower growth downstairs? We would have to know how many photons the cells catch and how they use them.
 
-The metabolic logic is similar to the top layer: capture photons, fix carbon, grow. For the sulfide-using guild chosen here, the simplified elemental-sulfur balance is the same. Longer wavelengths mean less energy per photon, since photon energy is inversely proportional to wavelength. That fact alone does not establish a smaller metabolic yield or tighter growth margin: absorbed photon flux and the photosynthetic machinery also matter. The pink layer is the city's secondary industry, using a different part of the available light.
+Let our purple bacteria take their electrons from sulfide too. We can keep the equation exactly as it stands. What has changed is the journey the sulfide has to make. On its way to the green layer it must now pass through a layer that eats it.
 
-Spectral partitioning is an observable feature of modern microbial mats.[^niche_partitioning] It is a plausible ingredient of ancient communities, but the age of this particular arrangement is not read directly from a stromatolite. The principle resembles a forest canopy: organisms reshape the light environment for their neighbors, here across millimeters rather than meters.
+Light comes down, sulfide comes up. Each neighbor gets first pick of one supply and has to live on what the other leaves of the second. Who in the dark is feeding them both?
 
 ### The dark basement
 
-Below the pink layer there is too little light left to live on. Whatever survives here must do without it. This is the mat's basement -- its recycling district -- and it runs on chemistry alone.
+Little useful light gets this far. Three groups share our basement. One makes hydrogen from the scraps that fall from above. The other two compete for it.
 
-Three groups share the basement of our mat. The first makes hydrogen. The other two compete for it. Whether their exchange can keep the community going depends on supply, losses, and reaction rates.
+**1. Fermenters.** Dead cells and scraps of organic matter fall from the sunlit layers. In fermentation one part of that material can take electrons from another. No outside electron acceptor is needed. Among the products may be small organic acids, alcohols, CO$_2$ and dissolved hydrogen, H$_2$.[^methanogens]
 
-The first are the **fermenters**. They break down the organic matter that rains from above -- dead cells, exudates, structural polymers. Fermentation does not require an external electron acceptor; it reshuffles the carbon and hydrogen within organic molecules, producing a mix of small organic acids, alcohols, CO$_2$, and molecular hydrogen (H$_2$). The energy yield per molecule is modest, but the substrates are abundant.
-
-The second are the **sulfate reducers**.[^sulfate_reduction] They take the hydrogen and use it to turn sulfate into hydrogen sulfide. Sulfate may enter from the surrounding water or be formed by sulfur oxidation within the mat:
+**2. Sulfate reducers.** These cells pass electrons from the hydrogen to sulfate. Remember the reaction in the mine?[^sulfate_reduction]
 
 $$
 4\,\text{H}_2 + \text{SO}_4^{2-} + 2\,\text{H}^+ \longrightarrow \text{H}_2\text{S} + 4\,\text{H}_2\text{O}
 $$
 
-Read that equation carefully. If sulfur oxidizers produce sulfate above, sulfate reducers can return it to H$_2$S below. The elemental-sulfur reaction shown for the canopy is only part of that proposed loop: oxidation from S$^0$ to sulfate is an additional step. Internal recycling can regenerate fuel; it does not eliminate the need to balance external sulfur inputs and losses.
+On the right is the sulfide we wanted. How much sulfate can we count on to the left of the arrow? Modern seawater holds about 28 millimoles per liter (28 mM), or 28,000 micromoles per liter (µM). Estimates for the Archean ocean vary with the place and the method. One puts sulfate below 200 µM, another below 2.5 µM.[^archean_sulfate] In such water every sulfate ion sent back from the canopy would be welcome.
 
-How much sulfate could there have been to return? The modern ocean holds about 28 millimolar. Estimates for the Archean are far lower, from less than 200 micromolar to less than 2.5, depending on the method and the place.[^archean_sulfate] In a thin mat the way from one layer to the next is short, which helps. But where sulfate is that scarce, we have to ask whether enough of it arrives.
-
-The third are the **methanogens**. They too consume the H$_2$ from fermentation, but instead of reducing sulfate, they reduce CO$_2$ to methane:
+**3. Methanogens.** These neighbors draw on the same hydrogen. They pass the electrons to CO$_2$ and make methane.
 
 $$
 4\,\text{H}_2 + \text{CO}_2 \longrightarrow \text{CH}_4 + 2\,\text{H}_2\text{O}
 $$
 
-Methanogens and sulfate reducers can compete for the same electron donor, H$_2$.[^thermodynamic_competition] Adequate sulfate supply often favors sulfate reducers, while sulfate limitation can leave more H$_2$ available to methanogens. The outcome also depends on uptake kinetics, population sizes, other substrates, and transport. Neither the presence of sulfate nor a comparison of standard energy yields alone decides which guild persists. The redox ladder is a tendency shaped by local supply, not a rigid law.
+Could a methane maker tell if you added sulfate to the water? Look as hard as you like and you will find no sulfate in its equation. But there is sulfate in its neighbor's.
 
-Methanogens today inhabit many anoxic settings, including wetlands, rice paddies, landfills, and animal intestines.[^methanogens] Their persistence across such different environments shows how widespread the niche is. Organic carbon and low oxygen can support methane production, but do not guarantee it: usable substrates, suitable conditions, and methanogens must also be present.
+Derek Lovley, Daryl Dwyer and Michael Klug added sulfate to lake mud. The partial pressure of hydrogen fell and methane production slowed. Then they added molybdate, which inhibits sulfate reduction. Both the hydrogen pressure and the rate of methane production came back up to about the values in mud with no added sulfate.[^thermodynamic_competition]
+
+The sulfate reducers could take hydrogen away from the methane makers. Yet both groups were present. In Chapter 9 we will rank electron acceptors by how much energy their reactions yield with a given donor. That ranking is called the **redox ladder**. To say who gets the hydrogen here, we also need to know how fast it arrives, how many cells are waiting and how fast each group takes it up. And what difference will the outcome make upstairs?
 
 ## Recycling in the mat
 
@@ -80,11 +78,7 @@ Step back and follow the material through our mat. In the jars of Chapter 3 the 
 
 Only the one that leads to the sulfate reducers. The same yellow cell stands on the right, under the arrow from sulfate to H$_2$S. Now cover the dashed arrows with a finger. Can sulfide still form? Yes, as long as the water brings enough sulfate and the hydrogen lasts. Methane may escape, or other microbes may consume it if they have a suitable electron acceptor. Each arrow describes a possible process, not a recovered Archean flux.
 
-Sunlight supplies energy, and the ocean supplies dissolved gases, nutrients, and minerals. Matter can also leave by diffusion, export, and burial. Heat carries part of the dissipated energy to the surroundings. Recycling can reduce dependence on fresh substrate supply, but neither the material budget nor the energy budget is closed.
-
-This suggests a route to buffering fluctuations in external supply. If the ocean delivers less H$_2$S, an internal sulfur cycle might partially compensate, provided its sources and losses balance. If organic carbon accumulates, some may be consumed later, exported, or buried. Those alternatives affect both community persistence and the growing sedimentary structure.
-
-Metabolic interdependence can help a community persist, but fossil recurrence does not establish continuous stability of one architecture.[^mat_stability] Remove fermenters and the internal H$_2$ supply may fall. Remove sulfate reducers and sulfide regeneration may decline, unless other sources compensate. Remove phototrophs and the local light-driven carbon input disappears. These are dependencies to measure, not a guarantee that every guild is indispensable. The community works within an environment.
+Uncover the dashed arrows. Let a sulfur atom make another turn. What will we have to supply all over again? Light. And if water carries some sulfur away, we will have to replace that too. Carbon can slip past the neighbors as well. A grain of sand settles on the remains of a cell, then another. What might have been someone's dinner may be left for a geologist.
 
 ## Stromatolites: the fossil cities
 
@@ -98,142 +92,124 @@ In the third drawing the same grains lie under a crust, and the living surface i
 
 Among the oldest well-preserved examples interpreted as microbial are those of the roughly 3.43-billion-year-old Strelley Pool Formation in the Pilbara.[^oldest_stromatolites] The case rests on their shapes, sedimentary setting, and traces of organic matter in the layers. A layered form alone is not proof of life. And even where a band was once the surface of a mat, it does not tell us which microbes lived there.[^stromatolite_biosignatures]
 
-You can still visit living stromatolites today. In Shark Bay, Western Australia, hypersalinity and other environmental stresses limit many competitors and grazers.[^sharkbay_modern] Cyanobacteria are important builders in these modern communities, which differ across sites and mat types. They are working ecosystems and useful analogs, not replicas of an Archean sulfur mat. Similar layering does not establish identical metabolisms or closed material loops.
+Living stromatolites still grow in Shark Bay, Western Australia. Very salty water and other stresses keep many grazers and competitors in check.[^sharkbay_modern] Cyanobacteria help build these domes. The builders vary from mat to mat. Even if the stripes look just like ancient ones, how could we tell whether the same microbes lived there or how much sulfur came back on each turn?
 
-The difference is context. Stromatolites are conspicuous in the Precambrian shallow-water rock record, across more than two billion years.[^mat_dominance][^stromatolite_record] That record does not establish mat dominance in every habitat or measure their share of global biomass. Mat-forming communities persist today in varied settings, including places where grazing and competition are reduced. The living examples let us investigate processes that ancient rocks preserve only incompletely.
+Stromatolites stand out in rocks laid down in shallow water over more than two billion years of the Precambrian.[^mat_dominance][^stromatolite_record] That is a long record for the shallows. How much of all the living matter on Earth belonged to mats? Think of all the places our count would miss, from the open ocean to the mud below the mats themselves. In a living mat we can follow exchanges that the rock has lost.
 
 ## Reading the isotopes: fingerprints of ancient metabolism
 
-Chapter 2 used light carbon to look for life. Can it also tell us which microbes lived in a mat? It gives clues, but not a roster of ancient guilds.
+In Chapter 2 we asked whether light carbon in ancient rocks could be a trace of life. Can it tell us more? Could we tell the green layer from the pink one by the carbon the cells left behind?
 
-Microbes have several ways to turn CO$_2$ into living matter.[^carbon_fixation_pathways] Cyanobacteria and some purple bacteria use the Calvin cycle, whose enzyme RuBisCO takes the light carbon, $^{12}$C, more readily than the heavy.[^rubisco][^carbon_fractionation] Green sulfur bacteria use another way, the reverse TCA cycle. In cultures, different ways can leave different shares of light carbon. But the signal of a whole cell also depends on CO$_2$ supply, uptake, and growth conditions. A numerical range is not a universal pathway label, and depleted organic carbon alone cannot identify our green canopy.
+Microbes fix CO$_2$ in several ways.[^carbon_fixation_pathways] Cyanobacteria and some purple bacteria use the Calvin cycle. Its enzyme RuBisCO takes up light $^{12}$C more readily than heavy $^{13}$C.[^rubisco] Green sulfur bacteria take a different route, the reverse TCA cycle. In separate cultures we can see a difference in the share of light carbon. But the share in a whole cell also depends on how much CO$_2$ reaches it, how fast it takes the gas up and how well it grows.[^carbon_fractionation]
 
-The signal can survive for billions of years, but it has to be read together with its rock. At Isua, abundant graphite lay in veins that had formed without any help from life.[^isua_carbon]
-
-How the ratio is measured, and how far it can be trusted as a sign of life, is explained in Appendix A.
+And in some veins at Isua, light graphite could have formed without life at all.[^isua_carbon] Before we could name a layer we would need the history of the rock as well as the conditions in which the cells grew. [Appendix A](../appendices/a-energy-toolkit.md) shows how to compare the isotope ratios.
 
 ## Biomineralization: when metabolism becomes rock
 
-Microbial mats did not merely inhabit the early Earth. The planet shaped the first communities, and those communities shaped the planet back. They changed the chemistry of the water and helped minerals to form.[^microbial_geology]
+Go back to the three red grains. Who put the crust over them?
 
-Sometimes they do it indirectly. Cyanobacterial CO$_2$ uptake can raise local pH and favor carbonate precipitation, but net mineral growth also depends on water chemistry, organic matrices, and other metabolic processes. Sulfate reducers alter alkalinity and sulfide availability in ways that favor carbonate and sulfide precipitation. Iron oxidizers and iron reducers shift iron between soluble and insoluble forms, helping to create the mineral patterns that later geologists read back as environmental history.[^konhauser2007_biomineral]
+When cyanobacteria take up CO$_2$, the water close to them can become more alkaline. In water of the right composition, carbonate then comes out of solution more readily. The cell can help build a crust just by feeding.
 
-Some microbes build more directly. Magnetotactic bacteria precipitate chains of magnetite or greigite crystals inside their own cells, using the minerals as internal compass needles.[^konhauser2007_biomineral] Other microbes coat themselves in iron oxides or nucleate manganese minerals on their surfaces. In each case, the cell is manufacturing part of the mineral world around it.
+Sometimes the rock grows inside the cell. In some bacteria little crystals of magnetite or greigite line up in a chain, and the bacterium has a compass needle of its own.[^konhauser2007_biomineral]
 
-Banded iron formations, stromatolitic carbonates, and other sedimentary structures can record biological contributions alongside chemical precipitation, sediment supply, and later alteration. Metabolism helped shape the rock record; that does not make every mineral or laminated structure a unique metabolic signature.
-
-## The first metabolisms
-
-How did the first cells make a living, before anyone made food with light? One proposal is chemoautotrophy: building the body from CO$_2$ with energy from chemical reactions alone. It is a proposed starting point, not an observed first step. Phylogenetic analyses place methanogenesis -- CO$_2$ + 4 H$_2$ $\rightarrow$ CH$_4$ + 2 H$_2$O -- deep in archaeal evolutionary history, but do not establish that it preceded all other metabolisms or assign it a direct geological age.[^methanogenesis_ancient] Geological processes can supply H$_2$ and CO$_2$ in suitable settings. This way of life needs no light or complex organic feedstock, but it still needs adequate local supply and catalysts that make the reaction accessible.
-
-We have now surveyed the mat from the outside: its layers, its cycles, its geological legacy. But we have not yet asked *how fast* any of this runs. That question takes us from geology into chemistry -- from the architecture of the community to the machinery inside each cell. The detour is necessary, because the mat's stability depends not just on which reactions occur, but on the rates at which they occur and how those rates respond to changing substrate supply.
+The crust above our grains may be visible long afterward. Sulfide that came up from the basement and went straight into a purple cell might have left no trace at all. How much of it passed through the mat in a day?
 
 ## The speed limit of life: why enzymes matter
 
-We have been describing metabolisms -- reactions that microbes catalyze to earn a living. Why do these reactions need catalysis at all?
+Suppose the basement starts turning out sulfide twice as fast. Can the neighbors upstairs eat twice as fast? In Chapter 1 an enzyme opened a trail over a lower pass. What happens when a queue forms at the pass?
 
-The thermodynamic answer is clear enough. Many of the reactions that life depends on are spontaneous -- they have negative $\Delta G$ under environmental conditions. Hydrogen and CO$_2$ "want" to become methane in the same way that a ball at the top of a hill "wants" to roll down. The free energy is there.
+First, how long might a reaction take on its own? Anna Radzicka and Richard Wolfenden asked how long it would take half the molecules of orotic acid in neutral water to lose CO$_2$. They heated the solution in sealed tubes and worked back to room temperature. About 78 million years.
 
-But spontaneity says nothing about speed. Consider how slowly orotic acid loses CO$_2$. In neutral water at room temperature, half of the molecules would need about 78 million years for it. Nobody waited: the time was calculated from experiments in hot sealed tubes.[^enzyme_acceleration] Other reactions of life are faster, but many are still far too slow for a cell.[^catalytic_necessity]
+In making one of the letters of RNA, a cell removes CO$_2$ from a different molecule, orotidine 5'-phosphate. How much faster does this reaction go with the enzyme orotidine 5'-phosphate decarboxylase? The researchers estimated a speedup by a factor of about $10^{17}$.[^enzyme_acceleration]
 
-On the way to making RNA, the cell removes CO$_2$ from a related molecule, orotidine 5'-phosphate. Its enzyme speeds up that reaction about 10$^{17}$ times.[^enzyme_acceleration]
+Can we make a fixed amount of enzyme turn out more product each second?
 
-Most enzymes are protein catalysts; catalytic RNAs are another class, as Chapter 3 described. An enzyme is not consumed by the reaction and does not change its equilibrium; how much it speeds things up differs from reaction to reaction. Catalysis happens at the **active site**, often assisted by **cofactors** such as metal ions or organic molecules. Further details on active-site mechanisms and inhibition types are in Appendix A.
+Set out a row of tubes and give each the same volume of the same enzyme solution. Add the substance it acts on, its **substrate**. Give the first tube very little, the next a little more, and so on down the row. Keep the final volumes equal. Mix well. Measure how much product appears per second at the start, before much of the substrate is gone.
 
-How fast? That depends on substrate supply. Michaelis and Menten (1913) formalized the relationship:[^michaelis_menten] $V = V_{\max}[\text{S}]/([\text{S}] + K_m)$, where $V_{\max}$ is the maximum rate at full saturation and $K_m$ is the substrate concentration at which the rate is half-maximal.
+The place on the enzyme where the reaction happens is its **active site**. In the first tube it spends much of its time empty. Double the concentration of substrate and the rate nearly doubles. At the far end of the row a new molecule is waiting almost as soon as the last one leaves. Doubling the concentration there makes very little difference. The enzyme is close to **saturation**.
 
-Here $[\text{S}]$ is the concentration of substrate that is still free in the liquid, not yet bound to the enzyme. The law describes one enzyme with one substrate in a well-mixed solution. A similar curve for microbial growth or uptake does not mean that the same mechanism is at work.[^saturation_meaning]
+Can we predict how fast the reaction will go in the next tube? For a simple case with one substrate, once the amount bound to the enzyme has nearly steadied, we can use the equation of Michaelis and Menten.[^michaelis_menten]
 
-At low substrate ($[\text{S}] \ll K_m$), the rate scales approximately linearly with concentration. At high substrate ($[\text{S}] \gg K_m$), it approaches $V_{\max}$. In a bacterial mat, substrate concentrations follow the balance between production, consumption, and diffusion.
+$$
+V = V_{\max}[\text{S}]/([\text{S}] + K_m)
+$$
 
-Try the law on the same enzyme preparation, holding $V_{\max}$ and $K_m$ fixed. At $[\text{S}]=K_m$, the rate is $V_{\max}/2$. Double the substrate to $[\text{S}]=2K_m$ and the rate becomes $2V_{\max}/3$, not $V_{\max}$. Doubling the substrate concentration has not doubled the rate. The enzyme preparation has less unused capacity as substrate rises.
+Here S stands for substrate, for once having nothing to do with sulfur. The brackets mean the concentration of substrate still free in the liquid. The rate $V$ approaches a ceiling, $V_{\max}$. If we measure concentration in mol/L and the rate of product formation in mol/(L s), what units does $K_m$ take? Look for the tube in which the reaction runs at half its top speed. The free substrate concentration there is $K_m$, in mol/L.
 
-For the mat, that gives us a question to test. If an upstream reaction supplies more substrate, how much faster can the next step use it, and how much accumulates or diffuses away? The enzyme calculation alone cannot answer for the whole community. It gives us one relation to combine with the material balance. Appendix A covers the Lineweaver-Burk graphical method, enzyme inhibition types, and temperature/pH dependencies.
+Keep $V_{\max}$ and $K_m$ fixed. At $[\text{S}]=K_m$ we get $V_{\max}/2$. Double the free substrate concentration to $2K_m$ and the rate rises to $2V_{\max}/3$. In the same second we get just a third more product.
 
 ## The mat as a metabolic circuit
 
-Now we can put the pieces together. The bacterial mat is not just a community of organisms sharing space. It is a metabolic circuit -- a system in which the waste of each guild becomes the substrate of another, and the kinetics of each enzyme determines the rate at which that handoff occurs.
+Back to the sulfide. Mark off a thin layer of purple bacteria. Suppose they use just as much sulfide each second as comes in from below. For now none gets through to the green bacteria.
 
-The phototrophs at the top can fix carbon only as fast as light and their enzymes allow. The fermenters can work only as fast as organic matter reaches them from above. The sulfate reducers and the methanogens draw on the same hydrogen, each with enzymes of their own.
+Double the delivery from below. Has the concentration in the layer doubled at that instant? No. The extra sulfide has to collect there first. As it builds up, more molecules encounter a purple cell. More can also diffuse past.
 
-A saturation curve is a useful first approximation for selected steps. Local substrate concentrations depend on the reactions that produce and consume them, and on transport. Representing the entire mat as coupled hyperbolas is a selected simplification, rather than a mechanism established for every handoff.
+And if the purple cells are already working near capacity? The most conspicuous change might be one floor up. Where no sulfide got through before, the green bacteria may now get a share.
 
-These couplings suggest feedback loops that can buffer changes in supply. Their effect on mat stability depends on transport, community responses, and the reaction network; a saturation curve or a closed batch calculation alone does not establish that stability. In a simplified model, excess organic carbon can accumulate and increase fermentation rates along a saturation curve. Scarce sulfate can slow sulfate reduction and allow H$_2$ to accumulate, potentially favoring methanogens. These are possible feedbacks to test, not a guarantee of self-regulation or eventual consumption.
+How would we check? Over the same stretch of time measure how much sulfide crosses the bottom of the layer, how much crosses the top and how much the stock inside grows. If no sulfide is made in the layer and none crosses the sides, subtract the outflow and the gain in stock from the inflow. What is left is consumption. Those are the numbers we were missing on the arrows.
 
-Later, in Chapter 9, we will ask whether persistence under these constraints is best described as satisficing: covering the costs of living without assuming a community-wide optimum. For now, the mat gives us the concrete quantities that any such explanation must account for: reaction rates, transport and maintenance costs.
-
-In particular, sulfate in the water need not exclude methanogens. To investigate overlap, we must establish which substrates each group uses and how transport and reaction change their local supply. A saturation curve gives one part of that explanation; it does not establish the community structure.
+Does that consumption pay for upkeep and enough growth to replace losses? That was the starting point for our question about *satisficing*. In Chapter 9 we will offer the cells a choice and ask when two rules for choosing food would disagree about who switches first.
 
 ## What we sacrificed
 
-The three-layer model described in this chapter is a useful idealization, but real bacterial mats are messier. Gradients are not sharp boundaries; they are continuous. Species are not neatly confined to one layer; many are motile and migrate with the light cycle. The chemistry is not limited to sulfur and carbon; nitrogen, phosphorus, iron, and trace metals all play roles that we have omitted here.
+What got lost on the way from wet sand to a drawing and a row of tubes? Three things matter for our calculation.
 
-We also treated enzymes as isolated catalysts following simple Michaelis-Menten kinetics. In reality, enzymes inside cells are organized into pathways and complexes, subject to allosteric regulation, product inhibition, and competition for shared cofactors. The Michaelis-Menten equation describes one enzyme acting on one substrate in a well-mixed solution. Inside a cell -- let alone inside a millimeter-thick mat with steep gradients -- the conditions for that equation are only approximately met.
+**1. Differences with depth.** In the tubes we stirred everything together. Try doing that to the mat. We would lose the very thing we cut it open to see. In the mat we need a concentration for each depth.
 
-These simplifications are not errors. They are deliberate trades: we sacrifice realism for a framework that can be interrogated quantitatively. The Michaelis-Menten curve, the linked sulfur reactions, the three-layered architecture -- these are models, not photographs. Their value is that they let you ask, "What would change if I doubled the sulfate supply?" or "What happens to the mat if light intensity drops?" and get a directional answer. We will build on them, adding complexity where it earns its keep.
+**2. Neighbors sharing a layer.** In the drawing we settled our tenants on separate floors and made them stay there. Some can move as the light changes. And remember those two boxes in the first figure. Green and purple bacteria turned up at the same depth. If sulfide disappears from such a layer, how do we divide the meal between them?
+
+**3. The rest of the cell.** We followed one reaction in a tube. Inside a cell its product can linger and slow the enzyme down. Enzyme activity, food uptake and growth can give us curves that look alike. For each we have to find the ceiling and the concentration at half speed afresh.[^saturation_meaning] [Appendix A](../appendices/a-energy-toolkit.md) shows how to read an enzyme curve.
 
 ## Takeaway
 
-- Mat-built stromatolites are prominent in the Precambrian fossil record across more than two billion years; this does not demonstrate a universal, continuously stable community design.
-- Light attenuation and chemical gradients can organize metabolic guilds into layers. The three-layer order here is an illustrative choice, not a universal architecture.
-- Stromatolites include ancient structures interpreted as microbial, such as the roughly 3.43-billion-year-old Strelley Pool examples. They do not preserve a complete metabolic roster.
-- Carbon isotope discrimination provides clues to carbon fixation, but its magnitude depends on physiology and conditions. Ancient light carbon needs geological context and is not a unique biosignature.
-- Microbial communities do not merely leave traces in rocks; they help build the rocks themselves through biomineralization, from carbonate crusts to iron minerals to intracellular magnetite.
-- Enzymes can produce enormous reaction-specific rate enhancements; Michaelis-Menten kinetics ($V = V_{\max}[\text{S}]/([\text{S}] + K_m)$) illustrates a common speed-versus-supply tradeoff; pathways and cells can require additional kinetics.
-- The satisficing lens asks whether communities can persist under local constraints. Testing that interpretation requires more than a saturation curve or the observation of coexistence.
+Five things we found on the way down from the light.
 
-[^mat_dominance]: The abundance of preserved mat-built structures is not a census of all Precambrian life. David J. Des Marais, "Microbial Mats and the Early Evolution of Life," *Trends in Ecology and Evolution* 5 (1990): 140--144, [DOI:10.1016/0169-5347(90)90219-4](https://doi.org/10.1016/0169-5347(90)90219-4), provides historical synthesis. [@DesMarais1990]
+1. Green and purple sulfur bacteria can live on different light at the same depth.
+2. In our mat both need sulfide. Who gets the hydrogen below helps decide how much sulfide comes back up.
+3. The same sulfur can go round many times. Each turn takes fresh light.
+4. Microbes can leave the carbon of their cells and a crust over a grain of sand. To read either trace we need the history of the rock.
+5. Near saturation, doubling the free substrate concentration changes the rate very little. To find out how much reaches a neighbor, measure what crosses the layer.
 
-[^stromatolite_record]: Stromatolites provide one of the longest continuous records of biological activity on Earth, with morphological and geochemical signatures spanning from the Archean to the present. See J. William Schopf, "Fossil Evidence of Archaean Life," *Philosophical Transactions of the Royal Society B* 361 (2006): 869--885. [@Schopf2006]
+Look back at the first arrow, the one with light over it. Both our sulfur bacteria have to wait for sulfide to come up from below. What if a cell could take electrons straight from the water?
 
-[^anoxygenic_evolution]: The historical order and dates of photosynthetic innovations are inferences, not identified by the layers of this schematic. Robert E. Blankenship, "Early Evolution of Photosynthesis," *Plant Physiology* 154 (2010): 434--438, [DOI:10.1104/pp.110.161687](https://doi.org/10.1104/pp.110.161687), reviews the evolutionary questions. [@Blankenship2010]
-
-[^h2s_phototrophs]: In tested *Chlorobaculum tepidum*, complete sulfide oxidation requires machinery beyond elemental-sulfur formation. Carina Holkenbrink et al., "Sulfur globule oxidation in green sulfur bacteria is dependent on the dissimilatory sulfite reductase system," *Microbiology* 157 (2011): 1229--1239, [DOI:10.1099/mic.0.044669-0](https://doi.org/10.1099/mic.0.044669-0). This organism-specific result does not prove an Archean sulfate flux. [@Holkenbrink2011]
-
-[^purple_bacteria]: "Purple bacteria" is an ecological label encompassing different lineages and pigment systems; absorption peaks are not confined to one universal 800--900 nm band. Pierson, Sands, and Frederick, "Spectral Irradiance and Distribution of Pigments in a Highly Layered Marine Microbial Mat" (1990), cited above. [@Pierson1990]
-
-[^spectral_niche]: Beverly K. Pierson, Vicki M. Sands, and Judith L. Frederick, "Spectral Irradiance and Distribution of Pigments in a Highly Layered Marine Microbial Mat," *Applied and Environmental Microbiology* 56 (1990): 2327--2340, [DOI:10.1128/aem.56.8.2327-2340.1990](https://doi.org/10.1128/aem.56.8.2327-2340.1990). The depths of light in the figure are from Table 1, the places and absorption ranges of the bacteria from p. 2339, where the authors also discuss oxygen and sulfide as reasons for the order. The deeper purple bacteria and the green ones were found over the same range, 4 to 6 mm. It is a counterexample to a compulsory green-over-purple ordering, not evidence of the same ordering in the Archean. [@Pierson1990]
-
-[^niche_partitioning]: Modern spectral measurements support wavelength-dependent niche partitioning; its presence in an ancient mat is an inference. Pierson, Sands, and Frederick (1990), full publication identity given above. [@Pierson1990]
-
-[^bchl_green]: Pigment color and absorption bands must be distinguished. Niels-Ulrik Frigaard and Donald A. Bryant, "Seeing green bacteria in a new light: genomics-enabled studies of the photosynthetic apparatus in green sulfur bacteria and filamentous anoxygenic phototrophic bacteria," *Archives of Microbiology* 182 (2004): 265--276, [DOI:10.1007/s00203-004-0718-9](https://doi.org/10.1007/s00203-004-0718-9), provides an apparatus overview; Pierson et al. (1990), cited above, supplies primary mat spectra; the peak at 748 nm, of bacteriochlorophyll *c*, is in its Figure 9. In green sulfur bacteria bacteriochlorophyll *c*, *d*, or *e* sits in antennae called chlorosomes and passes the energy to a reaction center with bacteriochlorophyll *a* (P840). [@Frigaard2004; @Pierson1990]
-
-[^sulfate_reduction]: Bo Barker Jørgensen, "Mineralization of Organic Matter in the Sea Bed: The Role of Sulphate Reduction," *Nature* 296 (1982): 643--645, concerns modern marine mineralization. The displayed hydrogen-driven balance is illustrative, not an inventory of all sulfate-reducer substrates. [@Jorgensen1982]
-
-[^archean_sulfate]: Kirsten S. Habicht et al., "Calibration of Sulfate Levels in the Archean Ocean," *Science* 298 (2002): 2372--2374, [DOI:10.1126/science.1078265](https://doi.org/10.1126/science.1078265), inferred <200 micromolar from culture fractionation and geological records. J. W. Jamieson et al., "Neoarchaean seawater sulphate concentrations from sulphur isotopes in massive sulphide ore," *Nature Geoscience* 6 (2013): 61--64, [DOI:10.1038/ngeo1647](https://doi.org/10.1038/ngeo1647), estimated roughly 80 micromolar for the 2.7 Ga Kidd Creek setting. Sean A. Crowe et al., "Sulfate was a trace constituent of Archean seawater," *Science* 346 (2014): 735--739, [DOI:10.1126/science.1258966](https://doi.org/10.1126/science.1258966), inferred <2.5 micromolar with a Lake Matano-informed model. These reconstructions differ in method and scope. [@Habicht2002; @Jamieson2013; @Crowe2014Sulfate]
-
-[^thermodynamic_competition]: Derek R. Lovley, Daryl F. Dwyer, and Michael J. Klug, "Kinetic Analysis of Competition Between Sulfate Reducers and Methanogens for Hydrogen in Sediments," *Applied and Environmental Microbiology* 43 (1982): 1373--1379, [DOI:10.1128/aem.43.6.1373-1379.1982](https://doi.org/10.1128/aem.43.6.1373-1379.1982), used sulfate additions and inhibition in lake sediments. Hydrogen supply, population sizes, and sulfate availability affected competition; coexistence was observed. This is modern experimental evidence, not a recovered ancient community. [@Lovley1982Hydrogen]
-
-[^methanogens]: Rudolf K. Thauer, Kurt Jungermann, and Karl Decker, "Energy Conservation in Chemotrophic Anaerobic Bacteria," *Bacteriological Reviews* 41 (1977): 100--180, [DOI:10.1128/br.41.1.100-180.1977](https://doi.org/10.1128/br.41.1.100-180.1977), provides biochemical context. Its erratum at page 809 is a separate record. Environmental suitability does not guarantee methane production. [@Thauer1977]
-
-[^mat_stability]: Metabolic coupling is a possible mechanism of persistence, not a stability result established by fossil longevity. Allwood et al. (2006), identified below, supports a geological microbial interpretation; a saturation law for a selected reaction does not by itself establish stability of the whole mat. [@Allwood2006]
-
-[^stromatolite_formation]: R. Pamela Reid et al., "The Role of Microbes in Accretion, Lamination and Early Lithification of Modern Marine Stromatolites," *Nature* 406 (2000): 989--992, [DOI:10.1038/35023158](https://doi.org/10.1038/35023158), describe the alternation of sediment and crust drawn in the figure. Erica P. Suosaari et al., "New multi-scale perspectives on the stromatolites of Shark Bay, Western Australia," *Scientific Reports* 6 (2016): 20557, [DOI:10.1038/srep20557](https://doi.org/10.1038/srep20557), find pervasive fine-grained carbonate at another site but do not uniquely resolve how it precipitated. [@Reid2000; @Suosaari2016]
+[^spectral_niche]: Beverly K. Pierson, Vicki M. Sands, and Judith L. Frederick, "Spectral Irradiance and Distribution of Pigments in a Highly Layered Marine Microbial Mat," *Applied and Environmental Microbiology* 56 (1990): 2327--2340, [DOI:10.1128/aem.56.8.2327-2340.1990](https://doi.org/10.1128/aem.56.8.2327-2340.1990). See Table 1 for depths, p. 2339 for the layers and their absorption bands, and Figure 9 for the peak at 748 nm. [@Pierson1990]
 
 [^oldest_stromatolites]: Among the oldest well-preserved Archean stromatolites are those from the ~3.43 Ga Strelley Pool Formation (Pilbara, Western Australia). Abigail C. Allwood et al., "Stromatolite Reef from the Early Archaean Era of Australia," *Nature* 441 (2006): 714--718. [@Allwood2006]
 
+[^h2s_phototrophs]: Carina Holkenbrink et al., "Sulfur globule oxidation in green sulfur bacteria is dependent on the dissimilatory sulfite reductase system," *Microbiology* 157 (2011): 1229--1239, [DOI:10.1099/mic.0.044669-0](https://doi.org/10.1099/mic.0.044669-0). The researchers studied *Chlorobaculum tepidum*. [@Holkenbrink2011]
+
+[^bchl_green]: Niels-Ulrik Frigaard and Donald A. Bryant, [Seeing green bacteria in a new light](https://doi.org/10.1007/s00203-004-0718-9), *Archives of Microbiology* 182 (2004), 265-276. Pierson et al. (1990), Fig. 9. [@Frigaard2004; @Pierson1990]
+
+[^methanogens]: Rudolf K. Thauer, Kurt Jungermann, and Karl Decker, "Energy Conservation in Chemotrophic Anaerobic Bacteria," *Bacteriological Reviews* 41 (1977): 100--180, [DOI:10.1128/br.41.1.100-180.1977](https://doi.org/10.1128/br.41.1.100-180.1977). [@Thauer1977]
+
+[^sulfate_reduction]: Bo Barker Jørgensen, "Mineralization of Organic Matter in the Sea Bed: The Role of Sulphate Reduction," *Nature* 296 (1982): 643--645. [@Jorgensen1982]
+
+[^archean_sulfate]: Kirsten S. Habicht et al., "Calibration of Sulfate Levels in the Archean Ocean," *Science* 298 (2002): 2372--2374, [DOI:10.1126/science.1078265](https://doi.org/10.1126/science.1078265), inferred <200 micromolar from culture fractionation and geological records. J. W. Jamieson et al., "Neoarchaean seawater sulphate concentrations from sulphur isotopes in massive sulphide ore," *Nature Geoscience* 6 (2013): 61--64, [DOI:10.1038/ngeo1647](https://doi.org/10.1038/ngeo1647), estimated roughly 80 micromolar for the 2.7 Ga Kidd Creek setting. Sean A. Crowe et al., "Sulfate was a trace constituent of Archean seawater," *Science* 346 (2014): 735--739, [DOI:10.1126/science.1258966](https://doi.org/10.1126/science.1258966), inferred <2.5 micromolar with a Lake Matano-informed model. These reconstructions differ in method and scope. [@Habicht2002; @Jamieson2013; @Crowe2014Sulfate]
+
+[^thermodynamic_competition]: Derek R. Lovley, Daryl F. Dwyer, and Michael J. Klug, "Kinetic Analysis of Competition Between Sulfate Reducers and Methanogens for Hydrogen in Sediments," *Applied and Environmental Microbiology* 43 (1982): 1373--1379, [DOI:10.1128/aem.43.6.1373-1379.1982](https://doi.org/10.1128/aem.43.6.1373-1379.1982). [@Lovley1982Hydrogen]
+
+[^stromatolite_formation]: R. Pamela Reid et al., "The Role of Microbes in Accretion, Lamination and Early Lithification of Modern Marine Stromatolites," *Nature* 406 (2000): 989--992, [DOI:10.1038/35023158](https://doi.org/10.1038/35023158), describe the alternation of sediment and crust drawn in the figure. Erica P. Suosaari et al., "New multi-scale perspectives on the stromatolites of Shark Bay, Western Australia," *Scientific Reports* 6 (2016): 20557, [DOI:10.1038/srep20557](https://doi.org/10.1038/srep20557), find pervasive fine-grained carbonate at another site but do not uniquely resolve how it precipitated. [@Reid2000; @Suosaari2016]
+
 [^stromatolite_biosignatures]: Allwood et al., "Stromatolite Reef from the Early Archaean Era of Australia" (2006), identified above, argues for microbial formation from an assemblage and its facies context. Abigail C. Allwood et al., "Controls on Development and Diversity of Early Archean Stromatolites," *PNAS* 106 (2009): 9548--9555, [DOI:10.1073/pnas.0903323106](https://doi.org/10.1073/pnas.0903323106), describe the preserved textures and organic layers. No individual shape or lamination alone identifies a metabolic guild. [@Allwood2006; @Allwood2009]
 
-[^sharkbay_modern]: Suosaari et al. (2016), identified above, examines modern Hamelin Pool structures, community variation, and environmental controls. Analogy does not establish that oxygenic photosynthesis was absent at the age of every ancient stromatolite. [@Suosaari2016]
+[^sharkbay_modern]: Suosaari et al. (2016), on the modern stromatolites of Hamelin Pool. [@Suosaari2016]
 
-[^carbon_fixation_pathways]: Georg Fuchs, "Alternative Pathways of Carbon Dioxide Fixation: Insights into the Early Evolution of Life?" *Annual Review of Microbiology* 65 (2011): 631--658, gives pathway context. Pathway inventories and typical isotope ranges should not be treated as a fixed code for identifying ancient organisms. [@Fuchs2011]
+[^mat_dominance]: David J. Des Marais, "Microbial Mats and the Early Evolution of Life," *Trends in Ecology and Evolution* 5 (1990): 140--144, [DOI:10.1016/0169-5347(90)90219-4](https://doi.org/10.1016/0169-5347(90)90219-4). [@DesMarais1990]
 
-[^rubisco]: RuBisCO (ribulose-1,5-bisphosphate carboxylase/oxygenase) catalyzes CO$_2$ fixation in the Calvin cycle. Gerald Karp, *Cell and Molecular Biology: Concepts and Experiments*, 7th ed. (Wiley, 2013), provides cell-biological context. The modern pathways chosen here do not identify those of a particular ancient mat. [@Karp2008]
+[^stromatolite_record]: Stromatolites provide one of the longest continuous records of biological activity on Earth, with morphological and geochemical signatures spanning from the Archean to the present. See J. William Schopf, "Fossil Evidence of Archaean Life," *Philosophical Transactions of the Royal Society B* 361 (2006): 869--885. [@Schopf2006]
+
+[^carbon_fixation_pathways]: Georg Fuchs, "Alternative Pathways of Carbon Dioxide Fixation: Insights into the Early Evolution of Life?" *Annual Review of Microbiology* 65 (2011): 631--658. [@Fuchs2011]
+
+[^rubisco]: RuBisCO (ribulose-1,5-bisphosphate carboxylase/oxygenase) catalyzes CO$_2$ fixation in the Calvin cycle. Gerald Karp, *Cell and Molecular Biology: Concepts and Experiments*, 7th ed. (Wiley, 2013). [@Karp2008]
 
 [^carbon_fractionation]: R. Sirevåg, B. B. Buchanan, J. A. Berry, and J. H. Troughton, "Mechanisms of CO2 fixation in bacterial photosynthesis studied by the carbon isotope fractionation technique," *Archives of Microbiology* 112 (1977): 35--38, [DOI:10.1007/BF00446651](https://doi.org/10.1007/BF00446651), compared isotope incorporation in cultured phototrophs. Renée Z. Wang et al., "Carbon Isotope Fractionation by an Ancestral Rubisco Suggests That Biological Proxies for CO2 through Geologic Time Should Be Reevaluated," *PNAS* 120 (2023): e2300466120, [DOI:10.1073/pnas.2300466120](https://doi.org/10.1073/pnas.2300466120), also distinguishes enzyme and whole-cell effects. Enzyme measurements must be distinguished from whole-cell signatures. [@Sirevag1977; @Wang2023Rubisco]
 
 [^isua_carbon]: Isua and Akilia are distinct occurrences, and light carbon is not a unique biological signature. Manfred Schidlowski, "A 3,800-Million-Year Isotopic Record of Life from Carbon in Sedimentary Rocks" (1988), is historical synthesis. Aivo Lepland et al., "Questioning the Evidence for Earth's Earliest Life: Akilia Revisited," *Geology* 33 (2005): 77--79, DOI:10.1130/G20890.1; Mark A. van Zuilen et al., "Reassessing the Evidence for the Earliest Traces of Life," *Nature* 418 (2002): 627--630, DOI:10.1038/nature00934, address site-specific interpretation limits. They do not disprove every proposed Greenland biosignature. [@Schidlowski:1988de; @Lepland2005; @vanZuilen2002]
 
-[^microbial_geology]: Microbial metabolism drives mineral precipitation, dissolution, and transformation. Photosynthesis can alter pH and carbonate saturation; sulfate reduction supplies sulfide that can precipitate with available metals; iron oxidation can promote iron-oxide formation. Kurt Konhauser, *Introduction to Geomicrobiology* (Blackwell, 2007), provides a comprehensive treatment of microbe--mineral interactions across geological time. [@Konhauser2007]
+[^konhauser2007_biomineral]: Kurt Konhauser, *Introduction to Geomicrobiology* (Blackwell, 2007). [@Konhauser2007]
 
-[^konhauser2007_biomineral]: Kurt Konhauser, *Introduction to Geomicrobiology* (Blackwell, 2007). Konhauser's treatment of carbonate precipitation, iron mineral formation, magnetotactic bacteria, and other microbe-mineral systems remains one of the clearest geomicrobiological overviews of how microbes literally build minerals. [@Konhauser2007]
-
-[^methanogenesis_ancient]: Éric Bapteste, Céline Brochier, and Yan Boucher, "Higher-level classification of the Archaea: evolution of methanogenesis and methanogens," *Archaea* 1 (2005): 353--363, [DOI:10.1155/2005/859728](https://doi.org/10.1155/2005/859728), analyzes histories of methanogenic genes. The inference of an early common history is conditional on phylogenetic reconstruction, not an observation or a clock date for the first metabolism. [@Bapteste2005]
-
-[^catalytic_necessity]: Richard Wolfenden and Mark J. Snider, "The Depth of Chemical Time and the Power of Enzymes as Catalysts," *Accounts of Chemical Research* 34 (2001): 938--945, reviews uncatalyzed biochemical reaction times. Those reaction-specific comparisons do not set a universal time to detectable methane formation. [@Wolfenden2001]
-
-[^enzyme_acceleration]: Anna Radzicka and Richard Wolfenden, "A Proficient Enzyme," *Science* 267 (1995): 90--93, [DOI:10.1126/science.7809611](https://doi.org/10.1126/science.7809611), reports the half-time of 78 million years for orotic acid in neutral water and an approximately 10$^{17}$-fold rate enhancement for orotidine 5'-phosphate decarboxylase. The estimated transition-state dissociation constant is a different quantity from a rate enhancement. No universal enhancement range is inferred. [@Radzicka1995]
+[^enzyme_acceleration]: Anna Radzicka and Richard Wolfenden, "A Proficient Enzyme," *Science* 267 (1995): 90--93, [DOI:10.1126/science.7809611](https://doi.org/10.1126/science.7809611). [@Radzicka1995]
 
 [^michaelis_menten]: Leonor Michaelis and Maud L. Menten, "Die Kinetik der Invertinwirkung," *Biochemische Zeitschrift* 49 (1913): 333--369. The historical rapid-equilibrium interpretation differs from the later quasi-steady-state reduction. Kenneth A. Johnson and Roger S. Goody, “The Original Michaelis Constant: Translation of the 1913 Michaelis-Menten Paper,” *Biochemistry* 50 (2011): 8264--8269, [doi:10.1021/bi201284u](https://doi.org/10.1021/bi201284u). [@Michaelis1913; @JohnsonGoody2011]
 
-[^saturation_meaning]: Approximation conditions and errors must be assessed for the enzyme system. A growth half-saturation concentration is not automatically an uptake Michaelis constant. Kashvi Srivastava et al., “Accuracy Versus Predominance: Reassessing the Validity of the Quasi-Steady-State Approximation,” *Bulletin of Mathematical Biology* 87 (2025): 73, [doi:10.1007/s11538-025-01451-z](https://doi.org/10.1007/s11538-025-01451-z); Justus Wilhelm Fink et al., “Microbial population dynamics decouple growth response from environmental nutrient concentration,” *PNAS* 120 (2023): e2207295120, [doi:10.1073/pnas.2207295120](https://doi.org/10.1073/pnas.2207295120). [@Srivastava2025QSSA; @Fink2023Growth]
+[^saturation_meaning]: Kashvi Srivastava et al., “Accuracy Versus Predominance: Reassessing the Validity of the Quasi-Steady-State Approximation,” *Bulletin of Mathematical Biology* 87 (2025): 73, [doi:10.1007/s11538-025-01451-z](https://doi.org/10.1007/s11538-025-01451-z); Justus Wilhelm Fink et al., “Microbial population dynamics decouple growth response from environmental nutrient concentration,” *PNAS* 120 (2023): e2207295120, [doi:10.1073/pnas.2207295120](https://doi.org/10.1073/pnas.2207295120). [@Srivastava2025QSSA; @Fink2023Growth]
