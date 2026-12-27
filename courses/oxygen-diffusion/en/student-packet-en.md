@@ -1,6 +1,6 @@
 # Oxygen diffusion and consumption: student packet
 
-This packet accompanies Chapter 8. Read the chapter and Appendix B first. The model inputs and the fitting dataset are synthetic teaching material. The chapter figure is schematic. Neither is a measured oxygen profile.
+This packet accompanies Chapter 8. Read the chapter and Appendix B first. The model inputs and the fitting dataset are synthetic teaching material. The first figure in Chapter 8 is a sketch. Neither that figure nor the fitting data show a measured oxygen profile.
 
 ## A question to carry through the module
 
@@ -66,7 +66,7 @@ For this exercise, sketch oxygen as f(z) = exp(-z/1.4), where z is depth in cm a
 
 ## O2-E02: make the bookkeeping explicit (15 points)
 
-Reading: "Conservation: the only law you need", "What moves: transport", Appendix B "The diagenetic equation". Dependency: E01 and diagnostic. Outcome: O2-LO2.
+Reading: "Conservation: the framework for the model", "What moves: transport", Appendix B "The diagenetic equation". Dependency: E01 and diagnostic. Outcome: O2-LO2.
 
 1. Draw a slab of unit sediment area between x and x + dx. Define stored oxygen, upper/lower fluxes and total consumption. Derive O2-Q01 by dividing by dx and taking the limit. State units and volume basis for C, phi C, F, q and R.
 2. Show why constant porosity cancels from O2-Q02, and identify two reported quantities from which it must not disappear.
@@ -88,7 +88,7 @@ Choose a fresh output directory so prior evidence stays intact. The command runs
 
 The main script also reports a synthetic fit used as a benchmark in E05. Credit requires its objective, residuals and identifiability reasoning, not simply copying its fitted number.
 
-Without Python, use the archived `model/results/profiles.csv` and `model/results/verification.json` in a spreadsheet for E03, with `model/verification-report.md` and `verification-methods.md` as interpretation guides. Record that you analysed supplied outputs, not a run of your own. Record the archived command, inputs and Python version from the report, then compute profile errors and inspect spatial/time checks. Use `data/synthetic-profile.csv` and spreadsheet formulas for E05. The exported verification JSON includes the same fit benchmark that the code reports, but contains no completed E04 sensitivity or E05 residual answer tables. The numerical-source `model/README.md` describes a wider snapshot; only its oxygen-model command is part of this core student bundle. The optional measured-data handout is supplied separately.
+Without Python, use the archived `model/results/profiles.csv` and `model/results/verification.json` in a spreadsheet for E03, with `model/verification-report.md` and `verification-methods.md` as interpretation guides. Record that you analysed supplied outputs, not a run of your own. Record the archived command, inputs and Python version from the report, then compute profile errors and inspect spatial/time checks. Use `data/synthetic-profile.csv` and spreadsheet formulas for E05. The exported verification JSON includes the same fit benchmark that the code reports, but contains no completed E04 sensitivity or E05 residual answer tables. The numerical-source `model/README.md` describes a wider snapshot; only its oxygen-model command is part of this core student bundle. For the optional measured data, see the handout in Part I of *Modeling*.
 
 1. Save the exact inputs, command and software version. Explain the origin of the synthetic inputs. Plot numerical and analytic steady concentrations at the same positions, with units. Record the maximum error and its normalization.
 2. Inspect the direct discrete-steady spatial study at N = 20, 40, 80 and 160. It solves the discrete steady equations without a finite final time. Separately compare the startup outputs with the steady reference, then inspect the smooth-eigenmode time-step study, whose initial condition differs from the zero-interior startup. Report the actual sequence of errors and the tolerances used by the scientist, without asserting that stability implies accuracy.
@@ -109,7 +109,7 @@ Finally, find the first depth where C/C_0 falls to 0.05, if it exists in each do
 
 ## O2-E05: recover only what the data can identify (20 points)
 
-Reading: model synthetic-data provenance, chapter "Start with one species" and "Effective rate constants". Dependency: E04. Outcome: O2-LO5.
+Reading: model synthetic-data provenance, chapter "Start with one species" and "What we sacrificed". Dependency: E04. Outcome: O2-LO5.
 
 Use `data/synthetic-profile.csv`, or the byte-identical CSV generated in E03. Ten positions x = 0.003, 0.006, ..., 0.030 m were generated from O2-Q03 with alpha_true = 10000 m^-2, C_0 = 0.2 mol/m3 and L = 0.03 m, then perturbed using independent Gaussian draws with sigma = 0.002 mol/m3 and seed 20261010. The known seed and generating value make this a transparent recovery experiment.
 
@@ -136,7 +136,7 @@ The inspected abstract describes in situ microelectrode and surface/DBL mapping 
 
 [^gundersen]: Jens K. Gundersen and Bo Barker Jorgensen, "Microstructure of diffusive boundary layers and the oxygen uptake of the sea floor," *Nature* 345 (1990): 604-607, https://doi.org/10.1038/345604a0. Publisher abstract inspected 10 October 2026: https://www.nature.com/articles/345604a0 . This reference is included in the book bibliography. [@GundersenJorgensen1990]
 
-Optional E06 extension (ungraded, approximately 20 to 30 additional minutes, not part of the nominal module budget): inspect the separate handout `optional-observed-data/data-comparison-task.md` in the companion source bundle for Beck and Maiti's archived measured station summaries. This is a separate observational-provenance task, not a replacement for the synthetic concentration-profile fit. The summaries contain flux and penetration-depth values, not raw profiles. Use the pinned versioned DOIs and preserve missing values. The handout and its worked answers are openly available in the book. No extension is required to earn the core 100 points.
+Optional E06 extension (ungraded, approximately 20 to 30 additional minutes, not part of the nominal module budget): inspect the separate handout `optional-observed-data/data-comparison-task.md` in the companion source bundle for Beck and Maiti's archived measured station summaries. This is a separate observational-provenance task, not a replacement for the synthetic concentration-profile fit. The summaries contain flux and penetration-depth values, not raw profiles. Use the pinned versioned DOIs and preserve missing values. The handout and its worked answers are in Part I of *Modeling*. No extension is required to earn the core 100 points.
 
 ## O2-E07: an independent transfer memo (5 points)
 

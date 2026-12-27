@@ -7,7 +7,7 @@ All model scales and observations are illustrative or synthetic. The supplied nu
 
 ## Reading and starting point
 
-Read “Modeling the Invisible”: “Conservation: the only law you need”, “What moves: transport”, and “What we sacrificed”. For the groundwater bridge use “The Water Planet”: “What microbes have to do with it” and “The modeling challenge”. Refer by these titles and rendered headings, not source-file chapter numbering. The integrated section “Let the water move” and appendix “Advection, dispersion and parent loss” introduce this pulse experiment. The appendix headings “Advection” and “Externally impressed flow (Darcy)” supply context; the accepted module contract controls the calculation.
+In “Modeling the Invisible” read “Conservation: the framework for the model”, “What moves: transport”, “Let the water move” and “What we sacrificed”. In “The Water Planet” read “Where fuel meets oxygen” and “The bottle closed too soon”. In “Model Toolkit” read “Advection”, “Externally impressed flow (Darcy)” and “Advection, dispersion and parent loss”. The module specifies the conditions for the calculation.
 
 Carry forward oxygen outcomes on inventory/flux (O2-LO1/2), verification (O2-LO3), controlled comparisons and residuals (O2-LO4/5), and provenance/critique (O2-LO6/7). Entry diagnostic: distinguish $C$ from $\phi C$; explain the sign of a diffusive flux; state first-order $k$ units; distinguish synthetic verification from natural validity. Two uncertain items trigger the optional 20-minute oxygen bridge outside the nominal workload. Darcy versus porewater velocity is new learning.
 

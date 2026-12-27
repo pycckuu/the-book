@@ -18,9 +18,9 @@ The book is organized in four parts.
 
 **Part II: The First Society** introduces the earliest metabolisms, the first microbial communities, and the catastrophe that changed the atmosphere forever: the rise of oxygen. Here the emphasis shifts from physics to history, though the physics never leaves.
 
-**Part III: The Great Mergers** traces how competition and cooperation among microbes produced the cellular architectures and metabolic partnerships that dominate life today. Syntrophy -- organisms surviving together on reactions that neither could manage alone -- turns out to be not an exception but a rule.
+**Part III: The Great Mergers** traces how competition and cooperation among microbes produced the cellular architectures and metabolic partnerships that shape life today, from endosymbiosis to syntrophic partners sharing reactions neither could sustain alone.
 
-**Part IV: The Hidden World and the Future** opens by turning that machinery into a practical language for reading hidden systems: porewater profiles, transport, rate laws, and the conservation logic that lets us ask why a boundary sits where it does. It then moves into the deep biosphere, groundwater redox, water treatment, climate feedbacks, and the open questions that define the frontier of the field.
+**Part IV: The Hidden World and the Future** opens by turning that machinery into a practical language for reading hidden systems: porewater profiles, transport, rate laws, and the conservation logic that lets us ask why a boundary sits where it does. It then moves into the deep biosphere, groundwater contamination and microbial recovery, wetland carbon and warming, lake phosphorus budgets, and the open questions that define the frontier of the field.
 
 Throughout, *Sidebar* callouts offer the mathematical machinery for readers who want to see the derivations, check the units, and run their own back-of-the-envelope estimates. You can skip them without losing the narrative thread. Five appendices -- an energy toolkit, a model toolkit, a reaction gallery, quantum and energy derivations, and a field guide to the organisms -- hold the deeper technical scaffolding for readers who want the full apparatus.
 

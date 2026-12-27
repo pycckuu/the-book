@@ -96,8 +96,7 @@ def prepare(repo, stage, lang):
     title = 'Modeling' if lang == 'en' else 'Моделирование'
     intro = (
         'Read the optional guide, then oxygen, advection-dispersion, saturation and energy. '
-        'Chapter 8 and Appendix B are reproduced for reference. Where an exercise cites the Chapter 8 section '
-        '"Conservation: the only law you need", read "Conservation: the framework for the model". Return to Chapter 1 and Appendix A '
+        'Chapter 8 and Appendix B are reproduced for reference. Return to Chapter 1 and Appendix A '
         'in the [Book](https://pycckuu.github.io/the-book/the-invisible-architects.pdf) for energy foundations. '
         'Attempt exercises before consulting open answers and record help used. The measured-data comparison '
         'is optional. Linked data, code and worksheets open online; '
@@ -111,17 +110,7 @@ def prepare(repo, stage, lang):
         'и запишите использованную помощь. Сравнение с измерениями необязательно. '
         'Данные, программы и рабочие листы открываются по ссылкам; все они лежат в '
         '[папке courses](https://github.com/pycckuu/the-book/tree/main/courses) репозитория книги. '
-        'Учебные пилоты пока не проведены; длительность занятий является плановой.\n\n'
-        'В заданиях глава 8 и её разделы встречаются под прежними и английскими названиями:\n\n'
-        '| В заданиях | В этом томе |\n|:-------|:-----|\n'
-        '| Modeling the Invisible | Моделируя невидимое |\n'
-        '| Conservation: the only law you need (Сохранение: единственный необходимый закон) '
-        '| Сохранение вещества: основа модели |\n'
-        '| What moves: transport | Что движется: перенос |\n'
-        '| What reacts: rate expressions | Что реагирует: выражения для скоростей |\n'
-        '| Let the water move | Пусть вода движется |\n'
-        '| Профиль поровой воды, теперь с объяснением | Профиль поровой воды: объяснение |\n'
-        '| What we sacrificed | Чем мы пожертвовали |')
+        'Учебные пилоты пока не проведены; длительность занятий является плановой.')
     (stage / 'index.md').write_text(f'# {title} {{.unnumbered}}\n\n{intro}\n', encoding='utf-8')
     config = {
         'project': {'type': 'book', 'output-dir': '_book', 'resources': ['courses']},
@@ -135,7 +124,7 @@ def prepare(repo, stage, lang):
         'lang': lang, 'format': {'html': {'toc': True}, 'epub': {'toc': True},
         'pdf': {'documentclass': 'scrbook', 'pdf-engine': 'xelatex', 'mainfont': 'PT Serif',
                 'sansfont': 'PT Sans', 'toc': True, 'toc-depth': 2,
-                'include-in-header': {'text': r'\sloppy\interfootnotelinepenalty=10000\def\UrlBreaks{\do\/\do\-\do\_\do\.}'
+                'include-in-header': {'text': r'\KOMAoptions{numbers=noenddot}\sloppy\interfootnotelinepenalty=10000\def\UrlBreaks{\do\/\do\-\do\_\do\.}'
                     + '\n' + r'\renewcommand{\chaptermark}[1]{\markboth{' + title + '}{' + title
                     + r'}}\renewcommand{\sectionmark}[1]{}'}}}}
     (stage / '_quarto.yml').write_text(json.dumps(config, ensure_ascii=False, indent=2) + '\n')

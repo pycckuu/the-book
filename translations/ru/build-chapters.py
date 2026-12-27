@@ -83,7 +83,7 @@ def main():
         text = re.sub(r'^title:.*\n', '', text, count=1, flags=re.MULTILINE)
         text = text.replace('---\n\n', '---\n\n' + heading, 1)
         if letter in ('A', 'B'):
-            # Preserve A.1-A.7 and make Chapter 10's B.5/B.6 references findable.
+            # Number the sections of Appendices A and B in the Russian book.
             for number, heading in enumerate(re.findall(r'^## .+$', text, re.MULTILINE), 1):
                 text = text.replace(heading, f'## {letter}.{number} {heading[3:]}', 1)
         # Give each unnumbered PDF heading its own TOC destination.
@@ -167,15 +167,6 @@ def main():
             if fmt == 'pdf':
                 text = text.replace('../../../courses/', 'courses/')
             if fmt == 'pdf' and path.name == '10-the-water-planet.md':
-                # Short running heads; keep full section titles and TOC entries.
-                for heading, short in [('Быстрые и медленные реакции: приём частичного равновесия', 'Частичное равновесие'),
-                                       ('Инструкция по эксплуатации возрастом 4.5 миллиарда лет', 'Инструкция по эксплуатации планеты')]:
-                    title = f'## {heading}\n'
-                    text = text.replace(title,
-                                        '```{=latex}\n\\let\\bookrusectionmark\\sectionmark\n'
-                                        f'\\renewcommand{{\\sectionmark}}[1]{{\\markright{{\\thesection\\quad {short}}}}}\n'
-                                        '```\n\n' + title + '\n```{=latex}\n'
-                                        '\\let\\sectionmark\\bookrusectionmark\n```\n', 1)
                 # Keep the final takeaway together instead of a four-line final page.
                 text = text.replace('## Главное\n',
                                     '## Главное\n\n```{=latex}\n\\enlargethispage{4\\baselineskip}\n```\n', 1)

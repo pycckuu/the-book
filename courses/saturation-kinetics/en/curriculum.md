@@ -14,7 +14,7 @@ Use actual rendered titles and headings; source-file chapter numbers are not rea
 | Reading | Purpose |
 | --- | --- |
 | **The First City**, “The speed limit of life: why enzymes matter”; “What we sacrificed” | Saturation intuition and limits of isolated-enzyme interpretation. |
-| **Modeling the Invisible**, “Conservation: the only law you need”; “What reacts: rate expressions”; “What we sacrificed” | Sign, rate/volume basis and effective-parameter interpretation. |
+| **Modeling the Invisible**, “Conservation: the framework for the model”; “What reacts: rate expressions”; “What we sacrificed” | Sign, rate/volume basis and effective-parameter interpretation. |
 | **Energy Toolkit**, “Linearizing the Michaelis-Menten curve: Lineweaver-Burk” | Algebraic context only; no reciprocal fit/error-model endorsement or energy calculation. |
 | **Model Toolkit**, “Reaction rate expressions”, including “Hydrolysis (effective saturation closure)”; displayed Monod law under “Growth, yield, and decay” | Contrast observables/units, without importing POM parameters or solving growth. |
 

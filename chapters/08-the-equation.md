@@ -8,7 +8,7 @@ Was less oxygen coming in? Was the mud using it up faster? Or both?
 
 A probe brings back a curve: concentration against depth. Before we answer, let us find out how much a curve can tell us at all. Here are three of them, for oxygen, sulfate and methane in an imagined mud. The deeper a point lies on the page, the deeper it lies in the mud. Each substance has its own horizontal scale.
 
-![Schematic. Three curves drawn by hand, each on its own scale. They are neither measured nor calculated.](../sources/img/ch8_porewater_profile.png){#fig-porewater-profile}
+![Schematic. Three curves drawn from separate functions, each on its own scale. They show no measurements or model results.](../sources/img/ch8_porewater_profile.png){#fig-porewater-profile}
 
 Look at the place where methane crosses sulfate. Now stretch the scale for methane, and the crossing moves. Yet not one molecule in the mud has moved. So the crossing on this page means nothing by itself. But in real mud there is a zone where methane coming up meets sulfate going down, and there they disappear together:
 
@@ -152,13 +152,13 @@ And how busy was the thin layer itself? The authors compared two periods.
 
 ![Data. Mud from Aarhus Bay at two times of the year. The blue bands show on one scale how deep the probe still found oxygen. The authors worked out the use per hour from the oxygen curves. Source: [Rasmussen and Jørgensen 1992, Table 3](https://www.int-res.com/articles/meps/81/m081p289.pdf#page=13).](../sources/img/ch8_aarhus.png){#fig-aarhus}
 
-Start on the left. In late summer the mud under one square meter held just 45 µmol of oxygen. In an hour it used 460. So the whole stock was turned over in a tenth of an hour, six minutes. In March that took more than two hours. The thin layer was the busier one, and it lived on the oxygen arriving at that very moment.
+Start on the left. In late summer the mud under one square meter held just 45 µmol of oxygen. The model fitted to the profiles gives an hourly use of 460 µmol. In March it was 260. So in summer the whole stock was turned over in a tenth of an hour, six minutes. In March that took more than two hours. The thin layer was the busier one, and it lived on the oxygen arriving at that very moment.
 
-So both guesses from the beginning were right: less oxygen in the water, and faster use in the mud. The thickness of the layer alone would never have told us. And even the slope does not tell everything. When the researchers sealed the cores and watched the oxygen in the water disappear, more was gone than diffusion could account for, 45% more on average. Animals breathe, and they pump water through their burrows. Bacteria are not the only ones at work in the mud, and not all of the oxygen goes into eating.[^oxygen_sinks_eq]
+So did less oxygen enter the mud in late summer? In the steady model the influx from above matches the rate of use. The mud used oxygen faster, so more came in, even though the water held less. The thickness of the layer alone would never have told us. And even the slope does not tell everything. When the researchers sealed the cores and watched the oxygen in the water disappear, more was gone than diffusion could account for, 45% more on average.[^rasmussen1992_eq] Animals breathe, and they pump water through their burrows. Bacteria are not the only ones at work in the mud, and not all of the oxygen goes into eating.[^oxygen_sinks_eq]
 
 **Sulfate.** In the sketch it falls slowly. Seawater holds far more sulfate than oxygen, about 28 mmol/L.[^millero2013] But a large stock does not prove slow use. Where on the curve would you look for the use? Not at the concentration, at the change of slope. If the curve is steep above and gentle below, more comes into the layer than leaves it, and the difference was used up in between. Where it runs straight, everything just passes through.[^curvature8]
 
-**Methane.** It comes from below, where the sulfate has run out and other microbes make methane. It spreads upward, and on the way it meets the sulfate. How deep? Here our sketch has nothing more to say. It is time to stop drawing and start calculating.
+**Methane.** In our sketch it comes from below, where the sulfate has run out and other microbes make methane. It spreads upward, and on the way it meets the sulfate. How deep? Here our sketch has nothing more to say. It is time to stop drawing and start calculating.
 
 Take the upper four meters of an imagined sea floor. Each year, every square meter receives 1 mol of slowly decaying organic carbon. At the surface, sulfate stays at 28 mmol/L and methane at zero. At four meters diffusion stops, but burial still carries grains and water deeper. Three reactions share the balance. While there is plenty of sulfate, sulfate reducers take most of the carbon. As it runs short, more and more goes to the methane makers. And where methane meets sulfate, the two are used up together.[^coupled_ch8]
 
@@ -229,15 +229,15 @@ Rasmussen and Jørgensen knew that one curve is not the mud. Each time they came
 
 What can a curve tell us? Three answers, and each needs something measured besides the curve.
 
-1. **How delivery and use compare, but not how large they are.** Two layers with the same curve can differ twofold in the oxygen they use. Measure the flux as well. In Aarhus Bay the thinnest layer was the busiest.
-2. **Where something is used up, but not by whom.** The change of slope shows it. How deep methane meets sulfate follows from the balances of both, solved together, and the crossing moves when the supply of food changes.
+1. **How delivery and use compare, but not how large they are.** Two layers with the same curve can differ twofold in the oxygen they use. Measure the flux as well. Of the two layers compared in Aarhus Bay, the thinner was the busier.
+2. **Where something is used up, but not by whom.** For steady diffusion in a uniform layer, a change of slope reveals net production or consumption. How deep methane meets sulfate follows from the balances of both, solved together, and the crossing moves when the supply of food changes.
 3. **What came out, but not what was lost on the way.** A lower peak may only be a wider one. Count what came in, what went out and what stayed. Only then does the difference belong to a reaction.
 
 The balance itself is the same everywhere, from a pore to an ocean: what comes in, minus what goes out, plus what the reactions make, minus what they use, is what the stock gains.
 
 Would you like to do the calculations yourself? The separate [Modeling volume](https://pycckuu.github.io/the-book/modeling-en.pdf) has exercises on oxygen with worked answers. Try each one before you look. It also shows how to check a numerical solution and how to match a measured flux to the model.
 
-[^rasmussen1992_eq]: Hanne Rasmussen and Bo Barker Jørgensen, "Microelectrode Studies of Seasonal Oxygen Uptake in a Coastal Sediment: Role of Molecular Diffusion," *Marine Ecology Progress Series* 81 (1992): 289-303, [doi:10.3354/meps081289](https://doi.org/10.3354/meps081289): methods pp. 290-291, depths and bottom water pp. 295-296, fluxes and Table 3 p. 301. In the abstract the 1.2 mm stands under "summer"; the results place it in spring and early fall. [@RasmussenJorgensen1992]
+[^rasmussen1992_eq]: Hanne Rasmussen and Bo Barker Jørgensen, "Microelectrode Studies of Seasonal Oxygen Uptake in a Coastal Sediment: Role of Molecular Diffusion," *Marine Ecology Progress Series* 81 (1992): 289-303, [doi:10.3354/meps081289](https://doi.org/10.3354/meps081289): methods pp. 290-291, depths and bottom water pp. 295-296, total and diffusive uptake pp. 296-297 and 300, spring flux and Table 3 p. 301. In the abstract the 1.2 mm stands under "summer"; the results place it in spring and early fall. [@RasmussenJorgensen1992]
 
 [^knittel2009]: Katrin Knittel and Antje Boetius, "Anaerobic Oxidation of Methane: Progress with an Unknown Process," *Annual Review of Microbiology* 63 (2009): 311–334. [@Knittel2009]
 

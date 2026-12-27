@@ -15,10 +15,10 @@ For the written $A\to B$ direction, one mole of reaction progress converts one m
 | --- | --- | --- | --- |
 | forward | 0.25 | -6870 | Forward tendency |
 | reverse | 19.0 | 3860 | Reverse tendency |
-| equilibrium | 4.00 | 5.5e-13 | Equilibrium within reported roundoff |
+| equilibrium | 4.00 | 0 | Exact equilibrium |
 
 
-The reverse case has $Q>K_{\mathrm{eq}}$, making the written forward direction unfavorable and the reverse direction favorable. The equilibrium residual is at floating-point roundoff: the exact model state has $Q=K_{\mathrm{eq}}$ and $\Delta_rG=0$. Do not clip the stored residual or assign it a new mechanism.
+The reverse case has $Q>K_{\mathrm{eq}}$, making the written forward direction unfavorable and the reverse direction favorable. The equilibrium residual in the saved file is at floating-point roundoff: the exact model state has $Q=K_{\mathrm{eq}}$ and $\Delta_rG=0$. Do not clip the stored residual or assign it a new mechanism.
 
 For $mA\rightleftharpoons mB$, with $m=2$,
 
@@ -119,7 +119,7 @@ The accepted numerical verification binds the full gates and corrected $400$ FAI
 
 401 snapshots are generated on $[0,80000\,\mathrm{s}]$. The candidate/half-step union has 1601 times, and the fixed last-three order union has 3201. Native versus snapshot metrics are separately labeled. State/cumulative-throughput interpolation is explicit; nonlinear Gibbs energy is recomputed from interpolated states using initial-$C_0$ equilibrium. No nearly vanishing-energy relative-accuracy guarantee follows from these fixed-scale norms.
 
-Auxiliary $A$-only/$B$-only cases use two actual full $100000\,\mathrm{s}$ steps ($h/\tau=10$). The partial-endpoint control has nominal $400\,\mathrm{s}$ but actual final $133\,\mathrm{s}$ at $83300\,\mathrm{s}$. These demonstrate accounting/domain behavior, not production accuracy, and require no extra student arithmetic.
+Auxiliary $A$-only/$B$-only cases use two actual full $100000\,\mathrm{s}$ steps ($h/\tau=10$). The control ends at $83\,333\tfrac{1}{3}\,\mathrm{s}$ after 208 steps of $400\,\mathrm{s}$ and one of $133\tfrac{1}{3}\,\mathrm{s}$. These demonstrate accounting/domain behavior, not production accuracy, and require no extra student arithmetic.
 
 The preserved first execution had a repeated-zero support predicate bug and genuine failed outcomes. The owner corrected exactly two runner statements concerning the time list/positive-time predicate before the corrected run. Historical very-fine equilibrium roundoff failures remain preserved, not relabeled as final passing outcomes. This chronology is distinct from the genuine corrected $400\,\mathrm{s}$ accuracy failure.
 

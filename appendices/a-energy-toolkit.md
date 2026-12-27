@@ -104,7 +104,7 @@ As Arndt and colleagues explain, NOSC lets us estimate the energetic potential o
 Isotope ratios are among the most durable biosignatures available to geologists. The logic is simple:
 
 1. Isotopic substitution changes vibrational energies and reaction kinetics. Many carbon-fixation reactions preferentially incorporate the lighter isotope, but the magnitude and direction of the effect depend on the process and conditions, as Chapter 4 explains.
-2. This discrimination produces a measurable offset ($\delta^{13}$C, $\delta^{15}$N) between the substrate pool and the biological product.
+2. This discrimination produces a measurable difference in $\delta^{13}$C (or $\delta^{15}$N) between the substrate pool and the biological product.
 3. The offset can survive in sedimentary organic matter, graphite or carbonate minerals long after the organisms have decomposed; later alteration can modify it.
 
 For carbon, the standard measure is $\delta^{13}$C, reported in parts per thousand (per mil) relative to the VPDB (Vienna Pee Dee Belemnite) reference scale:[^appa_isotope_scale]

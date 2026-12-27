@@ -128,6 +128,8 @@ $$
 r_X = \mu_{\max}\,\frac{S}{K + S} \cdot X
 $$
 
+Here $X$ is biomass concentration and $r_X$ is its rate of increase due to growth. The specific growth rate reaches half its maximum $\mu_{\max}$ when the concentration $S$ of the limiting substrate equals $K$. In the mineral rate law below, $K$ denotes an equilibrium constant.
+
 ## Mineral dissolution/precipitation rate laws
 
 Mineral reactions are commonly expressed with rate laws adapted from transition-state theory (TST) and generalized semi-empirically [@Leal2015]:

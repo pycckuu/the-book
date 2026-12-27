@@ -131,13 +131,13 @@
     },
     {
       "path": "figures/en/feed-pause.png",
-      "sha256": "87aa633c96a930e44df2bd786fe593f3b424f50b6fb4d15668771dd170e4bc7e",
+      "sha256": "c99d3e8a5d519363706fae3d27496c3cd1db6cb95720aa627ab91c1628861315",
       "script": "courses/modeling-guide/feed-pause/feed_pause_figure.py",
       "support": "outlet-and-cells.csv, saved by feed_pause_model.py."
     },
     {
       "path": "figures/ru/feed-pause.png",
-      "sha256": "af5c7298fb8df5c3dcfb3594fb6422092e49e7f6c427b40f7dbd451d2d3469a2",
+      "sha256": "d583a838c6ddf365a84fb33a583acbe6b5e588270fd4552f81e83314c903b785",
       "script": "courses/modeling-guide/feed-pause/feed_pause_figure.py",
       "support": "outlet-and-cells.csv, saved by feed_pause_model.py."
     }

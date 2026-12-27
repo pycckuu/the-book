@@ -28,7 +28,7 @@ $$
 5\text{CH}_2\text{O} + 4\text{NO}_3^- + 4\text{H}^+ \rightarrow 5\text{CO}_2 + 2\text{N}_2 + 7\text{H}_2\text{O}
 $$
 
-Produces dinitrogen gas (N$_2$), removing bioavailable nitrogen from the system. Environmentally significant in groundwater remediation and wastewater treatment (Chapter 10).
+Produces dinitrogen gas (N$_2$), removing bioavailable nitrogen from the system (Chapter 9, redox ladder). Environmentally significant in groundwater remediation and wastewater treatment.
 
 ## Manganese Reduction
 
@@ -38,7 +38,7 @@ $$
 \text{CH}_2\text{O} + 2\text{MnO}_2 + 4\text{H}^+ \rightarrow \text{CO}_2 + 2\text{Mn}^{2+} + 3\text{H}_2\text{O}
 $$
 
-Often quantitatively minor in marine sediments because MnO$_2$ concentrations are low, but important in specific environments (Chapter 8, Chapter 9).
+Often quantitatively minor in marine sediments because MnO$_2$ concentrations are low, but important in specific environments (Chapters 9 and 10).
 
 ## Iron Reduction
 
@@ -68,7 +68,7 @@ $$
 
 $\Delta G^{\circ\prime} \approx -152$ kJ per mol of reaction as written (Thauer et al., Table 14, reaction 54). H$^+$ is shown to balance the chemical equation; the quoted value uses the fixed pH 7 reference, so its activity is not an additional factor in $Q'$. This is not an energy per mole of organic carbon or an environmental yield.
 
-Sulfate reduction is ancient, though how widespread it was before the Great Oxidation Event — when ocean sulfate concentrations were far lower — remains debated. In modern marine sediments, where sulfate is abundant (~28 mM in seawater), sulfate reducers are major players. The sulfate-methane transition zone, where sulfate reduction meets methanogenesis, is one of the most studied features in porewater geochemistry (Chapter 8).
+Sulfate reduction is ancient, though how widespread it was before the Great Oxidation Event — when ocean sulfate concentrations were far lower — remains debated. In modern marine sediments, where sulfate is abundant (~28 mM in seawater), sulfate reducers are major players. The sulfate-methane transition zone, where sulfate from above meets methane from below, is one of the most studied features in porewater geochemistry (Chapter 8).
 
 ## Methanogenesis
 
@@ -110,7 +110,7 @@ $$
 \text{NH}_4^+ + \tfrac{3}{2}\text{O}_2 \rightarrow \text{NO}_2^- + 2\text{H}^+ + \text{H}_2\text{O}
 $$
 
-Step 2 -- Nitrite oxidation (Chapter 5):
+Step 2 -- Nitrite oxidation:
 
 $$
 \text{NO}_2^- + \tfrac{1}{2}\text{O}_2 \rightarrow \text{NO}_3^-
@@ -208,16 +208,16 @@ A commonly used sequence of terminal electron-accepting processes, useful for in
 
 | Electron Acceptor | Product | Chapter |
 |---|---|---|
-| O$_2$ | H$_2$O | 5, 8 |
-| NO$_3^-$ | N$_2$ | 8, 10 |
-| MnO$_2$ | Mn$^{2+}$ | 8, 9 |
-| Fe(OH)$_3$ | Fe$^{2+}$ | 8, 9 |
-| SO$_4^{2-}$ | H$_2$S | 4, 8 |
-| CO$_2$ | CH$_4$ | 4, 8 |
+| O$_2$ | H$_2$O | 5, 8, 9, 10 |
+| NO$_3^-$ | N$_2$ | 9 |
+| MnO$_2$ | Mn$^{2+}$ | 9, 10 |
+| Fe(OH)$_3$ | Fe$^{2+}$ | 9, 10 |
+| SO$_4^{2-}$ | H$_2$S | 1, 4, 8, 9 |
+| CO$_2$ | CH$_4$ | 1, 4, 7, 9 |
 
 The distinction between reaction bases matters: an energy per mole of CH$_2$O oxidized is not on the same basis as an acetoclastic figure per mole of acetate. Acetoclastic methanogenesis is a dismutation of acetate, not the hydrogenotrophic CO$_2$ reduction represented by the last row. The latter has the $-131$ kJ per reaction gas-reference example above; it must not be inserted into a per-mol-CH$_2$O comparison. The bottom rung is therefore approximate, not an identical carbon-basis extension of the rows above it.
 
-This sequence helps organize the porewater profiles in Chapter 8. It does not predict a unique community structure wherever transport is limited: mineral phases, activities, substrate supply and physiological constraints can change energetic comparisons, allow overlap and support coexistence.[^appc-bethke2011]
+Chapter 9 shows the ladder in sediment. The aquifer sketch in Chapter 10 also shows nitrate reduction, without specifying the product. The ladder does not predict a unique community structure wherever transport is limited: mineral phases, activities, substrate supply and physiological constraints can change energetic comparisons, allow overlap and support coexistence.[^appc-bethke2011]
 
 [^dhondt_oxygen]: Steven D'Hondt et al., "Presence of oxygen and aerobic communities from sea floor to basement in deep-sea sediments," *Nature Geoscience* 8 (2015): 299-304, [doi:10.1038/ngeo2387](https://doi.org/10.1038/ngeo2387). [@DHondt2015]
 

@@ -31,9 +31,6 @@ def main():
     readings = [f'student-packet-{lang}.md', f'instructor-packet-{lang}.md',
                 f'curriculum-{lang}.md', 'verification-methods.md',
                 f'pilot-protocol-{lang}.md']
-    if lang == 'ru':
-        readings = ['chapters/08-the-equation.ru.md',
-                    'appendices/b-model-toolkit.ru.md'] + readings
     chapters = [str(relative / lang / p) for p in readings]
     if lang == 'ru':
         chapters += [str(relative / 'optional-observed-data' / p) for p in
@@ -41,12 +38,12 @@ def main():
     title = ('Oxygen diffusion and consumption: course companion' if lang == 'en'
              else 'Диффузия и потребление кислорода: учебные материалы')
     intro = ('Attempt the exercises before consulting the open worked answers. '
-             'Use the supplied model/data companions and prerequisite book readings. '
-             'All cases are illustrative or synthetic. The learner pilot is unexecuted.'
+             'Use the supplied model and data. Read Chapter 8 and Appendix B in the book first. '
+             'The core cases are illustrative or synthetic. The learner pilot is unexecuted.'
              if lang == 'en' else
              'Попробуйте выполнить задания до чтения открытых решений. Используйте '
-             'сопутствующие модель и данные. Предварительное чтение включено в этот пакет. '
-             'Все случаи условные или синтетические. Учебный пилот не выполнен.')
+             'сопутствующие модель и данные. Сначала прочитайте главу 8 и приложение B в книге. '
+             'В основной части примеры условные или синтетические. Учебный пилот не проведён.')
     (stage / 'index.md').write_text('---\ntitle: "' +
                                   ('Module overview' if lang == 'en' else 'Обзор модуля') +
                                   '"\n---\n\n' + intro + '\n', encoding='utf-8')

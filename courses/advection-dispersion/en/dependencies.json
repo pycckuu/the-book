@@ -36,27 +36,27 @@
     {
       "title": "Modeling the Invisible",
       "headings": [
-        "Conservation: the only law you need",
+        "Conservation: the framework for the model",
         "What moves: transport",
+        "Let the water move",
         "What we sacrificed"
       ],
-      "book_base": "b6f5fd80c963e8cd5b739e930893a0c7ec7c871a",
       "delivery": "Accepted rendered book reading required with learner assets; external to this teaching package"
     },
     {
       "title": "The Water Planet",
       "headings": [
-        "What microbes have to do with it",
-        "The modeling challenge"
+        "Where fuel meets oxygen",
+        "The bottle closed too soon"
       ],
-      "book_base": "b6f5fd80c963e8cd5b739e930893a0c7ec7c871a",
       "delivery": "Accepted rendered book reading required with learner assets; external to this teaching package"
     },
     {
-      "title": "Appendix B context",
+      "title": "Model Toolkit",
       "headings": [
         "Advection",
-        "Externally impressed flow (Darcy)"
+        "Externally impressed flow (Darcy)",
+        "Advection, dispersion and parent loss"
       ],
       "delivery": "Final accepted appendix reading required; external to this teaching package"
     }
@@ -64,12 +64,7 @@
   "external_scientific_narrative_handoff": {
     "status": "Accepted and integrated locally; rendered destination checks pending",
     "editor_receipt_sha256": "1feea623e39a3e3c7af20e15bb7b642ad8e7f8f5a56a31ca5673647f4fec4372",
-    "accepted_reading_headings": [
-      "Let the water move",
-      "The modeling challenge",
-      "Advection, dispersion and parent loss"
-    ],
-    "instruction": "Use supplied rendered book readings by title/heading. This source acceptance does not certify PDF/EPUB routes."
+    "instruction": "Use external_readings for current titles and sections. The earlier acceptance receipt does not certify PDF/EPUB routes."
   },
   "E06_primary": {
     "id": "P02",

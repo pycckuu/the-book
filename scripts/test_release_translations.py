@@ -11,6 +11,128 @@ import unittest
 sys.dont_write_bytecode = True
 
 
+def check_reading_headings(case, repo, lang, readings):
+    """Resolve reading instructions in the original sources against this edition."""
+    base = repo / 'translations/ru' if lang == 'ru' else repo
+    courses = repo / 'courses'
+    books = [base / 'index.md'] + sorted(base.glob('chapters/*.md')) + sorted(base.glob('appendices/*.md'))
+    titles, sections, numbers = {}, {}, {}
+    errors, checked = [], set()
+
+    def clean(s):
+        return ' '.join(s.split())
+
+    def prose(path):
+        fence = ''
+        for n, line in enumerate(path.read_text(encoding='utf-8').splitlines(), 1):
+            if fence:
+                if re.fullmatch(r'\s*' + fence[0] + '{' + str(len(fence)) + r',}\s*', line):
+                    fence = ''
+            elif start := re.match(r'^\s*(```+|~~~+)', line):
+                fence = start[1]
+            else:
+                yield n, line
+
+    # A module also assigns a reading from the previous module. Keep its scope separate.
+    saturation = courses / 'saturation-kinetics' / lang / 'scientific-reading.md'
+    for source in books + [saturation]:
+        headings = []
+        for _, line in prose(source):
+            if m := re.match(r'^(?:title:\s*|#{1,6}\s+)(.+)', line):
+                text = re.sub(r'\s*\{[#.][^}]*\}\s*$', '', m[1])
+                text = re.sub(r'`[^`]+`\{=latex\}', '', text)
+                headings.append(clean(text.strip('"')))
+        case.assertTrue(headings, source)
+        title, sections[source] = headings[0], headings[1:]
+        case.assertNotIn(title, titles, source)
+        titles[title] = source
+        if source in books and '-' in source.name:
+            numbers[source.name.split('-')[0].lstrip('0').upper()] = source
+
+    # Reading lists use a parent title (often bold), a chapter/appendix number,
+    # or the oxygen packet's implicit Chapter 8. Inspect every quote in the list.
+    parent = r'\b(?:chapter|глав(?:а|ы|е|у|ах|ой)?)\s*(\d+)\b|\b(?:appendix|приложени\w*)\s+([A-E])\b'
+    token = re.compile(parent + r'|\*\*([^*]+)\*\*|"([^"]+)"|“([^”]+)”|«([^»]+)»', re.I)
+    cue = re.compile(parent + r'|\b(?:reading|чтение):|\b(?:book|chapter|sections?|heading|see|см|'
+                     r'глав(?:а|ы|е|у|ах|ой)?|раздел(?:а|ов|ы|е|ах|у)?|приложени\w*|прочита\w*|read)\b|^\| (?:AD-LO|\*\*)', re.I)
+    def inspect(line, module, role, where):
+        # Paper titles in citations and quoted examples in code are not readings.
+        if line.startswith(('title:', '[^')):
+            return
+        line = re.sub(r'\[[^\]]+\]\((?:https?://|scientific-reading\.md)[^)]*\)|`[^`]*`', '', line)
+        if not re.search(r'["“«]', line):
+            if re.search(r'\b(?:follows|следует за разделом) \*\*', line, re.I):
+                for label in re.findall(r'\*\*([^*]+)\*\*', line):
+                    if titles.get(label) != saturation:
+                        yield f'{where}: unknown prerequisite {label!r}'
+            return
+        if not (cue.search(line) or role == 'module' or re.search(r'\*\*[^*]+\*\*,', line)
+                or any(f'«{t}»' in line or f'“{t}”' in line or f'"{t}"' in line for t in titles)):
+            return
+        owner = numbers.get('8') if module == 'oxygen-diffusion' else None
+        for m in token.finditer(line):
+            if m[1] or m[2]:
+                owner = numbers.get((m[1] or m[2]).upper())
+                if not owner:
+                    yield f'{where}: unknown {m[0]}'
+                continue
+            label = clean(next(x for x in m.groups()[2:] if x))
+            if label in titles:
+                owner = titles[label]
+            elif m[3] or not owner or label not in sections[owner]:
+                target = owner.relative_to(repo) if owner else 'a reading title'
+                yield f'{where}: {label!r} missing in {target}'
+            elif owner in books:
+                checked.add((module, role))
+
+    # A missing section and a real heading from the wrong chapter must both fail.
+    prefix = 'Reading: Chapter 8 ' if lang == 'en' else 'Чтение: глава 8 '
+    other = next(h for h in sections[numbers['1']] if h not in sections[numbers['8']])
+    foreign = 'Что движется: перенос' if lang == 'en' else 'What moves: transport'
+    for quote in ['"Missing section"', f'“{other}”', '«Нет такого раздела»', f'«{foreign}»']:
+        case.assertTrue(list(inspect(prefix + quote, '', '', 'control')), quote)
+
+    inputs = {repo / name for name in readings if name.startswith('courses/')}
+    for leaf in ('README.md', 'DEPENDENCIES.md', 'fragments/*.md'):
+        inputs.update(courses.glob(f'*/{lang}/{leaf}'))
+    for path in sorted(inputs):
+        module = path.relative_to(courses).parts[0]
+        role = path.stem.split('-')[0]
+        for n, line in prose(path):
+            errors.extend(inspect(line, module, role, f'{lang} {path.relative_to(repo)}:{n}'))
+
+    ad = courses / 'advection-dispersion' / lang
+    maps = {'dependencies.json': 'external_readings'}
+    if lang == 'ru':
+        maps['reading-map.json'] = 'existing_book_required_not_translated_here'
+    for name, key in maps.items():
+        data = json.loads((ad / name).read_text(encoding='utf-8'))
+        rows = data[key]
+        case.assertEqual({titles.get(row['title']) for row in rows},
+                         {numbers['8'], numbers['10'], numbers['B']}, name)
+        for i, row in enumerate(rows):
+            owner = titles.get(row['title'])
+            where = f'{lang} {name} {key}[{i}]'
+            if owner not in books:
+                errors.append(f"{where}: unknown title {row['title']!r}")
+            else:
+                case.assertTrue(row['headings'], where)
+                for label in row['headings']:
+                    if label not in sections[owner]:
+                        errors.append(f'{where}: {label!r} missing in {owner.relative_to(repo)}')
+        for route in data.get('new_translated_locators', []):
+            file, anchor = route['target'].split('#')
+            heading = f"## {route['Русский']} {{#{anchor}}}"
+            case.assertIn(heading, (ad / file).read_text(encoding='utf-8').splitlines(), name)
+
+    # Losing a quote syntax or an entire reading list must not turn this green.
+    for module in ('oxygen-diffusion', 'advection-dispersion', 'saturation-kinetics', 'energy-constraints'):
+        for role in (['curriculum'] if module == 'energy-constraints' else ['student', 'curriculum']):
+            if (module, role) not in checked:
+                errors.append(f'{lang} {module} {role}: no book section checked')
+    case.assertFalse(errors, '\n'.join(errors))
+
+
 def load(name, file):
     spec = importlib.util.spec_from_file_location(name, Path(__file__).with_name(file))
     module = importlib.util.module_from_spec(spec)
@@ -86,12 +208,14 @@ class TwoVolumeRelease(unittest.TestCase):
 
     def test_complete_modeling_readings_and_no_execution(self):
         repo = Path(__file__).resolve().parents[1]
+        self.assertIn(r'\KOMAoptions{numbers=noenddot}', (repo / '_quarto.yml').read_text())
         for lang in ['en', 'ru']:
             with self.subTest(lang=lang), tempfile.TemporaryDirectory() as temporary:
                 stage = Path(temporary) / 'project'
                 readings = modeling.prepare(repo, stage, lang)
                 config = json.loads((stage / '_quarto.yml').read_text())
                 self.assertFalse(config['execute']['enabled'])
+                self.assertIn(r'\KOMAoptions{numbers=noenddot}', config['format']['pdf']['include-in-header']['text'])
                 self.assertEqual(len(readings), len(set(readings)))
                 # Compare with the independently maintained module source inventories.
                 for module in ['oxygen-diffusion', 'advection-dispersion',
@@ -133,24 +257,7 @@ class TwoVolumeRelease(unittest.TestCase):
                     self.assertIn(place, anchors)
                 self.assertFalse(any(name.endswith(('08-the-equation.ru.md', 'b-model-toolkit.ru.md'))
                                      for name in readings))
-                # The volume note maps titles cited by exercises to headings that exist now.
-                live = (stage / f'{prefix}chapters/08-the-equation.md').read_text()
-                headings = re.findall(r'^## (.+?)(?: \{.*)?$', live, re.MULTILINE)
-                note = (stage / 'index.md').read_text()
-                cited = ({'Conservation: the only law you need': 'Conservation: the framework for the model'}
-                         if lang == 'en' else {
-                             'Сохранение: единственный необходимый закон': 'Сохранение вещества: основа модели',
-                             'Conservation: the only law you need': 'Сохранение вещества: основа модели',
-                             'What moves: transport': 'Что движется: перенос',
-                             'What reacts: rate expressions': 'Что реагирует: выражения для скоростей',
-                             'Let the water move': 'Пусть вода движется',
-                             'What we sacrificed': 'Чем мы пожертвовали',
-                             'Профиль поровой воды, теперь с объяснением': 'Профиль поровой воды: объяснение'})
-                for old, new in cited.items():
-                    self.assertIn(old, combined)
-                    self.assertIn(old, note)
-                    self.assertIn(new, headings)
-                    self.assertIn(new, note)
+                check_reading_headings(self, repo, lang, readings)
                 self.assertEqual(sum('optional-observed-data/' in name for name in readings), 2)
 
     @unittest.skipUnless(shutil.which('quarto'), 'needs the Quarto command')
