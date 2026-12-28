@@ -106,6 +106,17 @@ function Pandoc(doc)
   local latex = FORMAT:match('latex')
   local html = FORMAT:match('html') or FORMAT:match('epub')
   if not (latex or html) then return nil end
+  if website and quarto then  -- The arrow of a note leads back to the mark that was used, not to the first.
+    quarto.doc.include_text('after-body', [[<script>
+document.querySelectorAll('a.footnote-ref').forEach((mark, i) => {
+  mark.id ||= 'repeat-' + i;
+  mark.addEventListener('click', () => {
+    const back = document.getElementById(mark.hash.slice(1))?.querySelector('a.footnote-back');
+    if (back) back.hash = mark.id;
+  });
+});
+</script>]])
+  end
 
   local known, dropped = works(doc), {}
   doc.blocks = doc.blocks:walk({
@@ -168,6 +179,15 @@ function Pandoc(doc)
           note.content[1].content:insert(1, pandoc.RawInline('latex', '\\label{' .. first[key].label .. '}'))
           return note, false
         end
+        if html and not website then  -- EPUB: a way back to the text, as on the website.
+          local blocks = note.content
+          if blocks[#blocks].t ~= 'Para' and blocks[#blocks].t ~= 'Plain' then blocks:insert(pandoc.Para({})) end
+          for n = 1, uses[key] do
+            blocks[#blocks].content:extend({pandoc.Space(), pandoc.RawInline('html', ('<a href="#fnref%d%s" role="doc-backlink">↩︎%s</a>')
+              :format(number, n > 1 and '-' .. n or '', n > 1 and '<sup>' .. n .. '</sup>' or ''))})
+          end
+          return note, false
+        end
         return nil, false
       end
       local target = first[key]
@@ -175,8 +195,9 @@ function Pandoc(doc)
         return pandoc.RawInline('html', '<a href="#fn' .. target.number ..
           '" class="footnote-ref" role="doc-noteref"><sup>' .. target.number .. '</sup></a>'), false
       elseif html then  -- EPUB readers open notes in place and raise the mark by style.
-        return pandoc.RawInline('html', '<a href="#fn' .. target.number ..
-          '" class="footnote-ref" epub:type="noteref" role="doc-noteref">' .. target.number .. '</a>'), false
+        target.count = (target.count or 1) + 1
+        return pandoc.RawInline('html', ('<a id="fnref%d-%d" href="#fn%d" class="footnote-ref" epub:type="noteref" role="doc-noteref">%d</a>')
+          :format(target.number, target.count, target.number, target.number)), false
       end
       if last == key then
         return pandoc.RawInline('latex', '\\textsuperscript{\\ref{' .. target.label .. '}}'), false

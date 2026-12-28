@@ -1,6 +1,4 @@
----
-title: "Reaction Gallery"
----
+# Reaction Gallery {#sec-appendix-c}
 
 This appendix collects the key biogeochemical reactions referenced throughout the book. The redox ladder is a useful organizing picture, followed here by chemolithotrophic metabolisms, photosynthesis, and abiotic reference reactions. It is not a universal ranking of microbial competitors.[^appc-bethke2011]
 

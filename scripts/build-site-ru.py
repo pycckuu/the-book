@@ -76,6 +76,10 @@ def prepare(repo, stage, english):
                                   'href': book['site-url'] + 'ru/workbook.html'}, {'icon': 'download', 'text': 'Скачать', 'menu': [
         {'text': f'Скачать {kind.upper()}', 'href': f'../{site["output-file"]}.{kind}'} for kind in book['downloads']]}]}
     return {'project': {'type': 'book', 'output-dir': '_book', 'resources': [CARD]}, 'book': site, 'lang': 'ru',
+            'language': {'skip-to-content': 'Перейти к основному тексту',
+                         'search-text-placeholder': 'Слово или его часть: озёр',
+                         'search-no-results-text': 'Ничего не найдено. Попробуйте часть слова, например «озёр».',
+                         'search-matching-documents-text': 'стр. с совпадениями'},
             'execute': {'enabled': False}, 'filters': english['filters'],
             'bibliography': 'sources/bibliograph.bib',
             'format': {'html': {k: english['format']['html'][k]

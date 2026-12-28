@@ -131,9 +131,9 @@ Sharing equally, how many seconds a day could each cell afford at each end of th
 
 | Per liter | Cells |
 |:---|---:|
-| Counted, approximately | 40 000 000 |
+| Counted, approximately | 40,000,000 |
 | Supported continuously, low estimate | 200 |
-| Supported continuously, high estimate | 1600 |
+| Supported continuously, high estimate | 1,600 |
 
 Counts and estimates from [Lin et al. 2006, p. 482](https://doi.org/10.1126/science.1127376) using [culture data](https://doi.org/10.1007/BF00402310).[^turnover9]
 
