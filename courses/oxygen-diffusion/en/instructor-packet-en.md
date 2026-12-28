@@ -14,7 +14,7 @@ Storage changes by inflow minus outflow and consumption.
 
 $$\partial_t(\phi C\,dx)=F(x)-F(x+dx)-\phi kC\,dx.$$
 
-Divide by $dx$ and shrink the slice to get O2-Q01. $C$ and $\phi C$ are mol/m³ of water and sediment respectively. $q$ and $R$ have the corresponding units per second, with $R<0$ for consumption. $F$ is mol/(m² s) of sediment area, positive for a falling profile. Constant $\phi$ divides out of all terms in O2-Q02. Storage and flux still need it.
+Divide by $dx$ and shrink the slice to get O2-Q01. $C$ and $\phi C$ are mol/m³ of water and sediment respectively. $q$ and $R$ have the corresponding units per second, with $R<0$ for consumption. $F$ is mol/(m² s) of sediment area, positive for a falling profile. Substitute the flux into O2-Q01 and divide every term by the constant $\phi$ to get O2-Q02. Storage and flux still need $\phi$.
 
 With $a=L/\ell$ the derivatives are
 

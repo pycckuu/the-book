@@ -1,5 +1,4 @@
 ---
-subtitle: "How Microbes Built the World"
 format:
   html:
     toc: false

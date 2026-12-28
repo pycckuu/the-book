@@ -129,14 +129,15 @@ def prepare(repo, stage, lang, focus=None, quarto='quarto'):
     config = {
         'project': {'type': 'book', 'output-dir': '_book', 'resources': tables},
         'book': {'title': title, 'author': 'Игорь Маркелов' if ru else 'Igor Markelov', 'output-file': f'{focus}-module-{lang}' if focus else f'modeling-{lang}',
-                 'chapters': ['index.md'] + [dict(part=t, chapters=p) for t, p in sections],
-                 'appendices': [references]},
+                 'chapters': ['index.md'] + [dict(part=t, chapters=p) for t, p in sections] + [references]},
         'execute': {'enabled': False}, 'number-sections': False,
         'filters': filters,
         'bibliography': 'sources/bibliograph.bib',
         'lang': lang, 'format': {'html': {'toc': True}, 'epub': {'toc': True},
         'pdf': {'documentclass': 'scrbook', 'pdf-engine': 'xelatex', 'mainfont': 'PT Serif',
-                'sansfont': 'PT Sans', 'toc': True, 'toc-depth': 1, 'classoption': ['oneside', 'open=any', 'numbers=noenddot'], 'fontsize': '11pt', 'papersize': 'b5',
+                'sansfont': 'PT Sans', 'toc': True, 'toc-depth': 1,
+                # The contents take two pages: a third run sets the page labels right.
+                'latex-min-runs': 3, 'classoption': ['oneside', 'open=any', 'numbers=noenddot'], 'fontsize': '11pt', 'papersize': 'b5',
                 'geometry': ['left=18mm', 'right=18mm', 'top=23mm', 'bottom=23mm'],
                 # Links to files and answers must show, on screen and in print.
                 'colorlinks': True, 'urlcolor': 'worklink', 'linkcolor': 'worklink', 'toccolor': 'black',

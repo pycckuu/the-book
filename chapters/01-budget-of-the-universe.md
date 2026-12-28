@@ -134,7 +134,7 @@ Model values from [Bethke et al. 2011, Table 2](https://doi.org/10.2475/03.2011.
 
 ## If you want to check the calculation
 
-You can go straight to Chapter 2 or stay for two questions about the calculation.
+You can go straight to Chapter 2 or stay for two sidebars.
 
 ::: {.callout-note}
 ## Sidebar: what enters the energy balance

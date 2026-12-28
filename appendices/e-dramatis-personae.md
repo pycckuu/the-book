@@ -8,7 +8,7 @@ A field guide to the organisms that appear in this book.
 
 - **Habitat**: Acidic, iron-rich environments; the type strain was isolated from a pilot-plant bioreactor in Tula, Russia, that was bioleaching gold-bearing arsenopyrite-pyrite ore concentrate
 - **Metabolism**: Iron oxidation (Fe$^{2+}$ to Fe$^{3+}$); no cell wall, just a membrane
-- **Claim to fame**: Sometimes cited as a possible analog for early iron-based metabolism. Its cellular machinery is unusually iron-rich: 86 percent of 189 proteins examined were iron-containing proteins, and it gains energy by oxidizing ferrous iron. Whether this reflects ancient features or convergent adaptation to modern acidic iron-rich environments is unresolved.
+- **Claim to fame**: Sometimes cited as a possible analog for early iron-based metabolism. Its cellular machinery is unusually iron-rich: of the 189 cellular proteins examined, 86 percent contained iron. Whether this reflects ancient features or convergent adaptation to modern acidic iron-rich environments is unresolved.
 - **Key citation**: @Golyshina2000; @Ferrer2007
 - **Appears in**: Appendix C
 

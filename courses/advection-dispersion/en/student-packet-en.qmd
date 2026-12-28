@@ -88,6 +88,6 @@ Match the sampling interval before subtracting, as in [D.8](https://pycckuu.gith
 
 ## AD-E06. How far will one coefficient travel? (10 points) {#ad-e06}
 
-Open [Gouze et al. (2021)](https://www.frontiersin.org/journals/water/articles/10.3389/frwa.2021.766338/full), sections 2.1 to 2.3 and 4.[^column] In about 150 words identify the kind of evidence and cite a section that limits using one constant $D_L$ across distances or flow conditions. Propose an observation, predict what would challenge your model and bound your conclusion. Keep the paper's pore-scale parameters separate from this column. No new simulation is needed.
+Open [Gouze et al. (2021)](https://www.frontiersin.org/journals/water/articles/10.3389/frwa.2021.766338/full),[^column] sections 2.1 to 2.3 and 4. In about 150 words identify the kind of evidence and cite a section that limits using one constant $D_L$ across distances or flow conditions. Propose an observation, predict what would challenge your model and bound your conclusion. Keep the paper's pore-scale parameters separate from this column. No new simulation is needed.
 
 [^column]: P. Gouze et al., [“Modeling Longitudinal Dispersion in Variable Porosity Porous Media”](https://doi.org/10.3389/frwa.2021.766338), *Frontiers in Water* 3 (2021). [@Gouze2021Dispersion]

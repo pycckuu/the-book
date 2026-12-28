@@ -35,7 +35,7 @@ When the profile stops changing and $k>0$, use the solution for the actual layer
 
 $$C_{ss}(x)=C_0\frac{\cosh((L-x)/\ell)}{\cosh(L/\ell)},\qquad \ell=\sqrt{D_s/k}.$$
 
-Could a simple exponential $e^{-x/\ell}$ work here? Check its slope at the bottom. For the closed layer write $\cosh y=(e^y+e^{-y})/2$. For the derivative, start with the first exponential. Its inner argument has slope $-1/\ell$. What happens to the second?
+Could a simple exponential $e^{-x/\ell}$ work here? Check its slope at the bottom. For the numerator of the closed-layer solution, set $y=(L-x)/\ell$ and write $\cosh y=(e^y+e^{-y})/2$. For the derivative, start with the first exponential. Its inner argument has slope $-1/\ell$. What happens to the second?
 
 All model inputs are illustrative. Use $L=0.03\,\mathrm m$, $D_s=10^{-9}\,\mathrm{m^2/s}$, $k=10^{-5}\,\mathrm{s^{-1}}$, $\phi=0.8$ and $C_0=0.2\,\mathrm{mol/m^3}$ of water. Start with 80 cells and steps of 1000 s.
 

@@ -16,7 +16,7 @@ In AD-E04 the same pump can give two different median times. When solute disappe
 
 ## The last drop on the graph
 
-In SK-E03 the reference concentration in the second bottle is still $K$ at the right edge. To see the nearly exponential tail in that bottle you would have to wait longer.
+In SK-E03 the reference concentration in the second bottle is still $K$ at the right edge. You would have to wait longer to see its nearly exponential tail.
 
 ![Calculated. Above, the rates and their approximations, with the 5% ranges shaded. Zero has no position on the logarithmic axis. Below, the heavy lines are numerical and the dashes independent solutions. Each pair of curves ends when the independent solution reaches 1% remaining.](figures/en/saturation-rate-and-depletion.png)
 

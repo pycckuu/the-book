@@ -36,7 +36,7 @@ $$
 
 ![Schematic. A thin slice of mud under magnification. The dots are the dissolved substance. Here more comes in through the top than leaves through the bottom, so the upper arrow is wider.](../sources/img/ch8_sediment_slab.png){#fig-sediment-slab}
 
-Cover the left side of the equation with your hand. Can you tell from the two arrows alone whether oxygen is piling up in the slice? You cannot. Suppose microbes use up exactly the difference between the two fluxes. Then fresh oxygen keeps arriving, and the stock stays the same. That is called a steady state.
+Cover the left side of the equation with your hand. Can you tell just from the two arrows in @fig-sediment-slab whether oxygen is piling up in the slice? You cannot. Suppose microbes use up exactly the difference between the two fluxes. Then fresh oxygen keeps arriving, and the stock stays the same. That is called a steady state.
 
 So we need to know two things. How does oxygen get across the slice, and how fast is it used up inside?
 

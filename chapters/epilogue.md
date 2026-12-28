@@ -36,7 +36,7 @@ For Lake Erie we drew the line along the bottom. Find the arrow that brings phos
 
 In the laboratory, within six hours of the return of toluene, *Pseudomonas putida* was removing it as fast as before. At the inlet about as many cells clung to the grains as before the pause. A model fitted to this experiment let cells go dormant. It matched the count at the inlet. A little farther up it gave a small gain where the researchers found a loss.[^ep-return]
 
-Would allowing the cells to rest improve a forecast? Try a pause of a different length. Before the toluene returns, write down how much will get through in the first few hours according to each model, with and without dormancy. Save the water from those hours to see which came closer.
+Would allowing the cells to rest improve a forecast? Chapter 10 left us the test. Change the length of the pause. How much toluene will leave the column in the first few hours? Before it returns, write down both forecasts, with and without dormancy. Then collect the water from those hours and see which came closer.
 
 ## `\texorpdfstring{\protect\phantomsection}{}`{=latex}Toward morning {.unnumbered}
 

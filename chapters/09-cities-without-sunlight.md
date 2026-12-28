@@ -74,7 +74,7 @@ On the last rung a microbe makes methane from hydrogen and carbon dioxide. Metha
 
 Suppose a sulfate reducer and a methane producer can both use the same acetate. The sulfate reducer stores about four times as much energy in ATP per mole of acetate in Craig Bethke's example. What chance does the methane producer have?[^bethke2011]
 
-Remember Chapter 8. If making ATP took all the energy a reaction released, the coupled process would grind to a halt. The more the cell captures, the less remains to drive the reaction forward. Compare the two lower bars, first their full lengths, then just the dark pieces.
+Remember Chapter 8. If making ATP took all the energy a reaction released, the coupled process would grind to a halt. The more the cell captures, the less remains to drive the reaction forward. Compare the two lower bars in @fig-ch9-acetate, first their full lengths, then just the dark pieces.
 
 ![Calculated. Energy per mole of acetate in model groundwater at pH 7 and 25 °C. Goethite supplies iron(III). In this water its reduction releases slightly less energy than that of sulfate. With freshly precipitated iron(III) hydroxide the order reverses. The light part is stored in ATP. The dark part drives the reaction coupled to ATP synthesis. Sulfate reduction and methane formation both have 21 kJ/mol of driving energy. Source: [Bethke et al. 2011, Tables 1 and 2](https://doi.org/10.2475/03.2011.01).](../sources/img/ch9_acetate.png){#fig-ch9-acetate}
 

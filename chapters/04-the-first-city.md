@@ -68,11 +68,11 @@ Could a methane maker tell if you added sulfate to the water? Look as hard as yo
 
 Derek Lovley, Daryl Dwyer and Michael Klug added sulfate to lake mud. The partial pressure of hydrogen fell and methane production slowed. Then they added molybdate, which inhibits sulfate reduction. Both the hydrogen pressure and the rate of methane production came back up to about the values in mud with no added sulfate.[^thermodynamic_competition]
 
-The sulfate reducers could take hydrogen away from the methane makers. Yet both groups were present. In Chapter 9 we will rank electron acceptors by how much energy their reactions yield with a given donor. That ranking is called the **redox ladder**. To say who gets the hydrogen here, we also need to know how fast it arrives, how many cells are waiting and how fast each group takes it up. And what difference will the outcome make upstairs?
+The sulfate reducers could take hydrogen away from the methane makers. Yet both groups were present. In Chapter 9 we will follow the **redox ladder** down a sediment core. It is the order in which microbes typically use up one electron acceptor after another. We will see where the zones overlap and compare how much energy three reactions release with acetate. To say who gets the hydrogen here, we also need to know how fast it arrives, how many cells are waiting and how fast each group takes it up. And what difference will the outcome make upstairs?
 
 ## Recycling in the mat
 
-Step back and follow the material through our mat. In the third jar of Chapter 3 the water brought the hydrogen. Here the fermenters make it. Find H$_2$ in the dark layer and follow its two arrows. Which of them brings sulfide back to the light?
+Step back and follow the material through our mat. In the third jar of Chapter 3 the water brought the hydrogen. Here the fermenters make it. Find H$_2$ in the dark layer of @fig-mat-cross-section and follow its two arrows. Which of them brings sulfide back to the light?
 
 ![Schematic. The imagined mat as a circuit. Both sunlit layers send organic matter down, and sulfate reducers, the curved yellow cells, can turn sulfate, SO$_4^{2-}$, into hydrogen sulfide, H$_2$S, which goes back up. The equation in the text stops at elemental sulfur, S$^0$; the dashed arrows assume that it is oxidized further, to sulfate. The order of the layers is our choice and is not read from ancient rocks. The shapes and numbers of cells are symbolic, and the width of the arrows carries no amounts.](../sources/img/ch4_mat_cross_section.png){#fig-mat-cross-section}
 
@@ -84,7 +84,7 @@ Uncover the dashed arrows. Let a sulfur atom make another turn. What will we hav
 
 If bacterial mats were the living cities, stromatolites are their ruins.
 
-A stromatolite is a layered sedimentary structure, often dome-shaped or columnar.[^stromatolite_formation] How does a living surface become a band inside a stone? Follow the three large red grains. In the first drawing they lie at the surface of the mat.
+A stromatolite is a layered sedimentary structure, often dome-shaped or columnar.[^stromatolite_formation] How does a living surface become a band inside a stone? Follow the three large red grains across the top of @fig-stromatolite. In the first drawing they lie at the surface of the mat.
 
 ![Schematic. Top: one way a stromatolite grows in the sea today. While no sand arrives, a film of microbes leaves a thin crust of carbonate. New sand buries the crust, and the mat goes on above it. Bottom, separately: an imagined cut through a stromatolite with features found in some rocks of Strelley Pool. The drawings have no common scale. Sources: [Reid et al. 2000](https://doi.org/10.1038/35023158), [Allwood et al. 2009](https://doi.org/10.1073/pnas.0903323106).](../sources/img/ch4_stromatolite.png){#fig-stromatolite}
 
@@ -124,7 +124,7 @@ Yet even such an enzyme takes its molecules one at a time, and a queue can form 
 
 Set out a row of tubes and give each the same volume of the same enzyme solution. Add the substance it acts on, its **substrate**. Give the first tube very little, the next a little more, and so on down the row. Keep the final volumes equal. Mix well. Measure how much product appears per second at the start, before much of the substrate is gone.
 
-The place on the enzyme where the reaction happens is its **active site**. In the first tube it spends much of its time empty. Double the concentration of substrate and the rate nearly doubles. At the far end of the row a new molecule is waiting almost as soon as the last one leaves. Doubling the concentration there makes very little difference. The enzyme is close to **saturation**.
+In the first tube the enzyme's active site spends much of its time empty. Double the concentration of substrate and the rate nearly doubles. At the far end of the row a new molecule is waiting almost as soon as the last one leaves. Doubling the concentration there makes very little difference. The enzyme is close to **saturation**.
 
 Can we predict how fast the reaction will go in the next tube? For a simple case with one substrate, once the amount bound to the enzyme has nearly steadied, we can use the equation of Michaelis and Menten.[^michaelis_menten]
 
@@ -148,7 +148,7 @@ And if the purple cells are already working near capacity? The most conspicuous 
 
 How would we check? Over the same stretch of time measure how much sulfide crosses the bottom of the layer, how much crosses the top and how much the stock inside grows. If no sulfide is made in the layer and none crosses the sides, subtract the outflow and the gain in stock from the inflow. What is left is consumption. Those are the numbers we were missing on the arrows.
 
-Does that consumption pay for upkeep and enough growth to replace losses? That was the starting point for our question about *satisficing*. In Chapter 9 we will offer the cells a choice and ask when two rules for choosing food would disagree about who switches first.
+Does that consumption pay for upkeep and enough growth to replace losses? That was the starting point for our question about *satisficing*. In Chapter 9 we will offer two groups one new food and see when two rules disagree about which of them takes it.
 
 ## What we sacrificed
 

@@ -273,7 +273,8 @@ class TwoVolumeRelease(unittest.TestCase):
                 teacher = [f'courses/teacher-{lang}.md', f'courses/final-assignment/rubric-{lang}.md']
                 chapters = config['book']['chapters']
                 self.assertEqual(chapters[0], 'index.md')
-                self.assertEqual([p['chapters'] for p in chapters[1:]], [tasks, keys, teacher])
+                self.assertEqual([p['chapters'] for p in chapters[1:-1]], [tasks, keys, teacher])
+                self.assertIn('references', chapters[-1])
                 self.assertEqual(readings, tasks + keys + teacher)
                 curricula = [str(p.relative_to(repo)) for p in repo.glob(f'courses/*/{lang}/curriculum*.md')]
                 check_reading_headings(self, repo, lang, tasks + teacher + curricula)
