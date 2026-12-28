@@ -21,7 +21,7 @@
       "rubric": {
         "units_and_velocity_basis": 3,
         "transport_sketch": 4,
-        "reasoned_prediction": 3
+        "first_arrival": 3
       },
       "student_reading": "student-packet-ru.qmd",
       "worked_answer": "worked-answers-ru.qmd",

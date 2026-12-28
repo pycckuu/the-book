@@ -26,7 +26,7 @@ LABELS = {
         outlet="Toluene at the outlet, % of the feed", x1="hours since toluene returned",
         cells="Attached cells near the inlet, % of the number before the pause", x2="days without toluene (logarithmic cell scale)",
         fixed="constant number", slow="decay 0.04 per day", fast="decay 0.5 per day", dormant="dormancy",
-        both="grey: constant number; dashes: decay 0.04 per day\n(they differ by at most 0.06 percentage points)",
+        both="gray: constant number; dashes: decay 0.04 per day\n(they differ by at most 0.06 percentage points)",
         seen="experiment: prior rate\nrestored within 6 h"),
     "ru": dict(
         outlet="Толуол на выходе, % от подачи", x1="часы после возвращения толуола",

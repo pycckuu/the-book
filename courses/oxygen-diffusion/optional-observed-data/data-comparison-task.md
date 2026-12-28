@@ -2,7 +2,7 @@
 
 How much of the oxygen uptake measured in a chamber could diffusion account for? Compare Beck and Maiti's two versions of the station table.[^data] Allow another 20 to 30 minutes. This extension of O2-E06 carries no points.
 
-Open [oxygen.xlsx](../../tables/oxygen.xlsx), **Files** and **Stations**, and [the article](https://doi.org/10.3389/fmars.2025.1532999). The eight rows pair stations with sampling dates in the northern Gulf of Mexico. Chamber uptake and diffusive uptake are in mmol/(m² d), penetration in mm. A missing measurement stays missing. The first row shows a ratio. Try the next one before filling the others.
+Open [oxygen.xlsx](../../tables/oxygen.xlsx), **Files** and **Stations**, and [the article](https://doi.org/10.3389/fmars.2025.1532999). The eight rows pair stations with sampling dates in the northern Gulf of Mexico. Chamber uptake and diffusive uptake are in mmol/(m² d), penetration in mm. The first row shows a ratio. Fill J6 yourself, then the others. Leave J8 empty and row 8 out of both sums.
 
 Hand in a short comparison covering five questions.
 

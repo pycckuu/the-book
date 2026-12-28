@@ -44,7 +44,7 @@ For either route, record predictions first and then use exports. The canonical s
 
 | Exercise | Rubric components | Maximum |
 | --- | --- | ---: |
-| AD-E01 | Velocity basis/units 3; transport sketch 4; reasoned prediction 3. | 10 |
+| AD-E01 | Velocity basis/units 3; transport sketch 4; first arrival 3. | 10 |
 | AD-E02 | Slab/terms 8; volume basis/units 5; boundaries/initial state 4; assumptions 3. | 20 |
 | AD-E03 | Budget 7; reference checks 6; spreading/refinement 8; positivity/limits 4. | 25 |
 | AD-E04 | Prior predictions 6; quantified comparisons 8; loss/inventory 4; limits 2. | 20 |

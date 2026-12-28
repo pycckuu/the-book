@@ -92,7 +92,7 @@
     "evidence": "Latest live record on search date; eight station-season summaries with revised flux/OPD values. Derived comparisons saved with source-row mapping.",
     "exact_excerpt": "",
     "status": "Archived measured summaries, latest verified record",
-    "limitation": "No raw depth-profile observations or uncertainties. Description retains old ratio. Derived mean-of-ratios 0.2928 differs from article 0.33; exact reconciliation remains open.",
+    "limitation": "No raw depth-profile observations or uncertainties. Description retains old ratio. Derived mean-of-ratios 0.2928 differs from article 0.33; subtracting 2.3 from each TOU gives 0.333, but whether the table is already corrected remains open.",
     "claim": "Use pinned v2 for archive exercise without presenting it as model validation.",
     "edit": "Measured-data task",
     "access": "API metadata and original workbook downloaded, MD5 verified"
