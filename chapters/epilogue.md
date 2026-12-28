@@ -4,51 +4,51 @@
 \setcounter{footnote}{0}
 ```
 
-Leave the two bottles we imagined at the end of Chapter 10 on the table overnight.
+Leave the two bottles we imagined at the end of Chapter 10 on the table overnight. One caught water from sand with bacteria clinging to the grains, the other from sterile sand. Neither held detectable toluene. For 130 days the water had kept coming, with oxygen in it and no toluene.
 
-One caught water from sand with bacteria clinging to the grains. The other caught water from sterile sand. Neither held detectable toluene. For 130 days the water had kept coming, with oxygen in it and no toluene.
+If the labels come off, a test for toluene won't tell the bottles apart. But the columns themselves are different. How could we tell one from the other in the morning?
 
-If the labels come off, a test for toluene won't tell the bottles apart. What about the columns? How could we tell them apart in the morning?
-
-Erwin Schrödinger gave his book a very large question for a title, *What Is Life?*[^schrodinger1944_ep] By the end of ours we can ask a question small enough to fit between two grains of sand. When the last of the food has washed away, what is left?
+Behind that question stands a much larger one, which Erwin Schrödinger took as the title of a book, *What Is Life?*[^schrodinger1944_ep] By the end of ours we can ask it in a form small enough to fit between two grains of sand. When the last of the food has washed away, what is left?
 
 ## `\texorpdfstring{\protect\phantomsection}{}`{=latex}What stays overnight {.unnumbered}
 
-Sometimes it is a memory. The researchers who built a switch into *E. coli* divided a culture in two and gave one half a chemical that made it light up. Then they washed both halves and gave them the same fresh broth. After 22 hours one was still bright, the other dim.[^ep-wash] Nothing in the broth told the two apart. The difference was in the cells.
+Sometimes it is a memory. Think back to Chapter 6 and the researchers who built a switch into *E. coli*. They divided a culture in two and gave one half a chemical that made it light up. Then they washed both halves and gave them the same fresh broth, and yet after 22 hours one was still bright, the other dim.[^ep-wash] Nothing in the broth told the two apart. The difference was in the cells.
 
-Our two bottles are just as silent about the sand they came through. So what should we look for in a cell? Here is what I would keep from these ten chapters. Living cells pass on instructions that can change as they are copied. Building and repairing a cell from those instructions takes energy.[^szathmary1995] And in doing that work a cell changes what the next cell can live on.
+Nor can a test of our two bottles tell us whether the cells on the sand remember their old food. But after ten chapters we do know something about living cells in general. They pass on instructions that can change as they are copied. Building and repairing a cell from those instructions takes energy.[^szathmary1995] And in doing that work a cell changes what the next cell can live on.
 
 ## `\texorpdfstring{\protect\phantomsection}{}`{=latex}Three claims {.unnumbered}
 
-Back to the three questions of the preface. Each has an answer by now, though none is final. What would we measure to test it?
+Back to the three questions of the preface. Each has an answer by now, though none is final. What would we measure to test each of them?
 
-**1. Getting by may be enough.** A population with no newcomers has to pay for upkeep and replace its losses. Methane can still be forming while the methane makers are losing ground.
+**1. Getting by may be enough.** We asked whether microbes grow as fast as they can, or whether it is enough for them to cover their costs. A population with no newcomers has to pay for upkeep and replace its losses as well. Methane alone will not tell us whether the methane makers manage that, because it can still be forming while they are losing ground.
 
-Once those costs are covered, is it worth changing food to grow faster? By the rule we called *satisficing*, the group stays with its old food.[^simon1956_ep] In Chapter 9 we devised a test. One new food, enough for one of two groups, and two rules that send it to different groups. Look at who is eating it. We have yet to run that test.
+Once those costs are covered, is it worth changing food to grow faster? By the rule we called *satisficing*, the group stays with its old food.[^simon1956_ep]
 
-**2. One balance holds at every scale.** In a pore or an ocean, start with what was there. Add what came in and what reactions produced. Subtract what left and what reactions used up. How we describe the flow and the reactions changes with the place. Where shall we draw the boundary?
+In Chapter 9 we devised a test of that rule. We imagined two groups, one just breaking even and the other losing ground, and enough new food for only one of them. By our rule the group losing ground switches. By another rule the food goes where it yields the most biomass, and in our example that was the group already breaking even. So look at who is eating the new food. We have yet to run that test.
 
-In late summer the mud under a square meter of Aarhus Bay held 45 µmol of oxygen. In an hour it used 460. Six minutes' worth. The rest had to arrive during that hour.[^ep-mud]
+**2. One balance holds at every scale.** In a pore or an ocean, start with what was there, add what came in and what reactions produced, and subtract what left and what reactions used up. How we describe the flow and the reactions changes with the place. And in each place we have to decide where to draw the boundary, because it settles what counts as coming in.
 
-For Lake Erie we drew the line along the bottom. Find the arrow that brings phosphorus up from the mud. Now draw the line around the mud as well. The arrow is still there. It no longer crosses the line.[^ep-lake]
+In the mud of Aarhus Bay what comes in matters far more than what is there. In late summer the mud under a square meter held 45 µmol of oxygen, and by the researchers' estimate it used 460 in an hour. The stock was six minutes' worth, and the rest had to arrive during that hour.[^ep-mud]
 
-**3. Water forecasts can hinge on microbes.** Under conditions we have tested, a fixed rate constant may serve us well. What about after a long fast?
+At Lake Erie we saw what moving the boundary does. We drew the line along the bottom, and the arrow that brings phosphorus up from the mud crossed it. Draw it around the mud as well, and the arrow lies wholly inside, so what it brings no longer counts as coming in.[^ep-lake]
 
-In the laboratory, within six hours of the return of toluene, *Pseudomonas putida* was removing it as fast as before. At the inlet about as many cells clung to the grains as before the pause. A model fitted to this experiment let cells go dormant. It matched the count at the inlet. A little farther up it gave a small gain where the researchers found a loss.[^ep-return]
+**3. Water forecasts can hinge on microbes.** Under conditions we have tested, a fixed rate constant may serve us well. But will it do after a long fast?
 
-Would allowing the cells to rest improve a forecast? Chapter 10 left us the test. Change the length of the pause. How much toluene will leave the column in the first few hours? Before it returns, write down both forecasts, with and without dormancy. Then collect the water from those hours and see which came closer.
+In the laboratory experiment that inspired our two bottles, *Pseudomonas putida* was removing toluene as fast as before within six hours of its return. At the inlet about as many cells clung to the grains as before the pause, and a model that let cells go dormant matched that count. A little farther up, though, it gave a small gain where the researchers found a loss. And since it had been fitted to this same experiment, the match is not yet a forecast that came true.[^ep-return]
+
+Would allowing the cells to rest improve a forecast? Chapter 10 left us the test. Change the length of the pause and, before the toluene returns, write down two forecasts, with and without dormancy, of how much of it will leave the column in the first few hours. Then collect the water from those hours and see which came closer.
 
 ## `\texorpdfstring{\protect\phantomsection}{}`{=latex}Toward morning {.unnumbered}
 
-One last look at our liter from Mponeng. About 40 million cells in it. At the laboratory price of upkeep, the estimated rate of sulfate reduction would support 200 to 1,600. They would fit in a drop. What about the rest?[^ep-drop]
+One last look at our liter from Mponeng, with about 40 million cells in it. At the laboratory price of upkeep, the estimated rate of sulfate reduction would support 200 to 1,600. They would fit in a drop. What about the rest?[^ep-drop]
 
-We never did find out how a single bacterium spends its day. Lin and his colleagues spread the work of the population over millions of years. A steady trickle of work and long waits broken by flurries of activity could look alike over that long a time.[^deep-life-epilogue]
+Perhaps they have some other food, or perhaps they rest for long stretches, which brings in nothing more but may cost less. How a single bacterium spends its day we never did find out. Lin and his colleagues averaged the work of the population over millions of years, and in such an average a steady trickle and long waits broken by flurries of activity could look alike.[^deep-life-epilogue]
 
-At a well we drink from, a few hours of waiting could decide what reaches our glass.
+In the mine such an average hides every pause. At a well we drink from, a few hours of waiting could decide what reaches our glass.
 
-It is morning. Back to our two columns. Set yesterday's bottles aside. Put a clean one under each outlet. The water is still running.
+In the morning the water is still running through our two columns. We set yesterday's bottles aside and put a clean one under each outlet.
 
-Before we put the toluene back, stay a moment by a grain of sand. The one at the inlet will do. In one column there are still cells here. The same ones? One cell can take another's place without changing the count.
+Before we put the toluene back, let us stay a moment by a grain of sand right at the inlet. In one column there are still cells here. The same ones? One cell can take another's place without changing the count.
 
 For 130 days we have watched what the water carries away.
 

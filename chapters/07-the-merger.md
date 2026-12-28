@@ -24,9 +24,9 @@ So a eukaryotic cell is not one organism that grew complicated. It is at least t
 
 The first good clue came in 2015 out of the mud of the Arctic Ocean, from a depth of 3,283 meters, about 15 kilometers from a field of hot vents called Loki's Castle. What the researchers recovered was not a cell but DNA. It belonged to archaea, yet among its genes were relatives of those with which our own cells move, change shape and swallow things.[^spang_loki] They named the archaea after Loki. Cousins were soon found and named after other gods of the north, Thor, Odin and Heimdall, and the whole clan after their home, Asgard.[^zaremba_asgard] In most of the newer family trees eukaryotes are not even neighbors of this clan. They are a branch inside it, though just where it joins is still disputed.[^eme_archaea]
 
-But DNA cannot tell you what a cell looks like. For that somebody had to grow one. Hiroyuki Imachi and his colleagues had started with mud from the sea floor off Japan, and it took them twelve years. The cell in their flask was a tiny ball, about 550 nanometers across. The microscope showed no nucleus and nothing like an organelle. But long arms reached out from it, and many of them branched.[^imachi_mka]
+But DNA cannot tell you what a cell looks like. For that somebody had to grow one. Hiroyuki Imachi and his colleagues had started with mud from the sea floor off Japan, and it took them twelve years. The cell they grew, one of the Asgard archaea, was a tiny ball, about 550 nanometers across. The microscope showed no nucleus and nothing like an organelle. But long arms reached out from it, and many of them branched.[^imachi_mka]
 
-Look at the gaps between the arms. A bacterium caught there would still be outside. How could it have got in? There are three ideas.
+Look at the gaps between the arms. A bacterium caught there would still be outside. So how could the ancestor of mitochondria have got in? There are three ideas.
 
 ![Schematic. Above: the living archaeon MK-D1. The scale bar holds for its body and for the width of its arms, drawn at 80 nm; their length is illustrative. Below: three proposals, not to scale. Nobody has seen MK-D1 take in a bacterium. Sources: [Imachi et al. 2020](https://doi.org/10.1038/s41586-019-1916-6), [Martin et al. 2017](https://doi.org/10.1128/MMBR.00008-17).](../sources/img/ch7_contact.png){#fig-contact}
 
@@ -36,9 +36,9 @@ Nor do we know the year. The clocks that count changes in genes disagree: their 
 
 ## Genes change their address
 
-Today a cell with mitochondria can get far more ATP from a molecule of glucose, with oxygen, than from fermentation. What the first two partners gave each other is harder to say. But something else passed between them, and it left traces.
+Today a cell with mitochondria can get far more ATP from a molecule of glucose, with oxygen, than from fermentation. What the first two partners gave each other is harder to say. But something else passed between them, genes, and those left traces.
 
-Bacteria can pick up the DNA of a dead neighbor and put it to use. Biologists call the passing of genes between separate lines horizontal gene transfer, and among microbes it is common.[^sand2018] Imagine that the donor lives inside the receiver, generation after generation. Now and then a lodger dies and its DNA spills into the house. In this way many bacterial genes found their way into the nucleus. Others were lost.[^timmis_transfer]
+Genes can pass from one cell to another without either of them moving in: a bacterium can pick up the DNA of a dead neighbor and put it to use. Biologists call the passing of genes between separate lines horizontal gene transfer, and among microbes it is common.[^sand2018] Now imagine that the donor lives inside the receiver, generation after generation. Now and then a lodger dies and its DNA spills into the house. In this way many bacterial genes found their way into the nucleus. Others were lost.[^timmis_transfer]
 
 Follow one gene that moved. Its protein is still needed in the matrix of the mitochondrion. But now a ribosome in the cytosol builds it. On the surface of the mitochondrion other proteins recognize it by a tag and thread it through both membranes, the outer and the inner.[^endo_import] The instructions moved out, and the product has to be carried back in, every time. From here on neither side can leave. The lodger has handed over its papers, and the landlord cannot do without the lodger's work.
 
@@ -47,18 +47,18 @@ And then it happened again. A cell that already had mitochondria took in a cyano
 ::: {.callout-note}
 ## Sidebar: Did mitochondria make big cells possible?
 
-A cell gets twice as wide. Its surface grows fourfold, its volume eightfold. If ATP is made at the surface and used in the volume, large cells should starve. Nick Lane and William Martin argued that mitochondria removed this limit: they bring their own membranes inside, together with the few genes needed to run them, and so left energy for the thousands of new genes of a complex cell.[^lane_energetics]
+Let a cell grow twice as wide and keep its shape. Its surface grows fourfold, its volume eightfold, and each unit of volume is left with half as much surface. If ATP is made at the surface and used throughout the volume, a growing cell may at some size run short of it. Nick Lane and William Martin argued that mitochondria removed this limit: they bring their own membranes inside, together with the few genes needed to run them, and so left energy for the thousands of new genes of a complex cell.[^lane_energetics]
 
 It is a fine idea, and it is contested. Some bacteria fold membranes inside too. When others counted the cost of membranes and allowed for the shape of cells and the speed at which they divide, the advantage shrank and depended strongly on the assumptions.[^lane_power] Mitochondria may well have opened the way to larger cells. That nothing complex could have arisen without them has not been shown.
 :::
 
 ## Who feeds whom?
 
-How do you live inside someone else, day after day? The first lodgers cannot be asked. But there are living partnerships in which we can look. Here are four of them. They are not steps on one road; each solves its own problem. In each, look for the job that one partner does for the other. In the last, look for what is missing.
+How do two different lives fit together, day after day? The first lodgers cannot be asked, but there are living partnerships in which we can look. Here are four of them. They are not steps on one road: each solves its own problem, so see in each what job one partner does for the other. The last pair still lacks something.
 
 ![Schematic. Bacteria live inside cells in the clam's gills and in the belly of the psyllid. In the lichen, fungal threads surround a layer of green algae and pockets of cyanobacteria. The sea slug keeps chloroplasts from the alga it eats. Each view has its own scale. Sources: [Zal et al. 2000](https://www.vliz.be/imisdocs/publications/289155.pdf#page=3), [Fiala-Médioni and Le Pennec 1987](https://dalspace.library.dal.ca/server/api/core/bitstreams/071efe17-9a57-45cb-8888-b31ad70ad9ab/content#page=3), [Hall et al. 2024](https://edis.ifas.ufl.edu/publication/IN214/pdf), [Nakabachi and Moran 2022](https://doi.org/10.1128/spectrum.00350-22), [Ignatenko et al. 2020](https://doi.org/10.1134/S1062360420020046), [Cornejo and Scheidegger 2013](https://doi.org/10.1017/S0024282912000631), [Rumpho et al. 2000](https://doi.org/10.1104/pp.123.1.29), [Graves et al. 1979](https://www.vliz.be/imisdocs/publications/358385.pdf#page=5).](../sources/img/ch7_partners.png){#fig-partners width=92%}
 
-**1. The clam at the vent.** On the sea floor, kilometers down, there is no light, and only a thin drizzle of dead matter from above. But where hot water carrying hydrogen sulfide comes out of the rock, the desert blooms. Among worms with blood-red plumes and white shrimp sits the giant clam *Calyptogena magnifica*. It has no need to hunt. Its cook lives in the cells of its gills: *Candidatus* Ruthia magnifica, a bacterium that takes electrons from sulfide and uses the energy to turn carbon dioxide into food, as a plant does with light. The clam brings oxygen and sulfide with its blood. *Ruthia* has the genes to make all twenty amino acids of the clam's proteins and a set of vitamins.[^newton_ruthia] The worm next door, *Riftia*, has gone further still: the adult has no mouth and no gut, only an organ stuffed with bacteria, and blood that carries oxygen and sulfide at once.[^childress_riftia][^arp_hemoglobin]
+**1. The clam at the vent.** On the sea floor, kilometers down, there is no light, and only a thin drizzle of dead matter from above. But where hot water carrying hydrogen sulfide comes out of the rock, the desert blooms. Among worms with blood-red plumes and white shrimp sits the giant clam *Calyptogena magnifica*. It has no need to hunt. Its cook lives in the cells of its gills: *Candidatus* Ruthia magnifica, a bacterium that takes electrons from sulfide and uses the energy to turn carbon dioxide into food, as a plant does with light. The clam brings oxygen and sulfide with its blood. *Ruthia* has the genes to make all twenty amino acids of the clam's proteins and a set of vitamins.[^newton_ruthia] The worm next door, *Riftia*, lives by the same trade and has gone further still: the adult has no mouth and no gut, only an organ stuffed with bacteria, and blood that carries oxygen and sulfide at once.[^childress_riftia][^arp_hemoglobin]
 
 **2. The insect on the sap.** A psyllid, a small relative of the aphid, drinks the sap of plants. That is a diet of sugar water: plenty of energy, hardly any of the amino acids an animal cannot make for itself. Whole cells in its body are set aside for the bacterium that fills the gap, *Carsonella*. A chromosome of a free-living bacterium has millions of letters. *Carsonella* has about 160 thousand.[^nakabachi_carsonella] What happens when one of the genes that went missing is a gene the insect needs? Take phenylalanine, an amino acid in short supply. *Carsonella* has lost the usual gene for the last step in making it. But the insect has a gene for an enzyme that could finish the job, and it is especially active in the very tissue that houses the bacteria.[^sloan_last_step] It looks as if the two of them share a single recipe.
 
@@ -72,13 +72,13 @@ It looks like the beginning of a new chloroplast. What is missing?
 
 Look for the stolen chloroplasts in the eggs of the slug. There are none.[^rumpho_eggs] To turn green, every young slug has to go and eat an alga. The machine works, but it is not inherited.
 
-What would it take to hand it down? A single cell in the sea has an answer. The alga *Braarudosphaera bigelowii* carries inside it a round body known as UCYN-A, a descendant of a cyanobacterium. It takes nitrogen gas dissolved in the water and turns it into something the alga can use. For years it was thought to be a guest. Then Tyler Coale and his colleagues followed the alga through its division. Count the blue balls above the nucleus.
+What would it take to hand it down? A single cell in the sea has an answer. The alga *Braarudosphaera bigelowii* carries inside it a round body known as UCYN-A, a descendant of a cyanobacterium. It takes nitrogen gas dissolved in the water and turns it into something the alga can use. For years it was thought to be a guest. Is it still one? From images of many different cells, Tyler Coale and his colleagues pieced together how the alga divides. Count the blue balls above the nucleus.
 
 ![Schematic. The nitroplast divides before the nucleus, and each daughter cell gets one nitroplast. The order was worked out from soft X-ray images of different cells. Sizes and intervals are illustrative. Source: [Coale et al. 2024](https://doi.org/10.1126/science.adk1075) ([data](https://doi.org/10.5061/dryad.2z34tmptf)).](../sources/img/ch7_nitroplast.png){#fig-nitroplast}
 
 The guest divides on the host's timetable, and no daughter leaves empty-handed. The second clue was in its proteins. The genes for some of them are in the nucleus of the alga: like a mitochondrion, UCYN-A gets part of its machinery delivered from outside. With that, the researchers stopped calling it a guest. It is an organelle, the **nitroplast**.[^coale2024][^massana2024] Yet in the laboratory one strain of the alga lost its nitroplast and went on growing.[^suzuki_unstable]
 
-Now you see where the researchers drew the line. Living together is common, and so is losing genes. What made this lodger a part of the body is that the host supplies some of its proteins and, when it divides, hands it on to both daughters. We know of only a few cases, and they did not all happen at the dawn of time: the alga probably took in its lodger when there were already dinosaurs.[^ucyn_age]
+Now you see where the researchers drew the line. Living together is common, and so is losing genes. What made this lodger a part of the body is that the host supplies some of its proteins and, when it divides, hands it on to both daughters. We know of only a few cases. How old is this one? Two lines of UCYN-A parted about 91 million years ago, in the age of the dinosaurs, and by then the alga had probably already taken in its lodger.[^ucyn_age]
 
 Notice what natural selection is doing here. Suppose some change in the alga's genes lets it feed its nitroplast a little better, and it leaves more descendants. They inherit both the nitroplast and the way to feed it. From then on the two rise or fall together. Competition has not gone away; it now runs between teams. In a book she wrote with Dorion Sagan, Margulis put it this way: "Life did not take over the globe by combat, but by networking."[^margulis_networking]
 
@@ -86,7 +86,7 @@ Notice what natural selection is doing here. Suppose some change in the alga's g
 
 Think of a cell deep in your skin that is about to divide. Its mitochondria join into long threads and break up again, and each daughter gets a share of the living net.[^taguchi_division] Neither has to catch a bacterium. They got theirs from the cell before, and that one from the cell before it, in a line that nobody has broken for more than a billion years.
 
-All animals, plants and fungi descend from a cell that already had mitochondria. Only here and there has a line lost them again: a microbe called *Monocercomonoides*, which lives in guts, does entirely without.[^karnkowska_loss] In several branches of this family, cells began to stay together after dividing and to share out the work.[^grosberg_multicell] To see what came of it, turn your hand over and look at the palm.
+All animals, plants and fungi descend from a cell that already had mitochondria. Only here and there has a line lost them again: a microbe called *Monocercomonoides*, which lives in guts, does entirely without.[^karnkowska_loss] And in several branches of this great family the cells began to stay together after dividing and to share out the work.[^grosberg_multicell] To see what came of it, turn your hand over and look at the palm.
 
 If you had a salad for lunch, you met the second merger too.
 
@@ -112,7 +112,7 @@ What the mergers have left us:
 - The host of the first lodger was an archaeon, probably from the Asgard clan. How the bacterium got inside is not known.
 - Many of the lodger's genes moved to the nucleus, and their proteins are carried back in. That made the partnership almost impossible to dissolve.
 - Clam, insect, lichen and slug share work with their partners in four different ways. None of them is a stage on the way to another.
-- Researchers call the nitroplast an organelle because its host supplies it with proteins and passes it on at division. It shows that such mergers did not happen only in the distant past.
+- Researchers call the nitroplast an organelle because its host supplies it with proteins and passes it on at division. The partnership probably goes back at least to the age of the dinosaurs.
 
 ## Check the numbers {#book-problem-07 .unnumbered}
 
@@ -179,7 +179,7 @@ Model at 37 °C and pH 6.9. Acetate and propionate concentrations are equal. CO$
 
 [^coale2024]: Coale et al., "Nitrogen-fixing organelle in a marine alga," *Science* 384 (2024), 217-222, [doi:10.1126/science.adk1075](https://doi.org/10.1126/science.adk1075), Fig. 1 for the order of division; the image data are in a public archive. [@Coale2024; @Coale2024Data]
 
-[^ucyn_age]: Cornejo-Castillo et al. (2016) estimate that two lines of UCYN-A parted about 91 million years ago and think it likely that the partnership existed by the late Cretaceous. [@CornejoCastillo2016]
+[^ucyn_age]: Cornejo-Castillo et al. (2016) estimate that two lines of UCYN-A parted about 91 million years ago and think both probably descend from a single merger, which they also place in the late Cretaceous. The parting of the lines gives only its latest date. [@CornejoCastillo2016]
 
 [^massana2024]: Ramon Massana, "The nitroplast: A nitrogen-fixing organelle," *Science* 384 (2024): 160--161. A short perspective on why the nitroplast qualifies as an organelle and why it matters for understanding organellogenesis. [@Massana2024]
 

@@ -2,174 +2,164 @@
 title: "The First City"
 ---
 
-On the tidal sands of Great Sippewissett Salt Marsh in Massachusetts, Beverly Pierson and her colleagues took apart a living mat of microbes. On top lived diatoms and oxygen-making cyanobacteria. Under them came two layers of purple sulfur bacteria, and lowest of all green sulfur bacteria. Then the team pushed a thin glass fiber into the mat, fractions of a millimeter at a time, and measured the light. How deep does each color get?[^spectral_niche]
+On the tidal sands of Great Sippewissett Salt Marsh in Massachusetts, Beverly Pierson and her colleagues took apart a living mat of microbes. On top lived diatoms and oxygen-making cyanobacteria. Under them came two layers of purple sulfur bacteria, and lowest of all green sulfur bacteria. To find out how deep each color of light gets, the team pushed a thin glass fiber into the mat, fractions of a millimeter at a time, and measured what was left.[^spectral_niche]
 
 ![Data. The mat of Great Sippewissett, seen from the side. Wavelength grows to the right, and each color fades with depth. On the solid line 1% of the light that fell on the mat is left, on the dashed line 0.1%. The boxes show at what depth sulfur bacteria were found and which light their pigments absorb. Depths are approximate, and the cells are symbols. Source: [Pierson et al. 1990](https://doi.org/10.1128/aem.56.8.2327-2340.1990), Table 1 and p. 2339.](../sources/img/ch4_light.png){#fig-mat-light}
 
-Little more than a millimeter down, only a hundredth of the violet and blue-green light is left. Infrared light, which our eyes cannot see, gets three to four times as deep, and the sulfur bacteria live on it. Even there one place stayed empty: nobody in this mat used the light between 900 and 1,000 nm.
+Little more than a millimeter down, only a hundredth of the violet and blue-green light remains. Infrared light, which our eyes cannot see, gets three to four times as deep, and the sulfur bacteria live on it. Even there one place stayed empty: nobody in this mat used the light between 900 and 1,000 nm.
 
-Look at the two lowest boxes. Between 4 and 6 mm down the team found both green sulfur bacteria and one group of purple sulfur bacteria. Their pigments caught different parts of the light. Below 3 mm there seemed to be enough infrared light for either group to live above the other. What settled the order? Pierson and her colleagues suspected sulfide rising from below and oxygen seeping down from above. Some of these bacteria tolerate more oxygen than others.[^spectral_niche]
+Why did the layers lie in just this order? Light alone does not seem to explain it. Between 4 and 6 mm down, in the two lowest boxes of the drawing, the team found both green sulfur bacteria and one group of purple sulfur bacteria. Their pigments caught different parts of the light, and below 3 mm there seemed to be enough infrared for either group to live above the other. Pierson and her colleagues suspected sulfide rising from below and oxygen seeping down from above. Some of these bacteria tolerate more oxygen than others, and those could live closer to the cells that make it.[^spectral_niche]
 
-Did the earliest mats have their layers in that order? Stromatolites from about 3.43 billion years ago are interpreted as the work of microbial communities, but they do not tell us who lived in which layer.[^oldest_stromatolites] So we will build a mat of our own from microbes alive today, and picture it before there was oxygen. The oxygen makers stay out. The rest we turn upside down compared with Massachusetts: green on top, purple beneath, dark below. The order is our own choice, for a thought experiment.
+Did the earliest mats have their layers in that order? Stromatolites, layered rocks from about 3.43 billion years ago, are interpreted as the work of microbial communities, but they do not tell us who lived in which layer.[^oldest_stromatolites] So we will build a mat of our own from microbes alive today, and picture it before there was oxygen. The oxygen makers stay out. With them goes one of the two suspected reasons for the order in Massachusetts, which leaves us free to try a different order: green on top, purple beneath, dark below. No rock tells us to stack them like this. The order is our own choice, for a thought experiment.
 
 ## Three neighborhoods
 
-In the third jar of Chapter 3 two neighbors passed sulfur back and forth. Now put them on different floors. Let us visit three neighborhoods in turn. One catches the sunlight, another lives on the light that gets through, and the third breaks down what falls from both. What does each send back?
+In the third jar of Chapter 3 two neighbors passed sulfur back and forth. Now we will put them on different floors and visit three neighborhoods in turn. The top one catches the sunlight, the middle one lives on the light that gets through, and the third, in the dark, breaks down what falls from both. In each we will ask the same thing: what do its residents get from their neighbors, and what do they send back?
 
 ### The green canopy
 
-What does a green sulfur bacterium need to grow? It can get its carbon from carbon dioxide. Light supplies the energy. Who supplies the electrons?
-
-For those it depends on a delivery from below. Hydrogen sulfide, H$_2$S, the gas that gives rotten eggs their smell, rises through the mat. Follow the sulfur in the first two molecules to reach our green cell.
+To grow, a green sulfur bacterium needs carbon, energy and electrons. It can get its carbon from carbon dioxide, and light supplies the energy. For electrons it depends on a delivery from below. Hydrogen sulfide, H$_2$S, the gas that gives rotten eggs their smell, rises through the mat. Here is what becomes of the first two molecules to reach our green cell.
 
 $$
 \text{CO}_2 + 2\,\text{H}_2\text{S} \xrightarrow{h\nu} \text{CH}_2\text{O} + 2\,\text{S}^0 + \text{H}_2\text{O}
 $$
 
-The little $h\nu$ over the arrow stands for light. On the right we have written CH$_2$O for the organic matter the cell makes. Both sulfur atoms are there too. Hydrogen sulfide has given up electrons and left elemental sulfur, S$^0$. Now look on the right for oxygen gas, O$_2$.
+The little $h\nu$ over the arrow stands for light, and CH$_2$O is our shorthand for the organic matter the cell makes. The hydrogen sulfide has given up electrons, and what is left of it is elemental sulfur, S$^0$. Now look on the right for oxygen gas, O$_2$.
 
 There is none. We call this **anoxygenic photosynthesis**.
 
-But in the jar we got sulfate back. Where did we lose it? We stopped partway. Some green sulfur bacteria have a second set of tools that can take more electrons from the sulfur and oxidize it all the way to sulfate.[^h2s_phototrophs]
+In the jar, though, the sulfur went all the way back to sulfate, and here it has stopped partway. It can go on. Some green sulfur bacteria have a second set of tools that can take more electrons from the sulfur and oxidize it to sulfate.[^h2s_phototrophs]
 
-What light gets through? In Massachusetts one of the pigments of the green bacteria absorbed most strongly at 748 nm, just past the red edge of our vision.[^bchl_green] Slide your finger farther to the right in the drawing.
+The canopy also leaves some light for the neighbors downstairs. In Massachusetts one of the pigments of the green bacteria absorbed most strongly at 748 nm, just past the red edge of our vision.[^bchl_green] Longer waves can get through such a layer, and that is why it is possible to live on light underneath it as well.
 
 ### The pink middle
 
-Between 800 and 900 nm you come to the purple bacteria. Cross the empty strip and at the far edge you find another kind of purple bacterium.[^spectral_niche] Like the understory of a forest, our pink layer can live on light that gets through the canopy. Here the two are millimeters apart.
+Those longer waves are the ones the purple bacteria catch. In Massachusetts some of them absorbed light between 800 and 900 nm, and others used still longer waves, on the far side of the empty strip in the drawing.[^spectral_niche] Our pink layer is like the understory of a forest, living on light that gets through the canopy, except that here the two are millimeters apart.[^ch04_photons]
 
-The longer the wavelength, the less energy each photon carries. Does that mean slower growth downstairs? We would have to know how many photons the cells catch and how they use them.
-
-Let our purple bacteria take their electrons from sulfide too. We can keep the equation exactly as it stands. What has changed is the journey the sulfide has to make. On its way to the green layer it must now pass through a layer that eats it.
-
-Light comes down, sulfide comes up. Each neighbor gets first pick of one supply and has to live on what the other leaves of the second. Who in the dark is feeding them both?
+Let our purple bacteria take their electrons from sulfide too. Then we can keep the equation exactly as it stands. What changes is the journey the sulfide has to make, because on its way to the green layer it must now pass through a layer that eats it. So each neighbor has an advantage. Light comes down, and the green bacteria get first pick of it. Sulfide comes up, and the purple bacteria get first pick of that. Who in the dark is feeding them both?
 
 ### The dark basement
 
-Little useful light gets this far. Three groups share our basement. One makes hydrogen from the scraps that fall from above. The other two compete for it.
+Little useful light gets this far, so the basement lives on what falls from above. Three groups share it. One makes hydrogen from the scraps, and the other two compete for that hydrogen. Which of the two wins matters upstairs as well, because only one of them turns out sulfide.
 
-**1. Fermenters.** Dead cells and scraps of organic matter fall from the sunlit layers. In fermentation one part of that material can take electrons from another. No outside electron acceptor is needed. Among the products may be small organic acids, alcohols, CO$_2$ and dissolved hydrogen, H$_2$.[^methanogens]
+**1. Fermenters.** Dead cells and scraps of organic matter fall to them from the sunlit layers. In fermentation one part of that material can take electrons from another, so no outside electron acceptor is needed. Among the products may be small organic acids, alcohols, CO$_2$ and dissolved hydrogen, H$_2$.[^methanogens]
 
-**2. Sulfate reducers.** These cells pass electrons from the hydrogen to sulfate. Remember the reaction in the mine?[^sulfate_reduction]
+**2. Sulfate reducers.** These cells pass electrons from the hydrogen to sulfate. We know the reaction from the mine in Chapter 1.[^sulfate_reduction]
 
 $$
 4\,\text{H}_2 + \text{SO}_4^{2-} + 2\,\text{H}^+ \longrightarrow \text{H}_2\text{S} + 4\,\text{H}_2\text{O}
 $$
 
-On the right is the sulfide we wanted. How much sulfate can we count on to the left of the arrow? Modern seawater holds about 28 millimoles per liter (28 mM), or 28,000 micromoles per liter (µM). Estimates for the Archean ocean vary with the place and the method. One puts sulfate below 200 µM, another below 2.5 µM.[^archean_sulfate] In such water every sulfate ion sent back from the canopy would be welcome.
+On the right is the sulfide they are waiting for upstairs. But how much sulfate can we count on to the left of the arrow? Modern seawater holds about 28 millimoles per liter (28 mM), or 28,000 micromoles per liter (µM). Estimates for the Archean ocean vary with the place and the method, but they come out far lower. One puts sulfate below 200 µM, another below 2.5 µM.[^archean_sulfate] In such water every sulfate ion sent back from the upper floors would be welcome.
 
-**3. Methanogens.** These neighbors draw on the same hydrogen. They pass the electrons to CO$_2$ and make methane.
+**3. Methanogens.** These neighbors draw on the same hydrogen, but they pass its electrons to CO$_2$ and make methane.
 
 $$
 4\,\text{H}_2 + \text{CO}_2 \longrightarrow \text{CH}_4 + 2\,\text{H}_2\text{O}
 $$
 
-Could a methane maker tell if you added sulfate to the water? Look as hard as you like and you will find no sulfate in its equation. But there is sulfate in its neighbor's.
+There is no sulfate in this equation. Yet a methane maker can still feel it when sulfate is added to the water, because its neighbor needs sulfate to use the same hydrogen. Derek Lovley, Daryl Dwyer and Michael Klug showed as much with lake mud. When they added sulfate, the partial pressure of hydrogen fell and methane production slowed. Then they added molybdate, which inhibits sulfate reduction, and both the hydrogen pressure and the rate of methane production came back up to about the values in mud with no added sulfate.[^thermodynamic_competition]
 
-Derek Lovley, Daryl Dwyer and Michael Klug added sulfate to lake mud. The partial pressure of hydrogen fell and methane production slowed. Then they added molybdate, which inhibits sulfate reduction. Both the hydrogen pressure and the rate of methane production came back up to about the values in mud with no added sulfate.[^thermodynamic_competition]
-
-The sulfate reducers could take hydrogen away from the methane makers. Yet both groups were present. In Chapter 9 we will follow the **redox ladder** down a sediment core. It is the order in which microbes typically use up one electron acceptor after another. We will see where the zones overlap and compare how much energy three reactions release with acetate. To say who gets the hydrogen here, we also need to know how fast it arrives, how many cells are waiting and how fast each group takes it up. And what difference will the outcome make upstairs?
+So the sulfate reducers could take hydrogen away from the methane makers, and yet the two groups were found living side by side even when sulfate was present. For our mat this means that the hydrogen in the basement is shared, and the more of it goes to the sulfate reducers, the more sulfide can rise toward the light. How it is shared depends on how fast the hydrogen arrives, how much sulfate there is, how many cells each group has and how fast they take the hydrogen up. We will come back to this competition in Chapter 9, deep in the sediment.
 
 ## Recycling in the mat
 
-Step back and follow the material through our mat. In the third jar of Chapter 3 the water brought the hydrogen. Here the fermenters make it. Find H$_2$ in the dark layer of @fig-mat-cross-section and follow its two arrows. Which of them brings sulfide back to the light?
+With everyone settled in, we can ask what our mat is able to use again and what has to keep coming in from outside. In the third jar of Chapter 3 the water brought the hydrogen, but here the fermenters make it. Find H$_2$ in the dark layer of @fig-mat-cross-section and follow its two arrows. Which of them brings sulfide back to the light?
 
 ![Schematic. The imagined mat as a circuit. Both sunlit layers send organic matter down, and sulfate reducers, the curved yellow cells, can turn sulfate, SO$_4^{2-}$, into hydrogen sulfide, H$_2$S, which goes back up. The equation in the text stops at elemental sulfur, S$^0$; the dashed arrows assume that it is oxidized further, to sulfate. The order of the layers is our choice and is not read from ancient rocks. The shapes and numbers of cells are symbolic, and the width of the arrows carries no amounts.](../sources/img/ch4_mat_cross_section.png){#fig-mat-cross-section}
 
-Only the one that leads to the sulfate reducers. The same yellow cell stands on the right, under the arrow from sulfate to H$_2$S. Now cover the dashed arrows with a finger. Can sulfide still form? Yes, as long as the water brings enough sulfate and the hydrogen lasts. Methane may escape, or other microbes may consume it if they have a suitable electron acceptor. Each arrow describes a possible process, not a recovered Archean flux.
+Only the one that leads to the sulfate reducers. The same yellow cell stands on the right, under the arrow from sulfate to H$_2$S, and from there the sulfur rises to the light. There it gives up electrons, and if it is oxidized all the way to sulfate it can come back down. The dashed arrows show that last step. Cover them with a finger, and the circle is broken. Sulfide can still form, but only as long as the water brings enough sulfate and the hydrogen lasts. Each arrow, of course, describes a possible process, not something measured in Archean rock.
 
-Uncover the dashed arrows. Let a sulfur atom make another turn. What will we have to supply all over again? Light. And if water carries some sulfur away, we will have to replace that too. Carbon can slip past the neighbors as well. A grain of sand settles on the remains of a cell, then another. What might have been someone's dinner may be left for a geologist.
+So the mat can use the same sulfur many times over, but every turn takes fresh light. Losses have to be made good as well. Water may carry some of the sulfur away. Methane may escape, unless other microbes with a suitable electron acceptor consume it. Even the carbon of dead cells does not always reach the neighbors: a grain of sand settles on the remains of a cell, then another, and what might have been someone's dinner may be left for a geologist.
 
 ## Stromatolites: the fossil cities
 
 If bacterial mats were the living cities, stromatolites are their ruins.
 
-A stromatolite is a layered sedimentary structure, often dome-shaped or columnar.[^stromatolite_formation] How does a living surface become a band inside a stone? Follow the three large red grains across the top of @fig-stromatolite. In the first drawing they lie at the surface of the mat.
+A stromatolite is a layered sedimentary structure, often dome-shaped or columnar.[^stromatolite_formation] To see how a living surface becomes a band inside a stone, follow the three large red grains across the top of @fig-stromatolite. In the first drawing they lie at the surface of the mat.
 
 ![Schematic. Top: one way a stromatolite grows in the sea today. While no sand arrives, a film of microbes leaves a thin crust of carbonate. New sand buries the crust, and the mat goes on above it. Bottom, separately: an imagined cut through a stromatolite with features found in some rocks of Strelley Pool. The drawings have no common scale. Sources: [Reid et al. 2000](https://doi.org/10.1038/35023158), [Allwood et al. 2009](https://doi.org/10.1073/pnas.0903323106).](../sources/img/ch4_stromatolite.png){#fig-stromatolite}
 
-In the third drawing the same grains lie under a crust, and the living surface is somewhere above them. Repeat this many times and you have a striped stone. It is not the only way. Photosynthesis takes up CO$_2$ and can help carbonate to precipitate; other metabolisms and the chemistry of the water itself also contribute. No single sequence explains every stromatolite.
+While no new sand arrives, a film of microbes leaves a thin crust over the grains. Then sand buries the crust too, and by the third drawing the living surface is somewhere above it. Repeat this many times and you have a striped stone. It is not the only way, though, and no single sequence explains every stromatolite. Photosynthesis takes up CO$_2$ and can help carbonate to precipitate; other metabolisms and the chemistry of the water itself also contribute.
 
-One of the oldest well-preserved examples we know already: the reef of Strelley Pool in the Pilbara, roughly 3.43 billion years old.[^oldest_stromatolites] The case that microbes built it rests on its shapes, the setting in which its sediment settled, and traces of organic matter in the layers. Stripes alone would not prove life.[^stromatolite_biosignatures]
+Stromatolites can still be watched as they grow, for instance in Shark Bay, Western Australia. Cyanobacteria help build the domes there, while very salty water and swings in temperature help keep large algae from overgrowing the mats.[^sharkbay_modern] The builders vary from mat to mat.
 
-Living stromatolites still grow in Shark Bay, Western Australia. Very salty water and swings in temperature help keep large algae from overgrowing the mats.[^sharkbay_modern] Cyanobacteria help build these domes. The builders vary from mat to mat. Even if the stripes look just like ancient ones, how could we tell whether the same microbes lived there or how much sulfur came back on each turn?
+One of the oldest well-preserved examples we know already: the reef of Strelley Pool in the Pilbara, roughly 3.43 billion years old.[^oldest_stromatolites] Stripes alone would not prove life, but here the case that microbes were at work also rests on the shapes, on the setting in which the sediment settled, and on traces of organic matter in the layers.[^stromatolite_biosignatures] Nor is the reef alone. Stromatolites stand out in rocks laid down in shallow water over more than two billion years of the Precambrian.[^mat_dominance][^stromatolite_record]
 
-Stromatolites stand out in rocks laid down in shallow water over more than two billion years of the Precambrian.[^mat_dominance][^stromatolite_record] How much of all the living matter on Earth belonged to mats? Think of all the places our count would miss, from the open ocean to the mud below the mats. But we can look more closely at what stays in the stone. Go back to the lower drawing, the imagined cut. One label points to traces of organic matter, the other to bands of minerals. Start with the carbon.
+But even if the ancient stripes look just like the living ones, how could we tell whether the same microbes lived there, or how much sulfur came back on each turn? All we have to go on is what stays in the stone: traces of organic matter and bands of minerals, both labeled in the imagined cut at the bottom of the figure. Let us question the organic matter first.
 
 ## Reading the isotopes: fingerprints of ancient metabolism
 
-In Chapter 2 we asked whether light carbon in ancient rocks could be a trace of life. Could it also tell the green layer from the pink one?
+In Chapter 2 we asked whether light carbon in ancient rocks could be a trace of life. Now we want more from it. Could it also tell the green layer from the pink one?
 
-Microbes fix CO$_2$ in several ways.[^carbon_fixation_pathways] Cyanobacteria and some purple bacteria use the Calvin cycle. Its enzyme RuBisCO takes up light $^{12}$C more readily than heavy $^{13}$C.[^rubisco] Green sulfur bacteria take a different route, the reverse TCA cycle. In separate cultures we can see a difference in the share of light carbon. But the share in a whole cell also depends on how much CO$_2$ reaches it, how fast it takes the gas up and how well it grows.[^carbon_fractionation]
+At first sight it might, because microbes fix CO$_2$ in several ways.[^carbon_fixation_pathways] Cyanobacteria and some purple bacteria use the Calvin cycle, whose enzyme RuBisCO takes up light $^{12}$C more readily than heavy $^{13}$C.[^rubisco] Green sulfur bacteria take a different route, the reverse TCA cycle. And in separate cultures we can indeed see a difference in the share of light carbon. But the share in a whole cell also depends on how much CO$_2$ reaches it, how fast it takes the gas up and how well it grows.[^carbon_fractionation]
 
-And in some veins at Isua, light graphite could have formed without life at all.[^isua_carbon] Before we could name a layer we would need the history of the rock as well as the conditions in which the cells grew. [Appendix A](../appendices/a-energy-toolkit.md) shows how to compare the isotope ratios.
+Besides, light carbon need not come from living things. In some veins at Isua, graphite with such carbon could have formed without life at all.[^isua_carbon] So before we could name a layer we would need the history of the rock as well as the conditions in which the cells grew. [Appendix A](../appendices/a-energy-toolkit.md) shows how to compare the isotope ratios.
 
 ## Biomineralization: when metabolism becomes rock
 
-Go back to the three red grains. Who put the crust over them?
+Perhaps the minerals will tell us more. Who put the crust over the three red grains?
 
-When cyanobacteria take up CO$_2$, the water close to them can become more alkaline. In water of the right composition, carbonate then comes out of solution more readily. The cell can help build a crust just by feeding.
+When cyanobacteria take up CO$_2$, the water close to them can become more alkaline, and if its composition is right, carbonate then comes out of solution more readily. In that case the cell can help build a crust just by feeding.[^konhauser2007_biomineral]
 
-Sometimes the rock grows inside the cell. In some bacteria little crystals of magnetite or greigite line up in a chain, and the bacterium has a compass needle of its own.[^konhauser2007_biomineral]
-
-The crust above our grains may be visible long afterward. Sulfide that came up from the basement and went straight into a purple cell might have left no trace at all. How much of it passed through the mat in a day?
+The crust may be visible long afterward. But sulfide that came up from the basement and went straight into a purple cell might have left no trace at all, so the stone is unlikely to tell us how much of it passed through the mat in a day. What we can ask is how fast living cells are able to eat it.
 
 ## The speed limit of life: why enzymes matter
 
-Suppose the basement starts turning out sulfide twice as fast. Can the neighbors upstairs eat twice as fast? Start with their enzymes. In Chapter 1 an enzyme opened a trail over a lower pass. First see how much time that saves.
+Suppose the basement starts turning out sulfide twice as fast. Can the neighbors upstairs eat twice as fast? Start with their enzymes, since the pace at which a cell handles its food depends on them too. In Chapter 1 an enzyme opened a trail over a lower pass, and the time that saves can be hard to believe.
 
-Take one of the letters of RNA. Just before it is ready, the cell still has to remove CO$_2$ from it. Anna Radzicka and Richard Wolfenden asked how long such a step takes on its own. They sealed a similar substance, 1-methylorotic acid, in tubes of neutral water, heated them and worked back to room temperature. Their 1995 estimate: half the molecules lose CO$_2$ in about 78 million years.[^orotic_time] For the cell's molecule, they estimated, the enzyme speeds this step up by a factor of about $10^{17}$.[^enzyme_acceleration]
+Take one of the letters of RNA. Just before it is ready, the cell still has to remove CO$_2$ from it. Anna Radzicka and Richard Wolfenden asked how long such a step takes on its own. They sealed a similar substance, 1-methylorotic acid, in tubes of neutral water, heated them and worked back to room temperature. Their 1995 estimate was that half the molecules would lose CO$_2$ in about 78 million years.[^orotic_time] For the cell's own molecule, they estimated, the enzyme speeds this step up by a factor of about $10^{17}$.[^enzyme_acceleration]
 
-Yet even such an enzyme takes its molecules one at a time, and a queue can form at the pass. Keep the amount of enzyme fixed and watch the queue grow.
+But speeding up one step is not the same as handling twice as many molecules per second. Even such an enzyme takes its molecules one at a time, and a queue can form at the pass. To watch the queue grow, let us keep the amount of enzyme fixed and give it more and more to work on.
 
-Set out a row of tubes and give each the same volume of the same enzyme solution. Add the substance it acts on, its **substrate**. Give the first tube very little, the next a little more, and so on down the row. Keep the final volumes equal. Mix well. Measure how much product appears per second at the start, before much of the substrate is gone.
+Set out a row of tubes, each with the same amount of enzyme, and add the substance it acts on, its **substrate**. The first tube gets very little, the next a little more, and so on down the row, with the final volumes kept equal. Mix well, and measure how much product appears per second at the start, before much of the substrate is gone.
 
-In the first tube the enzyme's active site spends much of its time empty. Double the concentration of substrate and the rate nearly doubles. At the far end of the row a new molecule is waiting almost as soon as the last one leaves. Doubling the concentration there makes very little difference. The enzyme is close to **saturation**.
+In the first tube the enzyme's active site spends much of its time empty, so if you double the concentration of substrate the rate nearly doubles. At the far end of the row a new molecule is waiting almost as soon as the last one leaves, and even doubling the concentration makes very little difference. The enzyme is close to **saturation**.
 
-Can we predict how fast the reaction will go in the next tube? For a simple case with one substrate, once the amount bound to the enzyme has nearly steadied, we can use the equation of Michaelis and Menten.[^michaelis_menten]
+Can we predict how fast the reaction will go in any of these tubes? In a simple case with one substrate, we can. Once the amount bound to the enzyme has nearly steadied, the equation of Michaelis and Menten applies.[^michaelis_menten]
 
 $$
 V = V_{\max}[\text{S}]/([\text{S}] + K_m)
 $$
 
-Here S stands for substrate, for once having nothing to do with sulfur. The brackets mean the concentration of substrate still free in the liquid. The rate $V$ approaches a ceiling, $V_{\max}$. If we measure concentration in mol/L and the rate of product formation in mol/(L s), what units does $K_m$ take? Look for the tube in which the reaction runs at half its top speed. The free substrate concentration there is $K_m$, in mol/L.
+Here S stands for substrate, for once having nothing to do with sulfur, and the brackets mean its concentration, counting only the substrate still free in the liquid and not bound to the enzyme. The more of it there is, the closer the rate $V$ comes to its ceiling, $V_{\max}$. How much substrate does it take to get halfway there? That is what $K_m$ tells us: it is the free substrate concentration in the tube where the reaction runs at half its top speed, the fourth in the next drawing. Being a concentration, $K_m$ shares its units: if we measure concentration in mol/L, $K_m$ is in mol/L too, and the rate of product formation is in mol/(L s).
 
 ![Calculated. The same enzyme in eight tubes, each with twice the free substrate of the one before. The bars show the rate as a share of $V_{\max}$; at $K_m$ it is one half. Count the busy enzymes: their share, rounded to whole molecules, follows the bar below.](../sources/img/ch4_tubes.png){#fig-tubes}
 
-Keep $V_{\max}$ and $K_m$ fixed. At $[\text{S}]=K_m$ we get $V_{\max}/2$. Double the free substrate concentration to $2K_m$ and the rate rises to $2V_{\max}/3$. In the same second we get just a third more product.
+Now put numbers on that doubling, with $V_{\max}$ and $K_m$ fixed. At $[\text{S}]=K_m$ the rate is $V_{\max}/2$. Double the free substrate concentration to $2K_m$ and it rises to $2V_{\max}/3$. There is twice as much free substrate, but in the same second we get just a third more product.
 
 ## The mat as a metabolic circuit
 
-Back to the sulfide. Mark off a thin layer of purple bacteria. Suppose they use just as much sulfide each second as comes in from below. For now none gets through to the green bacteria.
+Back to the sulfide. Mark off a thin layer of purple bacteria in the mat, and suppose they use just as much sulfide each second as comes in from below, while the stock in the layer stays the same. Then, for now, none gets through to the green bacteria.
 
-Double the delivery from below. Has the concentration in the layer doubled at that instant? No. The extra sulfide has to collect there first. As it builds up, more molecules encounter a purple cell. More can also diffuse past.
+Double the delivery from below. In the tubes we doubled the concentration, and this is something else: the concentration in the layer does not double at that instant, because the extra sulfide has to collect there first. As it builds up, more molecules encounter a purple cell, and the cells may eat more. More can also diffuse past.
 
-And if the purple cells are already working near capacity? The most conspicuous change might be one floor up. Where no sulfide got through before, the green bacteria may now get a share.
+And if the purple cells are already working near capacity? Then, like the enzyme at the far end of the row, they can hardly take more, however much sulfide we give them. The extra will collect in the layer or slip past. In that case the most conspicuous change might be one floor up, where no sulfide got through before and the green bacteria may now get a share.
 
-How would we check? Over the same stretch of time measure how much sulfide crosses the bottom of the layer, how much crosses the top and how much the stock inside grows. If no sulfide is made in the layer and none crosses the sides, subtract the outflow and the gain in stock from the inflow. What is left is consumption. Those are the numbers we were missing on the arrows.
+How would we check? Over the same stretch of time, measure how much sulfide crosses the bottom of the layer, how much crosses the top and how much the stock inside grows. If no sulfide is made in the layer and none crosses the sides, subtract the outflow and the gain in stock from the inflow, and what is left is consumption. Those are the numbers we were missing on the arrows.
 
-Does that consumption pay for upkeep and enough growth to replace losses? That was the starting point for our question about *satisficing*. In Chapter 9 we will offer two groups one new food and see when two rules disagree about which of them takes it.
+Does that consumption pay for upkeep and enough growth to replace losses? It was a question like this that started our talk of *satisficing* in Chapter 1. In Chapter 9 we will come back to it, with two groups of microbes, one new food and two rules for who takes it.
 
 ## What we sacrificed
 
 On the way from wet sand to a drawing and a row of tubes we lost three things that matter for our calculation.
 
-**1. Differences with depth.** In the tubes we stirred everything together. Try doing that to the mat. We would lose the very thing we cut it open to see. In the mat we need a concentration for each depth.
+**1. Differences with depth.** In the tubes we stirred everything together. Do that to the mat and we would lose the very thing we cut it open to see. So in a calculation for the mat we need a concentration for each depth.
 
-**2. Neighbors sharing a layer.** In the drawing we settled our tenants on separate floors and made them stay there. Some can move as the light changes. And remember those two boxes in the first figure. Green and purple bacteria turned up at the same depth. If sulfide disappears from such a layer, how do we divide the meal between them?
+**2. Neighbors sharing a layer.** In the drawing we settled our tenants on separate floors and made them stay there, but some can move as the light changes. And in Massachusetts, remember, green and purple bacteria turned up at the same depth. If sulfide disappears from such a layer, how do we divide the meal between them?
 
-**3. The rest of the cell.** We followed one reaction in a tube. Inside a cell its product can linger and slow the enzyme down. Enzyme activity, food uptake and growth can give us curves that look alike. For each we have to find the ceiling and the concentration at half speed afresh.[^saturation_meaning] [Appendix A](../appendices/a-energy-toolkit.md) shows how to read an enzyme curve.
+**3. The rest of the cell.** We followed one reaction in a tube. Inside a cell its product can linger and slow the enzyme down. Besides, enzyme activity is not alone in giving such a curve, since food uptake and growth can give us curves that look alike. For each we have to find the ceiling and the concentration at half speed afresh.[^saturation_meaning] [Appendix A](../appendices/a-energy-toolkit.md) shows how to read an enzyme curve.
 
 ## Takeaway
 
 Four things we found on the way down from the light.
 
 1. In our mat green and purple sulfur bacteria both need sulfide. Who gets the hydrogen below helps decide how much sulfide comes back up.
-2. The same sulfur can go round many times. Each turn takes fresh light.
+2. The same sulfur can go round many times, but each turn takes fresh light.
 3. Microbes can leave the carbon of their cells and a crust over a grain of sand. To read either trace we need the history of the rock.
 4. Near saturation, doubling the free substrate concentration changes the rate very little. To find out how much reaches a neighbor, measure what crosses the layer.
 
-Look back at the first arrow, the one with light over it. Both our sulfur bacteria have to wait for sulfide to come up from below. What if a cell could take electrons straight from the water?
+Both our sulfur bacteria have to wait for sulfide to bring them electrons from below. What if a cell could take them straight from the water?
 
 ## Check the numbers {#book-problem-04 .unnumbered}
 
@@ -197,6 +187,8 @@ Approximate depths measured by [Pierson et al. 1990, Table 1](https://doi.org/10
 
 [^bchl_green]: Niels-Ulrik Frigaard and Donald A. Bryant, [Seeing green bacteria in a new light](https://doi.org/10.1007/s00203-004-0718-9), *Archives of Microbiology* 182 (2004), 265-276. Pierson et al. (1990), Fig. 9. [@Frigaard2004; @Pierson1990]
 
+[^ch04_photons]: The longer the wavelength, the less energy each photon carries. That does not yet mean slower growth downstairs: we would have to know how many photons the cells catch and how they use them.
+
 [^methanogens]: Rudolf K. Thauer, Kurt Jungermann, and Karl Decker, "Energy Conservation in Chemotrophic Anaerobic Bacteria," *Bacteriological Reviews* 41 (1977): 100--180, [DOI:10.1128/br.41.1.100-180.1977](https://doi.org/10.1128/br.41.1.100-180.1977). [@Thauer1977]
 
 [^sulfate_reduction]: Bo Barker Jørgensen, "Mineralization of Organic Matter in the Sea Bed: The Role of Sulphate Reduction," *Nature* 296 (1982): 643--645. [@Jorgensen1982]
@@ -211,7 +203,7 @@ Approximate depths measured by [Pierson et al. 1990, Table 1](https://doi.org/10
 
 [^sharkbay_modern]: Suosaari et al. (2016), on the modern stromatolites of Hamelin Pool. [@Suosaari2016]
 
-[^mat_dominance]: David J. Des Marais, "Microbial Mats and the Early Evolution of Life," *Trends in Ecology and Evolution* 5 (1990): 140--144, [DOI:10.1016/0169-5347(90)90219-4](https://doi.org/10.1016/0169-5347(90)90219-4). [@DesMarais1990]
+[^mat_dominance]: How much of all the living matter on Earth belonged to mats these rocks cannot tell us, because the count would miss too many places, from the open ocean to the mud below the mats. David J. Des Marais, "Microbial Mats and the Early Evolution of Life," *Trends in Ecology and Evolution* 5 (1990): 140--144, [DOI:10.1016/0169-5347(90)90219-4](https://doi.org/10.1016/0169-5347(90)90219-4). [@DesMarais1990]
 
 [^stromatolite_record]: J. William Schopf, "Fossil Evidence of Archaean Life," *Philosophical Transactions of the Royal Society B* 361 (2006): 869--885, lists 48 Archean rock units with reported stromatolites, from about 3.5 to 2.5 billion years old, and calls stromatolites widespread and abundant in the younger Precambrian. [@Schopf2006]
 
@@ -223,7 +215,7 @@ Approximate depths measured by [Pierson et al. 1990, Table 1](https://doi.org/10
 
 [^isua_carbon]: Isua and Akilia are distinct occurrences, and light carbon is not a unique biological signature. Manfred Schidlowski, "A 3,800-Million-Year Isotopic Record of Life from Carbon in Sedimentary Rocks" (1988), is historical synthesis. Aivo Lepland et al., "Questioning the Evidence for Earth's Earliest Life: Akilia Revisited," *Geology* 33 (2005): 77--79, DOI:10.1130/G20890.1; Mark A. van Zuilen et al., "Reassessing the Evidence for the Earliest Traces of Life," *Nature* 418 (2002): 627--630, DOI:10.1038/nature00934, address site-specific interpretation limits. They do not disprove every proposed Greenland biosignature. [@Schidlowski:1988de; @Lepland2005; @vanZuilen2002]
 
-[^konhauser2007_biomineral]: Kurt Konhauser, *Introduction to Geomicrobiology* (Blackwell, 2007). [@Konhauser2007]
+[^konhauser2007_biomineral]: Sometimes the rock grows inside the cell. In some bacteria little crystals of magnetite or greigite line up in a chain, and the bacterium has a compass needle of its own. Kurt Konhauser, *Introduction to Geomicrobiology* (Blackwell, 2007). [@Konhauser2007]
 
 [^orotic_time]: Anna Radzicka and Richard Wolfenden, "A Proficient Enzyme," *Science* 267 (1995): 90--93, [DOI:10.1126/science.7809611](https://doi.org/10.1126/science.7809611). [@Radzicka1995] Such estimates are extrapolated from hot solutions, and they move. In 2009 Lewis and Wolfenden put the half-time at 25 °C at about 6.5 million years for 1-methylorotate and 1.7 billion years for orotate itself, [DOI:10.1021/bi901085m](https://doi.org/10.1021/bi901085m), Table 2. [@Lewis2009]
 
