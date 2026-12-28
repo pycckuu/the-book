@@ -38,7 +38,7 @@ Nor do we know the year. The clocks that count changes in genes disagree: their 
 
 Today a cell with mitochondria can get far more ATP from a molecule of glucose, with oxygen, than from fermentation. What the first two partners gave each other is harder to say. But something else passed between them, and it left traces.
 
-Bacteria can pick up the DNA of a dead neighbor and put it to use. Biologists call the passing of genes between separate lines horizontal gene transfer, and among microbes it is common.[^sand2018] Now imagine that the donor lives inside the receiver, generation after generation. Now and then a lodger dies and its DNA spills into the house. In this way many bacterial genes found their way into the nucleus. Others were lost.[^timmis_transfer]
+Bacteria can pick up the DNA of a dead neighbor and put it to use. Biologists call the passing of genes between separate lines horizontal gene transfer, and among microbes it is common.[^sand2018] Imagine that the donor lives inside the receiver, generation after generation. Now and then a lodger dies and its DNA spills into the house. In this way many bacterial genes found their way into the nucleus. Others were lost.[^timmis_transfer]
 
 Follow one gene that moved. Its protein is still needed in the matrix of the mitochondrion. But now a ribosome in the cytosol builds it. On the surface of the mitochondrion other proteins recognize it by a tag and thread it through both membranes, the outer and the inner.[^endo_import] The instructions moved out, and the product has to be carried back in, every time. From here on neither side can leave. The lodger has handed over its papers, and the landlord cannot do without the lodger's work.
 
@@ -92,9 +92,9 @@ If you had a salad for lunch, you met the second merger too.
 
 ## The neighbors who stayed outside
 
-How much can two microbes depend on each other and still live side by side?
+Remember the little ball with the branching arms? In Imachi's flask it lived beside a methanogen, and nobody saw either move in.[^imachi_mka] How much can two microbes depend on each other and still live side by side?
 
-Remember the two pores of Chapter 1. In one of them the products piled up, and the reaction paid less and less. Let a second tenant move into that pore, one with a taste for the waste of the first. A bacterium breaks down propionate, a scrap left over from fermentation, and gives off hydrogen. Next to it lives a methanogen, which needs hydrogen to turn carbon dioxide into methane. As hydrogen builds up, the bacterium earns less from every reaction. By taking the hydrogen away, the methanogen keeps its neighbor in business. A life that depends on such an exchange is called **syntrophy**.[^scholten_syntrophy]
+Go back to the pore of Chapter 1 where the products piled up and the reaction paid less and less. Let a bacterium live there that breaks down propionate, a scrap left over from fermentation, and gives off hydrogen. The more hydrogen builds up, the less the bacterium earns. Next door a methanogen needs hydrogen to turn carbon dioxide into methane. By taking the hydrogen away, the methanogen keeps its neighbor in business. A life that depends on such an exchange is called **syntrophy**.[^scholten_syntrophy]
 
 How far down can the methanogen push the hydrogen? Follow the dashed line to the left until it meets zero.
 
@@ -193,6 +193,6 @@ Model at 37 °C and pH 6.9. Acetate and propionate concentrations are equal. CO$
 
 [^grosberg_multicell]: Grosberg and Strathmann (2007) review how multicellularity evolved repeatedly and why organisms that grow from one cell tend to have more cell types than those that form by aggregation. [@Grosberg2007]
 
-[^scholten_syntrophy]: Scholten and Conrad, "Energetics of Syntrophic Propionate Oxidation in Defined Batch and Chemostat Cocultures," *Applied and Environmental Microbiology* 66 (2000), 2934-2942, [doi:10.1128/AEM.66.7.2934-2942.2000](https://doi.org/10.1128/AEM.66.7.2934-2942.2000). Some partners pass on formate instead of hydrogen, or both; see de Bok et al. (2004). [@ScholtenConrad2000; @DeBok2004]
+[^scholten_syntrophy]: Scholten and Conrad, "Energetics of Syntrophic Propionate Oxidation in Defined Batch and Chemostat Cocultures," *Applied and Environmental Microbiology* 66 (2000), 2934-2942, [doi:10.1128/AEM.66.7.2934-2942.2000](https://doi.org/10.1128/AEM.66.7.2934-2942.2000). Some partners pass on formate instead of hydrogen, or both; see de Bok et al. (2004). In a laboratory culture *Geobacter metallireducens* passed electrons to *Methanosarcina barkeri* directly, with no hydrogen in between. Cells unable to grow the fine filaments called pili managed it only when grains of conducting carbon were added (Rotaru et al. 2014). Cells whose pili conduct poorly managed it too, after a slow start (Holmes et al. 2022). [@ScholtenConrad2000; @DeBok2004; @Rotaru2014; @Holmes2022Pili]
 
 [^hydrogen_window]: At 37 °C and pH 6.9 the energy change in kJ/mol is $68.4 + RT\ln(c\,h^3)$ for the oxidation of propionate and $-125.9 + RT\ln\left(m/(c\,h^4)\right)$ for the making of methane, where $h$, $c$ and $m$ are the pressures of hydrogen, carbon dioxide and methane in atm and acetate and propionate are equally concentrated. The two standard values are from Table 1 of Scholten and Conrad (2000), the pressures and concentrations from the legend of Fig. 5 in Westerholm et al. (2022). The lower limit rises as the fourth root of the methane pressure: with a hundredth of the methane it would lie about three times lower. Chapter 1 gives hydrogen in nM: pure water at 37 °C in equilibrium with 0.5 to 15 Pa holds about 4 to 110 nM (solubility from Sander 2023). [@Sander2023; @ScholtenConrad2000; @Westerholm2022]

@@ -18,11 +18,11 @@ Was its owner alone? From the DNA sequences the team estimated that one species 
 
 In Jules Verne's *Journey to the Center of the Earth*, a hidden message invites a traveler to descend. The researchers borrowed two words from it, *audax viator*, brave traveler, and named the bacterium *Candidatus* Desulforudis audaxviator.[^chivian2008]
 
-Could it live on what the rock provided? The genome carried instructions for using hydrogen to reduce sulfate. Of the reactions Li-Hung Lin and his colleagues compared in this water, that one released the most energy. The cell had the genes to build cell material from inorganic carbon and even to fix nitrogen. Here the water may already have held enough ammonia to spare it that work. The genome gives us the options. To learn how much work the cells did, we have to go back to the water.[^lin2006][^chivian2008]
-
 A related population also dominated water from a fracture 975 m down in Sweden. There the brave traveler had plenty of company.[^westmeijer2024]
 
-How many microbes live under the continents in all? Cara Magnabosco and her colleagues gathered cell counts from boreholes around the world and extended them to the rock nobody has drilled. They arrived at $2 \times 10^{29}$ to $6 \times 10^{29}$ cells. The threefold gap between the ends of that range is a measure of how much rock we have yet to see.[^magnabosco2018_deep]
+How many microbes live under the continents? Cara Magnabosco and her colleagues gathered cell counts from boreholes around the world and extended them to the rock nobody has drilled. They arrived at $2 \times 10^{29}$ to $6 \times 10^{29}$ cells. The upper estimate is three times the lower one.[^magnabosco2018_deep]
+
+Even a perfect count would not tell us what those cells live on. At Mponeng the genome carried instructions for using hydrogen to reduce sulfate. Of the reactions Li-Hung Lin and his colleagues compared in this water, that one released the most energy. The cell had the genes to build cell material from inorganic carbon and even to fix nitrogen. Here the water may already have held enough ammonia to spare it that work. The genome gives us the options. To learn how much work the cells did, we have to go back to the water.[^lin2006][^chivian2008]
 
 ## Two ways to use a clock
 
@@ -42,7 +42,7 @@ Lin's team found roughly 40 million cells per liter of fracture water. Suppose e
 
 ![Calculated. At the laboratory cost, one liter could sustain 200 to 1,600 cells. At the observed density, that many would fit in a drop of about 5 to 40 µL. The dots show those volumes at the cube's scale. Each enlarged drop has one mark per cell. Sources: [Lin et al. 2006](https://doi.org/10.1126/science.1127376) and [Badziong and Thauer 1978](https://doi.org/10.1007/BF00402310).](../sources/img/ch9_drops.png){#fig-ch9-drops}
 
-In our calculation, a whole year's worth of sulfate reduction in a liter has barely paid for the inhabitants of a single drop. What about the rest? How many of those cells were reducing sulfate? And how well do we know the cost of keeping even a laboratory cell alive?
+In our calculation, a whole year's worth of sulfate reduction in a liter has barely paid for the inhabitants of a single drop. What about the rest? And how well do we know the cost of keeping even a laboratory cell alive?
 
 Cut off the carbon supply to a culture of *E. coli*. The survivors can feed on their dead neighbors. To infer the cost of staying alive from the death rate, we also need to know how much food each death returns.[^schink_starvation]
 
@@ -66,13 +66,9 @@ At Mponeng sulfate can take the electrons that hydrogen gives up. What happens i
 
 ![Schematic. An idealized redox ladder in sediment. Brackets carry the depth range of each zone back to the core; the ranges overlap, as real zone boundaries do. Each arrow leads to one example product: nitrate reduction, for instance, also has pathways that do not end in N$_2$. Zone thicknesses, tints and cells are illustrative, not measured. [Appendix C](../appendices/c-reaction-gallery.md) gives a balanced reaction for each rung.](../sources/img/ch9_redox_ladder.png){#fig-redox-ladder}
 
-See how the zones overlap. Even a generous reaction can stall in a pore. Who has the enzymes to run it? Can both ingredients get there fast enough? Those were the two supplies in the rate equation in Chapter 8.
+See how the zones overlap. Even a generous reaction can stall in a pore, because no cell there has the enzymes to run it or because one of its two ingredients arrives too slowly. Those were the two supplies in the rate equation in Chapter 8.
 
-Remember the pair in Chapter 7. One partner makes hydrogen as it ferments organic matter. The other uses it to make methane. Could two partners pass electrons between them without sending hydrogen across the gap?
-
-In a laboratory culture, *Geobacter metallireducens* passed electrons directly to a methane producer, *Methanosarcina barkeri*. Bacteria unable to grow fine filaments called pili failed to establish the partnership. When the researchers added grains of conducting carbon, even those bacteria could share electrons with the methane producer.[^rotaru2014]
-
-So a neighbor can supply a meal. What if it wants the same meal you do?
+On the last rung a microbe makes methane from hydrogen and carbon dioxide. Methane can also be made another way, by splitting acetate. But acetate is food for others too.
 
 ## Who gets the acetate?
 
@@ -84,11 +80,13 @@ Remember Chapter 8. If making ATP took all the energy a reaction released, the c
 
 The methane producer can get by on a smaller release of energy because it captures so little. But can it make enough new cells to replace the ones it loses?
 
-In one of Matthew Kirk's reactors, even a larger driving force for methane formation failed to keep the methane producers from losing ground. Bethke's team suspected that they were dying faster than they could reproduce.[^reactors9]
+In one of Matthew Kirk's reactors the driving force was larger for methane formation than for sulfate reduction. The sulfate reducers still won. Bethke's team suspected that the methane producers died faster than they reproduced.[^reactors9]
 
-Here is how I would test the idea of *satisficing* from Chapter 1. Imagine two groups, A and B. Each loses 2 µg of biomass a day. On its present food, with upkeep paid, A makes 1 µg of new biomass a day and B makes 2 µg. So A is shrinking and B is holding its own. Now a new food arrives, enough for one group. Switching to it has a cost. With that paid too, A would make 3 µg a day, or B would make 6.
+Would a group that is losing ground switch to another food? By the rule of *satisficing* from Chapter 1, yes, and one that can replace its losses would stay put. By another rule the new food goes where it yields the most biomass.
 
-Who takes it? Suppose a group that cannot replace its losses changes food, and a group that can stays put. Then A switches, and together the two make 5 µg a day. Or suppose the food goes wherever it yields the most new biomass. Then B switches, together they make 7 µg, and A goes on shrinking.
+Here is how I would tell the two apart. Look at the dashed line. Imaginary groups A and B each lose 2 µg of biomass a day. With upkeep paid, A makes 1 µg a day and falls short. B makes 2 and just reaches the line. Now a new food arrives, enough for one of them. With the switch paid too, A would make 3 µg a day, or B would make 6.
+
+In the middle A switches, because it falls short. Together they make 5 µg a day. On the right B switches, because it gains most. Together they make 7, and A goes on shrinking.
 
 ![Schematic. One new food and two rules for who takes it. A row of four cells is 1 µg of new biomass a day. Two rows, up to the dashed line, just cover the daily loss. With one row the group shrinks, with more than two it grows. The groups and the numbers are imagined.](../sources/img/ch9_two_rules.png){#fig-ch9-two-rules}
 
@@ -96,25 +94,23 @@ The two rules name different groups, and that we can check. Measure the supplies
 
 ## Making methane, losing ground
 
-Suppose the methane producers are still making methane. Can their population be shrinking all the while? In a fixed volume with no cells entering or leaving, keep track of the biomass concentration $[B]$.
+Group A ate and still shrank. So methane alone does not tell us that its makers are holding on. Put that on one line, for $[B]$, the grams of dry cells per liter, in a fixed volume with no cells entering or leaving.
 
 $$
 \frac{d[B]}{dt} = Y \cdot R_{\text{resp}} - \mu_{\text{dec}} \cdot [B]
 $$
 
-Read the right side as a race. Each day the cells consume $R_{\text{resp}}$ moles of donor per liter. Each mole adds $Y$ grams of dry cells. The model assumes a daily loss rate proportional to the biomass already there, with $\mu_{\text{dec}}$ in inverse days. If losses outpace production, biomass falls even while methane keeps coming.[^thullner2007_deep][^dale2010]
+Read the right side as a race. Each day the cells in a liter consume $R_{\text{resp}}$ moles of donor, and each mole adds $Y$ grams of dry cells. In this model losses take the same share of what is there every day, $\mu_{\text{dec}}$.[^thullner2007_deep][^dale2010] For group A the gain was 1 µg a day and the loss 2.
 
-Back at Mponeng we counted moles of sulfate reduced. Each takes four moles of hydrogen, so we must match the yield to the units of the rate. Lin used grams per mole of sulfate. Suppose the real yield was half as large. At the same rate of sulfate reduction, replacing the same biomass would take twice as long.[^turnover9]
+And our traveler? It takes electrons from hydrogen, four moles for each mole of sulfate. Lin counted the sulfate and borrowed a yield to match, in grams per mole of sulfate, from another bacterium in a laboratory. What if a mole of sulfate yields half as much in the fracture? At the same rate of sulfate reduction, replacing the biomass would take not 45 to 300 years but 90 to 600.[^turnover9]
 
 ## One liter from the mine
 
-Take one more liter of water from the fracture. Reducing one sulfate ion takes four hydrogen molecules, as we saw in Chapter 1. Suppose we know how many moles of hydrogen this reaction uses in the liter each second. Divide by four to get moles of sulfate per second. Multiply by the joules released per mole of sulfate, and the answer comes out in joules per second: watts.
+In Chapter 1 we filled a liter bottle in the mine and asked how many cells could live on the power in it. At the laboratory price, only as many as fit in a drop. Ask it the other way around. If all 40 million share equally, how much does each one get?
 
-The reaction can be generous and the power tiny. A stock is not a supply.
+Multiply the moles of sulfate reduced in the liter each second by the joules released per mole. That gives joules per second, or watts. The reaction can be generous and the power tiny. A stock is not a supply.
 
-Now divide that power among the cells doing the work. The liter holds about 40 million. How many of them are reducing sulfate? If half as many cells do the same work, each has on average twice as much to live on.
-
-Try it with Lin's estimates and give every one of the 40 million an equal share. Each cell gets roughly $3 \times 10^{-20}$ to $2 \times 10^{-19}$ watts. A single cell of *E. coli* growing in a laboratory spends at least as much power as three to twenty-two million of them would share.[^power9] How much of so small an income can a cell store, how much goes on staying alive, and what is left for growth?
+With Lin's estimates each cell gets roughly $3 \times 10^{-20}$ to $2 \times 10^{-19}$ watts. A single cell of *E. coli* growing in a laboratory spends at least as much power as three to twenty-two million of them would share.[^power9] If only half of the 40 million did all that work, each of those would have twice as much. How much of so small an income can a cell store, how much goes on staying alive, and what is left for growth?
 
 The brave traveler descended into the dark and found a way to live there. The equations are our way of following it down.
 
@@ -161,11 +157,9 @@ Counts and estimates from [Lin et al. 2006, p. 482](https://doi.org/10.1126/scie
 
 [^lovley1995]: Derek R. Lovley and Francis H. Chapelle, "Deep Subsurface Microbial Processes," *Reviews of Geophysics* 33 (1995): 365-381, [doi:10.1029/95RG01305](https://doi.org/10.1029/95RG01305). Page 366 describes local flow systems (recharge 1 to 30 cm/yr, groundwater movement 1 to 100 m/yr), intermediate ones (0.01 to 1 cm/yr, 0.1 to 1 m/yr) and regional ones, often slower still. The authors reserve "deep subsurface" for the last two. These are typical ranges, not thresholds. The time for one kilometer is our division. Pores and light are on p. 367, the order of electron acceptors on pp. 367 and 370-371. [@Lovley1995]
 
-[^rotaru2014]: Amelia-Elena Rotaru et al., "Direct interspecies electron transfer between Geobacter metallireducens and Methanosarcina barkeri," *Applied and Environmental Microbiology* 80 (2014): 4599-4605. Later the same pair, after a slow start, managed the exchange even with pili that conduct poorly (Holmes et al. 2022). [@Rotaru2014; @Holmes2022Pili]
-
 [^bethke2011]: Craig M. Bethke et al., "The thermodynamic ladder in geomicrobiology," *American Journal of Science* 311 (2011): 183-210, [doi:10.2475/03.2011.01](https://doi.org/10.2475/03.2011.01). Table 2, p. 188, gives the energies per mole of acetate. [@Bethke2011]
 
-[^reactors9]: Bethke et al. (2011), pp. 192 and 203 to 205, reanalyzed Kirk's experiments. In another reactor iron and sulfate reducers produced ferrous iron and sulfide in nearly matching amounts. Precipitation of iron sulfide could relieve both groups of inhibitory products. [@Bethke2011; @Kirk2010]
+[^reactors9]: Bethke et al. (2011), pp. 192 and 202 to 205, reanalyzed Kirk's experiments. In another reactor iron and sulfate reducers produced ferrous iron and sulfide in nearly matching amounts. Precipitation of iron sulfide could relieve both groups of inhibitory products. [@Bethke2011; @Kirk2010]
 
 [^simon1956_deep]: Herbert A. Simon, "Rational Choice and the Structure of the Environment," *Psychological Review* 63 (1956): 129--138. Simon introduced satisficing for bounded decision-making under real limits. [@Simon1956]
 

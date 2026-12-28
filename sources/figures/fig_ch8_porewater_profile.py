@@ -2,7 +2,8 @@
 Chapter 8: three porewater profiles beside a sediment core (schematic).
 
 The curves are smooth functions chosen by eye: no measurement and no solution of
-a balance. Each has its own relative scale, so there are no numbers on either
+a balance. Their bends agree with one, though: sulfate falls most steeply at the
+top and is used up all the way down, and methane rises into the zone where it goes. Each has its own relative scale, so there are no numbers on either
 axis, and the passage from sulfate to methane is a soft band without a mark at
 the point where the lines happen to cross.
 """
@@ -25,7 +26,7 @@ LABELS = {
 HEIGHT, FLOOR, BASE = 290, 238, 6               # page height, sediment surface, bottom of the core
 CORE0, CORE1 = 24, 84
 ZERO, SPAN = 112, 196                           # zero of the relative scales and their length
-SMT, SOFTNESS = 0.66, 0.075                     # chosen by eye, as fractions of the core
+SMT, SOFTNESS = 0.66, 0.06                      # chosen by eye, as fractions of the core
 
 
 def core(ax, rng):
@@ -84,8 +85,9 @@ def draw(lang):
     label(ax, ZERO - 4, FLOOR + 14, "0", fs.BODY, SOFT, ha="right")
 
     d = np.linspace(0, 1, 800)
-    curves = dict(o2=np.exp(-d / 0.035), so4=0.90 / (1 + np.exp((d - SMT) / SOFTNESS)),
-                  ch4=0.93 / (1 + np.exp(-(d - SMT) / SOFTNESS)))
+    above, below = (SOFTNESS * np.logaddexp(0, side * (SMT - d) / SOFTNESS) for side in (1, -1))
+    sulfate = above * (1 + 0.9 * np.exp(-d / 0.35))
+    curves = dict(o2=np.exp(-d / 0.035), so4=0.90 * sulfate / sulfate[0], ch4=0.98 * (1 - np.exp(-below / 0.13)))
     y = FLOOR - (FLOOR - BASE) * d
     for key, c in curves.items():
         color = mix(FILL["so4"], TEXT["so4"], 0.25) if key == "so4" else TEXT[key]
@@ -99,8 +101,8 @@ def draw(lang):
         label(ax, x, at - 13, t[key], fs.BODY, INK, **kw)
 
     name(154, 217, "o2", "O_2")
-    name(276, 158, "so4", "SO_4^{2-}", ha="right")
-    name(277, 37, "ch4", "CH_4", ha="right")
+    name(188, 158, "so4", "SO_4^{2-}")
+    name(236, 37, "ch4", "CH_4", ha="right")
     label(ax, right - 6, FLOOR - (FLOOR - BASE) * SMT, t["smt"], SMALL, INK, ha="right", style="italic")
     fs.save(fig, "ch8_porewater_profile", lang)
 
