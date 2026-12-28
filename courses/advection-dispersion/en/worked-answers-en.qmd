@@ -41,7 +41,7 @@ Constant feed without loss gives uniform $C_{\mathrm{ref}}$. With loss the minim
 
 The periodic wave returns through the inlet. Even at zero physical dispersion the scheme damps it. Refining space alone from 40 to 320 cells lowers the apparent diffusion from about $1.25\times10^{-7}$ to $1.61\times10^{-8}$ m²/s. At fixed mesh a shorter step also reduces damping. A sharp pulse has an inflow boundary and no independent outflow condition at zero dispersion. Its width at 400 cells is still about 7800 s against 5774 s. Neither a smooth-wave order nor a closed, nonnegative balance guarantees accurate edges.
 
-Across the four pulse runs the smallest cell concentration after an update is about $1.89\times10^{-42}$ mol/m³. The initial minimum is zero. In **Loss**, column H, the first step gives the smallest value after startup. Every change in **Refine** stays within its limit. A negative value would call for investigation even if the total still balanced.
+Across the four pulse runs the smallest cell concentration after an update is about $1.89\times10^{-42}$ mol/m³. The initial minimum is zero. In **Loss**, column H, the first step gives the smallest value after startup. Every change in **Refine** stays within its limit. The temporal width of the Fast run comes closest when the grid is refined, 84.0 s of an allowed 333.9 s, or 25%. A negative value would call for investigation even if the total still balanced.
 
 ## AD-E04 (20 points) {#ad-answer-e04}
 
@@ -61,14 +61,14 @@ Use the dose for each run. Peak refers to concentration, time statistics to the 
 | Fast | 1 | 0 | $9.61531271\times10^{-25}$ |
 | Spread | 0.999967533 | 0 | $3.2466868\times10^{-5}$ |
 
-| Case | $t_{10}$ ($\mathrm{s}$) | $t_{90}$ ($\mathrm{s}$) | Temporal width ($\mathrm{s}$) |
-| --- | ---: | ---: | ---: |
-| Tracer | 63338.791 | 166862.785 | 43165.6089 |
-| Loss | 57583.0444 | 141112.349 | 34496.1278 |
-| Fast | 40371.2945 | 82077.9301 | 16776.72 |
-| Spread | 52527.7408 | 184432.249 | 57047.8305 |
+| Case | $\mu$ ($\mathrm{s}$) | $t_{10}$ ($\mathrm{s}$) | $t_{90}$ ($\mathrm{s}$) | Temporal width ($\mathrm{s}$) |
+| --- | ---: | ---: | ---: | ---: |
+| Tracer | 109999.858 | 63338.791 | 166862.785 | 43165.6089 |
+| Loss | 95586.8071 | 57583.0444 | 141112.349 | 34496.1278 |
+| Fast | 60000.0000 | 40371.2945 | 82077.9301 | 16776.72 |
+| Spread | 109982.413 | 52527.7408 | 184432.249 | 57047.8305 |
 
-Faster flow doubles the dose. Dispersion alone broadens the pulse and lowers its peak. Loss favors shorter trips among survivors and shifts their median earlier at unchanged velocity. Even an export fraction rounded to one leaves some material inside. Width tells us nothing directly about contact between reactants.
+Faster flow doubles the dose. Dispersion alone broadens the pulse and lowers its peak. It moves the median earlier, yet the mean stays near $L/u+T_p/2=110000$ s, because a few very late arrivals balance many early ones. Loss favors shorter trips among survivors and moves the mean as well, to about 95600 s at unchanged velocity. Even an export fraction rounded to one leaves some material inside. Width tells us nothing directly about contact between reactants.
 
 ## AD-E05 (15 points) {#ad-answer-e05}
 

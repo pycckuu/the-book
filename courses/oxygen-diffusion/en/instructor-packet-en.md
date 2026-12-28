@@ -115,6 +115,6 @@ Agreement with the formula checks the program. Synthetic fitting tests recovery 
 
 ## O2-E07 (5 points) {#o2-answer-e07}
 
-The new steady profile and flux are exactly half as large by linearity. The old profile persists inside at first. The surface flux may even reverse. At the new steady state each depth retains the same fraction of the surface value. The baseline minimum is 9.93%, so there is no 5% crossing in either steady state. A positive fixed threshold may move up or exceed the new surface value. If the measured interface fails to follow the imposed change, the boundary assumption needs testing.
+The new steady profile and flux are exactly half as large by linearity. The old profile persists inside at first. If the profile was steady before the drop, the pores just below still hold more oxygen than the new surface value, so the surface flux reverses at once. With these inputs it points up for about 2.7 h. A run with 80 cells and 1000 s steps places the turn between 10000 and 11000 s. At the new steady state each depth retains the same fraction of the surface value. The baseline minimum is 9.93%, so there is no 5% crossing in either steady state. A positive fixed threshold may move up or exceed the new surface value. If the measured interface fails to follow the imposed change, the boundary assumption needs testing.
 
 Next, follow a pulse in flowing water, then study saturation and energy. The station comparison is optional.

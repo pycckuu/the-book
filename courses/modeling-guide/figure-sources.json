@@ -131,7 +131,7 @@
     },
     {
       "path": "figures/en/feed-pause.png",
-      "sha256": "c99d3e8a5d519363706fae3d27496c3cd1db6cb95720aa627ab91c1628861315",
+      "sha256": "8569ae2e4c81312de6228b71f2acb556a94a81cbdd7247a08a4eeb3fdcb61a47",
       "script": "courses/modeling-guide/feed-pause/feed_pause_figure.py",
       "support": "outlet-and-cells.csv, saved by feed_pause_model.py."
     },

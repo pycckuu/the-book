@@ -8,7 +8,7 @@ With fixed active enzyme and an approximately stationary complex, product format
 
 ## SK-E02 (20 points) {#sk-answer-e02}
 
-$K$ is a concentration, $q_{\max}$ a concentration per time and $V_\ell$ a volume. At $S=K$ the rate is $5\times10^{-6}$ mol/(m³ s), or $5\times10^{-9}$ mol/s. For $S>0$, divide $q_{\max}S/K$ and $q_{\max}$ by the exact rate and subtract one. The relative excesses are $S/K$ and $K/S$. Thus the linear limit works up to $S/K=0.05$, the constant limit from 20. The solution may move out of either range. Under the enzyme approximation $K_m=(k_{-1}+k_{\mathrm{cat}})/k_1$ includes turnover whereas the dissociation constant is $k_{-1}/k_1$.[^enzyme]
+$K$ is a concentration, $q_{\max}$ a concentration per time and $V_\ell$ a volume. At $S=K$ the rate is $5\times10^{-6}$ mol/(m³ s), or $5\times10^{-9}$ mol/s. For $S>0$, divide $q_{\max}S/K$ and $q_{\max}$ by the exact rate and subtract one. The relative excesses are $S/K$ and $K/S$. Thus the linear limit works up to $S/K=0.05$, the constant limit from 20. A bottle that starts at $S/K\le 0.05$ stays in the linear range, and a history calculated with the linear rate keeps within 5% of the exact one. The concentrated bottle leaves the constant range at $S/K=20$. By then the concentration calculated with the constant rate is already about 8% too low, since $\ln(5)/20\approx0.08$. Under the enzyme approximation $K_m=(k_{-1}+k_{\mathrm{cat}})/k_1$ includes turnover whereas the dissociation constant is $k_{-1}/k_1$.[^enzyme]
 
 Even slow turnover gives only an approximation to $K_d$ when $k_{\mathrm{cat}}\ll k_{-1}$. In the bottle the relative error at $S=0$ is undefined because the rate vanishes.
 
@@ -20,7 +20,7 @@ Since $\dot M=-V_\ell q=-\dot B$, the sum stays at $M_0$, respectively $10^{-6}$
 
 $$q_{\max}t=\int_S^{S_0}(1+K/s)\,ds=S_0(1-f)+K\ln(1/f).$$
 
-The logarithm grows without bound as $f$ approaches zero. The dilute bottle stays in the linear range. The concentrated one starts at $100K$ and reaches $K$ when 1% remains. Its absolute initial rate is higher but it takes longer to halve. Compare the times in seconds.
+The logarithm grows without bound as $f$ approaches zero. The dilute bottle stays in the linear range. The concentrated one starts at $100K$ and reaches $K$ when 1% remains, still twenty times too much for the linear range. Its absolute initial rate is higher but it takes longer to halve. Compare the times in seconds.
 
 | Case | Fraction remaining | Analytical time | Numerical time |
 | --- | --- | ---: | ---: |
@@ -31,7 +31,7 @@ The logarithm grows without bound as $f$ approaches zero. The dilute bottle stay
 | high | $0.1$ | $923025.850930$ | $923030.120451$ |
 | high | $0.01$ | $1036051.701860$ | $1036085.873868$ |
 
-The times to half the initial concentration in the dilute and concentrated bottles lie between 7000 and 7100 s and between 506900 and 507000 s. For 1% the dilute bottle crosses between 46350.702 and 46450.702 s. The interval for the concentrated bottle is 1036051.702 to 1036151.702 s. Both 1% crossings come after the analytical end of the plot.
+In the numerical solution the dilute bottle reaches half its initial concentration between 7000 and 7100 s, just after the predicted 6981 s. The concentrated bottle does so between 506900 and 507000 s. For 1% the dilute bottle crosses between 46350.702 and 46450.702 s. The interval for the concentrated bottle is 1036051.702 to 1036151.702 s. Both 1% crossings come after the analytical end of the plot.
 
 ## SK-E04 (25 points) {#sk-answer-e04}
 
@@ -56,7 +56,7 @@ The step residuals are $-2.117582368135751\times10^{-22}$ mol and zero. The cumu
 
 At 400 s the state stays positive and the balance closes, but concentration, event times and refinement miss their targets. At 100 s the half-step concentration difference is 0.090951% against 0.25% and the largest fractional time error is 0.496995% against 1%. There is no finer comparison for 25 s. On **Low** the largest difference is $1.8182\times10^{-6}$ mol/m³ in row 93. Divided by $S_0$ it gives 0.0018182, the value in C7 on **Check**.
 
-At 46150.701860 s the reference is nearly $10^{-5}$ mol/m³ and the calculation gives $1.023072369985967\times10^{-5}$. That difference is about 2.307237% of the small final value. The extra steps locate the crossing beyond the plot. Interpolated points on the plot add no consumption to the balance.
+At 46150.701860 s the reference is nearly $10^{-5}$ mol/m³ and the calculation gives $1.023072369985967\times10^{-5}$. The rate at the end of a step is the lowest within it, so the calculation runs late. The difference is about 2.307237% of the small final value. Column D on **Check** counts only references of at least 1% of $S_0$. Rounding puts the last one just below, so D shows the largest error left, 0.023059 at 46100 s. The extra steps locate the crossing beyond the plot. Interpolated points on the plot add no consumption to the balance.
 
 ## SK-E05 (15 points) {#sk-answer-e05}
 

@@ -43,7 +43,7 @@ All model inputs are illustrative. Use $L=0.03\,\mathrm m$, $D_s=10^{-9}\,\mathr
 
 Sketch relative oxygen $f(z)=\exp(-z/1.4)$ with depth $z$ in cm. Tabulate $f$ at 0, 1.4 and 2.8 cm. Label the downward axis. In the Chapter 8 sketch the depth axis has no units. Sulfate and methane each follow a separate illustrative curve on a relative scale.
 
-Submit the table and sketch. Mark the direction of diffusive flux. Under steady diffusion alone, what could changing slope tell you about the sink? What would remain unknown? Write a two-sentence caption explaining how the curves were drawn and what their crossing means. Name two measurements needed for a field balance. Leave field rates uncalculated.
+Submit the table and sketch. Mark the direction of diffusive flux. Under steady diffusion alone, what could changing slope tell you about the sink? What would remain unknown? Caption the Chapter 8 sketch in two sentences. How were its curves drawn, and what does their crossing mean? Name two measurements needed for a field balance. Leave field rates uncalculated.
 
 Use the two arrows in [D.2](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-slope) to check your flux direction.
 
@@ -65,7 +65,7 @@ If you want to repeat the run, use [oxygen_model.py](model/oxygen_model.py) and 
 
 1. Plot all three startup profiles against the steady solution at the same cell centers. Give each maximum absolute difference and divide it by $C_0$. The scheme balances each cell using end-of-step rates and half a cell to the top face.
 2. Compare two error sequences. **Grid** solves directly for steady state at 20, 40, 80 and 160 cells. **Time** keeps 100 cells and halves the step. It starts them at their discrete steady state plus $0.02\sin(\pi x/(2L))$ and stops after 20000 s. Column B compares two answers on the same cells. Column C uses a reference solution that never divides the mud into cells. Report errors and orders $\log_2(e_{\mathrm{coarse}}/e_{\mathrm{fine}})$ from **Grid** and from column B. Check $1.8<p<2.2$ for space and $0.95<p<1.05$ for time. Now follow B and C down the sheet. Which column still includes the error from dividing the mud up? What else goes into the startup differences you found in the first check?
-3. Integrate $\phi k C_{ss}$ over depth and compare with $F(0)-F(L)$. During startup include the change in storage. Check **Start** against absolute balance limits of $10^{-17}\,\mathrm{mol\,m^{-2}\,s^{-1}}$ instantaneously and $10^{-13}\,\mathrm{mol\,m^{-2}}$ cumulatively. Check the range $0\le C\le C_0+10^{-14}$ in concentration units. With $k=0$ the steady check at 20 cells found every value within $10^{-12}$ of $C_0$. What errors could these tests catch? What do stability and these checks leave untested in the field?
+3. Integrate $\phi k C_{ss}$ over depth and compare with $F(0)-F(L)$. During startup storage changes too. On **Start**, $M$ is storage, $I$ cumulative input, $B$ cumulative consumption and $\varepsilon$ the imbalance. Is its size below $10^{-17}\,\mathrm{mol\,m^{-2}\,s^{-1}}$ per step and $10^{-13}\,\mathrm{mol\,m^{-2}}$ in total? Check $0\le C\le C_0+10^{-14}\,\mathrm{mol/m^3}$. With $k=0$ the steady check at 20 cells found every value within $10^{-12}$ of $C_0$. What errors could these tests catch? What do stability and these checks leave untested in the field?
 
 Compare the three curves with your sketch. Which part of the layer fills last?
 
@@ -81,7 +81,7 @@ Now change only $L$ to 0.01 m, then to 0.06 m. Compare $C$ at the same depth of 
 
 In every case look for the first $C/C_0=0.05$. Test the bottom value before narrowing the interval by halves. Report your method and any missing crossings. Would a detector with a fixed concentration limit respond the same way to changing $C_0$? Distinguish either limit from zero.
 
-For the surface flux use $F(0)=\phi C_0\sqrt{D_s k}\tanh(L/\ell)$. In **Depth** enter lengths in mm and concentration at 10 mm in mol/m³ of water. Write “none” for a missing crossing.
+For the surface flux use $F(0)=\phi C_0\sqrt{D_s k}\tanh(L/\ell)$. In **Depth** keep $L$ in m. Enter $\ell$ and the 5% depth in mm, and $C$ at 10 mm in mol/m³ of water. Write “none” for a missing crossing.
 
 Check the fraction at the floor in [D.6](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-floor) before looking for a depth.
 
@@ -89,7 +89,7 @@ Check the fraction at the floor in [D.6](https://pycckuu.github.io/the-book/appe
 
 Open [oxygen.xlsx](../../tables/oxygen.xlsx), **Fit**. Plot the ten synthetic concentrations. They come from O2-Q03 at 0.003 m intervals through 0.030 m with $\alpha=k/D_s=10000\,\mathrm{m^{-2}}$, baseline $C_0,L$ and independent Gaussian errors of standard deviation $0.002\,\mathrm{mol/m^3}$ (seed 20261010). Explain the scatter.
 
-Hold $C_0,L$ fixed. Use $\ell=1/\sqrt{\alpha}$. Vary the trial value in B3 between $100$ and $10^6\,\mathrm{m^{-2}}$. Start with powers of ten, then subdivide around the smallest sum of squared concentration differences. If you ran the model in E03, you can now open your run.txt and use its fit. Submit the objective, estimate, all signed residuals (model minus data), losses at the estimate and generating value, and recovery error or a perturbation and refit. Which uncertainties did you include? If using the program's 200 simulated refits, state what the percentile interval assumes. Search spacing alone gives no confidence interval.
+Hold $C_0,L$ fixed. Use $\ell=1/\sqrt{\alpha}$. Vary the trial value in B3 between $100$ and $10^6\,\mathrm{m^{-2}}$. Start with powers of ten, then subdivide around the smallest sum of squared concentration differences. If you ran the model in E03, its fit is in run.txt. Submit the formula for the sum, your estimate, all signed residuals (model minus data) and the sums at the estimate and true value. Add the estimate’s error, or shift the data and refit. Which uncertainties did you include? If using the program's 200 simulated refits, state what the percentile interval assumes. Search spacing alone gives no confidence interval.
 
 Double both $D_s$ and $k$. Show what happens to normalized steady profiles, physical flux and timing. Propose an independent measurement to separate the two parameters. Explain how porosity, surface concentration, geometry and a boundary layer might affect that test.
 

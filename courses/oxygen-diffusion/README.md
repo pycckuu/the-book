@@ -12,7 +12,7 @@ From `en/`, run `python3 model/oxygen_model.py --out my-run`. For instructor che
 
 The prescribed inputs and fitting observations are synthetic. Numerical verification establishes correctness for the stated equation, not field validity. The learner protocol is prepared and has not been executed. The science review of Appendix B covers the oxygen/energetic changes, not every inherited equation.
 
-The optional workbooks are CC BY 4.0 data by Beck and Maiti, pinned to Zenodo versions 12536642 and 15367775 with original bytes and attribution. They contain station summaries, not raw depth profiles. The published mean DOU/TOU of 0.33 +/- 0.07 is not reconciled to the archive's changed cells and older metadata ratio; neither version is assumed correct merely because it is newer.
+The optional workbooks are CC BY 4.0 data by Beck and Maiti, pinned to Zenodo versions 12536642 and 15367775 with original bytes and attribution. They contain station summaries, not raw depth profiles. Subtracting 2.3 from each v2 TOU gives the published mean DOU/TOU of 0.33, but not its +/- 0.07 or the older metadata ratio. Whether the table is already corrected remains open. Neither version is assumed correct merely because it is newer.
 
 Find the seven exercises and the optional comparison in [Modeling](../README.md). Their answers follow the four modules.
 

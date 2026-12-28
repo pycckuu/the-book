@@ -38,7 +38,7 @@ Entry knowledge $\rightarrow$ SK-E01 $\rightarrow$ SK-E02 $\rightarrow$ SK-E03 $
 | --- | --- | ---: |
 | E01 | Observable 6; mechanism/empirical claim 6; fixed-capacity scope 3. | 15 |
 | E02 | Curve 5; limits 6; units/basis 6; parameter meaning 3. | 20 |
-| E03 | Signed inventory 9; cumulative accounting 6; controlled predictions 7; ledger limits 3. | 25 |
+| E03 | Signed inventory 9; times to the thresholds 6; controlled predictions 7; ledger limits 3. | 25 |
 | E04 | Saved ledger 8; analytical comparison 7; refinement 6; positivity/failures 4. | 25 |
 | E05 | Mechanism/growth 5; information limits 5; independent measurement 3; natural validity 2. | 15 |
 

@@ -78,7 +78,7 @@ In [D.5](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#
 
 Take the first start and let the reaction run to equilibrium in small steps. In each step a little more $A$ turns into $B$, by $d\xi$, and the Gibbs energy falls by $-\Delta_rG\,d\xi$. Add up all the steps. The sum is $G_{\mathrm{ex}}$, what the batch still has to give before the forward and reverse rates match. No device could get more work out of it, apart from the work of expansion.
 
-Doing the sum gives the first line below. The equilibrium concentrations follow from the initial $C_0$. Use the continuous limit $c\ln c\to0$ as $c\to0^+$.
+Doing the sum gives the first line below. The equilibrium concentrations follow from the initial $C_0$. If one form is absent, take its $c_i\ln(c_i/c_{i,\mathrm{eq}})$ as zero, the limit as $c_i\to0^+$.
 
 $$\begin{aligned}
 G_{\mathrm{ex}}&=RTV_\ell\sum_{i=A,B}[c_i\ln(c_i/c_{i,\mathrm{eq}})-c_i+c_{i,\mathrm{eq}}],\\

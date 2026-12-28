@@ -16,7 +16,7 @@
   "learner_execution": false,
   "files": {
     "README.md": "d9be56ec8da45fad3df8c246496384a4b6e58f1cbf629d6a2f6143c45295752c",
-    "curriculum-en.md": "12915f0a8df1a94689a7524325fdd9e600818acf4ba31fb57f8d2f4ca9d8c74d",
+    "curriculum-en.md": "ceb65d5203bfbc3f78f11adbeaaa8e9957e682b234b6a38eb5f7fb47ca5d7a6f",
     "dependencies.json": "2af77117e7193daf4eb19e99a5222ee64d36223f963ab4fe266c101075f526d8",
     "evidence/csv-readback-output.json": "c7dbd3ff72b081a1dbc048e182da4561690aa59749a0b6ad72b34bf60c749dfe",
     "evidence/editor-independent-moment-readback.json": "08167207fc1dc2a630584ecb8411a0b5e88bd3cd2383eab28689f1ec7bea981f",
@@ -27,7 +27,7 @@
     "evidence/editor-teaching-intake-r2.json": "486dd19ffc3855ebea553072f99b03543a2c73620353c21b588602f6f305829c",
     "evidence/spatial-width-refinement.json": "c869d0532db2fded39678816572943a2840c0a52d2db292c6a32a179f1ab7995",
     "evidence/teaching-export-checks.json": "564e73e981f0412df06bd9ec623dc04a15e58e7f2b57634d7a9f42e3b8255bbd",
-    "exercise-outcome-map.json": "7ca08e33273142f8875678406f5688df8b6576ece66ca45a15d1c9cfe3461581",
+    "exercise-outcome-map.json": "6da50d3869ac43c541b5f5178b4c4cfb0e8dd1bdb2d7addab219328e63b7c14e",
     "pilot-protocol-en.md": "1bd01dd3ea5b9bcc268a26f0da253d1c3828c3029900fca9f793f83f861250f3",
     "student-packet-en.qmd": "e2a94f56b5793017abba5025051e2d8ffab4ae99897df5c2e3b318c4dd08d528",
     "worked-answers-en.qmd": "85692dc3c7fa5240a28ade8cc018f47260e1e5d947daf7d68077f6fe3e11fc0e",

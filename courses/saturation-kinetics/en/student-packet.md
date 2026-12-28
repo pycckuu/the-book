@@ -11,7 +11,7 @@ Worked examples are in [D.1](https://pycckuu.github.io/the-book/appendices/d-mat
 
 ## One curve, three experiments
 
-What was measured to draw the vertical axis? An enzyme experiment might follow product formation with a fixed amount of active enzyme. A growth experiment might follow biomass $X$ and ask for its fractional rate of increase $d\ln X/dt$. Both can give a curve that levels off.[^shape] Our third experiment follows dissolved substrate $S$ in a well-mixed liquid. We keep the capacity to consume substrate fixed.
+What was measured to draw the vertical axis? An enzyme experiment might follow product formation with a fixed amount of active enzyme. A growth experiment might follow biomass $X$ and ask for its fractional rate of increase $\dot X/X$. Both can give a curve that levels off.[^shape] Our third experiment follows dissolved substrate $S$ in a well-mixed liquid. We keep the capacity to consume substrate fixed.
 
 Consider the enzyme experiment more closely. Free substrate binds to the enzyme with rate constant $k_1$. The complex can release the substrate unchanged ($k_{-1}$) or form product ($k_{\mathrm{cat}}$). If the concentration of the complex changes slowly enough, we can balance formation against both exits. Which two rate constants determine the binding equilibrium if no product forms?[^binding]
 
@@ -43,13 +43,13 @@ Hand in your sketch and the ranges of $S/K$ where the linear and constant approx
 
 For each approximation divide its excess over $q(S)$ by $q(S)$. What happens to that comparison at $S=0$?
 
-Compare the low and high concentration limits in [D.7](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-separate).
+Save [D.7](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-separate) until you've found the times in E03.
 
 ## SK-E03. What stays in the bottle? (25 points) {#sk-e03}
 
 Draw the closed inventory and derive $\dot M$, $\dot B$ and $M+B=M_0$. What exactly does this count? Predict the histories of rate and fraction remaining for both starts. Save both predictions.
 
-Now separate variables. Until you have the times, leave D.7 and the sheets **Low**, **High** and **Events** closed. Start by collecting $(K+S)/S$ with $dS$. Obtain the relation between concentration and time. From it find the times in seconds to 50% and 1% remaining in each bottle.
+Now separate variables. Until you have the times, leave D.7 and the sheets **Low**, **High** and **Events** closed. Collect $(K+S)/S=1+K/S$ with $dS$ and use $\int_a^b dS/S=\ln(b/a)$. Obtain the relation between concentration and time. From it find the times in seconds to 50% and 1% remaining in each bottle.
 
 Open [saturation.xlsx](../../tables/saturation.xlsx), **Low**, **High** and **Events**. Submit the drawing, derivation and a plot of $S/S_0$ against time for each start. Use separate time axes or label $t/T$ with each bottle's own $T$, your time to 1% remaining. Interpret $q/q_{\max}$ along each curve.
 
@@ -67,16 +67,14 @@ Submit the first two consecutive low steps only. Reconstruct the example, then c
 
 In **Steps**, check E5:K5 and finish E6:K6. Calculate total consumption from the increments so that the comparison with the remaining amount is independent.
 
-Add a short comparison of 400, 200, 100, 50 and 25 s. Which checks hold at 100 s and which fail on coarser steps? Every number you need is on **Check**. Recompute one of them. For 100 s take the largest absolute difference between columns S and S ref over the 401 rows of **Low**, divide it by $S_0$ and compare with cell C7 on **Check**. Distinguish errors divided by $S_0$ from those divided by the shrinking reference. Use limits of 0.5% of $S_0$ for trajectory errors and 1% of reference time for events. When you halve the step, allow a change of 0.25% of $S_0$ in concentration and 0.5% in threshold times. On **Check**, compare I to K with the event limit. Column H and columns L to N compare a step with half that step. All these differences are fractions. Check positivity and balance separately. Leave missing comparisons blank.
+Add a short comparison of 400, 200, 100, 50 and 25 s. Which checks hold at 100 s and which fail on coarser steps? Every number you need is on **Check**. Recompute one of them. For 100 s take the largest absolute difference between columns S and S ref over the 401 rows of **Low**, divide it by $S_0$ and compare with cell C7 on **Check**. Columns B and C divide the error by $S_0$, D by the shrinking reference. Use limits of 0.5% of $S_0$ for trajectory errors and 1% of reference time for events. When you halve the step, allow a change of 0.25% of $S_0$ in concentration and 0.5% in threshold times. On **Check**, compare I to K with the event limit. Column H and columns L to N compare a step with half that step. All these differences are fractions. Check positivity and balance separately. Leave missing comparisons blank.
 
-Explain the last low snapshot and the numerical 1% crossing. Extra steps to find a crossing stay outside the trajectory comparison. Snapshot rates add no steps to the balance. Why might a positive, balanced solution still need a shorter step? Keep negative values visible and physical inputs fixed.
+**Low** lists evenly spaced moments, read off between the calculated steps. They add nothing to the balance. The last one is the exact time to 1%. Why is the calculated concentration still higher there? Why might a positive, balanced solution still need a shorter step?
 
 Check when to evaluate the rate for a step in [D.3](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-cell).
 
 ## SK-E05. From bottle to mat (15 points) {#sk-e05}
 
 Use your E02 limits. In about 150 words assess “A fitted depletion curve proves Monod growth, identifies the enzyme mechanism and applies to a natural mat.” Name the observable and capacity assumptions. What combination can low concentrations constrain? How much does a plateau tell you about $K$? Propose an independent measurement to distinguish explanations. Separate solving this equation correctly from testing it in a mat.
-
-Record how long each stage took. Score each part before and after revising.
 
 See which constants appear together at low concentration in [D.7](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-separate).

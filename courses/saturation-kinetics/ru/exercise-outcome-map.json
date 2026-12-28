@@ -43,7 +43,7 @@
       "points": 25,
       "rubric": {
         "signed_inventory": 9,
-        "cumulative_accounting": 6,
+        "threshold_times": 6,
         "controlled_predictions": 7,
         "ledger_limits": 3
       },

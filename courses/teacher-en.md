@@ -22,7 +22,7 @@ Aim to infer a flux and see where inference stops. Require consistent signs and 
 | O2-E01 | Values and axes 2, flux and inference 3, caption 3, measurements 2 | 10 |
 | O2-E02 | Slice 4, units and volume 4, porosity, signs and conditions 3, solution and limit 4 | 15 |
 | O2-E03 | Inputs and run 3, profile and errors 4, space and time 5, balance and units 5, limits and positivity 3 | 20 |
-| O2-E04 | Predictions and controls 3, calculation 6, depth comparison 3, thresholds 3 | 15 |
+| O2-E04 | Predictions and controls 3, calculation 6, layer thickness 3, thresholds 3 | 15 |
 | O2-E05 | Plot and data 3, fit and residuals 6, paired change 5, uncertainty 3, measurement 3 | 20 |
 | O2-E06 | Geometry 4, observation 4, inference and independent test 5, boundary test 2 | 15 |
 | O2-E07 | Scaling 2, transient 1, thresholds 1, test 1 | 5 |
@@ -33,11 +33,11 @@ Allow 0.5% for hand rounding of nonzero references and spreadsheet estimates of 
 
 ## Flow
 
-Aim to explain missing solute. Require consistent velocities, fluxes and storage, separation of physical and numerical spreading and an independent field test before any field claim.
+Aim to explain missing solute. Require consistent velocities, fluxes and storage, separation of physical and numerical spreading and an independent field test before any field claim. Mark the four predictions saved in E01 under E04. A wrong guess with a reason costs nothing.
 
 | Task | Components | Total |
 |---|---|---:|
-| AD-E01 | Velocities 3, sketch 4, prediction 3 | 10 |
+| AD-E01 | Velocities 3, sketch 4, first detection at a stated threshold versus $L/u$ 3 | 10 |
 | AD-E02 | Slice 8, units and basis 5, conditions 4, assumptions 3 | 20 |
 | AD-E03 | Balance 7, references 6, spreading and refinement 8, positivity and limits 4 | 25 |
 | AD-E04 | Predictions 6, numbers 8, loss and storage 4, limits 2 | 20 |
