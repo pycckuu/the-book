@@ -14,6 +14,8 @@ import subprocess
 import sys
 import tempfile
 
+from russian_citations import write_style
+
 WORDS = {
     'The Invisible Architects': 'Невидимые архитекторы',
     'How Microbes Built the World': 'Как микробы построили мир',
@@ -99,7 +101,7 @@ def main():
     with tempfile.TemporaryDirectory(prefix='book-ru-') as temporary:
         stage = Path(temporary) / 'site'
         stage.mkdir()
-        config = prepare(repo, stage, english)
+        config = prepare(repo, stage, english) | write_style(stage, args.quarto)
         (stage / '_quarto.yml').write_text(json.dumps(config, ensure_ascii=False, indent=2), encoding='utf-8')
         subprocess.run([args.quarto, 'render', '--to', 'html'], cwd=stage, check=True)
         subprocess.run([sys.executable, str(repo / 'scripts/build-web-pages.py'), '--lang', 'ru',

@@ -7,6 +7,8 @@ import re
 import shutil
 import subprocess
 
+from russian_citations import write_style
+
 
 SITE = 'https://pycckuu.github.io/the-book/'
 SOURCE = 'https://github.com/pycckuu/the-book/'
@@ -39,7 +41,7 @@ MODULES = ('oxygen-diffusion', 'advection-dispersion', 'saturation-kinetics', 'e
 PREFIXES = ('O2', 'AD', 'SK', 'ENERGY')
 
 
-def prepare(repo, stage, lang, focus=None):
+def prepare(repo, stage, lang, focus=None, quarto='quarto'):
     """Select the text explicitly. Keep exercises and keys in separate parts."""
     def copy(name):
         target = stage / name
@@ -50,7 +52,7 @@ def prepare(repo, stage, lang, focus=None):
     references = 'translations/ru/references.md' if ru else 'references.md'
     filters = ['translations/ru/chapter-callouts.lua', 'filters/companion-links.lua',
                'filters/modeling-layout.lua', 'filters/notes.lua', 'filters/delayed-footnotes.lua',
-               'filters/figure-alt.lua']
+               'filters/figure-alt.lua', 'filters/units.lua']
     for name in ['sources/bibliograph.bib', references] + filters:
         copy(name)
     packets, answers, tables = [], [], []
@@ -141,6 +143,8 @@ def prepare(repo, stage, lang, focus=None):
                 'include-in-header': {'text': r'\counterwithout{figure}{chapter}\definecolor{worklink}{HTML}{1D5C8A}\makeatletter\renewcommand{\@pnumwidth}{2.8em}\renewcommand{\@tocrmarg}{3.4em}\makeatother\sloppy\interfootnotelinepenalty=10000\def\UrlBreaks{\do\/\do\-\do\_\do\.}'
                     + '\n' + r'\renewcommand{\chaptermark}[1]{\markboth{' + title + '}{' + title
                     + r'}}\renewcommand{\sectionmark}[1]{}'}}}}
+    if ru:
+        config.update(write_style(stage, quarto))
     (stage / '_quarto.yml').write_text(json.dumps(config, ensure_ascii=False, indent=2) + '\n')
     return readings
 
@@ -159,7 +163,7 @@ def main():
         parser.error('Choose a new output directory outside the source repository.')
     output.mkdir(parents=True, exist_ok=False)
     stage = output / 'project'
-    prepare(repo, stage, args.lang, args.module)
+    prepare(repo, stage, args.lang, args.module, args.quarto)
     if args.module:
         inputs = {str(p.relative_to(stage)): hashlib.sha256(p.read_bytes()).hexdigest()
                   for p in sorted(stage.rglob('*')) if p.is_file()}

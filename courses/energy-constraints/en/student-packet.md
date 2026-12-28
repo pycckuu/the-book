@@ -70,7 +70,7 @@ After E01, use the initial rates below in the same order, in $\mathrm{mol\,m^{-3
 | 4e-6 | 1.9e-5 | -1.5e-5 |
 | 1.6e-5 | 1.6e-5 | -3.39e-21 |
 
-Hand in a sign table and explanation. Compare $\Xi_\pm=V_\ell\int r_\pm dt$ with $\xi=\Xi_+-\Xi_-$. Track both inventories in forward and reverse relaxation. At equilibrium, what do the counters, net conversion and capacity to do work tell you? Use the exact solution to change $\lambda$ symbolically at fixed $K_{\mathrm{eq}}$. What could stationary concentrations alone establish?
+Hand in a sign table and explanation. Compare $\Xi_\pm=V_\ell\int r_\pm dt$ with $\xi=\Xi_+-\Xi_-$. Track both inventories in forward and reverse relaxation. At equilibrium, how do both counters and their difference $\xi$ change? Can the system still do work? Use the exact solution to change $\lambda$ symbolically at fixed $K_{\mathrm{eq}}$. What could stationary concentrations alone establish?
 
 In [D.5](https://pycckuu.github.io/the-book/appendices/d-math-without-pain.html#d-decay), find the quantity that halves in a reversible reaction.
 

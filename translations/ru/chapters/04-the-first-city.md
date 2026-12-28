@@ -21,7 +21,7 @@ lang: ru
 
 Что нужно зелёной серной бактерии, чтобы вырасти? Углерод она может взять из углекислого газа. Энергию даст свет. А кто даст электроны?
 
-За ними придётся обратиться вниз. Оттуда поднимается сероводород, H$_2$S, знакомый нам по запаху тухлых яиц. Проследим за серой в первых двух молекулах, которые добрались до зелёной клетки.
+За ними спустимся ниже. Оттуда поднимается сероводород, H$_2$S, знакомый нам по запаху тухлых яиц. Проследим за серой в первых двух молекулах, которые добрались до зелёной клетки.
 
 $$
 \text{CO}_2 + 2\,\text{H}_2\text{S} \xrightarrow{h\nu} \text{CH}_2\text{O} + 2\,\text{S}^0 + \text{H}_2\text{O}
@@ -71,7 +71,7 @@ $$
 
 Выходит, сульфатредукторы могли перехватить водород у метаногенов. И всё же в иле жили обе группы. В главе 9 мы расположим акцепторы электронов по тому, сколько энергии даёт реакция каждого из них с одним и тем же донором. Получится **окислительно-восстановительная лестница**. А чтобы узнать, кому достанется водород, надо ещё знать, как быстро он поступает, сколько клеток его ждут и как быстро каждая группа его поглощает. И что от этого изменится наверху?
 
-## Повторное использование веществ в мате
+## Круговорот веществ в мате
 
 Отступим на шаг и проследим путь вещества через наш мат. В третью банку из главы 3 водород приносила вода. Здесь его выделяют микробы, которые сбраживают остатки. Найдите в тёмном слое H$_2$ и проследите за двумя стрелками от него. Какая из них возвращает сульфид к свету?
 
@@ -89,15 +89,15 @@ $$
 
 ![Схема. Вверху: так может расти строматолит в современном море. Пока песка нет, плёнка микробов оставляет тонкую карбонатную корку. Новый песок засыпает корку, и мат продолжает жить над ней. Внизу, отдельно: воображаемый срез строматолита с признаками, которые нашли в некоторых породах Стрелли-Пул. Масштаб рисунков разный. Источники: [Reid et al. 2000](https://doi.org/10.1038/35023158), [Allwood et al. 2009](https://doi.org/10.1073/pnas.0903323106).](../img/ch4_stromatolite.png){#fig-stromatolite}
 
-На третьем рисунке те же песчинки лежат под коркой, а живая поверхность поднялась выше. Повторите это много раз, и получится полосатый камень. Это не единственный путь. Фотосинтез забирает CO$_2$ и может помогать карбонату осаждаться; свой вклад вносят и другие метаболизмы, и химия самой воды. Одной последовательностью все строматолиты не объяснить.
+На третьем рисунке те же песчинки лежат под коркой, а живая поверхность поднялась выше. Повторите это много раз, и получится полосатый камень. Это не единственный путь. Фотосинтез забирает CO$_2$ и может помогать карбонату осаждаться; свой вклад вносят и другие процессы в клетках, и химия самой воды. Одной последовательностью все строматолиты не объяснить.
 
 Один из старейших хорошо сохранившихся примеров нам уже знаком: это риф Стрелли-Пул в Пилбаре, ему примерно 3.43 миллиарда лет.[^oldest_stromatolites] На работу микробов указывают форма построек, обстановка, в которой копился осадок, и следы органического вещества в слоях. Одни полоски жизнь не доказывают.[^stromatolite_biosignatures]
 
 В Шарк-Бей на западе Австралии строматолиты растут и сегодня. Из-за очень солёной воды и перепадов температуры крупным водорослям там трудно разрастись и закрыть маты.[^sharkbay_modern] В постройке куполов участвуют цианобактерии. От мата к мату состав жителей меняется. Даже если полоски в точности похожи на древние, как узнать, жили ли там те же микробы и сколько серы возвращалось на каждом круге?
 
-Строматолиты хорошо заметны в породах, которые отлагались на мелководье больше двух миллиардов лет докембрия.[^mat_dominance][^stromatolite_record] А какая доля всего живого приходилась на маты? Вспомните, сколько мест выпадет из такого подсчёта, от открытого океана до ила под матами. Зато можно рассмотреть поближе, что остаётся в камне. Вернитесь к нижнему рисунку, к воображаемому срезу. Одна подпись показывает на следы органики, другая на слои минералов. Начнём с углерода.
+В докембрии более двух миллиардов лет на мелководье отлагались породы, в которых хорошо видны строматолиты.[^mat_dominance][^stromatolite_record] А какая доля всего живого приходилась на маты? Вспомните, сколько мест выпадет из такого подсчёта, от открытого океана до ила под матами. Зато можно рассмотреть поближе, что остаётся в камне. Вернитесь к нижнему рисунку, к воображаемому срезу. Одна подпись показывает на следы органики, другая на слои минералов. Начнём с углерода.
 
-## Чтение изотопов: отпечатки древнего метаболизма
+## Изотопы: отпечатки древнего метаболизма
 
 В главе 2 мы спрашивали, мог ли лёгкий углерод в древней породе остаться от живых клеток. А можно ли по этому углероду отличить зелёный слой от розового?
 
@@ -186,7 +186,7 @@ $$
 | 900 | 4.2 | 5.5 |
 | 1000 | 5.0 | 5.9 |
 
-Глубины приближённые. Измерения [Pierson и др. 1990, табл. 1](https://doi.org/10.1128/aem.56.8.2327-2340.1990).[^spectral_niche]
+Глубины приближённые. Измерения [Pierson et al. 1990, табл. 1](https://doi.org/10.1128/aem.56.8.2327-2340.1990).[^spectral_niche]
 
 [Таблица (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch4_mat_light.csv) · [Ответ к главе 4](https://pycckuu.github.io/the-book/ru/workbook.html#answer-04), также [в тетради (PDF)](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-04)
 
@@ -202,13 +202,13 @@ $$
 
 [^sulfate_reduction]: Bo Barker Jørgensen, "Mineralization of Organic Matter in the Sea Bed: The Role of Sulphate Reduction," *Nature* 296 (1982): 643-645. [@Jorgensen1982]
 
-[^archean_sulfate]: Kirsten S. Habicht et al., "Calibration of Sulfate Levels in the Archean Ocean," *Science* 298 (2002): 2372-2374, [DOI:10.1126/science.1078265](https://doi.org/10.1126/science.1078265), вывели <200 µM из фракционирования в культурах и геологических данных. J. W. Jamieson et al., "Neoarchaean seawater sulphate concentrations from sulphur isotopes in massive sulphide ore," *Nature Geoscience* 6 (2013): 61-64, [DOI:10.1038/ngeo1647](https://doi.org/10.1038/ngeo1647), оценили примерно 80 µM для обстановки Кидд-Крик возрастом 2.7 Ga. Sean A. Crowe et al., "Sulfate was a trace constituent of Archean seawater," *Science* 346 (2014): 735-739, [DOI:10.1126/science.1258966](https://doi.org/10.1126/science.1258966), вывели <2.5 µM с помощью модели, опирающейся на озеро Матано. Эти реконструкции различаются методом и охватом. [@Habicht2002; @Jamieson2013; @Crowe2014Sulfate]
+[^archean_sulfate]: Kirsten S. Habicht et al., "Calibration of Sulfate Levels in the Archean Ocean," *Science* 298 (2002): 2372-2374, [DOI:10.1126/science.1078265](https://doi.org/10.1126/science.1078265), вывели <200 µM из фракционирования в культурах и геологических данных. J. W. Jamieson et al., "Neoarchaean seawater sulphate concentrations from sulphur isotopes in massive sulphide ore," *Nature Geoscience* 6 (2013): 61-64, [DOI:10.1038/ngeo1647](https://doi.org/10.1038/ngeo1647), оценили концентрацию сульфата в районе Кидд-Крик 2.7 миллиарда лет назад примерно в 80 µM. Sean A. Crowe et al., "Sulfate was a trace constituent of Archean seawater," *Science* 346 (2014): 735-739, [DOI:10.1126/science.1258966](https://doi.org/10.1126/science.1258966), вывели <2.5 µM с помощью модели, опирающейся на озеро Матано. Эти реконструкции различаются методом и охватом. [@Habicht2002; @Jamieson2013; @Crowe2014Sulfate]
 
 [^thermodynamic_competition]: Derek R. Lovley, Daryl F. Dwyer, and Michael J. Klug, "Kinetic Analysis of Competition Between Sulfate Reducers and Methanogens for Hydrogen in Sediments," *Applied and Environmental Microbiology* 43 (1982): 1373-1379, [DOI:10.1128/aem.43.6.1373-1379.1982](https://doi.org/10.1128/aem.43.6.1373-1379.1982). [@Lovley1982Hydrogen]
 
 [^stromatolite_formation]: R. Pamela Reid et al., "The Role of Microbes in Accretion, Lamination and Early Lithification of Modern Marine Stromatolites," *Nature* 406 (2000): 989-992, [DOI:10.1038/35023158](https://doi.org/10.1038/35023158), описывают чередование осадка и корки, показанное на рисунке. Erica P. Suosaari et al., "New multi-scale perspectives on the stromatolites of Shark Bay, Western Australia," *Scientific Reports* 6 (2016): 20557, [DOI:10.1038/srep20557](https://doi.org/10.1038/srep20557), находят в другом месте повсеместный тонкозернистый карбонат, но не определяют однозначно, как он осаждался. [@Reid2000; @Suosaari2016]
 
-[^stromatolite_biosignatures]: Allwood et al., "Stromatolite Reef from the Early Archaean Era of Australia" (2006), указанные выше, аргументируют микробное образование по ассоциации признаков и фациальному контексту. Abigail C. Allwood et al., "Controls on Development and Diversity of Early Archean Stromatolites," *PNAS* 106 (2009): 9548-9555, [DOI:10.1073/pnas.0903323106](https://doi.org/10.1073/pnas.0903323106), описывают сохранившиеся текстуры и слои органического вещества. Ни одна отдельная форма или слоистость сама по себе не определяет метаболическую гильдию. [@Allwood2006; @Allwood2009]
+[^stromatolite_biosignatures]: Allwood et al., "Stromatolite Reef from the Early Archaean Era of Australia" (2006), указанные выше, судят об участии микробов по комплексу строматолитов и обстановке осадконакопления. Abigail C. Allwood et al., "Controls on Development and Diversity of Early Archean Stromatolites," *PNAS* 106 (2009): 9548-9555, [DOI:10.1073/pnas.0903323106](https://doi.org/10.1073/pnas.0903323106), описывают сохранившиеся текстуры и слои органического вещества. Ни форма, ни слоистость сами по себе не говорят, чем жили эти микробы. [@Allwood2006; @Allwood2009]
 
 [^sharkbay_modern]: Suosaari et al. (2016), о современных строматолитах Хамелин-Пул. [@Suosaari2016]
 
@@ -220,16 +220,16 @@ $$
 
 [^rubisco]: RuBisCO (рибулозо-1,5-бисфосфаткарбоксилаза/оксигеназа) катализирует фиксацию CO$_2$ в цикле Кальвина. Gerald Karp, *Cell and Molecular Biology: Concepts and Experiments*, 7th ed. (Wiley, 2013). [@Karp2008]
 
-[^carbon_fractionation]: R. Sirevåg, B. B. Buchanan, J. A. Berry, and J. H. Troughton, "Mechanisms of CO2 fixation in bacterial photosynthesis studied by the carbon isotope fractionation technique," *Archives of Microbiology* 112 (1977): 35-38, [DOI:10.1007/BF00446651](https://doi.org/10.1007/BF00446651), сравнили включение изотопов в культивируемых фототрофах. Renée Z. Wang et al., "Carbon Isotope Fractionation by an Ancestral Rubisco Suggests That Biological Proxies for CO2 through Geologic Time Should Be Reevaluated," *PNAS* 120 (2023): e2300466120, [DOI:10.1073/pnas.2300466120](https://doi.org/10.1073/pnas.2300466120), тоже различают эффекты фермента и целой клетки. Измерения на ферментах необходимо отличать от сигнатур целых клеток. [@Sirevag1977; @Wang2023Rubisco]
+[^carbon_fractionation]: R. Sirevåg, B. B. Buchanan, J. A. Berry, and J. H. Troughton, "Mechanisms of CO2 fixation in bacterial photosynthesis studied by the carbon isotope fractionation technique," *Archives of Microbiology* 112 (1977): 35-38, [DOI:10.1007/BF00446651](https://doi.org/10.1007/BF00446651), сравнили включение изотопов в культивируемых фототрофах. Renée Z. Wang et al., "Carbon Isotope Fractionation by an Ancestral Rubisco Suggests That Biological Proxies for CO2 through Geologic Time Should Be Reevaluated," *PNAS* 120 (2023): e2300466120, [DOI:10.1073/pnas.2300466120](https://doi.org/10.1073/pnas.2300466120), тоже различают эффекты фермента и целой клетки. Измерения на ферменте и на целых клетках нельзя смешивать. [@Sirevag1977; @Wang2023Rubisco]
 
-[^isua_carbon]: Исуа и Акилия являются отдельными проявлениями, а лёгкий углерод не есть уникальная биологическая подпись. Manfred Schidlowski, "A 3,800-Million-Year Isotopic Record of Life from Carbon in Sedimentary Rocks" (1988), является историческим обзором. Aivo Lepland et al., "Questioning the Evidence for Earth's Earliest Life: Akilia Revisited," *Geology* 33 (2005): 77-79, DOI:10.1130/G20890.1; Mark A. van Zuilen et al., "Reassessing the Evidence for the Earliest Traces of Life," *Nature* 418 (2002): 627-630, DOI:10.1038/nature00934, рассматривают пределы интерпретации для конкретных участков. Они не опровергают каждую предложенную гренландскую биосигнатуру. [@Schidlowski:1988de; @Lepland2005; @vanZuilen2002]
+[^isua_carbon]: Находки из Исуа и Акилии надо различать. Лёгкий углерод сам по себе не доказывает, что там была жизнь. Manfred Schidlowski, "A 3,800-Million-Year Isotopic Record of Life from Carbon in Sedimentary Rocks" (1988), даёт исторический обзор. Aivo Lepland et al., "Questioning the Evidence for Earth's Earliest Life: Akilia Revisited," *Geology* 33 (2005): 77-79, DOI:10.1130/G20890.1; Mark A. van Zuilen et al., "Reassessing the Evidence for the Earliest Traces of Life," *Nature* 418 (2002): 627-630, DOI:10.1038/nature00934, обсуждают, что можно заключить по каждой находке. Их доводы не опровергают всех сообщений о следах жизни в Гренландии. [@Schidlowski:1988de; @Lepland2005; @vanZuilen2002]
 
 [^konhauser2007_biomineral]: Kurt Konhauser, *Introduction to Geomicrobiology* (Blackwell, 2007). [@Konhauser2007]
 
-[^orotic_time]: Anna Radzicka and Richard Wolfenden, "A Proficient Enzyme," *Science* 267 (1995): 90-93, [DOI:10.1126/science.7809611](https://doi.org/10.1126/science.7809611). [@Radzicka1995] Такие сроки пересчитывают с горячих растворов, и оценки меняются. В 2009 году у Льюиса и Вулфендена при 25 °C вышло около 6.5 миллиона лет для 1-метилоротата и 1.7 миллиарда лет для самого оротата, [DOI:10.1021/bi901085m](https://doi.org/10.1021/bi901085m), табл. 2. [@Lewis2009]
+[^orotic_time]: Anna Radzicka and Richard Wolfenden, "A Proficient Enzyme," *Science* 267 (1995): 90-93, [DOI:10.1126/science.7809611](https://doi.org/10.1126/science.7809611). [@Radzicka1995] Такие сроки выводят из опытов с горячими растворами, и оценки меняются. В 2009 году у Льюиса и Вулфендена при 25 °C вышло около 6.5 миллиона лет для 1-метилоротата и 1.7 миллиарда лет для самого оротата, [DOI:10.1021/bi901085m](https://doi.org/10.1021/bi901085m), табл. 2. [@Lewis2009]
 
-[^enzyme_acceleration]: Anna Radzicka and Richard Wolfenden, "A Proficient Enzyme," *Science* 267 (1995): 90-93, [DOI:10.1126/science.7809611](https://doi.org/10.1126/science.7809611). Вещество в клетке называется оротидин-5'-фосфат, фермент оротидин-5'-фосфатдекарбоксилаза. [@Radzicka1995]
+[^enzyme_acceleration]: Anna Radzicka and Richard Wolfenden, "A Proficient Enzyme," *Science* 267 (1995): 90-93, [DOI:10.1126/science.7809611](https://doi.org/10.1126/science.7809611). В клетке это вещество называется оротидин-5'-фосфатом, а фермент оротидин-5'-фосфатдекарбоксилазой. [@Radzicka1995]
 
-[^michaelis_menten]: Leonor Michaelis and Maud L. Menten, "Die Kinetik der Invertinwirkung," *Biochemische Zeitschrift* 49 (1913): 333-369. Историческая интерпретация быстрого равновесия отличается от более поздней редукции квазистационарного состояния. Kenneth A. Johnson and Roger S. Goody, “The Original Michaelis Constant: Translation of the 1913 Michaelis-Menten Paper,” *Biochemistry* 50 (2011): 8264-8269, [doi:10.1021/bi201284u](https://doi.org/10.1021/bi201284u). [@Michaelis1913; @JohnsonGoody2011]
+[^michaelis_menten]: Leonor Michaelis and Maud L. Menten, "Die Kinetik der Invertinwirkung," *Biochemische Zeitschrift* 49 (1913): 333-369. Авторы исходили из быстрого равновесия; квазистационарное приближение появилось позже. Kenneth A. Johnson and Roger S. Goody, "The Original Michaelis Constant: Translation of the 1913 Michaelis-Menten Paper," *Biochemistry* 50 (2011): 8264-8269, [doi:10.1021/bi201284u](https://doi.org/10.1021/bi201284u). [@Michaelis1913; @JohnsonGoody2011]
 
-[^saturation_meaning]: Kashvi Srivastava et al., “Accuracy Versus Predominance: Reassessing the Validity of the Quasi-Steady-State Approximation,” *Bulletin of Mathematical Biology* 87 (2025): 73, [doi:10.1007/s11538-025-01451-z](https://doi.org/10.1007/s11538-025-01451-z); Justus Wilhelm Fink et al., “Microbial population dynamics decouple growth response from environmental nutrient concentration,” *PNAS* 120 (2023): e2207295120, [doi:10.1073/pnas.2207295120](https://doi.org/10.1073/pnas.2207295120). [@Srivastava2025QSSA; @Fink2023Growth]
+[^saturation_meaning]: Kashvi Srivastava et al., "Accuracy Versus Predominance: Reassessing the Validity of the Quasi-Steady-State Approximation," *Bulletin of Mathematical Biology* 87 (2025): 73, [doi:10.1007/s11538-025-01451-z](https://doi.org/10.1007/s11538-025-01451-z); Justus Wilhelm Fink et al., "Microbial population dynamics decouple growth response from environmental nutrient concentration," *PNAS* 120 (2023): e2207295120, [doi:10.1073/pnas.2207295120](https://doi.org/10.1073/pnas.2207295120). [@Srivastava2025QSSA; @Fink2023Growth]

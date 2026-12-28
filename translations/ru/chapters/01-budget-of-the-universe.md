@@ -34,7 +34,7 @@ lang: ru
 Посмотрим на знак. Возможны три случая.
 
 1. **$\Delta G < 0$.** Спуск. Реакция даёт свободную энергию. Часть её клетка может пустить в дело.
-2. **$\Delta G > 0$.** Подъём. Чтобы реакция пошла в эту сторону, придётся затратить энергию. Можно связать её с другой реакцией, которая даст больше, чем уйдёт на первую.
+2. **$\Delta G > 0$.** Подъём. Чтобы реакция пошла в эту сторону, придётся затратить энергию. Можно связать эту реакцию с другой, которая даст больше, чем уйдёт на первую.
 3. **$\Delta G = 0$.** Равновесие. За счёт этой реакции работы уже не совершить. Другие реакции в той же воде ещё могут давать энергию.
 
 Осталось узнать одно число для нашей реакции. Оно зависит от того, где взяли воду.
@@ -109,7 +109,7 @@ $$
 
 1. Даже когда клетка не растёт, ей нужна энергия.
 2. Если $\Delta G < 0$, реакция может дать работу. Чем больше в поре продуктов, тем меньше остаётся на работу при прочих равных.
-3. Фермент снижает барьер. К нему ещё должны успеть поступить исходные вещества.
+3. Фермент снижает барьер. Исходные вещества ещё должны успеть поступить к ферменту.
 4. Соседи меняют состав воды друг для друга. Чтобы проверить, как они выбирают пищу, надо увидеть, когда они её сменят.
 
 ## Задача {#book-problem-01 .unnumbered}
@@ -125,7 +125,7 @@ $$
 | Гётит | 61 | 5 |
 | Сульфат | 66 | 21 |
 
-Расчёт [Bethke и др. 2011, табл. 2](https://doi.org/10.2475/03.2011.01).[^budget-acetate]
+Расчёт [Bethke et al. 2011, табл. 2](https://doi.org/10.2475/03.2011.01).[^budget-acetate]
 
 [Таблица (XLSX)](https://pycckuu.github.io/the-book/courses/tables/problems.xlsx) · [CSV](https://pycckuu.github.io/the-book/sources/figures/data/ch9_acetate.csv) · [Ответ к главе 1](https://pycckuu.github.io/the-book/ru/workbook.html#answer-01), также [в тетради (PDF)](https://pycckuu.github.io/the-book/modeling-ru.pdf#nameddest=book-answer-01)
 
@@ -165,13 +165,13 @@ $$\begin{aligned}4\text{H}_2 + \text{SO}_4^{2-} + 2\text{H}^+ &\longrightarrow \
 Чтобы найти, при какой активности водорода клетке едва хватает энергии на одно превращение, нужно задать этот минимум. Для одного участка морского дна оценки $\Delta G$ на такой границе составили около $-19$ kJ/mol сульфата и $-11$ kJ/mol метана.[^hoehler2001] Нужны ещё температура, давление, остальные активности и стандартные данные для тех же веществ в тех же фазах.
 :::
 
-[^budget-acetate]: C. M. Bethke и др. (2011), табл. 2, с. 188. Модель подземной воды при pH 7 и 25 °C. [@Bethke2011]
+[^budget-acetate]: C. M. Bethke et al. (2011), табл. 2, с. 188. Модель подземной воды при pH 7 и 25 °C. [@Bethke2011]
 
-[^lin2006_deep]: Li-Hung Lin et al., [Long-Term Sustainability of a High-Energy, Low-Diversity Crustal Biome](https://doi.org/10.1126/science.1127376), *Science* 314 (2006), 479-482, таблицы 1 и 2 и с. 482. Выход биомассы взят из опытов с *Desulfovibrio vulgaris*, [Badziong и Thauer, 1978](https://doi.org/10.1007/BF00402310). [@Lin2006; @BadziongThauer1978]
+[^lin2006_deep]: Li-Hung Lin et al., [Long-Term Sustainability of a High-Energy, Low-Diversity Crustal Biome](https://doi.org/10.1126/science.1127376), *Science* 314 (2006), 479-482, таблицы 1 и 2 и с. 482. Выход биомассы взят из опытов с *Desulfovibrio vulgaris*, [Badziong and Thauer, 1978](https://doi.org/10.1007/BF00402310). [@Lin2006; @BadziongThauer1978]
 
 [^ch01_genome]: Dylan Chivian et al., [Environmental Genomics Reveals a Single-Species Ecosystem Deep Within Earth](https://doi.org/10.1126/science.1155495), *Science* 322 (2008), 275-278. По ДНК в пробе воды восстановили геном бактерии. [@Chivian2008]
 
-[^ch01_upkeep]: Tori M. Hoehler и Bo Barker Jørgensen, [Microbial life under extreme energy limitation](https://doi.org/10.1038/nrmicro2939), *Nature Reviews Microbiology* 11 (2013), 83-94. О затратах на поддержание жизни см. врезку 1, об утечке ионов с. 91. [@HoehlerJorgensen2013]
+[^ch01_upkeep]: Tori M. Hoehler and Bo Barker Jørgensen, [Microbial life under extreme energy limitation](https://doi.org/10.1038/nrmicro2939), *Nature Reviews Microbiology* 11 (2013), 83-94. О затратах на поддержание жизни см. врезку 1, об утечке ионов с. 91. [@HoehlerJorgensen2013]
 
 [^gibbs1873]: Willard Gibbs, "A Method of Geometrical Representation of the Thermodynamic Properties of Substances by Means of Surfaces" (1873). [@Gibbs1873]
 
