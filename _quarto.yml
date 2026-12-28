@@ -94,6 +94,7 @@ filters:
   - filters/delayed-footnotes.lua
   - filters/language-switch.lua
   - filters/figure-alt.lua
+  - filters/units.lua
 
 bibliography: sources/bibliograph.bib
 

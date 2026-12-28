@@ -18,7 +18,7 @@ Writing the reaction twice gives $Q^2,K_{\mathrm{eq}}^2,2\Delta_rG,r/2$. One mol
 
 ## ENERGY-E02 (20 points) {#energy-answer-e02}
 
-Both gross rates are positive in all three starts. Both cumulative counts increase. In the first case $\xi>0$, so $n_A=n_{A0}-\xi$ falls and $n_B=n_{B0}+\xi$ rises. In the second the inequalities reverse. At equilibrium both rates are $1.6\times10^{-5}$ mol/(m³ s) within rounding. The counters grow together and yield no net work. The exponential changes with $\lambda$ while the equilibrium ratio depends only on $K_{\mathrm{eq}}$. A stationary ratio alone gives neither the speed of relaxation nor the gross rates.
+Both gross rates are positive in all three starts. Both cumulative counts increase. In the first case $\xi>0$, so $n_A=n_{A0}-\xi$ falls and $n_B=n_{B0}+\xi$ rises. In the second the inequalities reverse. At equilibrium both rates are $1.6\times10^{-5}$ mol/(m³ s) within rounding. The counters grow together, their difference $\xi$ no longer changes, and they yield no net work. The exponential changes with $\lambda$ while the equilibrium ratio depends only on $K_{\mathrm{eq}}$. A stationary ratio alone gives neither the speed of relaxation nor the gross rates.
 
 ## ENERGY-E03 (20 points) {#energy-answer-e03}
 

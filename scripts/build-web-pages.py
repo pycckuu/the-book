@@ -12,6 +12,8 @@ import shutil
 import subprocess
 import tempfile
 
+from russian_citations import write_style
+
 NOTE = 'notes/molecular-energy-levels.md'
 # A link to an answer opens it.
 OPEN = '''<script>
@@ -108,7 +110,7 @@ def main():
     for name in ['index.html', chapter + '.html', 'sources/site.css']:
         if not (args.output / name).is_file():
             parser.error(f'Build the book site first. Missing {args.output / name}')
-    filters = ['filters/notes.lua', 'filters/language-switch.lua']
+    filters = ['filters/notes.lua', 'filters/language-switch.lua', 'filters/units.lua']
     with tempfile.TemporaryDirectory(prefix='web-pages-') as tmp:
         stage = Path(tmp)
         for name in [*filters, 'sources/bibliograph.bib', 'sources/site.css']:
@@ -128,6 +130,7 @@ def main():
         }
         if args.lang == 'ru':
             config['language'] = {'skip-to-content': 'Перейти к основному тексту'}
+            config.update(write_style(stage, args.quarto))
         (stage / '_quarto.yml').write_text(json.dumps(config), encoding='utf-8')
         subprocess.run([args.quarto, 'render', '--to', 'html'], check=True, cwd=stage)
         built = stage / '_site'

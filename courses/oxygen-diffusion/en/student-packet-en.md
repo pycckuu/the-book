@@ -105,7 +105,7 @@ Hand in a critique. Which assumption is at risk? Could you multiply all estimate
 
 Assess this claim. “Our code matches the analytical solution and fits the synthetic profile, so aerobic respiration explains the oxygen loss here.” Separate checking the code, fitting, testing a field prediction and identifying the sink. Name a field measurement to reserve from fitting and the prediction you would compare with it.
 
-[^surface]: J. K. Gundersen and B. B. Jørgensen, [*Nature* 345 (1990), 604 to 607, abstract](https://doi.org/10.1038/345604a0). [@GundersenJorgensen1990]
+[^surface]: J. K. Gundersen and B. B. Jørgensen, [*Nature* 345 (1990), 604-607, abstract](https://doi.org/10.1038/345604a0). [@GundersenJorgensen1990]
 
 ## O2-E07. The supply falls (5 points) {#o2-e07}
 

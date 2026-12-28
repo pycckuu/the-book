@@ -112,7 +112,7 @@ What happens if the game is repeated? Francesca Fiegna and Gregory Velicer let t
 
 Then came a stranger result. The descendant of a cheat, which could not make spores without help, learned to do so again. A single mutation was enough. It beat both the honest strain and its own cheating ancestor, which could no longer exploit it.[^fiegna_myxo]
 
-So why have cheats not taken over the world? Kinship is one answer. If your neighbors are your close relatives, helping them helps copies of your own genes.[^hamilton_kin][^west_kin] But it has a reverse side. The same relatives crowd at the same table, and the more they have to compete with one another, the less the help is worth.[^griffin_cooperation] So kinship is no guarantee: strains of *Myxococcus* taken from a few centimeters of soil can be bitter enemies.[^velicer_myxo]
+So why have cheats not taken over the world? Kinship is one answer. If your neighbors are your close relatives, helping them helps copies of your own genes.[^hamilton_kin][^west_kin] But it has a reverse side. The same relatives crowd at the same table, and the more they have to compete with one another, the less the help is worth.[^griffin_cooperation] So kinship is no guarantee: strains of *Myxococcus* taken from a patch of soil 16 centimeters across can be bitter enemies.[^velicer_myxo]
 
 ## The social contract
 
@@ -208,6 +208,6 @@ Give the cells as much room as possible. Enclose the mound in a cylinder 100 µm
 
 [^griffin_cooperation]: Griffin et al. (2004) showed experimentally in *Pseudomonas aeruginosa* that higher relatedness favors cooperative siderophore production, while more local competition among relatives selects against it. [@Griffin2004]
 
-[^velicer_myxo]: Vos and Velicer (2009) found strong developmental antagonisms even among genetically similar *M. xanthus* isolates from a single centimeter-scale soil population. [@VelicerVos2009]
+[^velicer_myxo]: Vos and Velicer (2009) found strong developmental antagonisms even among genetically similar *M. xanthus* isolates from a single population. It came from a patch of soil 16 by 16 cm ([Vos and Velicer 2006](https://doi.org/10.1128/AEM.72.5.3615-3625.2006)). [@VelicerVos2009]
 
 [^nadell_biofilm]: Miller and Bassler (2001) review quorum sensing across bacteria; Nadell et al. (2016) review life in biofilms. [@MillerBassler2001; @Nadell2016]

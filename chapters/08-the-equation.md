@@ -121,7 +121,7 @@ Think of a microbe that breathes oxygen as it feeds. Three questions set its pac
 
 **1. How much can the cells do at best?** Multiply the biomass in a given volume, $[B]$, by the most that a unit of biomass can process per second. That is their capacity, $k_{\max}[B]$.
 
-**2. Do they get both ingredients?** Food supplies electrons, oxygen accepts them. Remember the enzyme of Chapter 4: at a substrate concentration of $K_m$ it runs at half its top speed.[^michaelis1913_eq] Give food and oxygen each such a half-way mark. If both sit exactly at their marks, half times half leaves a quarter of the capacity. That is the dual-Monod model. It assumes that the two shortages can be estimated separately and then multiplied, and its $K_m$ values describe a whole population, not a single enzyme.[^thullner2007]
+**2. Do they get both ingredients?** Food supplies electrons, oxygen accepts them. Remember the enzyme of Chapter 4: at a substrate concentration of $K_m$ it runs at half its top speed.[^michaelis1913_eq] Give food and oxygen each such a half-way mark. If both sit exactly at their marks, half times half leaves a quarter of the capacity. That is the dual-Monod model. It finds the fraction of top speed for food and for oxygen separately and multiplies the two, and its $K_m$ values describe a whole population, not a single enzyme.[^thullner2007]
 
 **3. Is there energy to spare?** Of the energy that respiration releases, a cell stores part in ATP. If storing takes all of it, the net rate falls to zero, even in the midst of plenty.[^jin2003_eq] The factor $F_T$ takes care of that.
 

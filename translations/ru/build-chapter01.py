@@ -5,6 +5,10 @@ import json
 from pathlib import Path
 import shutil
 import subprocess
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'scripts'))
+from russian_citations import write_style
 
 
 def main():
@@ -48,6 +52,7 @@ def main():
             'html': {'toc': True}, 'epub': {'toc': True},
             'pdf': {'documentclass': 'scrbook', 'pdf-engine': 'xelatex',
                     'mainfont': 'PT Serif', 'sansfont': 'PT Sans', 'toc': True}}}
+    config.update(write_style(stage, args.quarto))
     (stage / '_quarto.yml').write_text(json.dumps(config, ensure_ascii=False, indent=2) + '\n')
     (output / 'inputs.json').write_text(json.dumps({
         str(p.relative_to(stage)): hashlib.sha256(p.read_bytes()).hexdigest()

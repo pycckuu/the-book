@@ -7,6 +7,10 @@ import string
 from pathlib import Path
 import shutil
 import subprocess
+import sys
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'scripts'))
+from russian_citations import write_style
 
 
 # Print "Часть I: ..." once, without KOMA-Script's own part number in front of it,
@@ -68,7 +72,7 @@ def main():
     references = ['translations/ru/references.md']
     files = chapters + epilogue + appendices + references + resources + images + ['sources/bibliograph.bib',
              'translations/ru/chapter-callouts.lua', 'filters/companion-links.lua', 'filters/notes.lua',
-             'filters/delayed-footnotes.lua', 'filters/figure-alt.lua', 'courses/README.md']
+             'filters/delayed-footnotes.lua', 'filters/figure-alt.lua', 'filters/units.lua', 'courses/README.md']
     for name in files:
         target = stage / name
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -126,7 +130,7 @@ def main():
                  'author': 'Igor Markelov', 'output-file': 'the-invisible-architects-ru',
                  'chapters': ['index.md'] + chapters + epilogue + appendices + references},
         'filters': ['translations/ru/chapter-callouts.lua', 'filters/companion-links.lua', 'filters/notes.lua',
-                    'filters/delayed-footnotes.lua', 'filters/figure-alt.lua'],
+                    'filters/delayed-footnotes.lua', 'filters/figure-alt.lua', 'filters/units.lua'],
         'execute': {'enabled': False},
         'bibliography': 'sources/bibliograph.bib',
         'lang': 'ru', 'format': {
@@ -144,6 +148,7 @@ def main():
                                   + [name for name in listed if name not in ['index.md'] + story])
     # The part titles carry their own numbers.
     config['format']['pdf']['include-in-header']['text'] += FLOATS + PART_TITLES
+    config.update(write_style(stage, args.quarto))
     (stage / '_quarto.yml').write_text(json.dumps(config, ensure_ascii=False, indent=2) + '\n')
     (output / 'inputs.json').write_text(json.dumps({
         str(p.relative_to(stage)): hashlib.sha256(p.read_bytes()).hexdigest()

@@ -70,4 +70,4 @@ $$
 
 [^setup]: Dominik Eckert, [диссертация](https://publikationen.uni-tuebingen.de/xmlui/handle/10900/59851) (2015), с. 105-106, 110, 112, 115, 117 и 119-120. Коэффициент расхода кислорода подобран по данным опыта, см. табл. 7.3. [@Eckert2015]
 
-[^water]: Adrian Mellage и др., [статья](https://doi.org/10.1021/es5058538) (2015), [дополнительные материалы](https://pstorage-acs-6854636.s3.amazonaws.com/3792025/es5058538_si_001.pdf), с. 4-7 файла PDF, рис. SI 1, и Eckert (2015), с. 106 и 119-120. [@Mellage2015; @Mellage2015SI; @Eckert2015]
+[^water]: Adrian Mellage et al., [статья](https://doi.org/10.1021/es5058538) (2015), [дополнительные материалы](https://pstorage-acs-6854636.s3.amazonaws.com/3792025/es5058538_si_001.pdf), с. 4-7 файла PDF, рис. SI 1, и Eckert (2015), с. 106 и 119-120. [@Mellage2015; @Mellage2015SI; @Eckert2015]

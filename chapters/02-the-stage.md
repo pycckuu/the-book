@@ -268,8 +268,8 @@ Measurements compiled by [Ge 2026](https://doi.org/10.5281/zenodo.25382213). Man
 
 [^ch02_venus_facts]: David R. Williams, *Venus Fact Sheet* (NASA GSFC/NSSDCA, updated January 11, 2024), and *Notes on the Fact Sheets* (updated May 6, 2024), accessed October 18, 2026. These reference-compilation values are approximate, not uniform conditions everywhere. [@Williams2024VenusFactSheet; @Williams2024FactSheetNotes]
 
-[^ch02_accretion_routes]: Anders Johansen et al., "Rapid Planetesimal Formation in Turbulent Circumstellar Disks," Nature 448 (2007): 1022-1025, doi:10.1038/nature06086; Sarah T. Stewart and Zoe M. Leinhardt, "Collisions between Gravity-Dominated Bodies: 2. The Diversity of Impact Outcomes during the End Stage of Planet Formation," The Astrophysical Journal 751 (2012): 32, doi:10.1088/0004-637X/751/1/32. [@Johansen2007Planetesimals; @StewartLeinhardt2012Outcomes]
+[^ch02_accretion_routes]: Anders Johansen et al., "Rapid Planetesimal Formation in Turbulent Circumstellar Disks," *Nature* 448 (2007): 1022-1025, doi:10.1038/nature06086; Sarah T. Stewart and Zoe M. Leinhardt, "Collisions between Gravity-Dominated Bodies: 2. The Diversity of Impact Outcomes during the End Stage of Planet Formation," *The Astrophysical Journal* 751 (2012): 32, doi:10.1088/0004-637X/751/1/32. [@Johansen2007Planetesimals; @StewartLeinhardt2012Outcomes]
 
-[^ch02_magma_ocean]: Thomas Lebrun et al., "Thermal Evolution of an Early Magma Ocean in Interaction with the Atmosphere," Journal of Geophysical Research: Planets 118 (2013): 1155-1176, doi:10.1002/jgre.20068. [@Lebrun2013MagmaOcean]
+[^ch02_magma_ocean]: Thomas Lebrun et al., "Thermal Evolution of an Early Magma Ocean in Interaction with the Atmosphere," *Journal of Geophysical Research: Planets* 118 (2013): 1155-1176, doi:10.1002/jgre.20068. [@Lebrun2013MagmaOcean]
 
-[^ch02_venus_water_activity]: John E. Hallsworth et al., "Water Activity in Venus's Uninhabitable Clouds and Other Planetary Atmospheres," Nature Astronomy 5 (2021): 665-675, doi:10.1038/s41550-021-01391-3. [@Hallsworth2021WaterActivity]
+[^ch02_venus_water_activity]: John E. Hallsworth et al., "Water Activity in Venus's Uninhabitable Clouds and Other Planetary Atmospheres," *Nature Astronomy* 5 (2021): 665-675, doi:10.1038/s41550-021-01391-3. [@Hallsworth2021WaterActivity]
