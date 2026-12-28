@@ -2,87 +2,75 @@
 title: "The Budget of the Universe"
 ---
 
-How long does it take to fill a liter bottle in a gold mine?
+How long does it take to fill a liter bottle in a gold mine? At Mponeng in South Africa, a second and a half. A drill there struck a water-filled fracture 2.8 km below the surface, and four days later the hole was still delivering 40 liters a minute.[^lin2006_deep]
 
-At Mponeng in South Africa, a drill struck a water-filled fracture 2.8 km below the surface. Four days later the hole was still delivering 40 liters a minute.[^lin2006_deep]
+The bacteria in that bottle live by a very different clock. Li-Hung Lin and his colleagues estimated that it would take them 45 to 300 years to grow their own weight in new cells. They worked out how much food the population used in an average year, and assumed it grew as efficiently on that food as another bacterium in the laboratory.[^lin2006_deep]
 
-A second and a half to fill the bottle. Now look at the bacteria in it. How long would it take them to grow their own weight in new cells?
-
-Li-Hung Lin and his colleagues estimated 45 to 300 years. They worked out how much food the population used in an average year and assumed it grew as efficiently on that food as another bacterium in the laboratory.[^lin2006_deep]
-
-Were the bacteria short of food?
+Why so slowly? The simplest guess is that there is nothing to eat. To check, let us see what these bacteria eat and what they spend energy on.
 
 ## What a cell needs energy for
 
-One kind of bacterium dominated the sample, *Candidatus* Desulforudis audaxviator. Its genes say it can use hydrogen. The water was rich in it.
+One kind of bacterium dominated the sample, *Candidatus* Desulforudis audaxviator. Judging by its genes, it can use hydrogen, and the water was rich in it. But hydrogen alone is not enough: to gain energy, the cell has to pass hydrogen's electrons on to something else.
 
-But hydrogen has electrons to give away. Who will take them?
+That something can be sulfate, which was in the same water. As sulfate takes up electrons it turns into hydrogen sulfide, and one sulfate ion needs the electrons of four hydrogen molecules. Hydrogen gives electrons up, so it is the **electron donor**, and sulfate, which takes them in, is the **electron acceptor**. Chemists call taking up electrons reduction, and the genes of our bacterium suggest that it can reduce sulfate.[^ch01_genome]
 
-In the same water there was sulfate. To turn one sulfate ion into hydrogen sulfide takes four hydrogen molecules. Hydrogen gives up electrons, so it is the **electron donor**. Sulfate takes them in, so it is the **electron acceptor**. Chemists call taking up electrons reduction. Our bacterium can reduce sulfate.[^ch01_genome]
+No sunlight gets that far down, but the rock and water can supply both ingredients. Radiation from the rock can split water and release hydrogen, and minerals can supply sulfate. Better still, of the reactions Lin and his colleagues compared in this water, ours offered the most energy.[^lin2006_deep] So where does the energy go, if a cell is hardly growing?
 
-Even in the dark the rock and water could supply both ingredients. Radiation from the rock can split water and release hydrogen. Minerals can supply sulfate. Of the reactions Lin and his colleagues compared in this water, ours offered the most energy.[^lin2006_deep]
+Some of it goes on simply staying alive. The cell keeps more of some ions, electrically charged particles, inside the thin membrane around it, and more of others outside. But the membrane leaks. So even on a day when it puts on no weight at all, the cell has to keep pumping ions back.[^ch01_upkeep]
 
-What does a cell spend energy on if it is hardly growing?
-
-For one thing, on putting things back where they belong. There are ions, electrically charged particles, on both sides of the thin membrane around the cell. The cell keeps more of some kinds on one side than on the other. The membrane leaks. Even on a day when the cell puts on no weight at all, it has to pump ions back.[^ch01_upkeep]
-
-Four hydrogen molecules per sulfate. That proportion has no clock in it. To tell whether the cell can afford to run its pumps we need two more numbers: how much work it can get from one sulfate ion, and how many it can reduce in a second.
+Can it afford to run those pumps? So far we know only that one sulfate ion takes four hydrogen molecules. That proportion has no clock in it, and it says nothing about energy either. We need two more numbers: how much work the cell can get from one sulfate ion, and how many it can reduce in a second.
 
 ## How much work can a reaction supply?
 
-In the 1870s Josiah Willard Gibbs gave us a way to reckon the cost.[^gibbs1873] At constant temperature and pressure the drop in **Gibbs free energy**, $G$, sets an upper limit on the work we could get for pumping. Subtract the Gibbs energy of the starting materials from that of the products. Call the difference $\Delta G$.[^thermod1994]
+Josiah Willard Gibbs gave us a way to reckon the first of them in the 1870s.[^gibbs1873] It uses a quantity now called **Gibbs free energy**, $G$. At constant temperature and pressure, the drop in this energy is the most work a reaction can do for our pumps.
 
-The sign gives us three possibilities.
+To find the change, subtract the Gibbs energy of the starting materials from that of the products. The difference is called $\Delta G$,[^thermod1994] and its sign tells us whether a cell can earn anything. There are three possibilities.
 
-1. **$\Delta G < 0$.** Downhill. The reaction releases free energy. A cell can put some of it to work.
-2. **$\Delta G > 0$.** Uphill. The cell must pay to go that way. It can couple the reaction to another that releases more than the first costs.
-3. **$\Delta G = 0$.** Equilibrium. This reaction can supply no net work. Others in the same water may still run downhill.
+1. **$\Delta G < 0$.** The reaction runs downhill and releases free energy, and a cell can put some of it to work.
+2. **$\Delta G > 0$.** The way is uphill, and the cell must pay. It can couple the reaction to another that releases more than the first one costs.
+3. **$\Delta G = 0$.** This is equilibrium. The reaction can supply no net work, though others in the same water may still run downhill.
 
-So what is the number for sulfate reduction? That depends on where you took the water from.
+So what is $\Delta G$ for sulfate reduction? There is no single number, because it depends on where you took the water from.
 
 ## Why the same reaction can give different returns
 
-Picture two pores in a rock. Both hold the same concentrations of hydrogen and sulfate. In each a bacterium reduces sulfate. For now the reaction runs downhill in both. Where would you rather live?
+Picture two pores in a rock. Both hold the same concentrations of hydrogen and sulfate. In each a bacterium is reducing that sulfate, and for now the reaction runs downhill. The only difference is that on the left flowing water washes the sulfide away, while on the right it piles up around the cell. Where would you rather live?
 
 ![Schematic. One reaction in two pores. Dots stand for its products. Temperature, pressure and reactants are the same in both. On the right, products have accumulated, and the same reaction gives less energy. The number of dots and the lengths of the arrows are illustrative.](../sources/img/ch1_two_pores.png){#fig-two-pores}
 
-On the left, flowing water washes sulfide away. On the right, sulfide piles up around the cell. The chemical equation is the same. Why is the arrow on the right shorter?
-
-Because the water is different. To allow for that, we add a correction to a value we can look up in a table.
+On the left, by the look of the drawing. The $\Delta G$ arrow on the right is shorter because there the same reaction gives less energy. The equation has not changed, but the water has. Tables give the energy of a reaction for substances in standard states, so we have to add a correction for our own water.
 
 $$
 \Delta G = \Delta G^\circ + RT\ln Q
 $$
 
-The little circle marks the standard Gibbs energy of reaction, with each substance in its standard state. The second term adjusts it to our water. Here $R$ is the gas constant, $T$ the temperature in kelvins, and $\ln$ means the natural logarithm.
+The first term is the value from the table, the standard Gibbs energy of reaction, with a little circle to mark the standard states. The second term is the correction. Here $R$ is the gas constant, $T$ the temperature in kelvins and $\ln$ the natural logarithm, and what is in the water comes in through $Q$.
 
-The reaction quotient $Q$ is a fraction with products on top and starting materials underneath. For each substance we use its **activity**, a measure of how much is present that allows for interactions in solution. Activities are relative to standard states, so $Q$ has no units. In dilute water, doubling a concentration often roughly doubles the activity.
+This $Q$ is a fraction, the reaction quotient, with products on top and starting materials underneath. For each substance we use its **activity**, a measure of how much is present that allows for interactions in solution. Activities are relative to standard states, so $Q$ has no units. In dilute water, doubling a concentration often roughly doubles the activity.
 
-With everything else equal, more sulfide on the right means a larger numerator. Up goes $\Delta G$. If it reaches zero, there goes the last of our income.
-
-So the cell on the left gets more per sulfate. Does it get more per second?
+In the right-hand pore there is more sulfide, so with everything else equal the top of the fraction is larger and $\Delta G$ goes up. It started below zero, and the closer it comes to zero, the less the cell gets. At zero there is nothing left to spend. So the cell on the left gets more per sulfate. But does it get more per second?
 
 ## Why a favorable energy balance is not enough
 
-Look at the start of the two trails. You can see your destination far below you. Which way do you have to walk first?
+The two arrows cannot tell us, because they compare only the beginning of the reaction with its end. Its speed depends on what lies between. In the next drawing two trails lead to one destination far below, and yet both set off uphill.
 
 ![Schematic. Two trails for one reaction. Height stands for Gibbs energy. Both trails start at the reactants and end at the products. The enzyme opens the lower pass. The change in Gibbs energy, $\Delta G$, is the same. Heights are illustrative.](../sources/img/ch1_activation_barrier.png){#fig-activation-barrier}
 
-Uphill. On their way to becoming products the molecules have to cross an **activation barrier**. With a high pass you may wait a long time for a crossing. A cell can speed things up. It makes a catalyst, an **enzyme**, that opens a trail over a lower pass. The destination stays where it was. The reaction still pays the same.[^atkins2010]
+This climb is the **activation barrier**. Molecules have to cross it on their way to becoming products, and with a high pass you may wait a long time for a crossing. A cell can speed things up with a catalyst of its own making, an **enzyme**, which opens another trail over a lower pass. The start and the destination stay where they were, so the reaction pays the same as before.[^atkins2010] Only the wait is shorter.
 
-Now let the cell on the left use up its stock of hydrogen. If fresh hydrogen only trickles in, even the best enzyme will have to wait.
+Yet even the best enzyme is helpless with nothing to work on. If the cell on the left has used up its stock of hydrogen and more only trickles in, the reaction goes no faster than hydrogen arrives.
 
-Multiply the moles of sulfate reduced per second by the joules released per mole. The answer comes out in joules per second, or watts. That is the **power** the reaction supplies. Even in a fracture rich in hydrogen, power can be tiny if the cells use it slowly. How many cells can live on it? In Chapter 9 we will come back for our liter.
+Now we can put the two numbers together. Chemists count ions in batches, by the mole, and give the energy per mole as well. Multiply the moles of sulfate reduced per second by the joules released per mole, and the answer comes out in joules per second, or watts. That is the **power** the reaction supplies. If the cells use sulfate slowly, power can be tiny even in a fracture rich in hydrogen, so plenty of food and growth that takes decades or centuries do not contradict each other. How many cells can live on that power? In Chapter 9 we will come back for our liter and count.
 
 ## What changes when cells share an environment?
 
-In the mud at the bottom of a lake a sulfate reducer may have company. A methane maker, a **methanogen**, can use hydrogen to turn carbon dioxide into methane. How many hydrogen molecules does it take to make one methane molecule? Four again.
+Until now each cell has had its own supply of hydrogen. In the mud at the bottom of a lake it may have to share with a methane maker, or **methanogen**, which uses hydrogen to turn carbon dioxide into methane. For one molecule of methane it needs as much hydrogen as its neighbor does for one sulfate ion: four molecules again.
 
-Lovley and Goodwin compared the hydrogen left in different sediments. Where sulfate reduction predominated they found steady concentrations of about 1 to 1.5 nM. Where methane production predominated they found 7 to 10 nM. One nM is a billionth of a mole per liter.[^lovley1988]
+Lovley and Goodwin compared the hydrogen left in different sediments. Where sulfate reduction predominated they found steady concentrations of about 1 to 1.5 nM, and where methane production predominated, 7 to 10 nM. One nM is a billionth of a mole per liter.[^lovley1988]
 
-Take the two extremes, 10 and 1. Try that change in a single imaginary pore. Cut the hydrogen concentration tenfold. Let its activity fall by the same factor and hold everything else fixed, including the temperature of 25 °C. What does it cost each neighbor?
+What does such a difference cost each neighbor? Try it in a single imaginary pore with the two extremes, 10 and 1. Cut the hydrogen concentration tenfold, let its activity fall by the same factor, and hold everything else fixed, including the temperature of 25 °C.
 
-Both reactions use four molecules of hydrogen, so its activity enters the denominator of $Q$ to the fourth power. So the denominator shrinks by a factor of $10^4$, and $Q$ grows by that much. With $T = 298.15$ K and $R = 8.314$ J mol$^{-1}$ K$^{-1}$, the increase in $\Delta G$ for either reaction is
+Both reactions use four molecules of hydrogen, so its activity enters the denominator of $Q$ to the fourth power. When it falls tenfold, the denominator shrinks by a factor of $10^4$, and $Q$ grows by that much. With $T = 298.15$ K and $R = 8.314$ J mol$^{-1}$ K$^{-1}$, the increase in $\Delta G$ for either reaction is
 
 $$
 \begin{aligned}
@@ -92,27 +80,25 @@ RT\ln(10^4) &= 4RT\ln 10 \\
 \end{aligned}
 $$
 
-The sulfate reducer loses about 23 kJ per mole of sulfate. The methanogen loses as much per mole of methane. Equal losses, but what is left to each depends on what it had to start with. The field ranges suggest which reaction predominates. Neither gives a universal stopping concentration.
+The sulfate reducer loses about 23 kJ per mole of sulfate, and the methanogen as much per mole of methane. The losses are equal, but what is left to each depends on what it had to start with, and that depends on the rest of the water. So there is no universal concentration at which either reaction stops. The ranges Lovley and Goodwin measured are a clue to which one predominates in sediments like theirs.
 
-Some methanogens have a second food, methanol. Added to mud from an estuary, it did not speed up the sulfate reducers.[^oremland1982] Let ours be one of these, taking one food at a time. Will it switch as soon as it could grow faster on methanol? Or will it stick with hydrogen as long as it gets by?
+Hydrogen is not the only possible food, though. Some methanogens can also use methanol, and when it was added to mud from an estuary, it did not speed up the sulfate reducers, so it seems they hardly competed for it.[^oremland1982] Suppose our methanogen can live on hydrogen or on methanol, one at a time. When will it switch to methanol? Perhaps as soon as it could grow faster on it. Or perhaps it will stick with hydrogen as long as it gets by.
 
-I'll borrow Herbert Simon's word for settling on a good enough solution. Here *satisficing* means staying with the old food as long as it pays for upkeep and enough growth to replace lost cells.[^simon1956]
+For the second rule I'll borrow Herbert Simon's word for settling on a good enough solution, *satisficing*. Here it means that a population stays with its old food as long as that pays for upkeep and for enough growth to replace lost cells.[^simon1956]
 
-Could we tell by finding both groups alive? Both groups can survive even in models that maximize growth. But suppose one rule says the methanogen should already have switched and the other says it should still be taking hydrogen. Now it is worth looking in the pore.
+Could we tell whether microbes follow it by finding both groups alive? No, because different species can survive side by side even in some models that maximize growth. We need a case where the two rules disagree. If one says the methanogen should already have switched and the other says it should still be taking hydrogen, it is worth looking in the pore.
 
 ## From deep water to the early Earth
 
-We gave both pores something without a second thought. Water. In it the ingredients could meet, and with it the waste could leave.
-
-How does a whole planet hold on to it at the surface?
+We gave both our cells one thing without a second thought: water. In it the ingredients could meet, and with it the waste could leave. Deep underground, a crack in the rock is enough to hold it. How does a whole planet hold on to water at the surface?
 
 ## Takeaway
 
-Four things to remember about the two pores.
+Four things to remember.
 
 1. Even a cell that puts on no weight needs energy.
-2. A reaction with $\Delta G < 0$ can supply work. As products collect, other things equal, it pays less.
-3. An enzyme lowers the barrier. It can still be kept waiting for supplies.
+2. A reaction with $\Delta G < 0$ can supply work. The more of its products collect in the water, the less it pays, other things equal.
+3. An enzyme lowers the barrier and speeds the reaction up, but only while supplies keep reaching it.
 4. Neighbors change the water for one another. To test how they choose a food, watch when they change it.
 
 ## Check the numbers {#book-problem-01 .unnumbered}
@@ -139,33 +125,31 @@ You can go straight to Chapter 2 or stay for two sidebars.
 ::: {.callout-note}
 ## Sidebar: what enters the energy balance
 
-Where does temperature enter the budget? In $G = H - TS$ it multiplies the entropy $S$. The enthalpy $H = U + PV$ combines internal energy $U$ with pressure $P$ times volume $V$.[^atkins2010]
+Where does temperature enter the budget? The Gibbs energy is defined as $G = H - TS$, where temperature multiplies the entropy $S$. The enthalpy $H = U + PV$ combines internal energy $U$ with pressure $P$ times volume $V$.[^atkins2010]
 
-At constant temperature and pressure, $\Delta G = \Delta H - T\Delta S$. For a closed system $-\Delta G$ bounds the work available apart from expansion work. A reversible process reaches the bound. A living cell exchanges matter and energy with its surroundings. How can it keep order inside and still obey the second law of thermodynamics? To answer Erwin Schrödinger's question we must count the changes in entropy outside the cell as well.[^schrodinger1944]
+At constant temperature and pressure, $\Delta G = \Delta H - T\Delta S$. For a closed system $-\Delta G$ is the upper limit on the work available apart from expansion work, and only a reversible process reaches it. But a living cell is not closed: it exchanges matter and energy with its surroundings. How, then, can it keep order inside and still obey the second law of thermodynamics? To answer Erwin Schrödinger's question we must count the changes in entropy outside the cell as well.[^schrodinger1944]
 
-How much energy can the cell store in molecules of ATP for later use? It depends on how it couples the reactions and under what conditions. We will see an example in Chapter 5.
+How much of the energy a cell can store in molecules of ATP for later use depends on how it couples the two reactions, and under what conditions. We will see an example in Chapter 5.
 
-At equilibrium $Q = K_{\mathrm{eq}}$ and $\Delta G = 0$, so $\Delta G^\circ = -RT\ln K_{\mathrm{eq}}$.
+The standard Gibbs energy of reaction, $\Delta G^\circ$, is tied to equilibrium. There $Q = K_{\mathrm{eq}}$ and $\Delta G = 0$, so $\Delta G^\circ = -RT\ln K_{\mathrm{eq}}$.
 
-What if we hold pH fixed? The transformed convention gives $\Delta G' = \Delta G^{\circ\prime} + RT\ln Q'$. Match both primed quantities to the same temperature, pH and solution conditions. The exchange of protons with the reservoir is already included. Putting their activity into $Q'$ again would count them twice.[^thermod1994]
+If we hold pH fixed, it is convenient to use a transformed formula, $\Delta G' = \Delta G^{\circ\prime} + RT\ln Q'$. Both primed quantities must be matched to the same temperature, pH and solution conditions. The exchange of protons with the reservoir is already included in them, so putting their activity into $Q'$ again would count them twice.[^thermod1994]
 
-What if the donor is an organic molecule? The nominal oxidation state of its carbon can give us a first estimate of the energy of the oxidation half of the reaction.[^ch01_larowe2011] [Section A.6](../appendices/a-energy-toolkit.md) shows how. For the whole reaction we need the acceptor too.
-
-How do the energy levels of a molecule enter thermodynamics? Follow the steps in the online note [Molecular Energy Levels](https://pycckuu.github.io/the-book/notes/molecular-energy-levels.html).
+Two questions are left for further reading. If the donor is an organic molecule, the nominal oxidation state of its carbon can give a first estimate of the energy of the oxidation half of the reaction.[^ch01_larowe2011] [Section A.6](../appendices/a-energy-toolkit.md) shows how, though for the whole reaction we need the acceptor too. And the online note [Molecular Energy Levels](https://pycckuu.github.io/the-book/notes/molecular-energy-levels.html) shows how those levels enter thermodynamics.
 :::
 
-Now two reactions in mud that draw on the same hydrogen.
+The second sidebar returns to the two reactions in the mud that share the same hydrogen.
 
 ::: {.callout-note}
 ## Sidebar: what hydrogen can tell us about marine sediments
 
-Both are written without primes, sulfate reduction first.
+We write both without primes, first sulfate reduction and then methane production.
 
 $$\begin{aligned}4\text{H}_2 + \text{SO}_4^{2-} + 2\text{H}^+ &\longrightarrow \text{H}_2\text{S} + 4\text{H}_2\text{O}\\ 4\text{H}_2 + \text{CO}_2 &\longrightarrow \text{CH}_4 + 2\text{H}_2\text{O}\end{aligned}$$
 
-Multiply the activities of the products together on top of $Q$ and those of the reactants underneath. Raise each activity to the power of its coefficient in the equation. For sulfate reduction the denominator therefore also includes the square of the proton activity.
+To build $Q$, multiply the activities of the products together on top and those of the reactants underneath. Each activity is raised to the power of its coefficient in the equation, so for sulfate reduction the denominator also includes the square of the proton activity.
 
-To find the hydrogen activity at which a cell just earns enough per reaction, we have to say how much is enough. In one marine sediment the estimated values of $\Delta G$ at that limit were about $-19$ kJ per mole of sulfate and $-11$ kJ per mole of methane.[^hoehler2001] We also need temperature, pressure, the other activities and standard data.
+To find the hydrogen activity at which a cell just earns enough per reaction, we first have to say how much is enough. In one marine sediment the estimated values of $\Delta G$ at that limit were about $-19$ kJ per mole of sulfate and $-11$ kJ per mole of methane.[^hoehler2001] We also need temperature, pressure, the other activities and standard data for the same substances in the same phases.
 :::
 
 [^budget-acetate]: C. M. Bethke et al. (2011), Table 2, p. 188. Model groundwater at pH 7 and 25 °C. [@Bethke2011]

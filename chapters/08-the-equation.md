@@ -4,9 +4,9 @@ title: "Modeling the Invisible"
 
 How far down into the mud can you still find oxygen? From March 1988 to May 1989 Hanne Rasmussen and Bo Barker Jørgensen kept returning to one spot in Denmark's Aarhus Bay. Back in the laboratory they lowered a tiny oxygen probe into the mud they had brought up. In winter they could follow oxygen 5.1 mm down. In spring, and again in early fall, the layer with oxygen shrank to as little as 1.2 mm.[^rasmussen1992_eq]
 
-Was less oxygen coming in? Was the mud using it up faster? Or both?
+Why did it shrink? Perhaps less oxygen was coming in, perhaps the mud was using it up faster, or perhaps it was both.
 
-A probe brings back a curve: concentration against depth. Before we answer, let us find out how much a curve can tell us at all. Here are three of them, for oxygen, sulfate and methane in an imagined mud. The deeper a point lies on the page, the deeper it lies in the mud. Each substance has its own horizontal scale.
+A probe brings back a curve: concentration against depth. The answer has to be read from it, so let us first find out how much a curve can tell us at all. Here are three of them, for oxygen, sulfate and methane in an imagined mud. The deeper a point lies on the page, the deeper it lies in the mud. Each substance has its own horizontal scale.
 
 ![Schematic. Three curves for oxygen, sulfate and methane in a mud, each drawn from its own function on its own scale. They show no measurements or model results.](../sources/img/ch8_porewater_profile.png){#fig-porewater-profile}
 
@@ -16,11 +16,11 @@ $$
 \text{CH}_4 + \text{SO}_4^{2-} \longrightarrow \text{HCO}_3^- + \text{HS}^- + \text{H}_2\text{O}
 $$
 
-We even know who does it: archaea and sulfate-reducing bacteria, living in tight clumps.[^knittel2009] And still we cannot say how deep the zone lies. Ten centimeters? Two meters? What would move it up or down? Names do not answer that. We have to follow the material: how much comes in, how much goes out, and what happens to it on the way. One equation is enough to begin.
+We even know who does it: archaea and sulfate-reducing bacteria, living in tight clumps.[^knittel2009] And still we cannot say how deep the zone lies, ten centimeters or two meters, or what would move it up or down. Names do not answer that. We have to follow the material: how much comes in, how much goes out, and what happens to it on the way. One equation is enough to begin.
 
 ## Conservation: the framework for the model
 
-Take a cubic meter of wet mud. Suppose the pores take up four fifths of it, and water fills them all. If each cubic meter of that water holds 0.2 mol of oxygen, how much is in our mud? Four fifths of 0.2, or 0.16 mol. The share of pores is called the porosity, $\phi$. We write $C$ for the concentration in the water and $\hat C=\phi C$ for the amount in the whole sediment, grains included. The little hat reminds us which volume we counted.
+To follow what comes in and what goes out, we have to be able to count what is there. Take a cubic meter of wet mud. Suppose the pores take up four fifths of it, and water fills them all. If each cubic meter of that water holds 0.2 mol of oxygen, how much is in our mud? Four fifths of 0.2, or 0.16 mol. The share of pores is called the porosity, $\phi$. We write $C$ for the concentration in the water and $\hat C=\phi C$ for the amount per cubic meter of the whole sediment, grains included. The little hat reminds us which volume we counted.
 
 Now take a thin slice of that mud. Its top is at depth $x$, and its thickness is $\Delta x$. Whatever enters the slice must leave it, react inside it or stay there. There are no other options: **mass is conserved**.[^berner1980] Is the stock of oxygen in the slice growing? The answer has three parts, and the equation puts them on one line.
 
@@ -98,7 +98,7 @@ Take a layer 3 cm thick, four fifths of it water, and hold the surface at 0.2 mo
 
 ![Calculated. Oxygen spreads into the mud. After 11.6 days the curve lies on the dashed steady solution. Both are shown at the centers of the numerical cells. The horizontal axis gives concentration in porewater.](../courses/modeling-guide/figures/en/oxygen-depth-profiles.png){#fig-oxygen-worked-profile}
 
-About a tenth is left there, 19.87 µM. By then the layer takes in 1.376 mmol of oxygen per square meter each day. Where does it all go? Not through the bottom, that is sealed. Once the stock has stopped growing, the mud must use up every bit that comes in.
+About a tenth is left there, 19.87 µM. Once the curve has settled, the layer takes in 1.376 mmol of oxygen per square meter each day. Where does it all go? Not through the bottom, that is sealed. Once the stock has stopped growing, the mud must use up every bit that comes in.
 
 Now here is a puzzle. Two layers of mud have exactly the same steady oxygen curve. Yet one of them uses twice as much oxygen as the other. How can that be, and what would you measure to tell them apart?
 
@@ -123,7 +123,7 @@ Think of a microbe that breathes oxygen as it feeds. Three questions set its pac
 
 **2. Do they get both ingredients?** Food supplies electrons, oxygen accepts them. Remember the enzyme of Chapter 4: at a substrate concentration of $K_m$ it runs at half its top speed.[^michaelis1913_eq] Give food and oxygen each such a half-way mark. If both sit exactly at their marks, half times half leaves a quarter of the capacity. That is the dual-Monod model. It finds the fraction of top speed for food and for oxygen separately and multiplies the two, and its $K_m$ values describe a whole population, not a single enzyme.[^thullner2007]
 
-**3. Is there energy to spare?** Of the energy that respiration releases, a cell stores part in ATP. If storing takes all of it, the net rate falls to zero, even in the midst of plenty.[^jin2003_eq] The factor $F_T$ takes care of that.
+**3. Is there energy to spare?** Of the energy that respiration releases, a cell stores part in ATP. If storing takes all of it, nothing is left to drive the reaction forward, and the net rate falls to zero even in the midst of plenty.[^jin2003_eq] The factor $F_T$ takes care of that.
 
 Read the whole formula from left to right. Capacity comes first. Then a fraction for food, the electron donor (TED), and one for oxygen, the acceptor (TEA). Last, $F_T$, for the energy to spare.
 
@@ -132,7 +132,7 @@ r=k_{\max}[B]\,\frac{[\mathrm{TED}]}{[\mathrm{TED}]+K_{m,\mathrm{TED}}}\,
 \frac{[\mathrm{TEA}]}{[\mathrm{TEA}]+K_{m,\mathrm{TEA}}}\,F_T
 $$
 
-This one rate $r$ then enters the balance of every substance the reaction touches: with a minus for what it uses, with a plus for what it makes.[^sign8]
+This one rate $r$ then enters the balance of every substance the reaction touches, with a minus for what it uses and a plus for what it makes. If each round of the reaction takes two molecules of something, the rate counts twice there.[^sign8]
 
 ## Coupling: one organism's waste is another's substrate
 
@@ -140,39 +140,39 @@ So far oxygen had the mud to itself. But look what happens when a microbe uses o
 
 Follow the sulfide. It wanders through the pores until it meets dissolved iron, and the two of them form iron sulfide, the mineral that turns mud black. Is there enough iron to catch it all? That depends on other microbes, which free iron from grains of rust. And they compete with the sulfate reducers for the same food. So the sulfide depends on the iron, the iron on the food, and the food on the sulfate reducers we started with.
 
-You cannot solve one of these balances first and the next one later. You write one for each substance and solve them all together, for every depth, step by step in time. That is what reaction-transport models do.[^steefel2005] By the 1990s such models already followed carbon, oxygen, nitrogen, sulfur, iron and manganese through one column of mud.[^vancappellen1996_eq] And what comes out? Curves: concentration against depth. The same kind of thing a probe brings back from the bay.
+Solve one of these balances, go on to the next and never look back, and you miss this loop. So you write one for each substance and bring them all into agreement, at every depth and at every step in time. That is what reaction-transport models do.[^steefel2005] By the 1990s such models already followed carbon, oxygen, nitrogen, sulfur, iron and manganese through one column of mud.[^vancappellen1996_eq] And what comes out? Curves: concentration against depth. The same kind of thing a probe brings back from the bay.
 
 ## The porewater profile, explained
 
 Now we can go back to the three curves, one at a time.
 
-**Oxygen.** Return to the Aarhus cores, and this time watch the reading just before the probe enters the mud. In the thin film of still water there, oxygen can move only by diffusion. From the slope the researchers could work out how much went in. When the spring bloom of 1988 sank to the bottom, the flux rose from 345 to 504 µmol per square meter per hour. Over the year as a whole it changed surprisingly little. In summer the mud could use oxygen faster, but the water had less to offer: in September it held as little as 23% of what it could take up from the air.[^rasmussen1992_eq]
+**Oxygen.** Return to the Aarhus cores, and this time watch the reading just before the probe enters the mud. In the thin film of still water there, oxygen can move only by diffusion. From the slope the researchers could work out how much went in. When the spring bloom of 1988 sank to the bottom, the flux rose from 345 to 504 µmol per square meter per hour. Yet over the year as a whole it changed surprisingly little, because two causes pulled it in opposite directions. In summer the mud could use oxygen faster, but the water had less to offer: in September it held as little as 23% of what it could take up from the air.[^rasmussen1992_eq]
 
-And how busy was the thin layer itself? The authors compared two periods.
+So much for the slope in the water. How busy was the thin layer itself? Here the authors fitted a model to the curves inside the mud, for two periods: late summer, when the layer was 1.3 mm thick, close to its minimum of 1.2, and the following March, when it reached 5.1 mm.
 
 ![Data. Mud from Aarhus Bay at two times of the year. The blue bands show on one scale how deep the probe still found oxygen. The authors worked out the use per hour from the oxygen curves. Source: [Rasmussen and Jørgensen 1992, Table 3](https://www.int-res.com/articles/meps/81/m081p289.pdf#page=13).](../sources/img/ch8_aarhus.png){#fig-aarhus}
 
-Start on the left. In late summer the mud under one square meter held just 45 µmol of oxygen. The model fitted to the profiles gives an hourly use of 460 µmol. In March it was 260. So in summer the whole stock was turned over in a tenth of an hour, six minutes. In March that took more than two hours. The thin layer was the busier one, and it lived on the oxygen arriving at that very moment.
+Start on the left. In late summer the mud under one square meter held just 45 µmol of oxygen. The model gives an hourly use of 460 µmol. So the whole stock was turned over in a tenth of an hour, six minutes. In March the use was only 260 and the stock was far larger, so the same thing took more than two hours. The thin layer was the busier one, and it lived on the oxygen arriving at that very moment.
 
 So did less oxygen enter the mud in late summer? In the steady model more did, though the water held less. The inflow from above matches the rate of use, and the mud was using oxygen faster. The thickness of the layer alone would never have told us.
 
-Even the slope does not tell everything. When the researchers sealed the cores and watched the oxygen in the water disappear, more was gone than diffusion could account for, 45% more on average.[^rasmussen1992_eq] Animals breathe, and they pump water through their burrows. Bacteria are not the only ones at work in the mud, and not all of the oxygen goes into eating.[^oxygen_sinks_eq]
+Even the slope does not tell everything. When the researchers sealed the cores and watched the oxygen in the water disappear, more was gone than diffusion could account for, 45% more on average.[^rasmussen1992_eq] Bacteria are not the only ones at work in the mud: animals breathe too, and they pump water through their burrows. And what the bacteria take does not all go into breaking down organic matter; some of them use it to oxidize sulfide.[^oxygen_sinks_eq]
 
-**Sulfate.** Find the yellow curve in the first sketch of the chapter. It reaches much deeper than the blue one. Seawater holds far more sulfate than oxygen, about 28 mmol/L.[^millero2013] But a large stock does not prove slow use.
+**Sulfate.** Find the yellow curve in the first sketch of the chapter. It reaches much deeper than the blue one. Seawater holds far more sulfate than oxygen, about 28 mmol/L.[^millero2013] That alone does not tell us how fast it is used. To see how sulfate is used, look at the way the curve bends.
 
-Suppose the mud is even, its water stands still and the curve no longer changes. Put a finger on the yellow curve and take two steps of equal depth down the page. On the first step the curve runs farther to the left than on the second. So more sulfate arrives from above than leaves below, and the difference was used up on the way. Had it run equally far on both, as much would leave as arrives. Near its lower end the curve is almost vertical, and there is almost no net flow.[^curvature8]
+Suppose the mud is even, its water stands still and the curve no longer changes. Then the faster the concentration falls with depth, the larger the flux. Run a finger down the yellow curve. Near the top every small step down carries it far to the left; lower down the same step hardly moves it sideways. So more sulfate arrives from above than leaves below, and the difference is used up on the way. Along a straight stretch the slope would be the same at both ends, and as much would leave as arrives. Near its lower end the curve is almost vertical, and there is almost no net flow.[^curvature8]
 
-**Methane.** In our sketch it comes from below, where the sulfate has run out and other microbes make methane. It spreads upward, and on the way it meets the sulfate. How deep? Here our sketch has nothing more to say. It is time to stop drawing and start calculating.
+**Methane.** In our sketch it comes from below, where the sulfate has run out and other microbes make methane. It spreads upward, and on the way it meets the sulfate. How deep? That our sketch cannot say, so it is time to stop drawing and start calculating.
 
 Take the upper four meters of an imagined sea floor. Each year, every square meter receives 1 mol of slowly decaying organic carbon. At the surface, sulfate stays at 28 mmol/L and methane at zero. At four meters diffusion stops, but burial still carries grains and water deeper. Three reactions share the balance. While there is plenty of sulfate, sulfate reducers take most of the carbon. As it runs short, more and more goes to the methane makers. And where methane meets sulfate, the two are used up together.[^coupled_ch8]
 
 ![Calculated. Sulfate and methane for three supplies of organic carbon: 0.5, 1 and 2 mol per square meter per year. The dashed line marks the depth where the two concentrations are equal. A few centimeters around it methane oxidation is fastest. The parameters are illustrative, and oxygen is not part of the calculation.](../sources/img/ch8_coupled_profiles.png){#fig-coupled-profiles}
 
-In the middle panel the curves cross at about 90 centimeters. This time nobody drew the crossing. The balances put it there.
+In the middle panel the curves cross at about 90 centimeters. At the start of the chapter we could move the crossing by stretching a scale. This one marks the depth at which the two concentrations really are equal, and the balances put it there. Methane is oxidized fastest close by, within a few centimeters.
 
-Now we can ask what moves it. Double the supply of organic matter, and the zone climbs to about 35 centimeters. The mud uses almost twice as much sulfate, and all of it has to come from above, nearly all by diffusion. Over the first centimeter sulfate now drops by 0.94 mmol/L instead of 0.47, and it runs out nearer the surface. Halve the supply instead, and sulfate stays above methane through all four meters.
+Now we can ask what moves this zone. Double the supply of organic matter, and it climbs to about 35 centimeters. The mud uses almost twice as much sulfate, and all of it has to come from above, nearly all by diffusion. Over the first centimeter sulfate now drops by 0.94 mmol/L instead of 0.47, and it runs out nearer the surface. Halve the supply instead, and sulfate stays above methane through all four meters.
 
-And how much of the methane gets out? When the supply doubles, almost all the extra carbon goes to the methane makers, and they produce three times as much. Yet less than one percent reaches the water above. The share even falls, from about 0.09 to 0.06 percent. Does that make the sea floor a smaller source? No. A smaller share of a much larger amount: each square meter now releases about 0.46 mmol of methane a year, twice the 0.23 of the middle case.
+And how much of the methane gets out? When the supply doubles, almost all the extra carbon goes to the methane makers, and they produce three times as much. On its way up nearly all of this methane is oxidized, and that is what uses the extra sulfate. Less than one percent reaches the water above. The share even falls, from about 0.09 to 0.06 percent. Does that make the sea floor a smaller source? No. A smaller share of a much larger amount: each square meter now releases about 0.46 mmol of methane a year, twice the 0.23 of the middle case.
 
 Almost all of this escaping methane is made in the top few centimeters, where the sulfate slows the methane makers but does not quite stop them. Methane from the depths hardly gets past the sulfate. How much depends on that guard? Switch off methane oxidation in the middle case. More than nine tenths of the methane made then gets out, 95 mmol per square meter a year instead of 0.23. Calculations of this kind have been used to estimate how much methane leaves real continental margins.[^dale2008_eq]
 
@@ -203,17 +203,19 @@ Take two samples at the outlet, one while the concentration is rising, one while
 
 The early sample drops to about 8%, the late one to 4%. Whatever arrives late has been on the road longer, and the reaction has had more time to work on it. So it cuts more from the tail of the pulse than from its front. Even the peak comes earlier now, after about 79,000 seconds instead of 87,000. Did the water speed up? No. The pump runs as before.
 
-The peak is lower, too. Is that proof of a reaction? Be careful. Spreading alone can lower a peak. To know how much was really used up, collect all the water that comes out, and check what is left in the sand. We fed in 60 mmol for each square meter of the tube's cross-section. In the first run practically all of it came out in the end. In the second only about 24 mmol did, next to nothing was left inside, and so 36 mmol had turned into something else. Into what? The balance does not say. We would have to go and look for the product.
+The peak is lower, too, but that alone does not prove a reaction, because spreading can also lower a peak. What spreading cannot do is make any of the substance disappear. So to know how much was really used up, collect all the water that comes out, and check what is left in the sand. We fed in 60 mmol for each square meter of the tube's cross-section. In the first run practically all of it came out in the end. In the second only about 24 mmol did, next to nothing was left inside, and so 36 mmol had turned into something else. Into what? The balance does not say. We would have to go and look for the product.
 
 ## One equation, all scales
+
+Our balance has served for mud and for a tube of sand. Let us try it in two more places, under the ground and at sea.
 
 Suppose we took our column, buried it in an aquifer and pulled away the tube. What would we miss first?
 
 The walls. As long as we had them, we knew where to wait for whatever the water carried. In an aquifer part of it can slip past the well on either side. Before we blame a reaction for what is missing, we have to find out where the water went.
 
-Now draw a boundary around a patch of ocean. A current carries carbon out of it, and we book that as a loss. Then draw the boundary around the whole ocean. The same current now only shifts carbon from one part of our account to another. But the carbon that crosses the sea surface still counts.
+The ocean never had any walls, so there we have to draw the boundary ourselves. Draw it around a patch of water. A current carries carbon out of it, and we book that as a loss. Then draw the boundary around the whole ocean. The same current now only shifts carbon from one part of our account to another. But the carbon that crosses the sea surface still counts.
 
-The questions are always the same. How much came in, how much went out, what did the reactions do, and how much stayed? What changes with the scale is how you get the numbers: from a slope in still water, from the speed of groundwater, from a current at sea. Even in the fjord next door you would have to check the flow and the rates again, and test the forecast on measurements you had not used to make it.[^boudreau1997]
+The questions are always the same. How much came in, how much went out, what did the reactions do, and how much stayed? What changes with the scale is how you get the numbers: from a slope in still water, from the speed of groundwater, from a current at sea. Even in the next bay along the coast you would have to check the flow and the rates again, and test the forecast on measurements you had not used to make it.[^boudreau1997]
 
 ## What we sacrificed
 
@@ -225,7 +227,7 @@ Come back to the mud once more. Two of our assumptions can be tested without lea
 
 ![Schematic. Microbes feeding on the particle draw down the oxygen around it. Water flowing through the burrow brings oxygen in from the side. Follow the dashed line from the two tips to the curve: our model has room for only one value at this depth. The curve is illustrative. The two effects were studied separately. Source: [Mügler et al. 2012](https://doi.org/10.1016/j.gexplo.2011.07.008).](../sources/img/ch8_neighbours.png){#fig-neighbours}
 
-Our calculation gave each depth one concentration. To follow oxygen through the wall of a burrow we could keep the same balance and add a direction, sideways. But then we would have to know where the burrow goes and how the water moves in it.[^neighbours8]
+The probes disagree, but our calculation gave each depth only one concentration. To follow oxygen through the wall of a burrow we could keep the same balance and add a direction, sideways. But then we would have to know where the burrow goes and how the water moves in it.[^neighbours8]
 
 Rasmussen and Jørgensen knew that one curve is not the mud. Each time they came back from the bay they measured six cores, and in every core four curves at different spots.[^rasmussen1992_eq] When they reached the bottom of one, they drew the probe out, moved it a little to the side, and began again.
 
@@ -239,7 +241,7 @@ What can a curve tell us? Three answers, and each needs something measured besid
 
 The balance itself is the same everywhere, from a pore to an ocean: what comes in, minus what goes out, plus what the reactions make, minus what they use, is what the stock gains.
 
-Where would you draw the 5% oxygen level? In [Modeling](https://pycckuu.github.io/the-book/modeling-en.pdf), try it for a layer with a closed bottom. Then let the water move and follow a pulse to the outlet. You can use a spreadsheet for both. The worked answers are at the back.
+Now try it yourself. At what depth does oxygen fall to 5% of its concentration at the surface? In [Modeling](https://pycckuu.github.io/the-book/modeling-en.pdf), work it out for a layer with a closed bottom. Then let the water move and follow a pulse to the outlet. You can use a spreadsheet for both. The worked answers are at the back.
 
 [^rasmussen1992_eq]: Hanne Rasmussen and Bo Barker Jørgensen, "Microelectrode Studies of Seasonal Oxygen Uptake in a Coastal Sediment: Role of Molecular Diffusion," *Marine Ecology Progress Series* 81 (1992): 289-303, [doi:10.3354/meps081289](https://doi.org/10.3354/meps081289): methods pp. 290-291, depths and bottom water pp. 295-296, total and diffusive uptake pp. 296-297 and 300, spring flux and Table 3 p. 301. In the abstract the 1.2 mm stands under "summer"; the results place it in spring and early fall. [@RasmussenJorgensen1992]
 

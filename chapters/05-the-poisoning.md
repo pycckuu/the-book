@@ -44,7 +44,7 @@ The table counts electrons. It does not say how hard it is to take them. For tha
 
 Hydrogen, sulfide, and in most waters dissolved iron lie low, within everyone's reach.[^donor_potentials] They share a weakness, though: a cell has to *find* them, where volcanoes, rocks, or neighbors supply them. A phototroph living on sulfide is a tenant, and a tenant is always vulnerable to eviction.
 
-Water is everywhere. But it sits at the top, a third of a volt beyond the best that purple bacteria can do. How could evolution have crossed such a gap? Look at the donor between the old fuels and water. Nitrite lies just under the limit of the purple bacteria. Does any living cell really reach that high?
+Water is everywhere. But it sits at the top, a third of a volt above the tip of the purple arrow. How could evolution have crossed such a gap? Look at the donor between the old fuels and water. Nitrite lies just below that tip. Does any living cell really reach that high?
 
 ### The highest rung: nitrite
 
@@ -74,9 +74,9 @@ Where do the electrons go from there? Follow the middle row first.
 
 PSII hands the electrons to small carriers, and they travel along the membrane to a second photosystem, Photosystem I or PSI. (The numbers run backwards: PSII comes first.) There light gives them another push, and at the end of the chain NADP$^+$ takes two of them and a proton. That makes NADPH, which delivers electrons to the workshop where carbon dioxide becomes organic matter.
 
-The drawing leaves out one current. Protons pile up on one side of the membrane and flow back through an enzyme that uses the current to make adenosine triphosphate, ATP, which carries energy wherever the cell needs it. If the cell needs only ATP, it can send electrons from PSI around the middle of the chain again.
+Electrons alone build nothing, though; the work also takes energy, and that comes from a current the drawing leaves out. Protons pile up on one side of the membrane and flow back through an enzyme that uses the current to make adenosine triphosphate, ATP, which carries energy wherever the cell needs it. If the cell needs only ATP, it can send electrons from PSI around the middle of the chain again.
 
-Now the top row. Some cyanobacteria still have an enzyme that takes electrons from sulfide and feeds them into the same chain, so that no water is split and no oxygen is made. In mats from cold sulfur springs, researchers caught one cyanobacterium doing both at once.[^sulfide_route] Two entrances, one corridor.
+Now the top row. Some cyanobacteria still have an enzyme that takes electrons from sulfide and feeds them into the same chain. On this route no water is split and no oxygen is made. It does not close the other one, though: in mats from cold sulfur springs, researchers measured one population of cyanobacteria using both at once.[^sulfide_route] Two entrances, one corridor.
 
 We will come back to the bottom row. In the middle one, a molecule of oxygen has just left the cell. How far will it get?
 
@@ -84,29 +84,31 @@ We will come back to the bottom row. In the middle one, a molecule of oxygen has
 
 At first, not far. A neighboring cell could use it up. So could dissolved iron, volcanic gases, and dead organic matter.[^oxygen_sinks]
 
-Think of it as a bathtub with the drain open. The faucet is running, but the drain can keep the level low. That is why the first oxygen makers may be much older than oxygen in the air; how much older is still unresolved.[^cyano_timing] And the drain changed as the planet changed: fresh rock came to the surface, volcanoes supplied more or less gas, and some organic matter was buried before it could rot. Rust-striped rocks, the banded iron formations, preserve part of that history, but they are no oxygen gauge, because iron can be oxidized without free oxygen.[^bif]
+Think of it as a bathtub with the drain open. The faucet is running, but the drain can keep the level low. That is why the first oxygen makers may be much older than oxygen in the air; how much older is still unresolved.[^cyano_timing] And the drain changed as the planet changed: fresh rock came to the surface, volcanoes supplied more or less gas, and some organic matter was buried before it could rot.
 
 And then, around 2.4 billion years ago, the faucet won.[^goe_timing] Oxygen began to persist in the atmosphere. This is the Great Oxidation Event. But how can we know what the air was like, when all we have is rock?
 
-The witness is sulfur. Its atoms come in several weights. Chemistry and microbes sort them too, but by weight: if a sample has gained or lost sulfur-34, we can predict how much sulfur-33 it has gained or lost. In air without oxygen something else happens. Ultraviolet light reaches the sulfur dioxide from volcanoes, breaks it up, and the prediction fails. The mismatch, written Δ$^{33}$S, falls out of the air with the sulfur and is locked into the sediment. A little oxygen in the air is enough to silence the signal, far less than a thousandth of today's amount.[^sulfur_signal]
+Rust seems the obvious thing to ask. Rust-striped rocks, the banded iron formations, do preserve part of that history, but they are no oxygen gauge, because iron can be oxidized without free oxygen.[^bif]
+
+We need a witness that felt the air itself, and that witness is sulfur. Its atoms come in several weights, and chemistry and microbes usually sort them by weight: if a sample has gained or lost sulfur-34, we can predict how much sulfur-33 it has gained or lost. In air without oxygen something else happens. Ultraviolet light reaches the sulfur dioxide from volcanoes, breaks it up, and the prediction fails. The mismatch, written Δ$^{33}$S, falls out of the air with the sulfur and is locked into the sediment. A little oxygen in the air is enough to silence the signal, far less than a thousandth of today's amount.[^sulfur_signal]
 
 ![Data. Above: without ozone, ultraviolet light (UV) reaches volcanic sulfur dioxide, and the altered sulfur settles into the mud. An ozone layer stops the light. Below: 11,271 analyses of sulfur from old sediments. Many come from the same few rocks; darker spots are overlapping points. The blue band is what sorting by weight can explain, the yellow one the time in which the signal fades out. Ga: billions of years ago. Sources: compilation, [Claire 2024](https://doi.org/10.5281/zenodo.10632970); bands, [Uveges et al. 2023](https://doi.org/10.1038/s41467-023-35820-w), [Poulton et al. 2021](https://doi.org/10.1038/s41586-021-03393-7).](../sources/img/ch5_sulfur.png){#fig-sulfur-record}
 
-For more than a billion years the points fly far from zero. Then they come home and stay. The end was not a clean cut: in cores from South Africa the signal flickers for another 200 million years or so before it is gone for good.[^sulfur_flicker]
+For more than a billion years the points fly far from zero. To the right of the yellow band, almost all of them have come home. The end was not a clean cut: in cores from South Africa the signal flickers for another 200 million years or so before the large swings are gone.[^sulfur_flicker]
 
 So the rock tells us *that* the air changed. It is much less certain how much oxygen there was, and how smoothly it rose.[^goe_oxygen_levels] Older rocks may preserve brief whiffs of oxygen, though the best-known one is contested.[^goe_whiffs] And the air, the sunlit sea, and the deep sea did not change together. The poisoning was staggered, uneven, and regionally messy.
 
 For cells that oxygen poisons, the change could be lethal. How many kinds of them were lost, nobody can say. But they never ran out of refuges. Wherever oxygen is used up faster than it arrives, in mud, in waterlogged soil, and much later in the guts of animals, their way of life goes on.
 
-The cells that stayed in the light had to deal with the new gas. The rest of the chapter follows three things that came of it. Some cells learned to breathe the poison. Some had to hide an old enzyme from it. And those that learned to breathe it could get more energy out of the same food.
+The cells that stayed in the light had to deal with the new gas every day. Was there anything to be done with a poison except keep it out?
 
 ## The invention of respiration
 
 What makes oxygen dangerous also makes it useful: it takes electrons eagerly. A cell that controls how they are handed over can be paid for each one.
 
-Go back to the three routes and follow the bottom row. No light this time. The electrons come from food, here from an organic molecule called succinate. Then comes the stretch we already know, the same carrier and the same complex in the middle. Only the exit is new: an enzyme called an oxidase hands the electrons to oxygen, and with protons it becomes water. The cell makes ATP on the way.[^respiration_origin]
+Go back to the three routes and follow the bottom row. No light this time. The electrons come from food, here from an organic molecule called succinate. Then comes the stretch we already know, the same carrier and the same complex in the middle. The exit is a different one: an enzyme called an oxidase hands the electrons to oxygen, and with protons it becomes water. The cell makes ATP on the way.[^respiration_origin]
 
-In today's cyanobacteria both routes run through one membrane, and the shared stretch is more than a curiosity. Researchers removed the oxidases from the cyanobacterium *Synechocystis*. In steady light the mutants grew about as well as their relatives. But when strong light was switched on and off abruptly every twelve hours, they bleached within about two days.[^shared_complexes] A chain fed by light also needs somewhere to put its electrons when conditions change.
+In today's cyanobacteria the route from light and the route from food run through one membrane, and the shared stretch is more than a curiosity. Researchers removed both oxidases of this membrane from the cyanobacterium *Synechocystis*. In steady light the mutants grew about as well as their relatives. But when strong light was switched on and off abruptly every twelve hours, they bleached within about two days.[^shared_complexes] Perhaps the oxidases give the light-driven chain somewhere to put its electrons when conditions suddenly change.
 
 Which came first, the bottom row or the ones above it? Shared parts cannot tell us. A chain can be inherited, borrowed from another lineage, or put to a new use.[^respiration_ancestry]
 
@@ -122,13 +124,13 @@ Now put nitrogenase into a cell that gives off oxygen as soon as the sun comes u
 
 **2. A different hour.** A single cell has nobody to share the work with. In the hot springs of Yellowstone, researchers studied a mat rich in one-celled cyanobacteria called *Synechococcus*, at a spot too hot for the threads with heterocysts. Could the single cells be fixing nitrogen?
 
-By day the upper mat was full of oxygen, and no nitrogenase activity could be found. As the light faded, the mat used up its oxygen, *Synechococcus* switched on the genes for the enzyme, and the enzyme started.[^steunou2006]
+By day the upper mat was full of oxygen, and no nitrogenase activity could be found. As the light faded, the mat used up its oxygen, *Synechococcus* switched on the genes for the enzyme, and in samples of the mat the enzyme was at work.[^steunou2006]
 
 If darkness keeps it safe, you would expect the busiest time to be the middle of the night. At the neighboring Mushroom Spring, the researchers stayed until morning. Look where the taller bar falls.
 
 ![Data. Work done by nitrogenase in the mat of Mushroom Spring, September 2005, measured by the ethylene it makes in a test. Only the two peaks reported in the paper are shown, so the gap between them is not a zero. Times are approximate. The landscape is imagined. Source: [Steunou et al. 2008](https://doi.org/10.1038/ismej.2007.117), Results and Fig. 1.](../sources/img/ch5_spring.png){#fig-mushroom-spring}
 
-The sun was up, but the wooded hills still shaded the spring. The dim light already helped to pay for the work, since fixing nitrogen costs a great deal of ATP. And the mat was still using up oxygen faster than it made it. For a short while the enzyme had both, energy and safety. Then the oxygen built up, and activity dropped.
+The sun was up, but the wooded hills still shaded the spring. Did so little light matter? In samples left in it the enzyme was busy, while in samples kept dark it did almost nothing.[^steunou2006] Fixing nitrogen costs a great deal of ATP, and the researchers think that even the dim light helped the cells to make it. Meanwhile the mat was still using up oxygen faster than it made it. For a short while the enzyme had both, energy and safety. Then the oxygen built up, and activity dropped.
 
 Time is a compartment too.
 
@@ -136,7 +138,7 @@ Time is a compartment too.
 
 The same quarrel between oxygen and nitrogenase is being settled right now under every field of clover.
 
-Plants need nitrogen for proteins, DNA, and chlorophyll, and no plant can fix it on its own: some bacteria and archaea have nitrogenase, plants do not.[^n2_bond] Lack of nitrogen often limits plant growth.[^nitrogen_limitation] So some plants have taken in lodgers. Soybeans, clover, peas, and many acacias grow small nodules on their roots and house bacteria in them, the rhizobia. The plant pays in sugar, the bacteria pay in nitrogen.
+Plants need nitrogen for proteins, DNA, and chlorophyll, and no plant can fix it on its own: some bacteria and archaea have nitrogenase, plants do not.[^n2_bond] Lack of nitrogen often limits plant growth.[^nitrogen_limitation] Some plants have help from lodgers. Soybeans, clover, peas, and many acacias grow small nodules on their roots and house bacteria in them, the rhizobia. The plant pays in sugar, the bacteria pay in nitrogen.
 
 But the lodgers have a problem. To fix nitrogen they need a lot of ATP, and to make it they breathe oxygen. The enzyme they do it for cannot stand oxygen. How can a room be full of oxygen and free of it at once?
 
@@ -148,7 +150,7 @@ A thick wall, a certain hour, a pink buffer: three answers to one question that 
 
 ## The energetics of a new world
 
-That leaves the third consequence, energy. How much richer is a cell that can breathe?
+Enough of hiding from oxygen. How much more energy can a cell get from the same food by breathing it?
 
 Take one molecule of glucose. A cell that ferments it to lactate gains two ATP. Most of the energy stays in the lactate and is thrown out with it. If the cell can burn the same glucose completely with oxygen, the ceiling is about 33 ATP. That figure was worked out for mammalian cells; real cells get less, and other organisms have other ceilings.[^atp_yield]
 
@@ -160,7 +162,7 @@ And yet the molecule that threatened to end the old life became the one that we 
 
 After the faucet won, you might expect the tub to fill. It did not. For a billion years, roughly from 1.8 to 0.8 billion years ago, oxygen seems to have stayed low, though how low is still argued over. The interval has earned the name "Boring Billion."[^boring_billion] The surface of the sea held oxygen. Much of the deep sea did not: in some places it was rich in dissolved iron, in others in sulfide.
 
-What held oxygen back, before the event and after it? Researchers no longer look for a single missing switch. One suspect is phosphorus, which every cell needs: in one model of the whole Earth, scarce phosphorus kept the oxygen makers few, and the earlier they had appeared, the longer the delay.[^horne2025] Another is poison from the other side: experiments with living cyanobacteria suggest that the nickel and urea of early waters may have slowed them.[^ratnayake2025] Cyanobacteria did not invent oxygen one day and transform the planet the next. Geology, ocean chemistry, and nutrient supply kept pushing back.
+What held oxygen back, before the event and after it? Researchers no longer look for a single missing switch. One suspect is phosphorus, which every cell needs: in one model of the whole Earth, scarce phosphorus limited how much the oxygen makers could produce, and the earlier they had appeared, the longer it took oxygen to build up in the air.[^horne2025] Another is something that poisoned the oxygen makers themselves: experiments with living cyanobacteria suggest that the nickel and urea of early waters may have slowed them.[^ratnayake2025] Cyanobacteria did not invent oxygen one day and transform the planet the next. Geology, ocean chemistry, and nutrient supply kept pushing back.
 
 You can still visit the border between the two worlds. In the mud at the edge of a pond, oxygen may fall below detection just a few millimeters down. In Chapter 8 we will calculate how fast the concentration falls with depth and how far down a probe can still find oxygen.
 
@@ -235,7 +237,7 @@ Measurements by [Steunou et al. 2008, Fig. 1](https://doi.org/10.1038/ismej.2007
 
 [^respiration_origin]: The comparison in the text concerns electron flow and energy conservation, not a demonstrated historical reversal of photosynthesis. Modern cyanobacterial overlap is described and experimentally investigated by Lea-Smith et al. (2013), Fig. 1 and the terminal-oxidase mutant results. [@LeaSmith2013]
 
-[^shared_complexes]: David J. Lea-Smith et al., "Thylakoid Terminal Oxidases Are Essential for the Cyanobacterium *Synechocystis* sp. PCC 6803 to Survive Rapidly Changing Light Intensities," *Plant Physiology* 162 (2013): 484-495, Fig. 1, Results, and Materials and Methods. The study compares terminal-oxidase mutants under different illumination regimes and measures respiratory oxygen uptake. This is present-day physiology, not a test of evolutionary direction. [doi:10.1104/pp.112.210260](https://doi.org/10.1104/pp.112.210260). [@LeaSmith2013]
+[^shared_complexes]: David J. Lea-Smith et al., "Thylakoid Terminal Oxidases Are Essential for the Cyanobacterium *Synechocystis* sp. PCC 6803 to Survive Rapidly Changing Light Intensities," *Plant Physiology* 162 (2013): 484-495, Figs. 1 and 2, Results, and Materials and Methods. The strain that bleached lacked both oxidases of the thylakoid membrane, COX and Cyd. It also respired less well in the dark, so electrons from the light are not the only possible explanation. The study compares terminal-oxidase mutants under different illumination regimes and measures respiratory oxygen uptake. This is present-day physiology, not a test of evolutionary direction. [doi:10.1104/pp.112.210260](https://doi.org/10.1104/pp.112.210260). [@LeaSmith2013]
 
 [^respiration_ancestry]: Jose Castresana and David Moreira, "Respiratory chains in the last common ancestor of living organisms," *Journal of Molecular Evolution* 49 (1999): 453-460. [doi:10.1007/PL00006568](https://doi.org/10.1007/PL00006568). Their published abstract infers ancient respiratory chains from homologous components, conditional on the assumed deepest split and absence of lateral transfer. It does not establish photosynthesis-to-aerobic-respiration directionality; that stronger claim is not used here. [@Castresana1999]
 
@@ -243,7 +245,7 @@ Measurements by [Steunou et al. 2008, Fig. 1](https://doi.org/10.1038/ismej.2007
 
 [^heterocysts]: David G. Adams, "Heterocyst formation in cyanobacteria," *Current Opinion in Microbiology* 3 (2000): 618-624, reviews how the cells form. The envelope slows oxygen down; it is not an airtight wall. Dennis J. Nürnberg et al., *mBio* 6 (2015): e02109-14, watched a sugar-like dye pass between the cells of a thread. [doi:10.1016/S1369-5274(00)00150-8](https://doi.org/10.1016/S1369-5274%2800%2900150-8); [doi:10.1128/mBio.02109-14](https://doi.org/10.1128/mBio.02109-14). [@Adams2000; @Nurnberg2015; @Sarma2022]
 
-[^steunou2006]: Anne-Soisig Steunou et al., *PNAS* 103 (2006): 2398-2403, Figs. 2-4, studied Octopus Spring by day and in the evening. Their follow-up, "Regulation of nif gene expression and the energetics of N2 fixation over the diel cycle in a hot spring microbial mat," *ISME Journal* 2 (2008): 364-378, Fig. 1 and Results, covers whole nights at Mushroom Spring. Both measured samples of the mat with the acetylene test, in which nitrogenase makes ethylene, a gas that is easy to detect. The numbers describe a layer of the mat, not each cell, and they change with the season: in June, activity in the evening and at night was higher than in September. [doi:10.1073/pnas.0507513103](https://doi.org/10.1073/pnas.0507513103); [doi:10.1038/ismej.2007.117](https://doi.org/10.1038/ismej.2007.117). [@Steunou2006; @Steunou2008]
+[^steunou2006]: Anne-Soisig Steunou et al., *PNAS* 103 (2006): 2398-2403, Figs. 2-4, studied Octopus Spring by day and in the evening. Their follow-up, "Regulation of nif gene expression and the energetics of N2 fixation over the diel cycle in a hot spring microbial mat," *ISME Journal* 2 (2008): 364-378, Fig. 1 and Results, covers whole nights at Mushroom Spring; Fig. 4 compares samples in light and in darkness. Both measured samples of the mat with the acetylene test, in which nitrogenase makes ethylene, a gas that is easy to detect. The numbers describe a layer of the mat, not each cell, and they change with the season: in June, activity in the evening and at night was higher than in September. [doi:10.1073/pnas.0507513103](https://doi.org/10.1073/pnas.0507513103); [doi:10.1038/ismej.2007.117](https://doi.org/10.1038/ismej.2007.117). [@Steunou2006; @Steunou2008]
 
 [^n2_bond]: James B. Howard and Douglas C. Rees, "Structural basis of biological nitrogen fixation," *Chemical Reviews* 96 (1996): 2965-2982, review nitrogenase. Reducing N$_2$ enzymatically should not be equated with the energy required to dissociate gaseous N$_2$ into separate atoms. Patti A. Murray and Stephen H. Zinder, "Nitrogen fixation by a methanogenic archaebacterium," *Nature* 312 (1984): 284-286, report fixation in *Methanosarcina barkeri* strain 227: the capability is not restricted to bacteria. [doi:10.1021/cr9500545](https://doi.org/10.1021/cr9500545); [doi:10.1038/312284a0](https://doi.org/10.1038/312284a0). [@HowardRees1996; @MurrayZinder1984]
 
