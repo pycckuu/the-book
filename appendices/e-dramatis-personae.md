@@ -38,7 +38,7 @@ A field guide to the organisms that appear in this book.
 
 - **Habitat**: Soil, plant roots, biofilms
 - **Metabolism**: Aerobic heterotroph (versatile; also ferments)
-- **Claim to fame**: Among the most socially complex bacteria documented. Communicates via quorum sensing, forms biofilms, and under starvation activates a cannibalism circuit (the SDP toxin) that kills a fraction of the population to feed the survivors, delaying sporulation.
+- **Claim to fame**: Communicates via quorum sensing, forms biofilms, and under starvation activates a cannibalism circuit (the SDP toxin) that kills a fraction of the population to feed the survivors, delaying sporulation.
 - **Key citation**: @Ellermeier2006, *Cell*
 - **Appears in**: Chapter 6
 
@@ -48,13 +48,13 @@ A field guide to the organisms that appear in this book.
 
 - **Habitat**: Soil
 - **Metabolism**: Aerobic heterotroph (predatory)
-- **Claim to fame**: Hunts in swarms that secrete antibiotics and lytic enzymes that kill and degrade prey. Under amino-acid starvation, cells aggregate into multicellular fruiting bodies; in one laboratory study most cells lysed, some became spores and others remained outside as peripheral rods (Chapter 6). A bacterial pack hunter.
-- **Key citation**: @Fiegna2006
+- **Claim to fame**: Hunts in swarms. A cell can kill prey on contact, and the swarm releases antibiotics and digestive enzymes. Under amino-acid starvation, cells aggregate into multicellular fruiting bodies; in one laboratory study most cells lysed, some became spores and others remained outside as peripheral rods (Chapter 6).
+- **Key citations**: @BerlemanKirby2009; @Lee2012CellFates
 - **Appears in**: Chapter 6
 
 ---
 
-***Ruthia magnifica***
+***Candidatus* Ruthia magnifica**
 
 - **Habitat**: Gill cells of the giant white clam *Calyptogena magnifica*, at hydrothermal vents
 - **Metabolism**: Chemoautotrophy -- oxidizes H$_2$S, fixes CO$_2$ via Calvin cycle
@@ -78,16 +78,26 @@ A field guide to the organisms that appear in this book.
 
 - **Habitat**: Deep-sea sediments about 15 km from the Loki's Castle hydrothermal vent field, Arctic Mid-Ocean Ridge, 3,283 m depth
 - **Metabolism**: The original genomes came from uncultured sediment DNA, so their metabolism was predicted from genes. A related Asgard archaeon, *Candidatus* Prometheoarchaeum syntrophicum, was later grown in the laboratory with partner microorganisms [@Imachi2020] (Chapter 7).
-- **Claim to fame**: One of the Asgard archaea, the broader clade that phylogenetic analyses place as the closest prokaryotic relatives of eukaryotes. Its reconstructed genome encodes eukaryotic signature proteins, including actin homologs and proteins linked to membrane remodeling in eukaryotes; such protein families were once thought exclusive to eukaryotes, though gene content alone does not show eukaryote-like cell behavior. Most analyses place eukaryotes *within* the Asgard archaea, not as their sister group, though the exact branching order among Asgard lineages is still being resolved.
+- **Claim to fame**: A lineage of the Asgard archaea, the closest known prokaryotic relatives of eukaryotes. Their reconstructed genomes encode eukaryotic signature proteins, including actin homologs and proteins linked to membrane remodeling in eukaryotes; such protein families were once thought exclusive to eukaryotes, though gene content alone does not show eukaryote-like cell behavior. Most analyses place eukaryotes *within* the Asgard archaea, not as their sister group, though the exact branching order among Asgard lineages is still being resolved.
 - **Key citation**: @Spang2015, *Nature*
 - **Appears in**: Chapter 7
+
+---
+
+***Pseudomonas putida* F1**
+
+- **Habitat**: In this book, grains of sediment in a laboratory column with water flowing through
+- **Metabolism**: Oxidizes toluene with oxygen
+- **Claim to fame**: After 130 days without toluene, it was removing it as fast as before within six hours
+- **Key citations**: @Mellage2015; @Eckert2015
+- **Appears in**: Chapter 10 and the Epilogue
 
 ---
 
 ***Riftia pachyptila***
 
 - **Habitat**: Hydrothermal vents, East Pacific Rise
-- **Metabolism**: Entirely dependent on chemoautotrophic endosymbionts (has no mouth, gut, or anus)
+- **Metabolism**: Entirely dependent on chemoautotrophic endosymbionts (the adult has no mouth, gut, or anus)
 - **Claim to fame**: The iconic tube worm of deep-sea vents. Its trophosome organ is packed with sulfur-oxidizing bacteria that fix carbon, fed by a specialized hemoglobin that transports both O$_2$ and H$_2$S simultaneously.
 - **Key citation**: @Arp1987, *Journal of Experimental Biology*
 - **Appears in**: Chapter 7

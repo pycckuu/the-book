@@ -64,7 +64,7 @@ At Mponeng Lin's team saw no sign that the sulfate reducers relied on such deliv
 
 At Mponeng sulfate can take the electrons that hydrogen gives up. What happens in mud where several substances could take them? Read down the core. Each time one supply runs low, look for the next group of cells to take over.[^lovley1995]
 
-![Schematic. An idealized redox ladder in sediment. In each zone the most energetically favorable electron acceptor that remains available dominates. Brackets carry the depth range of each zone back to the core; the ranges overlap, as real zone boundaries do. Each arrow leads to one example product: nitrate reduction, for instance, also has pathways that do not end in N$_2$. Zone thicknesses, tints and cells are illustrative, not measured.](../sources/img/ch9_redox_ladder.png){#fig-redox-ladder}
+![Schematic. An idealized redox ladder in sediment. Brackets carry the depth range of each zone back to the core; the ranges overlap, as real zone boundaries do. Each arrow leads to one example product: nitrate reduction, for instance, also has pathways that do not end in N$_2$. Zone thicknesses, tints and cells are illustrative, not measured. [Appendix C](../appendices/c-reaction-gallery.md) gives a balanced reaction for each rung.](../sources/img/ch9_redox_ladder.png){#fig-redox-ladder}
 
 See how the zones overlap. Even a generous reaction can stall in a pore. Who has the enzymes to run it? Can both ingredients get there fast enough? Those were the two supplies in the rate equation in Chapter 8.
 
@@ -80,7 +80,7 @@ Suppose a sulfate reducer and a methane producer can both use the same acetate. 
 
 Remember Chapter 8. If making ATP took all the energy a reaction released, the coupled process would grind to a halt. The more the cell captures, the less remains to drive the reaction forward. Compare the two lower bars, first their full lengths, then just the dark pieces.
 
-![Calculated. Energy per mole of acetate in model groundwater at pH 7 and 25 °C. Goethite supplies iron(III). The light part is stored in ATP. The dark part drives the reaction coupled to ATP synthesis. Sulfate reduction and methane formation both have 21 kJ/mol of driving energy. Source: [Bethke et al. 2011, Table 2](https://doi.org/10.2475/03.2011.01).](../sources/img/ch9_acetate.png){#fig-ch9-acetate}
+![Calculated. Energy per mole of acetate in model groundwater at pH 7 and 25 °C. Goethite supplies iron(III). In this water its reduction releases slightly less energy than that of sulfate. With freshly precipitated iron(III) hydroxide the order reverses. The light part is stored in ATP. The dark part drives the reaction coupled to ATP synthesis. Sulfate reduction and methane formation both have 21 kJ/mol of driving energy. Source: [Bethke et al. 2011, Tables 1 and 2](https://doi.org/10.2475/03.2011.01).](../sources/img/ch9_acetate.png){#fig-ch9-acetate}
 
 The methane producer can get by on a smaller release of energy because it captures so little. But can it make enough new cells to replace the ones it loses?
 
@@ -122,7 +122,7 @@ What did one fracture teach us about living without sunlight? Four things, in th
 
 1. **Who was there.** The DNA suggests that one species made up over 99.9 percent of the microbes caught on the filter. Of those that clung to the rock or slipped through we know little.
 2. **What they could live on.** Hydrogen and sulfate, which the rock and the water could supply. Other dark places still live on food made in daylight.
-3. **How long it might take to replace the population.** 45 to 300 years, if it grew as efficiently as a laboratory relative. This is an average for the population. It does not tell us the age of any cell.
+3. **How long it might take to replace the population.** 45 to 300 years, if it grew as efficiently as laboratory tests suggest for another sulfate reducer at best. This is an average for the population. It does not tell us the age of any cell.
 4. **Who stays.** A reaction with energy to spare is not enough. New cells must also replace the lost ones.
 
 ## Check the numbers {#book-problem-09 .unnumbered}

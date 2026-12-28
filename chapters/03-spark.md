@@ -151,7 +151,7 @@ To watch neighbors feed each other, we have to visit a community that is still a
 
 ## Check the numbers {#book-problem-03 .unnumbered}
 
-Four bottles came back from different parts of Last Chance Lake on 13 September 2022. Could all four samples have started with the same composition and lost different amounts of water to the sun?
+Here are four of the bottles that came back from different parts of Last Chance Lake on 13 September 2022. Could all four samples have started with the same composition and lost different amounts of water to the sun?
 
 Suppose only water escapes and everything dissolved stays in solution. The table gives grams (g) of dissolved solids and millimoles (mmol) of phosphate per liter (L). Compare the amount of phosphate per gram of solids. By what factor do the two most extreme values differ?
 

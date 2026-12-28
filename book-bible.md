@@ -32,11 +32,11 @@ A physics‑minded, story‑driven guide to how microbes survive on tight energy
 - **Main text**: story + intuition; minimal equations; emphasize constraints and "what would happen if…"
 - **Sidebar callouts**: 1–3 key equations, with units and meaning; one small back‑of‑the‑envelope estimate when helpful. Cap at 2 callouts per chapter.
 - **Appendices**: clean derivations, extra math, and "if you want the full machinery" details
-  - **Appendix A** (Energy Toolkit): Lineweaver-Burk, inhibition types, pH/temperature optima
+  - **Appendix A** (Energy Toolkit): Lineweaver-Burk, inhibition types, pH/temperature optima, NOSC, carbon isotopes
   - **Appendix B** (Model Toolkit): diagenetic equation, transport terms, rate expressions, partial equilibrium, growth/yield/decay, software tools
   - **Appendix C** (Reaction Gallery): balanced equations, ΔG° values, and brief context for each major metabolism (aerobic respiration through radiolysis)
   - **Appendix D** (Math Without Pain): units, slopes and curvature, fluxes and cell balances, logarithms, decay, cosh at a sealed floor, separation of variables and comparison with samples. Chapter 1 links to the web note [Molecular Energy Levels](notes/molecular-energy-levels.md).
-  - **Appendix E** (Dramatis Personae): One-page cards for key organisms (*Ferroplasma acidiphilum*, *D. audaxviator*, *Synechococcus*, *B. subtilis*, *M. xanthus*, *Ruthia magnifica*, *Carsonella ruddii*, *Lokiarchaeota*, *Riftia pachyptila*, *Elysia chlorotica*)
+  - **Appendix E** (Dramatis Personae): One-page cards for key organisms (*Ferroplasma acidiphilum*, *D. audaxviator*, *Synechococcus*, *B. subtilis*, *M. xanthus*, *Candidatus* Ruthia magnifica, *Candidatus* Carsonella ruddii, *Lokiarchaeota*, *Pseudomonas putida* F1, *Riftia pachyptila*, *Elysia chlorotica*)
 
 ## Physics‑forward mental models (recurring)
 ### Microbe as a battery + circuit

@@ -146,7 +146,7 @@ $$
 
 А если кислотность раствора поддерживают постоянной? При заданном pH удобно писать $\Delta G' = \Delta G^{\circ\prime} + RT\ln Q'$. Обе величины со штрихами должны относиться к одним и тем же условиям, в том числе к одной температуре и одному pH. Обмен протонами с резервуаром уже учтён. Если ещё раз подставить в $Q'$ активность этих протонов, мы посчитаем их дважды.[^thermod1994]
 
-А если электроны отдаёт органическое вещество? По номинальной степени окисления углерода можно предварительно оценить, сколько энергии даст одна половина реакции, окисление.[^ch01_larowe2011] Как это сделать, показано в [приложении A](../appendices/a-energy-toolkit.md). Для расчёта всей реакции понадобится и акцептор.
+А если электроны отдаёт органическое вещество? По номинальной степени окисления углерода можно предварительно оценить энергию одной половины реакции, окисления.[^ch01_larowe2011] Как это сделать, показано в [разделе A.6](../appendices/a-energy-toolkit.md). Для расчёта всей реакции понадобится и акцептор.
 
 Как связаны уровни энергии молекул и термодинамика? Проследить эту связь можно в заметке [«Уровни энергии молекул»](https://pycckuu.github.io/the-book/ru/notes/molecular-energy-levels.html).
 :::
@@ -179,7 +179,7 @@ $$4\text{H}_2 + \text{CO}_2 \longrightarrow \text{CH}_4 + 2\text{H}_2\text{O}$$
 
 [^thermod1994]: IUBMB-IUPAC Joint Commission on Biochemical Nomenclature, "Recommendations for Nomenclature and Tables in Biochemical Thermodynamics" (1994), [разделы 4.1-4.3 и 5.1](https://iubmb.qmul.ac.uk/thermod/). [@IUPACIUBMB1994]
 
-[^lovley1988]: Derek R. Lovley and Steve Goodwin, "Hydrogen Concentrations as an Indicator of the Predominant Terminal Electron-Accepting Reactions in Aquatic Sediments," *Geochimica et Cosmochimica Acta* 52 (1988): 2993--3003 ([USGS](https://pubs.usgs.gov/publication/70014288)). [@Lovley1988]
+[^lovley1988]: Derek R. Lovley and Steve Goodwin, "Hydrogen Concentrations as an Indicator of the Predominant Terminal Electron-Accepting Reactions in Aquatic Sediments," *Geochimica et Cosmochimica Acta* 52 (1988): 2993-3003 ([USGS](https://pubs.usgs.gov/publication/70014288)). [@Lovley1988]
 
 [^simon1956]: Herbert A. Simon, "Rational Choice and the Structure of the Environment," *Psychological Review* 63 (1956): 129-138. William R. Harcombe et al., "Metabolic Resource Allocation in Individual Microbes Determines Ecosystem Interactions and Spatial Dynamics," *Cell Reports* 7 (2014): 1104-1115, [DOI](https://doi.org/10.1016/j.celrep.2014.03.070). В модели Харкомба и его коллег разные виды сосуществуют и при оптимизации роста. [@Simon1956; @Harcombe2014]
 
