@@ -34,7 +34,7 @@ book:
   title: "The Invisible Architects"
   subtitle: "How Microbes Built the World"
   author: "Igor Markelov"
-  version: "0.145"
+  version: "0.146"
   site-url: https://pycckuu.github.io/the-book/
   description: "How invisible organisms engineered the planet we live on: a history of microbes from the first cells to groundwater and climate, told with real numbers."
   favicon: sources/img/favicon.png
