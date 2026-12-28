@@ -70,11 +70,9 @@ It releases the poison, a small protein known as SDP. Sisters without enough pro
 
 The killers eat the dead.
 
-The poison buys them time before they have to make spores. Whether it is the meal that buys it is now in doubt.[^friebel2026] If food returns while the way back is still open, they simply go on growing.
+The poison buys them time before they have to make spores. Is it the meal that buys it? A recent study found few dead cells. Perhaps the toxins help the colony grow outward, to fresh food.[^friebel2026]
 
 But the poison spreads in all directions. Why does it not kill the cell that made it? A protein in the cell's own membrane protects it. And what prompts the cell to make more of that protein? The poison itself. Normally a second protein sits on the DNA and keeps production down. Experiments suggest that when the poison arrives, the protective protein catches this watchman and holds it at the membrane, away from the DNA. Now the cell can step up its defense, provided one more brake has been released, and it is Spo0A that releases it.[^sdp_immunity] A sister next door, where Spo0A has barely stirred, meets the same poison with the brake still on.
-
-For the killer, distance matters twice. First the poison has to reach the victim. Then, if there is to be a meal, the food has to find its way back.
 
 ## What survives a wash?
 

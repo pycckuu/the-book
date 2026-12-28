@@ -20,7 +20,7 @@ Our two bottles are just as silent about the sand they came through. So what sho
 
 ## `\texorpdfstring{\protect\phantomsection}{}`{=latex}Three claims {.unnumbered}
 
-Three claims bring us back to the water. What would we measure in each case?
+Back to the three questions of the preface. Each has an answer by now, though none is final. What would we measure to test it?
 
 **1. Getting by may be enough.** A population with no newcomers has to pay for upkeep and replace its losses. Methane can still be forming while the methane makers are losing ground.
 
@@ -38,7 +38,7 @@ In the laboratory, within six hours of the return of toluene, *Pseudomonas putid
 
 Would allowing the cells to rest improve a forecast? Try a pause of a different length. Before the toluene returns, write down how much will get through in the first few hours according to each model, with and without dormancy. Save the water from those hours to see which came closer.
 
-## `\texorpdfstring{\protect\phantomsection}{}`{=latex}In the morning {.unnumbered}
+## `\texorpdfstring{\protect\phantomsection}{}`{=latex}Toward morning {.unnumbered}
 
 One last look at our liter from Mponeng. About 40 million cells in it. At the laboratory price of upkeep, the estimated rate of sulfate reduction would support 200 to 1,600. They would fit in a drop. What about the rest?[^ep-drop]
 

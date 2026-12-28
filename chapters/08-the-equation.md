@@ -125,7 +125,7 @@ Think of a microbe that breathes oxygen as it feeds. Three questions set its pac
 
 **3. Is there energy to spare?** Of the energy that respiration releases, a cell stores part in ATP. If storing takes all of it, the net rate falls to zero, even in the midst of plenty.[^jin2003_eq] The factor $F_T$ takes care of that.
 
-Read the whole expression from left to right: the capacity, the share allowed by the electron donor (TED), the share allowed by the acceptor (TEA), and the energy.
+Read the whole formula from left to right. Capacity comes first. Then a fraction for food, the electron donor (TED), and one for oxygen, the acceptor (TEA). Last, $F_T$, for the energy to spare.
 
 $$
 r=k_{\max}[B]\,\frac{[\mathrm{TED}]}{[\mathrm{TED}]+K_{m,\mathrm{TED}}}\,
@@ -154,9 +154,13 @@ And how busy was the thin layer itself? The authors compared two periods.
 
 Start on the left. In late summer the mud under one square meter held just 45 µmol of oxygen. The model fitted to the profiles gives an hourly use of 460 µmol. In March it was 260. So in summer the whole stock was turned over in a tenth of an hour, six minutes. In March that took more than two hours. The thin layer was the busier one, and it lived on the oxygen arriving at that very moment.
 
-So did less oxygen enter the mud in late summer? In the steady model the influx from above matches the rate of use. The mud used oxygen faster, so more came in, even though the water held less. The thickness of the layer alone would never have told us. And even the slope does not tell everything. When the researchers sealed the cores and watched the oxygen in the water disappear, more was gone than diffusion could account for, 45% more on average.[^rasmussen1992_eq] Animals breathe, and they pump water through their burrows. Bacteria are not the only ones at work in the mud, and not all of the oxygen goes into eating.[^oxygen_sinks_eq]
+So did less oxygen enter the mud in late summer? In the steady model more did, though the water held less. The inflow from above matches the rate of use, and the mud was using oxygen faster. The thickness of the layer alone would never have told us.
 
-**Sulfate.** In the sketch it falls slowly. Seawater holds far more sulfate than oxygen, about 28 mmol/L.[^millero2013] But a large stock does not prove slow use. Where on the curve would you look for the use? Not at the concentration itself, but at whether it falls more slowly as you go down. Take two steps down of equal depth, one a little above the other. If the concentration drops more over the upper step, more sulfate arrives from above than leaves below, and the difference was used up in between. If it drops equally over both, everything just passes through. Mind the picture, though: depth runs down the page, so where the line is almost vertical the concentration hardly changes with depth and there is almost no net flow.[^curvature8]
+Even the slope does not tell everything. When the researchers sealed the cores and watched the oxygen in the water disappear, more was gone than diffusion could account for, 45% more on average.[^rasmussen1992_eq] Animals breathe, and they pump water through their burrows. Bacteria are not the only ones at work in the mud, and not all of the oxygen goes into eating.[^oxygen_sinks_eq]
+
+**Sulfate.** Find the yellow curve in the first sketch of the chapter. It reaches much deeper than the blue one. Seawater holds far more sulfate than oxygen, about 28 mmol/L.[^millero2013] But a large stock does not prove slow use.
+
+Suppose the mud is even, its water stands still and the curve no longer changes. Put a finger on the yellow curve and take two steps of equal depth down the page. On the first step the curve runs farther to the left than on the second. So more sulfate arrives from above than leaves below, and the difference was used up on the way. Had it run equally far on both, as much would leave as arrives. Near its lower end the curve is almost vertical, and there is almost no net flow.[^curvature8]
 
 **Methane.** In our sketch it comes from below, where the sulfate has run out and other microbes make methane. It spreads upward, and on the way it meets the sulfate. How deep? Here our sketch has nothing more to say. It is time to stop drawing and start calculating.
 
@@ -215,7 +219,7 @@ The questions are always the same. How much came in, how much went out, what did
 
 Come back to the mud once more. Two of our assumptions can be tested without leaving the laboratory.
 
-**1. What if we wait?** We treated the microbes as if they never changed. In our model, too, the rate falls when food runs short. But now the food returns. Cells may need time to make the right enzymes, or to wake from dormancy.[^stolpovsky2011_eq] A single constant fitted to a whole core hides both who lives there and how hard it is to get at the food. Try to predict the first hours after the supply comes back. That is a much harder test than matching the old curve.[^aim8]
+**1. What if we wait?** Let the mud run out of food, then bring it back. In our rate equation the microbes go to work at once, as if they had never stopped. Living cells may need time to make the right enzymes, or to wake from dormancy.[^stolpovsky2011_eq] Try to predict the first hours after the supply comes back. That is a much harder test than matching the old curve.[^aim8]
 
 **2. What if we move sideways?** Lower two oxygen probes to the same depth. One passes close to a scrap of food. The other just misses a burrow. Will they agree?
 

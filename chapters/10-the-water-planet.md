@@ -20,11 +20,11 @@ Is there really such a place? In August 1979 an oil pipeline burst in the woods 
 
 ![Data. The plume at Bemidji 42 years after the spill, August 2021. Above, a drawn section with the sampled wells. The tints match the graphs below and mark the zones only roughly. Below, what each well held. Neighboring wells reach different depths. Sources: [Jaeschke et al. 2024](https://doi.org/10.5066/P13XWSBM) and, for the site, [Essaid et al. 2011](https://doi.org/10.1111/j.1745-6584.2009.00654.x).](../sources/img/ch10_bemidji_plume.png){#fig-ch10-bemidji}
 
-Before it meets the oil, the water has plenty of oxygen and less than 0.1 µg/L of benzene. About 40 meters downstream from the middle of the oil there is no oxygen left, and one well holds over 400 times as much benzene as U.S. drinking water may contain. Now follow the iron. Without oxygen, microbes can pass electrons to iron in the sand grains, and the iron dissolves. Farther on it fades and manganese rises. This is the ladder from Chapter 9 laid on its side. In the well at 125 meters there is again less than 0.1 µg/L of benzene.
+Before it meets the oil, the water has plenty of oxygen and less than 0.1 µg/L of benzene, a relative of toluene. About 40 meters downstream from the middle of the oil there is no oxygen left, and one well holds over 400 times as much benzene as U.S. drinking water may contain. Now follow the iron. Without oxygen, microbes can pass electrons to iron in the sand grains, and the iron dissolves. Farther on it fades and manganese rises. This is the ladder from Chapter 9 laid on its side. In the well at 125 meters there is again less than 0.1 µg/L of benzene.
 
 Would you drink from a well there? Look at the last one first. It is farther away but reaches deeper, and there is a trace of benzene in it. And did microbes eat the benzene, or did the water simply spread it thin?
 
-A reaction-transport model follows fuel and oxygen through the sand and keeps track of what the cells use where the two meet. We can check its answer by sampling at several depths. More than one combination of flow and appetite can give the same reading at a single well.
+Dissolved iron points to microbes at work. How much benzene they ate, one well cannot tell: more than one combination of flow and appetite can give the same reading. A reaction-transport model follows fuel and oxygen through the sand and keeps track of what the cells use where the two meet. We can check its answer by sampling at several depths.
 
 ## The bottle closed too soon
 
@@ -36,15 +36,11 @@ Now repeat the experiment with the reaction on. After 100,000 seconds, 25 percen
 
 ![Calculated. The column and the bottle after 100,000 seconds. The blue profile, the blue fill in the bottle, and the hatched box are shares of the dose at one scale; the profile's width follows the calculated concentration. The fill shows the amount of the original substance, not the water level: both bottles receive the same volume of water.](../sources/img/ch10_column_and_bottle.png){#fig-column-bottle}
 
-We chose the column's flow and feed ourselves, and the separate Modeling volume lets you follow each amount through time. In groundwater, both must be established from observations.
+Look for the products. The *Modeling* volume follows all three shares through time. Here we chose the flow and the feed ourselves. In groundwater both have to be worked out from observations.
 
 ## Can you switch on a bacterium?
 
-In our calculation we could switch the reaction on with a keystroke. Can we do that to a bacterium?
-
-Sometimes we can skip the wait. If protons change hands many times before the water travels one grain's width, and the acid and base have time to reach equilibrium, we can calculate their proportions at each step. We still have to follow the slower reactions through time. This is *partial equilibrium*.[^leal2015] Now imagine a bacterium that needs time to start feeding again. How far will the first water carrying toluene get while it waits?
-
-## Open the column
+In our calculation we could switch the reaction on with a keystroke. Can we do that to a bacterium? Or does it need time to start feeding again, while the water carries the toluene past?
 
 Back to the laboratory. On day 3 the researchers had cut off the supply of toluene to *Pseudomonas putida* F1. On day 133 they turned it back on. Within six hours the bacteria were removing it as fast as before. You could learn that much from the water. What would you find in the sand?
 
@@ -84,20 +80,18 @@ Put your finger on the arrow that starts in the mud. On the left it brings phosp
 
 Here's a clue. Mud can release phosphorus when the water just above it runs short of oxygen. So where in Erie was the biggest gap in the accounts? In the deep eastern basin, where the bottom water *rarely* runs short of oxygen.[^bocaniov2023]
 
-How long can the mud keep supplying phosphorus? We need to know how much it holds in forms that can get back into the water. We also need a rate. Measure what crosses the lake bed over a summer. Make two forecasts for the next one. In the first, keep the rate fixed. In the second, let it vary with the oxygen supply. Account for bank erosion in both. Then test both against observations from the following summer, kept out of the fit.
+So how soon would the algae feel it? Part of the answer lies in the mud. How much phosphorus can it give back to the water, and how fast? Measure what crosses the lake bed over a summer. If the rate is fixed, the next summer will bring as much again. If oxygen controls it, it will change with the oxygen. Allow for the crumbling bank in both. Then let the next summer test the two forecasts, as long as neither was fitted to it.
 
 ## Takeaway
 
 Four questions to ask before promising clean water.
 
-1. Where did the water go? A well can miss the plume.
-2. How long did we collect it? Half the dose can still be on its way.
-3. What did the pollutant become? Look for the products.
+1. Did we collect the whole dose? The plume can miss the well, or we can close the bottle too soon.
+2. What did the pollutant become? Look for the products.
+3. What did we count? The mire needed both gases, the lake its mud as well.
 4. What can the microbes still do when the pollutant returns?
 
 Imagine two bottles on the last day without toluene. One holds water from our column, the other from clean, sterile sand. Neither contains detectable toluene. Which column would you want tomorrow?[^first-bottle]
-
-We began this book with a bacterium in the dark and asked what it costs a cell to stay alive. Now we have a reason to want the answer by morning.
 
 ## Check the numbers {#book-problem-10 .unnumbered}
 
@@ -121,8 +115,6 @@ How would the answer change if only the fen’s CO$_2$ uptake weakened by one st
 [^bemidji10]: The site is described by the [U.S. Geological Survey](https://mn.water.usgs.gov/projects/bemidji/) and in Hedeff I. Essaid et al., "Crude Oil at the Bemidji Site: 25 Years of Monitoring, Modeling, and Understanding," *Groundwater* 49 (2011): 706-726, [doi:10.1111/j.1745-6584.2009.00654.x](https://doi.org/10.1111/j.1745-6584.2009.00654.x). The figure uses the pumped samples of 17 to 19 August 2021 from all wells with a listed distance along the plume, [doi:10.5066/P13XWSBM](https://doi.org/10.5066/P13XWSBM). The highest benzene value is 2,130 µg/L. The U.S. limit is [5&nbsp;µg/L](https://www.epa.gov/ground-water-and-drinking-water/national-primary-drinking-water-regulations). The trace in the last well is 1.23 µg/L. [@Jaeschke2024BemidjiData; @Essaid2011]
 
 [^ad_gouze_ch10]: With the pore velocity from Chapter 8, $L/u=(1\,\mathrm{m})/(10^{-5}\,\mathrm{m/s})=100000\,\mathrm{s}$. Uneven pores in real sand can spread a pulse differently from the constant coefficient used in this calculation. See Philippe Gouze, Alexandre Puyguiraud, Thierry Porcher, and Marco Dentz, "Modeling Longitudinal Dispersion in Variable Porosity Porous Media: Control of Velocity Distribution and Microstructures," *Frontiers in Water* 3 (2021): 766338, [doi:10.3389/frwa.2021.766338](https://doi.org/10.3389/frwa.2021.766338), Sections 2.1-2.3, 3.4 and 4. [@Gouze2021Dispersion]
-
-[^leal2015]: A. M. M. Leal, M. J. Blunt, and T. C. LaForce, "A Chemical Kinetics Algorithm for Geochemical Modelling," *Applied Geochemistry* 55 (2015): 46--61. [@Leal2015]
 
 [^plume10]: Eckert (2015), chapter 5, pp. 86-87 and 90-91, Figure 5.9. The model with dormancy and stored reserves also missed details of where the cells were. [@Eckert2015]
 
