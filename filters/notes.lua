@@ -161,13 +161,15 @@ document.querySelectorAll('a.footnote-ref').forEach((mark, i) => {
     end
   })
   chapter = 0
-  local serial, number, last, first = 0, 0, nil, {}
+  local serial, number, last, first, repeats = 0, 0, nil, {}, 0
   doc.blocks = doc.blocks:walk({
     traverse = 'topdown',
     Header = function(head)
       if head.level == 1 then chapter = chapter + 1; number = 0 end
       last = nil  -- A bare repeated mark is clear only close to its note.
     end,
+    Para = function() last = nil end,  -- The note may be on another page by now.
+    Plain = function() last = nil end,  -- Items of a tight list, too.
     Note = function(note)
       local key = chapter .. '|' .. note_key(note)
       if not first[key] then
@@ -203,8 +205,11 @@ document.querySelectorAll('a.footnote-ref').forEach((mark, i) => {
         return pandoc.RawInline('latex', '\\textsuperscript{\\ref{' .. target.label .. '}}'), false
       end
       last = key
+      repeats = repeats + 1
+      local here = 'repeatnote-' .. repeats  -- No page number when the note is on this page.
       return pandoc.Note({pandoc.Para({pandoc.RawInline('latex', say.see .. '~\\ref{' .. target.label ..
-        '}, ' .. say.page .. '~\\pageref{' .. target.label .. '}.')})}), false
+        '}\\ifnum\\getpagerefnumber{' .. target.label .. '}=\\getpagerefnumber{' .. here .. '}\\else, ' .. say.page ..
+        '~\\pageref{' .. target.label .. '}\\fi.\\label{' .. here .. '}')})}), false
     end
   })
   return doc

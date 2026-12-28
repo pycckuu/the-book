@@ -28,7 +28,7 @@ end
 -- In print, a chapter problem starts a new page unless all of it fits on this one.
 -- The estimate counts lines of text up to the next heading.
 local function need(lines)
-  return pandoc.RawBlock('latex', '\\par\\ifdim\\dimexpr\\pagegoal-\\pagetotal\\relax<' ..
+  return pandoc.RawBlock('latex', '\\par\\penalty0\\relax\\ifdim\\dimexpr\\pagegoal-\\pagetotal\\relax<' ..
     lines .. '\\baselineskip\\newpage\\fi')
 end
 

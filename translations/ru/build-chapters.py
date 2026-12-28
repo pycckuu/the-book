@@ -90,6 +90,7 @@ def main():
         appendix_source = stage / appendix
         text = appendix_source.read_text(encoding='utf-8')
         heading = f'# Приложение {letter}. {title} {{#sec-appendix-{letter.lower()}-ru .unnumbered}}\n\n'
+        heading += '```{=latex}\n\\setcounter{footnote}{0}\n```\n\n'  # Notes start from 1, as in every chapter.
         text = re.sub(r'^title:.*\n', '', text, count=1, flags=re.MULTILINE)
         text = text.replace('---\n\n', '---\n\n' + heading, 1)
         if letter in ('A', 'B', 'D'):

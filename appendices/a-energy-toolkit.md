@@ -4,8 +4,6 @@ Sections A.1 to A.5 extend the enzyme kinetics of Chapter 4. Section A.6 estimat
 
 Use this appendix by topic. For the Gibbs budget, reaction direction and energy-versus-power distinction, return to Chapter 1. For saturation practice, the reciprocal plot is background: the teaching module does not require a reciprocal fit.
 
-**Enzyme Kinetics and Regulation**
-
 ## Linearizing the Michaelis-Menten curve: Lineweaver-Burk
 
 The Michaelis-Menten equation is a hyperbola, which can be awkward to fit by eye. In 1934, Hans Lineweaver and Dean Burk showed that taking the reciprocal of both sides converts it to a straight line:[^appa_lineweaver]
@@ -40,7 +38,7 @@ $$
 K_I = \frac{[\text{E}][\text{I}]}{[\text{EI}]}, \qquad K_I' = \frac{[\text{ES}][\text{I}]}{[\text{ESI}]}
 $$
 
-For the simplest case of pure non-competitive inhibition (where $K_I' = K_I$, meaning the inhibitor binds the free enzyme and the enzyme-substrate complex with equal affinity), the rate equation becomes:
+For pure non-competitive inhibition the rate equation becomes:
 
 $$
 V = \frac{V_{\max}[\text{S}]}{K_m + [\text{S}]} \cdot \frac{K_I}{K_I + [\text{I}]}
@@ -62,8 +60,6 @@ Every enzyme has a pH and temperature at which it works best. Deviate too far in
 - **pH**: active-site residues have ionizable groups (histidine, glutamate, lysine) that must be in the correct protonation state for catalysis. Shifting the pH protonates or deprotonates these groups, disrupting substrate binding or transition-state stabilization. Many cytoplasmic enzymes are most active near neutral pH. Enzymes that act in acidic or alkaline compartments or outside the cell, such as pepsin in stomach acid, can have shifted optima.
 
 These optima often reflect the conditions an enzyme encounters, but an activity optimum need not equal the organism's usual environment.[^appa_optima] Thermal stability of reconstructed ancestral elongation factors suggests that the environments of sampled bacterial lineages cooled by about 30 °C between roughly 3.5 and 0.5 billion years ago. These are stability measurements of inferred proteins, not catalytic optima, and the inference depends on the reconstruction method and on linking protein stability to the organisms' environment. As Chapter 2 explains, it does not show that the first organisms were thermophiles.[^appa_ancestral_stability]
-
-**Geochemical Estimation Tools**
 
 ## The NOSC: a simple proxy for energy content
 

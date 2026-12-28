@@ -92,7 +92,7 @@ $$
 R_{\text{hydr}} = k_{\text{cat}} \cdot [E] \cdot \frac{[\text{POM}]}{[\text{POM}] + K_m^{\text{POM}}}
 $$
 
-where $k_{\text{cat}}$ is the turnover number, $[E]$ is enzyme concentration, and POM is particulate organic matter [@Dale2006; @Thullner2007]. For use as an effective hydrolysis closure, declare the POM amount and phase-volume basis, the enzyme amount per modeled volume, and the assumed accessible fraction. $K_m^{\text{POM}}$ must share the POM concentration units. The rate counts substrate units converted per modeled volume per time; to express it as POM, state how much POM one unit stands for. Particulate POM is not free dissolved substrate in a homogeneous enzyme assay. This closure does not resolve accessibility or enzyme adsorption, so neither an assay $K_m$ nor a half-saturation constant from another system can be transferred without separate justification.
+where $k_{\text{cat}}$ is the turnover number, $[E]$ is enzyme concentration, and POM is particulate organic matter [@Dale2006; @Thullner2007]. For use as an effective hydrolysis closure, declare the POM amount and phase-volume basis, the enzyme amount per modeled volume, and the assumed accessible fraction. $K_m^{\text{POM}}$ must share the POM concentration units. The rate counts substrate units converted per modeled volume per time; to express it as POM, state how much POM one unit stands for. POM is not free dissolved substrate in a homogeneous enzyme assay. This closure does not resolve accessibility or enzyme adsorption, so neither an assay $K_m$ nor a half-saturation constant from another system can be transferred without separate justification.
 
 ### Thermodynamic factor
 

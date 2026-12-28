@@ -23,8 +23,27 @@ function Table(tbl)
     local specs = tbl.colspecs
     for i, spec in ipairs(specs) do spec[2] = widths[i] end
     tbl.colspecs = specs
-    return tbl
   end
+  -- A short table stays on one page. Wrapped rows count twice.
+  local rows = #tbl.head.rows
+  for _, body in ipairs(tbl.bodies) do rows = rows + #body.body end
+  if widths then rows = rows * 2 end
+  if rows > 16 then return tbl end
+  return {pandoc.RawBlock('latex', '\\par\\penalty0\\relax\\ifdim\\dimexpr\\pagegoal-\\pagetotal\\relax<' ..
+    (rows + 4) .. '\\baselineskip\\newpage\\fi'), tbl}
+end
+
+-- "(10 points)" in a heading is never split between two lines.
+function Header(head)
+  if not FORMAT:match('latex') then return nil end
+  local words = head.content
+  for i = 2, #words - 1 do
+    local after = words[i + 1].text
+    if words[i].t == 'Space' and (after == 'points)' or after == 'баллов)') then
+      words[i] = pandoc.Str('\u{a0}')
+    end
+  end
+  return head
 end
 
 -- Long balances whose comma-separated parts need one row each in PDF.
