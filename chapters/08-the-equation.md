@@ -8,7 +8,7 @@ Was less oxygen coming in? Was the mud using it up faster? Or both?
 
 A probe brings back a curve: concentration against depth. Before we answer, let us find out how much a curve can tell us at all. Here are three of them, for oxygen, sulfate and methane in an imagined mud. The deeper a point lies on the page, the deeper it lies in the mud. Each substance has its own horizontal scale.
 
-![Schematic. Three curves drawn from separate functions, each on its own scale. They show no measurements or model results.](../sources/img/ch8_porewater_profile.png){#fig-porewater-profile}
+![Schematic. Three curves for oxygen, sulfate and methane in a mud, each drawn from its own function on its own scale. They show no measurements or model results.](../sources/img/ch8_porewater_profile.png){#fig-porewater-profile}
 
 Look at the place where methane crosses sulfate. Now stretch the scale for methane, and the crossing moves. Yet not one molecule in the mud has moved. So the crossing on this page means nothing by itself. But in real mud there is a zone where methane coming up meets sulfate going down, and there they disappear together:
 

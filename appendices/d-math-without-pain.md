@@ -123,7 +123,7 @@ $$
 
 At $\eta=0.5$ this gives $20-10\operatorname{acosh}(0.5\cosh 2)\approx7.55$ mm. For an instrument limit use $\eta=C_{\mathrm{det}}/C_0$.
 
-![Calculated. Depth runs down the page. Where the blue curve turns vertical, concentration stops changing with depth. The dashed exponential still carries oxygen down.](../sources/img/appd_floor.png){#fig-appd-floor}
+![Calculated. Oxygen in a layer with a sealed floor and in deep mud. Depth runs down the page. Where the blue curve turns vertical, concentration stops changing with depth. The dashed exponential still carries oxygen down.](../sources/img/appd_floor.png){#fig-appd-floor}
 
 **Try 6.** Where would you find a quarter of the surface concentration?
 

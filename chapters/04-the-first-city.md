@@ -84,7 +84,7 @@ Uncover the dashed arrows. Let a sulfur atom make another turn. What will we hav
 
 If bacterial mats were the living cities, stromatolites are their ruins.
 
-A stromatolite is a layered sedimentary structure, often dome-shaped or columnar.[^stromatolite_formation] How does a living surface become a band inside a stone? Follow the three red grains. In the first drawing they lie at the surface of the mat.
+A stromatolite is a layered sedimentary structure, often dome-shaped or columnar.[^stromatolite_formation] How does a living surface become a band inside a stone? Follow the three large red grains. In the first drawing they lie at the surface of the mat.
 
 ![Schematic. Top: one way a stromatolite grows in the sea today. While no sand arrives, a film of microbes leaves a thin crust of carbonate. New sand buries the crust, and the mat goes on above it. Bottom, separately: an imagined cut through a stromatolite with features found in some rocks of Strelley Pool. The drawings have no common scale. Sources: [Reid et al. 2000](https://doi.org/10.1038/35023158), [Allwood et al. 2009](https://doi.org/10.1073/pnas.0903323106).](../sources/img/ch4_stromatolite.png){#fig-stromatolite}
 
@@ -133,6 +133,8 @@ V = V_{\max}[\text{S}]/([\text{S}] + K_m)
 $$
 
 Here S stands for substrate, for once having nothing to do with sulfur. The brackets mean the concentration of substrate still free in the liquid. The rate $V$ approaches a ceiling, $V_{\max}$. If we measure concentration in mol/L and the rate of product formation in mol/(L s), what units does $K_m$ take? Look for the tube in which the reaction runs at half its top speed. The free substrate concentration there is $K_m$, in mol/L.
+
+![Calculated. The same enzyme in eight tubes, each with twice the free substrate of the one before. The bars show the rate as a share of $V_{\max}$; at $K_m$ it is one half. Count the busy enzymes: their share, rounded to whole molecules, follows the bar below.](../sources/img/ch4_tubes.png){#fig-tubes}
 
 Keep $V_{\max}$ and $K_m$ fixed. At $[\text{S}]=K_m$ we get $V_{\max}/2$. Double the free substrate concentration to $2K_m$ and the rate rises to $2V_{\max}/3$. In the same second we get just a third more product.
 

@@ -138,7 +138,7 @@ def prepare(repo, stage, lang, focus=None):
                 'geometry': ['left=18mm', 'right=18mm', 'top=23mm', 'bottom=23mm'],
                 # Links to files and answers must show, on screen and in print.
                 'colorlinks': True, 'urlcolor': 'worklink', 'linkcolor': 'worklink', 'toccolor': 'black',
-                'include-in-header': {'text': r'\definecolor{worklink}{HTML}{1D5C8A}\makeatletter\renewcommand{\@pnumwidth}{2.8em}\renewcommand{\@tocrmarg}{3.4em}\makeatother\sloppy\interfootnotelinepenalty=10000\def\UrlBreaks{\do\/\do\-\do\_\do\.}'
+                'include-in-header': {'text': r'\counterwithout{figure}{chapter}\definecolor{worklink}{HTML}{1D5C8A}\makeatletter\renewcommand{\@pnumwidth}{2.8em}\renewcommand{\@tocrmarg}{3.4em}\makeatother\sloppy\interfootnotelinepenalty=10000\def\UrlBreaks{\do\/\do\-\do\_\do\.}'
                     + '\n' + r'\renewcommand{\chaptermark}[1]{\markboth{' + title + '}{' + title
                     + r'}}\renewcommand{\sectionmark}[1]{}'}}}}
     (stage / '_quarto.yml').write_text(json.dumps(config, ensure_ascii=False, indent=2) + '\n')

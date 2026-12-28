@@ -26,7 +26,7 @@ LABELS = {
         near_line="approximation\nwithin 5%", near_limit="capacity limit\nwithin 5%",
         left="Substrate left, share of the start", x2="time within each run's own window, t/T",
         high="high start, S/K = 100", low="low start, S/K = 0.01", window="window T = {} {}",
-        ref="dashes: independent references", end="about 1% left", hour="h", day="days"),
+        ref="dashes: independent solutions", end="about 1% left", hour="h", day="days"),
     "ru": dict(
         rate="Скорость, доля предельной", x1="субстрат S в единицах K (логарифмическая ось)",
         law="закон насыщения", linear="приближение\nмалых S", limit="предельная скорость",
@@ -34,7 +34,7 @@ LABELS = {
         near_line="приближение:\nошибка до 5%", near_limit="предел:\nошибка до 5%",
         left="Остаток субстрата, доля начального", x2="время в долях собственного окна расчёта, t/T",
         high="высокий старт, S/K = 100", low="низкий старт, S/K = 0.01", window="окно T = {} {}",
-        ref="штрихи: независимые эталоны", end="осталось около 1%", hour="h", day="сут"),
+        ref="штрихи: независимое решение", end="осталось около 1%", hour="h", day="d"),
 }
 
 MODEL = fs.ROOT / "courses/saturation-kinetics/model"

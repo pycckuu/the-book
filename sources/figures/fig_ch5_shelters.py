@@ -302,6 +302,11 @@ def magnify(ax,ru,rng):
     fs.arrow(ax,(x-3,y+32),(x-2,y+23),OXY,head=4.2,width=1.1)
     oval(ax,x,y-36,43,13,'#F3B3B2',z=14)
     label(ax,x,y-36,'бактерия' if ru else 'bacterium',8.4,RHIZ,weight='bold',ha='center')
+    # Malate, made in the nodule from sugar, goes in and fixed nitrogen comes out.
+    fs.arrow(ax,(179,76),(205,76),SUGAR,width=1.45,head=5,halo='#FFFDF5')
+    fs.arrow(ax,(212,37),(186,37),FIX,width=1.45,head=5,halo='#FFFDF5')
+    label(ax,176,76,'Малат' if ru else 'Malate',8.6,SUGAR,weight='bold',ha='right')
+    label(ax,183,37,'Связанный\nазот' if ru else 'Fixed\nnitrogen',8.3,FIX,weight='bold',ha='right')
 
 
 def nodule(ax,ru,rng):

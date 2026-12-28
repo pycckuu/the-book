@@ -62,7 +62,9 @@ where $u$ is porewater velocity and $w$ is solid burial velocity.
 
 ### Compaction
 
-During compaction, porewater moves upward relative to sediment grains but usually still moves downward in the interface-anchored reference frame --- appearing slower than the solids.
+During compaction, porewater moves upward relative to sediment grains. Measured from the sediment surface, it usually still moves downward, only more slowly than the grains.
+
+![Schematic. The same grain and the same water over the same time, measured from the sediment surface and from the grain. From the surface both sink, the grain faster. From the grain the water rises. The distances are not measurements.](../sources/img/appb_compaction.png){#fig-appb-compaction}
 
 ### Externally impressed flow (Darcy)
 

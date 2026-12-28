@@ -50,12 +50,12 @@ def jar(ax,c,k,ru):
     bug(ax,c,73)
     if k:
         # Flow through side ports. Icons are on the streams, never text.
-        for dx,dy,side in [(-39,118,-1),(39,118,1),(-39,69,-1)]:
+        for dx,dy,side in [(-39,118.1,-1),(39,118.1,1),(-39,69,-1)]:
             x=c+dx
             for y in [dy-4,dy+4]:line(ax,[(x-11,y),(x+11,y)],BLUE,.6,z=8)
             line(ax,[(x-11,dy),(x+11,dy)],"#E1EFF4",7,z=7)
             arrow(ax,(x-13,dy),(x+13,dy),INK,width=.8,head=4,z=9)
-            if dy==118:ion(ax,x-side*3,dy,side<0)
+            if dy>100:ion(ax,x-side*3,dy,side<0)
     else:
         for dx in [-28,-18]:hydrogen(ax,c+dx,66)
         arrow(ax,(c-13,66),(c-5,69),INK,width=.8,head=3.5)

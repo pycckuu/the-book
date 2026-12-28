@@ -23,6 +23,7 @@ def main():
         shutil.copyfile(source / name, stage / name)
     shutil.copyfile(source.parents[1] / 'sources/bibliograph.bib', stage / 'bibliograph.bib')
     shutil.copyfile(source.parents[1] / 'filters/notes.lua', stage / 'notes.lua')
+    shutil.copyfile(source.parents[1] / 'filters/figure-alt.lua', stage / 'figure-alt.lua')
     shutil.copytree(source / 'figures' / args.lang, stage / 'figures' / args.lang)
     for fmt in (['html', 'pdf'] if args.to == 'all' else [args.to]):
         command = [args.quarto, 'render', f'modeling-guide-{args.lang}.md',

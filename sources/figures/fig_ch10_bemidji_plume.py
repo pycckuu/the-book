@@ -29,7 +29,7 @@ LABELS = {
         flow="flow",
         bg_well="background\n−200 m",
         o2_bg="O$_2$ 8.4 mg/L\nSO$_4^{2-}$ 5.0 mg/L",
-        anoxic="anoxic core (no oxygen)",
+        anoxic="little or no oxygen",
         benz_title="Benzene",
         benz_unit="µg/L",
         ch4_title="Methane",
@@ -37,9 +37,9 @@ LABELS = {
         mn_title="Manganese",
         mg_unit="mg/L",
         gone="below 0.1 µg/L\nat 125 m",
-        fe_note="iron reduction\nacross ~80 m",
+        fe_note="iron-rich water\nfrom 35 to 101 m",
         mn_note="Mn rises as\nFe drops",
-        xaxis="Distance downstream from the oil, m",
+        xaxis="Distance downstream from the middle of the oil, m",
         open_note="below reporting limit",
         bg_short="−200",
     ),
@@ -49,7 +49,7 @@ LABELS = {
         flow="поток",
         bg_well="фон\n−200 m",
         o2_bg="O$_2$ 8.4 mg/L\nSO$_4^{2-}$ 5.0 mg/L",
-        anoxic="бескислородное ядро",
+        anoxic="кислорода почти нет",
         benz_title="Бензол",
         benz_unit="µg/L",
         ch4_title="Метан",
@@ -57,10 +57,10 @@ LABELS = {
         mn_title="Марганец",
         mg_unit="mg/L",
         gone="ниже 0.1 µg/L\nна 125 m",
-        fe_note="восстановление Fe\nна ~80 m",
+        fe_note="много железа\nот 35 до 101 m",
         mn_note="Mn растёт, когда\nFe падает",
-        xaxis="Расстояние от нефти вниз по потоку, m",
-        open_note="ниже предела обнаружения",
+        xaxis="Расстояние вниз по потоку от середины нефтяного пятна, m",
+        open_note="ниже предела определения",
         bg_short="−200",
     ),
 }
@@ -197,8 +197,8 @@ def draw_aquifer_scene(ax, t, rng):
     ax.plot(xs, wt(xs), color=TEXT["o2"], lw=1.0, zorder=4.8)
 
     # Crude oil body sitting at water table around x = 0 m (Dist_421 = 0)
-    ox = np.linspace(dx(-6.0), dx(18.0), 100)
-    u = (ox - ox[0]) / (ox[-1] - ox[0])
+    ox = np.linspace(dx(-6.0), dx(32.0), 100)
+    u = (ox - dx(-32.0)) / (dx(32.0) - dx(-32.0))   # its middle is at 0 m; the break in the axis cuts it
     thick = np.sin(np.pi * u) ** 0.65
     top_o, bot_o = wt(ox) + 4.2 * thick, wt(ox) - 3.4 * thick
     oil_patch = PathPatch(fs.MPath(np.vstack([np.c_[ox, top_o], np.c_[ox, bot_o][::-1]])),
@@ -301,11 +301,11 @@ def draw_track(ax, col, y0, y1, ymax, yticks, fcol, tcol, marker, title, unit, t
     all_pts = [(X_BG, BG[col], BG[col + "_qual"])] + [(dx(r["dist_m"]), r[col], r[col + "_qual"]) for r in PLUME]
     for px, val, qual in all_pts:
         py = vy(val)
-        is_lt = ("LT" in qual)
-        ax.plot([px, px], [y0, py], color=mix(fcol, amount=0.25 if not is_lt else 0.55),
-                lw=1.35 if not is_lt else 0.7, solid_capstyle="butt", zorder=3.0)
+        is_open = qual in ("LT", "n")   # below the reporting limit; "n" was detected all the same
+        ax.plot([px, px], [y0, py], color=mix(fcol, amount=0.25 if not is_open else 0.55),
+                lw=1.35 if not is_open else 0.7, solid_capstyle="butt", zorder=3.0)
         ax.scatter([px], [py], s=22 if marker != "D" else 19, marker=marker,
-                   facecolor="white" if is_lt else fcol, edgecolor=tcol, linewidth=0.9, zorder=4.5)
+                   facecolor="white" if is_open else fcol, edgecolor=tcol, linewidth=0.9, zorder=4.5)
 
     # Crisp annotations in open whitespace
     if col == "benzene_ug_L":

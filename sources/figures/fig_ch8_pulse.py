@@ -136,7 +136,7 @@ def draw(lang):
     ax.plot([238, 238], [28, 293], color=fs.HAIR, lw=.8)
     for i, (base, stop) in enumerate([(179, 80), (103, 40), (29, 40)]):
         frame(ax, i, base, stop)
-        t = f'{TIMES[i]:,} s'.replace(',', ' ')
+        t = f'{TIMES[i]:,} s'.replace(',', ' ' if lang == 'ru' else ',')
         if i == 0:
             label(ax, 105, 261, t, 10, weight='bold')
             label(ax, 105, 249, ends, 9, SOFT)
