@@ -94,11 +94,11 @@ $$
 
 The sulfate reducer loses about 23 kJ per mole of sulfate. The methanogen loses as much per mole of methane. Equal losses, but what is left to each depends on what it had to start with. The field ranges suggest which reaction predominates. Neither gives a universal stopping concentration.
 
-Suppose now that one group can use a second food. Will it switch as soon as it could grow faster on the other food? Or will it stick with the old one as long as it gets by?
+Some methanogens have a second food, methanol. Added to mud from an estuary, it did not speed up the sulfate reducers.[^oremland1982] Let ours be one of these, taking one food at a time. Will it switch as soon as it could grow faster on methanol? Or will it stick with hydrogen as long as it gets by?
 
 I'll borrow Herbert Simon's word for settling on a good enough solution. Here *satisficing* means staying with the old food as long as it pays for upkeep and enough growth to replace lost cells.[^simon1956]
 
-Could we tell by finding both groups alive? Both groups can survive even in models that maximize growth. But suppose one rule says a group should already have switched and the other says it should still be eating the old food. Now it is worth looking in the pore.
+Could we tell by finding both groups alive? Both groups can survive even in models that maximize growth. But suppose one rule says the methanogen should already have switched and the other says it should still be taking hydrogen. Now it is worth looking in the pore.
 
 ## From deep water to the early Earth
 
@@ -165,7 +165,7 @@ $$4\text{H}_2 + \text{CO}_2 \longrightarrow \text{CH}_4 + 2\text{H}_2\text{O}$$
 
 Multiply the activities of the products together on top of $Q$ and those of the reactants underneath. Raise each activity to the power of its coefficient in the equation. For sulfate reduction the denominator therefore also includes the square of the proton activity.
 
-To find the hydrogen activity at which a cell just earns enough per reaction, we have to say how much is enough. In one marine sediment the estimated values of $\Delta G$ at that limit were about $-19$ kJ per mole of sulfate and $-11$ kJ per mole of methane.[^hoehler2001] We also need temperature, pressure, the other activities and standard data for the same substances in the same phases. In estuary mud, methanogens could use methanol or trimethylamine without competing with sulfate reducers for hydrogen.[^oremland1982]
+To find the hydrogen activity at which a cell just earns enough per reaction, we have to say how much is enough. In one marine sediment the estimated values of $\Delta G$ at that limit were about $-19$ kJ per mole of sulfate and $-11$ kJ per mole of methane.[^hoehler2001] We also need temperature, pressure, the other activities and standard data for the same substances in the same phases.
 :::
 
 [^budget-acetate]: C. M. Bethke et al. (2011), Table 2, p. 188. Model groundwater at pH 7 and 25 °C. [@Bethke2011]

@@ -108,7 +108,7 @@ In 2024 Edmund Moody and his colleagues estimated its age. They used genes that 
 
 ![Data. Above the line, minerals and rocks from Chapter 2 with their measured ages. At Isua it is the rocks that are dated; whether their graphite comes from life is still argued. Below the line, the age of LUCA, which is calculated, not measured. Sources: [Moody et al. 2024](https://doi.org/10.1038/s41559-024-02461-1); rocks and minerals, [Wilde et al. 2001](https://doi.org/10.1038/35051550), [Cameron et al. 2024](https://doi.org/10.2138/am-2023-9180), [Rosing 1999](https://doi.org/10.1126/science.283.5402.674), [Schidlowski 1988](https://doi.org/10.1038/333313a0), [Allwood et al. 2006](https://doi.org/10.1038/nature04764).](../sources/img/ch3_luca.png){#fig-luca}
 
-If that is right, life was already far along when the oldest known rocks that might hold its traces were laid down. For this LUCA was no half-built cell. In the reconstruction it has about 2,600 proteins, about as many as bacteria have today. It probably lived without oxygen, on hydrogen and carbon dioxide, and gave off acetate, a close relative of the acid in vinegar.
+If that is right, life was already far along when the oldest known rocks that might hold its traces were laid down. LUCA was no half-built cell. In the reconstruction it has about 2,600 proteins, about as many as bacteria have today. It probably lived without oxygen, on hydrogen and carbon dioxide, and gave off acetate, a close relative of the acid in vinegar.
 
 It also seems to have carried parts of a defense system of the kind that bacteria use against viruses. You do not need a lock if there are no thieves. Tracing today's viruses back, Mart Krupovic, Valerian Dolja and Eugene Koonin also conclude that LUCA already had many kinds of them.[^krupovic2020] Patrick Forterre goes further: he suggests that DNA itself was a viral invention.[^forterre2006] If he is right, the book at the start of this chapter is printed on paper that the thieves invented. Most of this is still debated, but one conclusion is hard to avoid. By the time of LUCA, life was already a crowd.
 
@@ -132,7 +132,7 @@ A lone cell can live only where the Earth lays the table. Cells that feed each o
 
 ## From spark to city
 
-We began with a book and a machine that needed each other. RNA may have been both. We do not know where it first appeared, or how it got its phosphorus, or how it learned to use metals. But the parts of the answer are no longer only words. Given its negative, a strand of 45 letters makes itself in ice. A lake in Canada collects phosphate. Twelve amino acids hold a cube of iron and sulfur.
+We began with a book and a machine that needed each other. RNA may have been both. We do not know where it first appeared, or how it got its phosphorus, or how life learned to use metals. But the parts of the answer are no longer only words. Given its negative, a strand of 45 letters makes itself in ice. A lake in Canada collects phosphate. Twelve amino acids hold a cube of iron and sulfur.
 
 And at the end we have two cells that feed each other. How close do they have to live, so that the sulfide reaches the neighbor before the current takes it away?
 

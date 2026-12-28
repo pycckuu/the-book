@@ -8,9 +8,9 @@ On the tidal sands of Great Sippewissett Salt Marsh in Massachusetts, Beverly Pi
 
 Little more than a millimeter down, only a hundredth of the violet and blue-green light is left. Infrared light, which our eyes cannot see, gets three to four times as deep, and the sulfur bacteria live on it. Even there one place stayed empty: nobody in this mat used the light between 900 and 1,000 nm.
 
-Did the earliest mats have their layers in that order? Stromatolites from about 3.43 billion years ago are interpreted as the work of microbial communities, but they do not tell us who lived in which layer.[^oldest_stromatolites] So we will build a mat of our own from microbes alive today: green on top, purple beneath, dark below. That turns the order of Massachusetts upside down and leaves out the oxygen makers, to picture a mat from before oxygen. We chose it for a thought experiment. What light is left for the purple bacteria under a green layer?
-
 Look at the two lowest boxes. Between 4 and 6 mm down the team found both green sulfur bacteria and one group of purple sulfur bacteria. Their pigments caught different parts of the light. Below 3 mm there seemed to be enough infrared light for either group to live above the other. What settled the order? Pierson and her colleagues suspected sulfide rising from below and oxygen seeping down from above. Some of these bacteria tolerate more oxygen than others.[^spectral_niche]
+
+Did the earliest mats have their layers in that order? Stromatolites from about 3.43 billion years ago are interpreted as the work of microbial communities, but they do not tell us who lived in which layer.[^oldest_stromatolites] So we will build a mat of our own from microbes alive today, and picture it before there was oxygen. The oxygen makers stay out. The rest we turn upside down compared with Massachusetts: green on top, purple beneath, dark below. The order is our own choice, for a thought experiment.
 
 ## Three neighborhoods
 
@@ -72,7 +72,7 @@ The sulfate reducers could take hydrogen away from the methane makers. Yet both 
 
 ## Recycling in the mat
 
-Step back and follow the material through our mat. In the jars of Chapter 3 the water brought the hydrogen. Here the fermenters make it. Find H$_2$ in the dark layer and follow its two arrows. Which of them brings sulfide back to the light?
+Step back and follow the material through our mat. In the third jar of Chapter 3 the water brought the hydrogen. Here the fermenters make it. Find H$_2$ in the dark layer and follow its two arrows. Which of them brings sulfide back to the light?
 
 ![Schematic. The imagined mat as a circuit. Both sunlit layers send organic matter down, and sulfate reducers, the curved yellow cells, can turn sulfate, SO$_4^{2-}$, into hydrogen sulfide, H$_2$S, which goes back up. The equation in the text stops at elemental sulfur, S$^0$; the dashed arrows assume that it is oxidized further, to sulfate. The order of the layers is our choice and is not read from ancient rocks. The shapes and numbers of cells are symbolic, and the width of the arrows carries no amounts.](../sources/img/ch4_mat_cross_section.png){#fig-mat-cross-section}
 
@@ -90,15 +90,15 @@ A stromatolite is a layered sedimentary structure, often dome-shaped or columnar
 
 In the third drawing the same grains lie under a crust, and the living surface is somewhere above them. Repeat this many times and you have a striped stone. It is not the only way. Photosynthesis takes up CO$_2$ and can help carbonate to precipitate; other metabolisms and the chemistry of the water itself also contribute. No single sequence explains every stromatolite.
 
-Among the oldest well-preserved examples interpreted as microbial are those of the roughly 3.43-billion-year-old Strelley Pool Formation in the Pilbara.[^oldest_stromatolites] The case rests on their shapes, sedimentary setting, and traces of organic matter in the layers. A layered form alone is not proof of life. And even where a band was once the surface of a mat, it does not tell us which microbes lived there.[^stromatolite_biosignatures]
+One of the oldest well-preserved examples we know already: the reef of Strelley Pool in the Pilbara, roughly 3.43 billion years old.[^oldest_stromatolites] The case that microbes built it rests on its shapes, the setting in which its sediment settled, and traces of organic matter in the layers. Stripes alone would not prove life.[^stromatolite_biosignatures]
 
 Living stromatolites still grow in Shark Bay, Western Australia. Very salty water and swings in temperature help keep large algae from overgrowing the mats.[^sharkbay_modern] Cyanobacteria help build these domes. The builders vary from mat to mat. Even if the stripes look just like ancient ones, how could we tell whether the same microbes lived there or how much sulfur came back on each turn?
 
-Stromatolites stand out in rocks laid down in shallow water over more than two billion years of the Precambrian.[^mat_dominance][^stromatolite_record] That is a long record for the shallows. How much of all the living matter on Earth belonged to mats? Think of all the places our count would miss, from the open ocean to the mud below the mats themselves. In a living mat we can follow exchanges that the rock has lost.
+Stromatolites stand out in rocks laid down in shallow water over more than two billion years of the Precambrian.[^mat_dominance][^stromatolite_record] How much of all the living matter on Earth belonged to mats? Think of all the places our count would miss, from the open ocean to the mud below the mats. But we can look more closely at what stays in the stone. Go back to the lower drawing, the imagined cut. One label points to traces of organic matter, the other to bands of minerals. Start with the carbon.
 
 ## Reading the isotopes: fingerprints of ancient metabolism
 
-In Chapter 2 we asked whether light carbon in ancient rocks could be a trace of life. Can it tell us more? Could we tell the green layer from the pink one by the carbon the cells left behind?
+In Chapter 2 we asked whether light carbon in ancient rocks could be a trace of life. Could it also tell the green layer from the pink one?
 
 Microbes fix CO$_2$ in several ways.[^carbon_fixation_pathways] Cyanobacteria and some purple bacteria use the Calvin cycle. Its enzyme RuBisCO takes up light $^{12}$C more readily than heavy $^{13}$C.[^rubisco] Green sulfur bacteria take a different route, the reverse TCA cycle. In separate cultures we can see a difference in the share of light carbon. But the share in a whole cell also depends on how much CO$_2$ reaches it, how fast it takes the gas up and how well it grows.[^carbon_fractionation]
 
@@ -116,13 +116,11 @@ The crust above our grains may be visible long afterward. Sulfide that came up f
 
 ## The speed limit of life: why enzymes matter
 
-Suppose the basement starts turning out sulfide twice as fast. Can the neighbors upstairs eat twice as fast? In Chapter 1 an enzyme opened a trail over a lower pass. What happens when a queue forms at the pass?
+Suppose the basement starts turning out sulfide twice as fast. Can the neighbors upstairs eat twice as fast? Start with their enzymes. In Chapter 1 an enzyme opened a trail over a lower pass. First see how much time that saves.
 
-First, how long might a reaction take on its own? Anna Radzicka and Richard Wolfenden asked how long it would take half the molecules of 1-methylorotic acid in neutral water to lose CO$_2$. They heated the solution in sealed tubes and worked back to room temperature. Their 1995 estimate: about 78 million years.[^orotic_time]
+Take one of the letters of RNA. Just before it is ready, the cell still has to remove CO$_2$ from it. Anna Radzicka and Richard Wolfenden asked how long such a step takes on its own. They sealed a similar substance, 1-methylorotic acid, in tubes of neutral water, heated them and worked back to room temperature. Their 1995 estimate: half the molecules lose CO$_2$ in about 78 million years.[^orotic_time] For the cell's molecule, they estimated, the enzyme speeds this step up by a factor of about $10^{17}$.[^enzyme_acceleration]
 
-In making one of the letters of RNA, a cell removes CO$_2$ from a different molecule, orotidine 5'-phosphate. How much faster does this reaction go with the enzyme orotidine 5'-phosphate decarboxylase? The researchers estimated a speedup by a factor of about $10^{17}$.[^enzyme_acceleration]
-
-Can we make a fixed amount of enzyme turn out more product each second?
+Yet even such an enzyme takes its molecules one at a time, and a queue can form at the pass. Keep the amount of enzyme fixed and watch the queue grow.
 
 Set out a row of tubes and give each the same volume of the same enzyme solution. Add the substance it acts on, its **substrate**. Give the first tube very little, the next a little more, and so on down the row. Keep the final volumes equal. Mix well. Measure how much product appears per second at the start, before much of the substrate is gone.
 
@@ -152,7 +150,7 @@ Does that consumption pay for upkeep and enough growth to replace losses? That w
 
 ## What we sacrificed
 
-What got lost on the way from wet sand to a drawing and a row of tubes? Three things matter for our calculation.
+On the way from wet sand to a drawing and a row of tubes we lost three things that matter for our calculation.
 
 **1. Differences with depth.** In the tubes we stirred everything together. Try doing that to the mat. We would lose the very thing we cut it open to see. In the mat we need a concentration for each depth.
 
@@ -227,7 +225,7 @@ Approximate depths measured by [Pierson et al. 1990, Table 1](https://doi.org/10
 
 [^orotic_time]: Anna Radzicka and Richard Wolfenden, "A Proficient Enzyme," *Science* 267 (1995): 90--93, [DOI:10.1126/science.7809611](https://doi.org/10.1126/science.7809611). [@Radzicka1995] Such estimates are extrapolated from hot solutions, and they move. In 2009 Lewis and Wolfenden put the half-time at 25 °C at about 6.5 million years for 1-methylorotate and 1.7 billion years for orotate itself, [DOI:10.1021/bi901085m](https://doi.org/10.1021/bi901085m), Table 2. [@Lewis2009]
 
-[^enzyme_acceleration]: Anna Radzicka and Richard Wolfenden, "A Proficient Enzyme," *Science* 267 (1995): 90--93, [DOI:10.1126/science.7809611](https://doi.org/10.1126/science.7809611). [@Radzicka1995]
+[^enzyme_acceleration]: Anna Radzicka and Richard Wolfenden, "A Proficient Enzyme," *Science* 267 (1995): 90--93, [DOI:10.1126/science.7809611](https://doi.org/10.1126/science.7809611). The cell's molecule is orotidine 5'-phosphate, the enzyme orotidine 5'-phosphate decarboxylase. [@Radzicka1995]
 
 [^michaelis_menten]: Leonor Michaelis and Maud L. Menten, "Die Kinetik der Invertinwirkung," *Biochemische Zeitschrift* 49 (1913): 333--369. The historical rapid-equilibrium interpretation differs from the later quasi-steady-state reduction. Kenneth A. Johnson and Roger S. Goody, “The Original Michaelis Constant: Translation of the 1913 Michaelis-Menten Paper,” *Biochemistry* 50 (2011): 8264--8269, [doi:10.1021/bi201284u](https://doi.org/10.1021/bi201284u). [@Michaelis1913; @JohnsonGoody2011]
 

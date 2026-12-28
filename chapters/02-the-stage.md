@@ -76,13 +76,13 @@ Did Venus ever have an ocean? One set of models starts with an ocean already the
 
 ### Why Earth kept its water
 
-Earth sits about 38 percent farther from the Sun than Venus. That difference matters, together with clouds, atmospheric composition, rotation, and water inventory.
+Earth is about 38 percent farther from the Sun than Venus. That helps, but distance alone does not settle it.
 
-The key is what atmospheric scientists call the **cold trap**. In a sufficiently cold atmospheric layer, much of the rising water vapor condenses, restricting how much reaches the upper atmosphere where photolysis and escape can remove hydrogen. Its effectiveness depends on the atmospheric temperature profile and the amount of noncondensing gas.[^water_loss_models]
+The key lies above our heads. Rising vapor enters a layer so cold that much of it freezes out and falls back. Little gets up to where ultraviolet light breaks water apart. This layer is called the **cold trap**. How well it holds depends on how the air cools with height and on how much gas it contains that does not condense itself.[^water_loss_models]
 
 ![Schematic. The same rising vapor and the same light, but two cold traps. An effective trap returns most of the water; a weak one lets much more vapor reach the light that splits it. Stream and arrow widths only mean more or less. The fate of the oxygen is not shown, and neither column depicts a particular planet.](../sources/img/ch2_cold_trap.png){#fig-cold-trap}
 
-A warm, wet upper atmosphere weakens that protection. Climate models place the breakdown of Earth's cold trap at different thresholds, depending on the assumptions they use.
+If that layer warms, more vapor gets through, and Earth could start down the path we followed on Venus. Climate models disagree on where the trap gives way, depending on what they assume.
 
 ### Mars: water and a thinning atmosphere
 
@@ -96,7 +96,7 @@ And pressure decides whether water can be liquid at all. At the mean radius of M
 
 ![Calculated. The state of pure water at each temperature and pressure, and typical conditions at the surface of three planets today. The bar on Mars is the seasonal range. Each step up the pressure scale is a factor of ten. Beyond the open circle, liquid and vapor are no longer distinct. In dry air, water evaporates well below its boiling point. Sources: curves, [IAPWS 2011](https://iapws.org/public/documents/MdUFK/MeltSub2011.pdf), [1992](https://iapws.org/public/documents/6dGkr/Supp-sat.pdf); planets, NASA fact sheets ([Venus](https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html), [Earth](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html), [Mars](https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html)).](../sources/img/ch2_water_phase.png){#fig-water-phase}
 
-Brines and pressurized subsurface water require their own conditions. Reconstructing earlier pressure and the partition of water among ice, minerals, subsurface storage and space remains a separate problem.
+The curves are for pure water. Brine freezes at lower temperatures, and underground the pressure can be higher. What was the pressure of the air when rivers ran on Mars?
 
 Mars may once have had a thicker atmosphere. River valleys, lake deposits and altered minerals point to episodes of liquid water at the surface about 4.0 to 3.7 billion years ago. Those traces leave open whether the whole planet stayed warm and wet.[^fig_mars_climate]
 
@@ -104,13 +104,11 @@ Now put the three planets side by side and read down each column. Each began wit
 
 ![Schematic. Disks show the relative sizes of the planets, and arrow widths show how much sunlight reaches the top of each atmosphere today. Dashed arrows are gas escaping to space. The chain for Venus assumes that the planet once had an ocean. Sizes and sunlight are from the NASA fact sheets ([Venus](https://nssdc.gsfc.nasa.gov/planetary/factsheet/venusfact.html), [Earth](https://nssdc.gsfc.nasa.gov/planetary/factsheet/earthfact.html), [Mars](https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html)).](../sources/img/ch2_three_planets.png){#fig-three-planets}
 
-If both Mars and Earth once had liquid water, life might have been carried between them inside rocks. Martian meteorites reach Earth, but delivery of a rock is not delivery of a living system. Experiments test particular stages under particular conditions. One orbital experiment recovered viable thermophilic bacteria from some basalt cavities after reentry; it did not test the complete chain of natural ejection, interplanetary transit, and entry.[^marspanspermia] Panspermia remains a hypothesis, not a consequence of shared chemistry.
-
 ## The first ocean
 
-When was water present on Earth? For known life, liquid water provides a solvent for biochemical reactions and a medium through which reactants diffuse to meet each other. Water also participates in hydrolysis and condensation reactions. The energy balance from Chapter 1 therefore has to be considered in a physical setting where reactants can meet.
+Look at the bottom row of the figure. On Mars, on the right, water left whole valleys, dry now. On Earth, in the middle, its earliest clear trace fits inside a crystal of zircon. How far back can we follow it?
 
-The evidence that Earth's hydrosphere appeared very early comes from those ancient zircon crystals. Zircons (zirconium silicate, ZrSiO$_4$) are extraordinarily durable minerals. They resist weathering, metamorphism, and even partial melting of the rocks that contain them. One crystal from the Jack Hills of Western Australia has been dated to 4.4 billion years ago, only about 150 million years after the Earth formed.[^wilde2001_hadean]
+The rock around a zircon can weather, be transformed by heat and pressure, even partly melt, and the crystal survives. The oldest one found in the Jack Hills of Western Australia is 4.4 billion years old, only about 150 million years younger than the Earth itself.[^wilde2001_hadean] The clear trace of water is in crystals slightly younger than that.
 
 How can a crystal that grew in hot magma tell us about cool water? When water reacts with rock, the balance of oxygen isotopes in the rock shifts. Which way depends on the temperature and on the water itself. Cool water near the surface usually leaves the rock with more oxygen-18 relative to oxygen-16. If that rock later melts, zircons growing in the melt can inherit the surplus. How large is the surplus? Compare the heavy-to-light ratio $R$ in the sample with a reference ratio. The relative difference, here written $\delta^{18}$O, is $\delta = R_{\mathrm{sample}}/R_{\mathrm{reference}} - 1$. In parts per thousand (per mil) we report $1000\delta$. A negative value means a ratio below the reference. Oxygen values require the stated scale, commonly VSMOW for water and silicates or VPDB for carbonates.[^isotope_scales]
 
@@ -122,9 +120,9 @@ The crystals give strong evidence that liquid water was altering rock at or near
 
 ### What the water could carry
 
-Water would provide a reaction medium; dissolved substances would provide reactants and ingredients for catalysts. The early ocean differed from the modern ocean, but its temperature and chemistry are harder to reconstruct than a single description of hot, acidic water suggests. Temperature estimates depend on the proxy and its preservation; different approaches need not agree.[^cooling_trend] Acidity also depends on atmospheric composition and local water-rock reactions.
+The zircons tell us that water met rock. What did it carry away? That depended in part on how hot the water was and how acidic. About the heat different methods disagree, and we will come back to that.[^cooling_trend] Acidity depended on the air above the water and, in each place, on the rock it was reacting with.
 
-Dissolved metals matter because they sit where the chemistry happens in many enzymes of ancient pathways: molybdenum in nitrogenase, tungsten in some archaeal enzymes, nickel in methyl-coenzyme M reductase, clusters of iron and sulfur in many others. Whether a cell could get them depended on redox conditions, minerals, sulfide, and ligands. Comparing genomes, we can connect the history of metal use with changing ocean chemistry. The concentrations in Hadean seawater we cannot read there.[^ancient_metals]
+The water carried metals too, and we will soon need them. In many enzymes of ancient pathways they sit exactly where the chemistry happens: nickel in the one that makes methane, molybdenum in one that takes nitrogen from the air, clusters of iron and sulfur in many others. The iron and sulfur return in Chapter 3, the nitrogen in Chapter 5. Whether a cell could get these metals depended on the minerals nearby, on sulfide and on what kept the metal dissolved. Comparing genomes, we can connect the history of metal use with changing ocean chemistry. The concentrations in Hadean seawater we cannot read there.[^ancient_metals]
 
 ### Air and energy
 
@@ -166,9 +164,9 @@ That does not mean that the whole ocean cooled as much. Bacteria from hot spring
 
 ## Looking for the same conditions elsewhere
 
-Under the ice of Enceladus, a small moon of Saturn, there is an ocean, and a plume carries its water into space. Cassini found salts, organic matter and molecular hydrogen in that plume, and later sodium phosphates turned up in the data on its ice grains.[^postberg2023] Europa Clipper left for another icy moon, Jupiter's Europa, in 2024 and tested its ice-penetrating radar during a Mars flyby in 2025.[^europaclipper2025] On Mars, Perseverance found iron phosphates, iron sulfides and organic matter together in Jezero Crater.[^hurowitz2025]
+Did water, energy and the right ingredients meet only on Earth? Under the ice of Enceladus, a small moon of Saturn, there is an ocean, and a plume carries its water into space. Cassini found salts, organic matter and molecular hydrogen in that plume, and later sodium phosphates turned up in the data on its ice grains.[^postberg2023] To look under the ice of another moon, Jupiter's Europa, Europa Clipper set off in 2024 with a radar on board.[^europaclipper2025] On Mars, Perseverance found iron phosphates, iron sulfides and organic matter together in Jezero Crater.[^hurowitz2025]
 
-None of this proves life beyond Earth. It tells us where water, energy and the right elements may have met.
+None of this proves life beyond Earth. But if Mars once had liquid water too, could life have come to us from there? Rocks from Mars do reach Earth. In one experiment heat-loving bacteria rode on the outside of a spacecraft, in cavities in a piece of basalt, and in some of the cavities they were still alive after reentry.[^marspanspermia] The experiment did not test the blow that throws a rock off its planet or the long trip between planets. The idea is called panspermia, and it remains a hypothesis. It would also only move the question: how did life begin over there?
 
 ## Same rules, one stage
 
@@ -183,9 +181,9 @@ What have we learned about water on three planets and the first traces of life?
 - Earth, Venus, and Mars formed around the same star, though perhaps not with equal shares of water and carbon.
 - The extra deuterium on Venus says that water was lost. It does not say whether there was an ocean. A planet can lose water in a moist greenhouse or in a runaway one, and where each begins depends on conditions.
 - The magnetism of the Martian crust and the isotopes in the air tell different parts of the story. They leave open whether losing the field caused Mars to lose air.
-- Modern metal cofactors provide clues to biochemical history, not a direct concentration inventory of Hadean seawater.
+- Metals in the enzymes of living cells hint at what early cells used, not at how much of these metals the Hadean sea held.
 - Unusually light carbon in an ancient rock may be a trace of life. How to read it in the oldest rocks of Greenland is still debated. The younger stromatolites of Australia rest on their shapes and setting, not on carbon alone.
-- Resurrected proteins measure thermal stability. Environmental temperatures inferred from them depend on evolutionary and physiological assumptions.
+- Rebuilt proteins show how much heat they could stand. How warm their owners lived follows only if proteins then suited their homes as they do now.
 - The young Sun was dimmer, yet water stayed liquid. Greenhouse gases made up the difference, and the slow exchange of carbon dioxide between air, rock and volcanoes helps to steady the climate.
 
 ## Check the numbers {#book-problem-02 .unnumbered}
