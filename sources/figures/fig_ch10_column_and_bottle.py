@@ -19,9 +19,9 @@ from figstyle import INK, LOSS, SMALL, SOFT, label, mix
 
 # all words in the figure, one dictionary per language
 LABELS = {
-    "en": dict(case=("reaction off", "reaction on"), share="{:.1f}%", inside="still in\nthe column", out="in the bottle",
+    "en": dict(case=("reaction off", "reaction on"), share="{:.0f}%", inside="still in\nthe column", out="in the bottle",
                lost="consumed along\nthe column", whole="whole dose", length="1 m"),
-    "ru": dict(case=("без реакции", "с реакцией"), share="{:.1f}%", inside="ещё\nв колонке", out="в бутылке",
+    "ru": dict(case=("без реакции", "с реакцией"), share="{:.0f}%", inside="ещё\nв колонке", out="в бутылке",
                lost="израсходовано\nпо всей колонке", whole="вся доза", length="1 m"),
 }
 

@@ -16,7 +16,7 @@ Find the oil in the drawing. Now find the oxygen. Where could a bacterium get bo
 
 ![Schematic. An idealized contaminated aquifer. A light petroleum source is assumed: less dense than water, it stays in the pores around the water table and feeds a dissolved plume below. Redox zones in the plume follow the sediment redox ladder, simplified here (manganese reduction omitted; sulfate reduction and methanogenesis combined). Each acceptor arrow ends in the zone that uses it; methane and iron(II) can be reoxidized at the plume fringe. Zone shapes and sizes are illustrative, not measured, and real zones overlap.](../sources/img/ch10_aquifer_rtm.png){#fig-aquifer-rtm}
 
-Is there really such a place? In August 1979 an oil pipeline burst in the woods near Bemidji, Minnesota. After the cleanup about 400,000 liters of oil were still in the ground. The U.S. Geological Survey has been sampling wells there ever since. Start at the oil and walk with the water.[^bemidji10]
+Is there really such a place? In August 1979 an oil pipeline burst in the woods near Bemidji, Minnesota. After the cleanup about 400,000 liters of oil were still in the ground. The U.S. Geological Survey has been studying the place since 1983. Start at the oil and walk with the water.[^bemidji10]
 
 ![Data. The plume at Bemidji 42 years after the spill, August 2021. Above, a drawn section with the sampled wells. The tints match the graphs below and mark the zones only roughly. Below, what each well held. Neighboring wells reach different depths. Sources: [Jaeschke et al. 2024](https://doi.org/10.5066/P13XWSBM) and, for the site, [Essaid et al. 2011](https://doi.org/10.1111/j.1745-6584.2009.00654.x).](../sources/img/ch10_bemidji_plume.png){#fig-ch10-bemidji}
 
@@ -28,11 +28,11 @@ A reaction-transport model follows fuel and oxygen through the sand and keeps tr
 
 ## The bottle closed too soon
 
-Leave the little laboratory column running. In the meantime, send the same pulse through our imaginary meter of sand from Chapter 8. This time collect every drop from the start. At the mean flow velocity, water crosses that meter in 100,000 seconds.[^ad_gouze_ch10] Close the bottle at that moment. Every reaction is switched off, yet the bottle holds only 47.9 percent of the dose. Where is the rest?
+Leave the little laboratory column running. In the meantime, send the same pulse through our imaginary meter of sand from Chapter 8. This time collect every drop from the start. At the mean flow velocity, water crosses that meter in 100,000 seconds.[^ad_gouze_ch10] Close the bottle at that moment. Every reaction is switched off, yet the bottle holds only 48 percent of the dose. Where is the rest?
 
-The other 52.1 percent is still in the column. Keep collecting to 600,000 seconds and nearly the whole dose comes out. The column looked like a purifier because we closed the bottle too early.
+The other 52 percent is still in the column. Keep collecting to 600,000 seconds and nearly the whole dose comes out. The column looked like a purifier because we closed the bottle too early.
 
-Now repeat the experiment with the reaction on. After 100,000 seconds, 24.7 percent has left, 21.4 percent remains inside, and 53.9 percent of the parent substance has been consumed. What did it become, and is that safe?
+Now repeat the experiment with the reaction on. After 100,000 seconds, 25 percent has left, 21 percent remains inside, and 54 percent of the parent substance has been consumed. What did it become, and is that safe?
 
 ![Calculated. The column and the bottle after 100,000 seconds. The blue profile, the blue fill in the bottle, and the hatched box are shares of the dose at one scale; the profile's width follows the calculated concentration. The fill shows the amount of the original substance, not the water level: both bottles receive the same volume of water.](../sources/img/ch10_column_and_bottle.png){#fig-column-bottle}
 
