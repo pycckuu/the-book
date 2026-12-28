@@ -8,9 +8,7 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 concurrency:
   group: book-publish-${{ github.ref }}
@@ -19,12 +17,15 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      # Merges to main push the version bump and its tag.
+      contents: write
     outputs:
       book_version: ${{ steps.bump_version.outputs.book_version }}
       tag_name: ${{ steps.bump_version.outputs.tag_name }}
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 0
           ref: ${{ github.event.pull_request.head.sha || github.ref_name }}
@@ -102,6 +103,9 @@ jobs:
       - name: Check two-volume release contract
         run: python3 scripts/test_release_translations.py && python3 scripts/test_chapter_problems.py
 
+      - name: Check workbook exercises, sheets and answers
+        run: python3 scripts/check_workbook.py
+
       - name: Check interactive models against saved results
         run: node --test scripts/test_interactive.cjs
 
@@ -143,14 +147,17 @@ jobs:
         run: touch _book/.nojekyll
 
       - name: Upload GitHub Pages artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: _book
+          include-hidden-files: true
 
       - name: Upload PDF + EPUB
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: downloads
+          retention-days: 30
+          if-no-files-found: error
           path: |
             _book/*.pdf
             _book/*.epub
@@ -160,27 +167,32 @@ jobs:
     if: github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
   release:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: [build, deploy]
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Download PDF + EPUB
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: downloads
           path: dist
 
       - name: Create GitHub Release and upload assets
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ needs.build.outputs.tag_name }}
           name: ${{ needs.build.outputs.tag_name }}

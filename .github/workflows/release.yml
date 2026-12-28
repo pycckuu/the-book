@@ -16,12 +16,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository at release tag
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ inputs.tag_name }}
 
       - name: Check out current release tooling
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.sha }}
           path: .release-tools
@@ -29,6 +29,7 @@ jobs:
       - name: Set up Quarto (with TinyTeX for PDF)
         uses: quarto-dev/quarto-actions/setup@v2
         with:
+          version: 1.11.10
           tinytex: true
 
       - name: Install Russian typography prerequisites
@@ -59,7 +60,7 @@ jobs:
         run: python3 .release-tools/scripts/build-release-translations.py --repo . --output dist
 
       - name: Create GitHub Release and upload assets
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ inputs.tag_name }}
           name: ${{ inputs.tag_name }}
