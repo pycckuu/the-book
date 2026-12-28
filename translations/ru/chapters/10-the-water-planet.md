@@ -123,7 +123,7 @@ lang: ru
 
 [^ad_gouze_ch10]: При скорости воды в порах из главы 8 получаем $L/u=(1\,\mathrm{m})/(10^{-5}\,\mathrm{m/s})=100000\,\mathrm{s}$. В настоящем песке поры неодинаковы, и порция раствора может расплываться не так, как при постоянном коэффициенте из этого расчёта. См. Philippe Gouze, Alexandre Puyguiraud, Thierry Porcher, and Marco Dentz, "Modeling Longitudinal Dispersion in Variable Porosity Porous Media: Control of Velocity Distribution and Microstructures," *Frontiers in Water* 3 (2021): 766338, [doi:10.3389/frwa.2021.766338](https://doi.org/10.3389/frwa.2021.766338), разделы 2.1-2.3, 3.4 и 4. [@Gouze2021Dispersion]
 
-[^leal2015]: A. M. M. Leal, M. J. Blunt, and T. C. LaForce, "A Chemical Kinetics Algorithm for Geochemical Modelling," *Applied Geochemistry* 55 (2015): 46--61. [@Leal2015]
+[^leal2015]: A. M. M. Leal, M. J. Blunt, and T. C. LaForce, "A Chemical Kinetics Algorithm for Geochemical Modelling," *Applied Geochemistry* 55 (2015): 46-61. [@Leal2015]
 
 [^plume10]: Eckert (2015), глава 5, с. 86-87 и 90-91, рис. 5.9. Даже модель с покоем и внутренними запасами воспроизвела распределение клеток лишь приближённо. [@Eckert2015]
 

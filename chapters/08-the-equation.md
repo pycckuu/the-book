@@ -257,7 +257,7 @@ Where would you draw the 5% oxygen level? In [Modeling](https://pycckuu.github.i
 
 [^zero8]: The Aarhus cores followed another rule in winter: a constant rate throughout the layer with oxygen, whatever the concentration (Rasmussen and Jørgensen 1992). We take the proportional rule because it is easy to follow. In both cases the depth is set by supply against use.
 
-[^shape8]: The steady solution for this layer is $C_*(x)=C_0\cosh((L-x)/\ell)/\cosh(L/\ell)$. The hyperbolic cosine makes the slope zero at the sealed bottom. If $L$ is much larger than $\ell$, the curve near the surface is close to an exponential. The concentration never quite reaches zero, so a reported penetration depth needs a stated detection limit: a probe that notices 1 µM would find oxygen all the way down here.
+[^shape8]: The steady solution for this layer is $C_*(x)=C_0\cosh((L-x)/\ell)/\cosh(L/\ell)$. The hyperbolic cosine makes the slope zero at the sealed bottom. If $L$ is much larger than $\ell$, the curve near the surface is close to an exponential. The concentration never quite reaches zero, so a reported penetration depth needs a stated detection limit: a probe that notices 1 µM would find oxygen all the way down here. [Section D.6](../appendices/d-math-without-pain.md) derives this profile step by step.
 
 [^michaelis1913_eq]: Leonor Michaelis and Maud Menten, "Die Kinetik der Invertinwirkung," *Biochemische Zeitschrift* 49 (1913): 333–369. [@Michaelis1913]
 

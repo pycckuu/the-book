@@ -149,7 +149,7 @@ At equilibrium $Q = K_{\mathrm{eq}}$ and $\Delta G = 0$, so $\Delta G^\circ = -R
 
 What if we hold pH fixed? The transformed convention gives $\Delta G' = \Delta G^{\circ\prime} + RT\ln Q'$. Match both primed quantities to the same temperature, pH and solution conditions. The exchange of protons with the reservoir is already included. Putting their activity into $Q'$ again would count them twice.[^thermod1994]
 
-What if the donor is an organic molecule? The nominal oxidation state of its carbon can give us a first estimate of the energy of the oxidation half of the reaction.[^ch01_larowe2011] [Appendix A](../appendices/a-energy-toolkit.md) shows how. For the whole reaction we need the acceptor too.
+What if the donor is an organic molecule? The nominal oxidation state of its carbon can give us a first estimate of the energy of the oxidation half of the reaction.[^ch01_larowe2011] [Section A.6](../appendices/a-energy-toolkit.md) shows how. For the whole reaction we need the acceptor too.
 
 How do the energy levels of a molecule enter thermodynamics? Follow the steps in the online note [Molecular Energy Levels](https://pycckuu.github.io/the-book/notes/molecular-energy-levels.html).
 :::

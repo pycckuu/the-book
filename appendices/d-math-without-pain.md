@@ -82,9 +82,9 @@ $$
 C=C_0 e^{-kt},\qquad \frac{dC}{dt}=C_0 e^{-kt}(-k).
 $$
 
-After $1/k=100000$ s we have $100/e\approx36.8$ µM. Half was gone earlier. Take natural logs of $e^{-kt}=1/2$. Then $-kt=-\ln 2$, giving a half-life of $(\ln 2)/k\approx69315$ s. Each such interval halves what remains. In the reversible bottle the gap from equilibrium shrinks by a factor $e^{-\lambda t}$ in time $t$. Here $\lambda$ sets the rate of approach.
+After $1/k=100000$ s we have $100/e\approx36.8$ µM. Half was gone earlier. Take natural logs of $e^{-kt}=1/2$. Then $-kt=-\ln 2$, so the concentration halves in $(\ln 2)/k\approx69315$ s, the half-life. Each such interval halves what remains. Now the bottle with the reversible reaction. Let both directions be first order, with constants $k_f$ and $k_r$. The gap from equilibrium shrinks as $e^{-\lambda t}$ with $\lambda=k_f+k_r$, and halves every $(\ln 2)/\lambda$.
 
-**Try 5.** What will the probe read after two half-lives?
+**Try 5.** What will the probe in the oxygen bottle read after two half-lives?
 
 ## Why is there oxygen at a sealed floor? {#d-floor}
 
@@ -163,11 +163,11 @@ A bottle catches water leaving a column at constant flow. Suppose we predict 100
 
 Weight by time in the bottle's collection window, just as we weighted by thickness in the slice. We get 62.5 µM. To ask *when the solute left*, weight intervals by the amounts exported instead. The median splits the collected amount in half. The width measures spread about the mean time, including spread within each interval.
 
-At sea, average the diffusive fractions of oxygen uptake and each station counts equally. Divide summed diffusive flux by summed uptake and stations with greater uptake count more.
+The oxygen exercise asks what share of uptake diffusion accounts for. Average the shares and each visit to a station counts equally. Divide total diffusive uptake by total uptake across the same visits and those with greater uptake count more.
 
 Suppose the sample reads 60 µM. The residual is prediction minus observation, $+2.5$ µM. Square each residual and add. Try several parameter values, then smaller steps around the lowest sum. For the root mean square error, divide the sum by the number of samples and take the square root.
 
-To report an error as a fraction, divide by the stated scale. A small absolute error can be large beside a dwindling tail. For a grid check, compare with the same reference on the same footing. If halving the spacing cuts a positive error fourfold, the observed order is $\ln 4/\ln 2=2$.
+Relative to the measured 60 µM, the error is 2.5/60, about 4.2 percent. A small absolute error can be large beside a dwindling tail. For a grid check, compare with the same reference on the same footing. If halving the spacing cuts a positive error fourfold, the observed order is $\ln 4/\ln 2=2$.
 
 **Try 8.** What is the root mean square error for residuals of $+2.5$ and $-2.5$ µM?
 

@@ -4,9 +4,9 @@ title: "Reaction Gallery"
 
 This appendix collects the key biogeochemical reactions referenced throughout the book. The redox ladder is a useful organizing picture, followed here by chemolithotrophic metabolisms, photosynthesis, and abiotic reference reactions. It is not a universal ranking of microbial competitors.[^appc-bethke2011]
 
-For a specified chemical reaction, $\Delta G = \Delta G^\circ + RT\ln Q$, with dimensionless activities referenced to the stated standard states. For a matched fixed-pH convention, use $\Delta G' = \Delta G^{\circ\prime} + RT\ln Q'$; the proton reservoir is already accounted for and must not be counted again in $Q'$. Temperature, species, phases, standard states and the reaction basis belong with any quoted energy (Chapter 1).[^appc-conventions1994]
+For a specified chemical reaction, $\Delta G = \Delta G^\circ + RT\ln Q$, with dimensionless activities referenced to the stated standard states. At fixed pH, use $\Delta G' = \Delta G^{\circ\prime} + RT\ln Q'$, with both primed quantities matched to the same temperature, pH and solution conditions. The exchange of protons is already included, so leave proton activity out of $Q'$. Temperature, species, phases, standard states and the reaction basis belong with any quoted energy (Chapter 1).[^appc-conventions1994]
 
-The two energies quoted below use Thauer and colleagues' historical pH 7 convention at 25°C: gases referenced to 1 atm, dissolved species to the unit-activity molal reference, and water as pure liquid. Their prime notation fixes the proton activity for specified species; it must not be transferred without checking to a dataset that groups protonation species or fixes additional reservoirs. The other equations illustrate material balances without supplying thermodynamic input values.[^appc-thauer1977]
+The two energies quoted below use Thauer and colleagues' historical pH 7 convention at 25 °C: gases referenced to 1 atm, dissolved species to the unit-activity molal reference, and water as pure liquid. Their prime notation fixes the proton activity for specified species; it must not be transferred without checking to a dataset that groups protonation species or fixes additional reservoirs. The other equations illustrate material balances without supplying thermodynamic input values.[^appc-thauer1977]
 
 CH$_2$O is an idealized organic-carbon unit in the heterotrophic balances. Its stoichiometry matches formaldehyde, but it does not specify a phase or a universal energy of formation for organic matter. The NOSC framework (Appendix A) characterizes carbon oxidation state; a whole-reaction energy also requires the other reactants, products and their conditions.
 
@@ -85,7 +85,7 @@ $\Delta G^{\circ\prime} \approx -131$ kJ per mol of reaction as written (Thauer 
 Acetoclastic methanogenesis:
 
 $$
-\text{CH}_3\text{COOH} \rightarrow \text{CH}_4 + \text{CO}_2
+\text{CH}_3\text{COO}^- + \text{H}_2\text{O} \rightarrow \text{CH}_4 + \text{HCO}_3^-
 $$
 
 Methanogenesis can operate at small energy returns, but a standard number does not establish a universal margin or exclusion by sulfate reducers. Shared substrates, local activities, supply and physiology determine competition and possible coexistence (Chapters 1 and 4).[^appc-bethke2011]
@@ -98,7 +98,7 @@ $$
 \text{CH}_4 + \text{SO}_4^{2-} \rightarrow \text{HCO}_3^- + \text{HS}^- + \text{H}_2\text{O}
 $$
 
-Among the least energetically favorable reactions in the microbial repertoire. AOM consumes an estimated 90% of the methane produced in marine sediments before it can reach the water column, making it one of the most important biological filters on Earth's greenhouse gas budget [@Knittel2009].
+Among the least energetically favorable reactions in the microbial repertoire. AOM is estimated to consume more than 90% of the methane produced in marine sediments before it can reach the water column, making it one of the most important biological filters on Earth's greenhouse gas budget [@Knittel2009].
 
 ## Nitrification
 
@@ -116,7 +116,7 @@ $$
 \text{NO}_2^- + \tfrac{1}{2}\text{O}_2 \rightarrow \text{NO}_3^-
 $$
 
-Nitrification links the reduced and oxidized ends of the nitrogen cycle. Both steps as written use O$_2$, so in sediments nitrification is largely confined to the oxic zone. Chapter 5 describes an exception: anoxygenic phototrophs that oxidize nitrite to nitrate using light.
+Nitrification links the reduced and oxidized ends of the nitrogen cycle. Both steps as written use O$_2$, so in sediments nitrification is largely confined to the oxic zone. Chapter 5 shows another route for the second step: in the light, some bacteria turn nitrite into nitrate without O$_2$.
 
 ## Anammox
 
@@ -168,29 +168,19 @@ $$
 \text{CO}_2 + 2\text{H}_2\text{S} \xrightarrow{h\nu} \text{CH}_2\text{O} + 2\text{S}^0 + \text{H}_2\text{O}
 $$
 
-Anoxygenic photosynthesis is widely thought to have preceded the oxygenic kind, but the dates and the size of the gap remain inferences (Chapters 4 and 5). No oxygen is produced; elemental sulfur is the waste product [@Blankenship2010].
+Anoxygenic photosynthesis is widely thought to have preceded the oxygenic kind, but the dates and the size of the gap remain inferences (Chapters 4 and 5). This reaction produces elemental sulfur and no oxygen [@Blankenship2010]. Some green sulfur bacteria oxidize the sulfur further to sulfate [@Holkenbrink2011].
 
 ## Abiotic Reference Reactions
 
 ### Silicate weathering
 
-The long-term thermostat of Earth's climate:
+The long-term thermostat of Earth's climate (Chapter 2), with weathering on land and the burial of carbonate added together:
 
 $$
 \text{CaSiO}_3 + \text{CO}_2 \rightarrow \text{CaCO}_3 + \text{SiO}_2
 $$
 
-Consumes CO$_2$; rate enhanced by plant roots and microbial activity in soils [@Walker1981; @Berner1983].
-
-### Hydrogen-chlorine reaction
-
-A classic demonstration of kinetic inhibition:
-
-$$
-\text{H}_2 + \text{Cl}_2 \rightarrow 2\text{HCl}
-$$
-
-A mixture of H$_2$ and Cl$_2$ can sit indefinitely at room temperature (kinetically inhibited), but light of a suitable wavelength can split Cl$_2$ and start a chain reaction that may become explosive. Any quoted reaction energy would require specified phases, standard states and temperature. Thermodynamics says "yes"; kinetics says "not yet."
+Consumes CO$_2$; plant roots and soil microbes can speed up the weathering [@Walker1981; @Berner1983].
 
 ### Radiolytic hydrogen production
 
@@ -212,10 +202,10 @@ A commonly used sequence of terminal electron-accepting processes, useful for in
 | NO$_3^-$ | N$_2$ | 9 |
 | MnO$_2$ | Mn$^{2+}$ | 9, 10 |
 | Fe(OH)$_3$ | Fe$^{2+}$ | 9, 10 |
-| SO$_4^{2-}$ | H$_2$S | 1, 4, 8, 9 |
+| SO$_4^{2-}$ | H$_2$S or HS$^-$ | 1, 4, 8, 9 |
 | CO$_2$ | CH$_4$ | 1, 4, 7, 9 |
 
-The distinction between reaction bases matters: an energy per mole of CH$_2$O oxidized is not on the same basis as an acetoclastic figure per mole of acetate. Acetoclastic methanogenesis is a dismutation of acetate, not the hydrogenotrophic CO$_2$ reduction represented by the last row. The latter has the $-131$ kJ per reaction gas-reference example above; it must not be inserted into a per-mol-CH$_2$O comparison. The bottom rung is therefore approximate, not an identical carbon-basis extension of the rows above it.
+In the last row, hydrogen supplies the electrons that turn CO$_2$ into methane. In the acetate example in Chapter 9, microbes make methane by splitting acetate.
 
 Chapter 9 shows the ladder in sediment. The aquifer sketch in Chapter 10 also shows nitrate reduction, without specifying the product. The ladder does not predict a unique community structure wherever transport is limited: mineral phases, activities, substrate supply and physiological constraints can change energetic comparisons, allow overlap and support coexistence.[^appc-bethke2011]
 
@@ -223,6 +213,6 @@ Chapter 9 shows the ladder in sediment. The aquifer sketch in Chapter 10 also sh
 
 [^appc-thauer1977]: Rudolf K. Thauer, Kurt Jungermann, and Karl Decker, "Energy conservation in chemotrophic anaerobic bacteria," *Bacteriological Reviews* 41(1) (1977): 100-180, DOI [10.1128/br.41.1.100-180.1977](https://doi.org/10.1128/br.41.1.100-180.1977). See p. 148 for conventions, p. 118 for the gas-phase methane reaction, and Table 14, reaction 54 and notes (p. 152), for sulfate reduction to HS$^-$. Erratum: 41(3): 809, DOI [10.1128/br.41.3.809-809.1977](https://doi.org/10.1128/br.41.3.809-809.1977). [@Thauer1977]
 
-[^appc-bethke2011]: Craig M. Bethke, Robert A. Sanford, Matthew F. Kirk, Qusheng Jin, and Theodore M. Flynn, "The thermodynamic ladder in geomicrobiology," *American Journal of Science* 311(3) (2011): 183-210, DOI [10.2475/03.2011.01](https://doi.org/10.2475/03.2011.01). Tables 1-3 (pp. 186, 188, 192) distinguish the specified environment, reaction basis and energy capture; discussion on pp. 205-206 limits a fixed competitive hierarchy. [@Bethke2011]
+[^appc-bethke2011]: Craig M. Bethke, Robert A. Sanford, Matthew F. Kirk, Qusheng Jin, and Theodore M. Flynn, "The thermodynamic ladder in geomicrobiology," *American Journal of Science* 311(3) (2011): 183-210, DOI [10.2475/03.2011.01](https://doi.org/10.2475/03.2011.01). Tables 1-3 (pp. 186, 188, 192) distinguish the specified environment, reaction basis and energy capture; the conclusion on p. 204 finds no fixed competitive hierarchy. [@Bethke2011]
 
 [^appc-conventions1994]: IUBMB-IUPAC Joint Commission on Biochemical Nomenclature, "Recommendations for Nomenclature and Tables in Biochemical Thermodynamics" (1994), sections 4.1-4.3 and 5.1, [official recommendations](https://iubmb.qmul.ac.uk/thermod/). Chemical and transformed conventions are used as in Chapter 1. [@IUPACIUBMB1994]
