@@ -72,7 +72,9 @@ Where do the electrons go from there? Follow the middle row first.
 
 ![Schematic. Three routes for electrons in the inner membranes of today's cyanobacteria. They differ at the entrance and at the exit and share the middle: the carrier plastoquinone (PQ) and a protein complex called cytochrome *b*$_6$*f*. The first route is found only in some cyanobacteria. Several steps and the movement of protons are left out. Sources: [Klatt et al. 2016](https://doi.org/10.3389/fmicb.2016.01973), [Cooley and Vermaas 2001](https://doi.org/10.1128/JB.183.14.4251-4258.2001), [Ermakova et al. 2016](https://doi.org/10.1104/pp.16.00479).](../sources/img/ch5_routes.png){#fig-electron-routes}
 
-PSII hands the electrons to small carriers, and they travel along the membrane to a second photosystem, Photosystem I or PSI. (The numbers run backwards: PSII comes first.) There, light gives them another push, and at the end of the chain NADP$^+$ takes two of them and a proton. That makes NADPH, which delivers the electrons to the workshop where carbon dioxide becomes organic matter. Along the way, protons pile up on one side of the membrane. They flow back through an enzyme that uses the current to make adenosine triphosphate, ATP, the molecule that carries energy to wherever the cell needs it. If the cell needs only ATP, it can send electrons from PSI around the middle of the chain again.
+PSII hands the electrons to small carriers, and they travel along the membrane to a second photosystem, Photosystem I or PSI. (The numbers run backwards: PSII comes first.) There light gives them another push, and at the end of the chain NADP$^+$ takes two of them and a proton. That makes NADPH, which delivers electrons to the workshop where carbon dioxide becomes organic matter.
+
+The drawing leaves out one current. Protons pile up on one side of the membrane and flow back through an enzyme that uses the current to make adenosine triphosphate, ATP, which carries energy wherever the cell needs it. If the cell needs only ATP, it can send electrons from PSI around the middle of the chain again.
 
 Now the top row. Some cyanobacteria still have an enzyme that takes electrons from sulfide and feeds them into the same chain, so that no water is split and no oxygen is made. In mats from cold sulfur springs, researchers caught one cyanobacterium doing both at once.[^sulfide_route] Two entrances, one corridor.
 
@@ -96,7 +98,7 @@ So the rock tells us *that* the air changed. It is much less certain how much ox
 
 For cells that oxygen poisons, the change could be lethal. How many kinds of them were lost, nobody can say. But they never ran out of refuges. Wherever oxygen is used up faster than it arrives, in mud, in waterlogged soil, and much later in the guts of animals, their way of life goes on.
 
-The cells that stayed in the light had to deal with the new gas. The rest of the chapter follows three things that came of it. Some cells learned to breathe the poison. Some had to hide an old enzyme from it. And those who managed both had more energy to spend.
+The cells that stayed in the light had to deal with the new gas. The rest of the chapter follows three things that came of it. Some cells learned to breathe the poison. Some had to hide an old enzyme from it. And those that learned to breathe it could get more energy out of the same food.
 
 ## The invention of respiration
 
@@ -146,13 +148,13 @@ A thick wall, a certain hour, a pink buffer: three answers to one question that 
 
 ## The energetics of a new world
 
-The Great Oxidation Event did not merely change the atmosphere. It rewrote the energy budget of the biosphere.
+That leaves the third consequence, energy. How much richer is a cell that can breathe?
 
 Take one molecule of glucose. A cell that ferments it to lactate gains two ATP. Most of the energy stays in the lactate and is thrown out with it. If the cell can burn the same glucose completely with oxygen, the ceiling is about 33 ATP. That figure was worked out for mammalian cells; real cells get less, and other organisms have other ceilings.[^atp_yield]
 
 That difference helps to pay for expensive ways of life: muscles, brains, hunting. It does not buy them by itself. Food has to arrive, oxygen has to be delivered, and a body has to be built. Whether complex cells could have arisen without this income is a question for Chapter 7.
 
-The irony survives all the qualifications. A molecule that threatened to end the old life became the one that we cannot do without for more than a few minutes. The poisoning and the opportunity were two faces of the same chemistry.
+And yet the molecule that threatened to end the old life became the one that we cannot do without for more than a few minutes.
 
 ## The long aftermath
 

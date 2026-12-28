@@ -39,7 +39,7 @@ The book is organized in four parts.
 
 **Part III: The Great Mergers** traces how competition and cooperation among microbes produced the cellular architectures and metabolic partnerships that shape life today, from endosymbiosis to syntrophic partners sharing reactions neither could sustain alone.
 
-**Part IV: The Hidden World and the Future** opens by turning that machinery into a practical language for reading hidden systems: porewater profiles, transport, rate laws, and the conservation logic that lets us ask why a boundary sits where it does. It then moves into the deep biosphere, groundwater contamination and microbial recovery, wetland carbon and warming, lake phosphorus budgets, and the open questions that define the frontier of the field.
+**Part IV: The Hidden World and the Future** takes us back to the layers in my notes. Why does a layer end just here in the mud? Count what comes in and goes out, what the cells use and what remains. The same accounting takes us underground, to the deep biosphere and to oil spilled into groundwater, then to microbes starting up again after a pause, to carbon in warming wetlands and to phosphorus in lakes.
 
 Three questions run through all four parts. Do microbes grow as fast as they can, or is it enough for them to cover their costs? Can one balance of what comes in and what goes out serve for a pore in the mud and for a whole lake? And when does a forecast of water quality hinge on living cells? The epilogue comes back to all three.
 
@@ -47,6 +47,6 @@ Chapters 1 and 7 have *Sidebars* for readers who want to follow a calculation or
 
 This book is meant to be read straight through as narrative first. It can also be used as a technical companion, but the appendices and sidebars are there so the main text does not have to behave like a textbook every time it wants to be precise.
 
-How far does oxygen reach into the mud? Start with a sketch in the workbook, [Modeling](https://pycckuu.github.io/the-book/workbook.html). Then follow a pulse through a column, watch a substrate disappear and work out how much energy a reaction leaves available. Write down what you expect before opening each table. After your first attempt, compare it with the worked answers at the back.
+If you want to do the sums, there is a workbook, [Modeling](https://pycckuu.github.io/the-book/workbook.html). How far does oxygen reach into the mud? Draw the boundary. Then follow a pulse through a column, watch a substrate disappear and estimate the most work a mixture could still do. Write down what you expect before opening each table. The answers are at the back.
 
 My hope is simple: that by the last page, you will look at the ground beneath your feet and see not dirt, but a reactor. Not silence, but metabolism. Not emptiness, but the invisible architects, still at work.
