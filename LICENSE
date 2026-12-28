@@ -1,35 +1,34 @@
 The Invisible Architects
-License proposal for version 1.0
+License notices for version 1.0
 
-DRAFT FOR REVIEW ONLY. This proposal grants no permissions.
+These terms apply only to materials that the rights holder expressly marks
+with the stated license in an official release of the book or its
+supplements. Publication of this notice for review grants no permissions.
 
 Book and teaching materials
 
-Select one license before merging. The selected license would apply to the
-original text, illustrations, translations and teaching materials in Book,
-Modeling and their supplements where the release notices identify the covered
-material and the licensor has confirmed the right to license it.
+Copyright (c) 2026 Igor Markelov, for the rights he holds.
 
-Option A. Creative Commons Attribution 4.0 International (CC BY 4.0).
-https://creativecommons.org/licenses/by/4.0/legalcode.en
-
-Option B. Creative Commons Attribution-NonCommercial 4.0 International
-(CC BY-NC 4.0).
+The original text, illustrations, translations and teaching materials in the
+Book and Modeling volumes and their release supplements are licensed under
+the Creative Commons Attribution-NonCommercial 4.0 International license
+where identified as CC BY-NC 4.0 in the release notices. This grant applies
+only to copyright and similar rights the licensor has authority to license.
 https://creativecommons.org/licenses/by-nc/4.0/legalcode.en
 
 Software
 
-Proposed license: MIT for original source code and software documentation
-identified as MIT in their file headers or accompanying notices.
-https://opensource.org/license/mit
+The MIT License below applies to source code and software documentation
+identified as MIT in their file headers or accompanying release notices.
+The grant covers only software the licensor has authority to license.
 
 Exclusions and separate rights
 
 The working notes sources/notes.tex and sources/notes.pdf and any assets
-included solely with those notes are outside the proposed scope. Third-party
+included solely with those notes are outside these grants. Third-party
 quotations, illustrations, adaptations, datasets, and software retain their
 own rights and license terms. See the relevant credit or upstream notice.
-Items awaiting rights clearance are outside the proposed scope.
+Items awaiting rights clearance are outside these grants.
 
 Hannah Beck and Kanchan Maiti's Sediment oxygen flux in the NGOM hypoxic
 zone datasets in the optional Oxygen Diffusion exercise retain their
@@ -41,6 +40,27 @@ Copies or substantial portions of third-party software, including
 PorousMediaLab if redistributed, retain the applicable upstream copyright
 and license notices. Preserve those notices with the redistributed code.
 
-Before merging, select the book license, confirm the rights and copyright
-notices for the material it covers, and replace this proposal with the final
-license notice and MIT text. Preserve item-specific credits and licenses.
+These grants neither create copyright in material that is unprotected
+under applicable law nor limit any use for which permission is unnecessary.
+
+MIT License
+
+Copyright (c) 2026 Igor Markelov
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
