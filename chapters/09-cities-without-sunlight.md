@@ -6,7 +6,7 @@ In September 2002 a drill working ahead of a tunnel at the Mponeng gold mine in 
 
 At 2.8 km the rock was metabasalt, ancient lava transformed by heat and pressure. Follow the borehole from the end of the tunnel. The water held both ingredients of the reaction we met in Chapter 1, hydrogen and sulfate.
 
-![Schematic. The days count from the moment the drill struck water. Temperatures were taken at the borehole. In the proposed mechanism, radiation from rock splits water, releasing hydrogen and oxidants. The oxidants can attack pyrite. That reaction and dissolving barite supply sulfate. The cell and the sources are brought together at different scales. Sources: [Lin et al. 2006](https://doi.org/10.1126/science.1127376) and [Chivian et al. 2008](https://doi.org/10.1126/science.1155495) ([genome](https://www.ncbi.nlm.nih.gov/nuccore/169637063)).](../sources/img/ch9_mponeng.png){#fig-ch9-mponeng}
+![Schematic. How rock may feed a cell 2.8 km down. The days count from the moment the drill struck water. Temperatures were taken at the borehole. In the proposed mechanism, radiation from rock splits water, releasing hydrogen and oxidants. The oxidants can attack pyrite. That reaction and dissolving barite supply sulfate. The cell and the sources are brought together at different scales. Sources: [Lin et al. 2006](https://doi.org/10.1126/science.1127376) and [Chivian et al. 2008](https://doi.org/10.1126/science.1155495) ([genome](https://www.ncbi.nlm.nih.gov/nuccore/169637063)).](../sources/img/ch9_mponeng.png){#fig-ch9-mponeng}
 
 The flow was easy to time. Yet the microbes in that torrent seemed to need decades or even centuries to replace their own mass. How could anyone tell? Before we time them, let us see who they were.
 
@@ -89,6 +89,8 @@ In one of Matthew Kirk's reactors, even a larger driving force for methane forma
 Here is how I would test the idea of *satisficing* from Chapter 1. Imagine two groups, A and B. Each loses 2 µg of biomass a day. On its present food, with upkeep paid, A makes 1 µg of new biomass a day and B makes 2 µg. So A is shrinking and B is holding its own. Now a new food arrives, enough for one group. Switching to it has a cost. With that paid too, A would make 3 µg a day, or B would make 6.
 
 Who takes it? Suppose a group that cannot replace its losses changes food, and a group that can stays put. Then A switches, and together the two make 5 µg a day. Or suppose the food goes wherever it yields the most new biomass. Then B switches, together they make 7 µg, and A goes on shrinking.
+
+![Schematic. One new food and two rules for who takes it. A row of four cells is 1 µg of new biomass a day. Two rows, up to the dashed line, just cover the daily loss. With one row the group shrinks, with more than two it grows. The groups and the numbers are imagined.](../sources/img/ch9_two_rules.png){#fig-ch9-two-rules}
 
 The two rules name different groups, and that we can check. Measure the supplies, the upkeep and the cost of switching independently. Write down both predictions. Then see which group is eating the new food. Simply finding both groups alive would leave us where we started.[^simon1956_deep]
 

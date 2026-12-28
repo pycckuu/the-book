@@ -3,8 +3,8 @@
 if not (FORMAT:match('html') or FORMAT:match('epub')) then return {} end
 
 local function describe(content, caption)
-  local text = pandoc.utils.stringify(caption):gsub('%s+', ' ')
-  text = text:match('^[^%s%.]+%. (.+)$') or text
+  local text = pandoc.utils.stringify(caption):gsub('[ \t\r\n]+', ' ')
+  text = text:match('^[^ %.]+%. (.+)$') or text
   text = text:match('^(.-[%.%?!]) ') or text
   if text == '' then return content end
   return content:walk({Image = function(image)

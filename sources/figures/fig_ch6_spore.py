@@ -185,7 +185,7 @@ def draw(lang):
                     (273,341,'Позже' if ru else 'Later')]:
         stroke(ax,[x1,x1,x2,x2],[289,293,293,289],SOFT,.56)
         label(ax,(x1+x2)/2,305,s,fs.HEAD,weight='bold',ha='center')
-    names = (['Неравное\nделение','Поглощение\nпредспоры','Спора\nв оболочках','Материнская\nклетка погибает'] if ru else
+    names = (['Неравное\nделение','Поглощение\nпредспоры','Спора\nв оболочках','Материнская клетка\nгибнет, спора выходит'] if ru else
              ['Unequal\ndivision','Mother engulfs\nforespore','Spore with\nlayered coat','Mother cell dies,\nspore escapes'])
     for x,name in zip(pos,names):
         label(ax,x,149,name,8,ha='center',va='top',weight='bold')

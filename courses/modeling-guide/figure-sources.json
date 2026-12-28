@@ -85,13 +85,13 @@
     },
     {
       "path": "figures/en/saturation-rate-and-depletion.png",
-      "sha256": "5618ad5c61e4b8f4d9ea116b71ef42d099680b746735748375e761a4e2e2c105",
+      "sha256": "1e995e5d1b453e166bb69d066b4be2b8e9af3e903747967b2aee81b305798b19",
       "script": "sources/figures/fig_guide_saturation.py",
       "support": "Exact rate laws evaluated on a dense grid; markers are the saved rate table; low/high snapshots and references on 401 common times."
     },
     {
       "path": "figures/en/energy-state-and-availability.png",
-      "sha256": "05734b70055f798c9a276992c61104f2a5a43e4415c33fc8f23c52eb3e6d265c",
+      "sha256": "5f264fec04c9c9a0cb1d264b9d7a91c90e2da8da6bdf6c8f1af3aa3163ccc32b",
       "script": "sources/figures/fig_guide_energy_state.py",
       "support": "Forward run, 100 s native endpoints; independent c_A, c_B and G_ex references on 401 common snapshots."
     },
@@ -113,13 +113,13 @@
     },
     {
       "path": "figures/ru/saturation-rate-and-depletion.png",
-      "sha256": "0dd4444f2725d4d813700bb7ecc6f378a27bf1e161ed279253be5008c8d95761",
+      "sha256": "eb19238ba044f302d30c0392bfd394a7f4dab64692ea97c470239b38866fc6d3",
       "script": "sources/figures/fig_guide_saturation.py",
       "support": "Exact rate laws evaluated on a dense grid; markers are the saved rate table; low/high snapshots and references on 401 common times."
     },
     {
       "path": "figures/ru/energy-state-and-availability.png",
-      "sha256": "852c34a7743ea2133ec308eaf1fb19eb76fef52b2224dd5a1337bea3cdfb6486",
+      "sha256": "145579ee5a16b08a9efceaf4277335d758454e021b160567e584dd0f75dc852c",
       "script": "sources/figures/fig_guide_energy_state.py",
       "support": "Forward run, 100 s native endpoints; independent c_A, c_B and G_ex references on 401 common snapshots."
     },
@@ -131,13 +131,13 @@
     },
     {
       "path": "figures/en/feed-pause.png",
-      "sha256": "8569ae2e4c81312de6228b71f2acb556a94a81cbdd7247a08a4eeb3fdcb61a47",
+      "sha256": "a4a6101989ab2ba92b0017a5a9974c4502b8c3864d87aaea1b48a0de36071c17",
       "script": "courses/modeling-guide/feed-pause/feed_pause_figure.py",
       "support": "outlet-and-cells.csv, saved by feed_pause_model.py."
     },
     {
       "path": "figures/ru/feed-pause.png",
-      "sha256": "d583a838c6ddf365a84fb33a583acbe6b5e588270fd4552f81e83314c903b785",
+      "sha256": "699d7a59ea120dc277cbe4920cdbe78e8976ae2918965d16f218b02b0ef81129",
       "script": "courses/modeling-guide/feed-pause/feed_pause_figure.py",
       "support": "outlet-and-cells.csv, saved by feed_pause_model.py."
     }

@@ -170,7 +170,7 @@ def render(lang):
         if i==0: label(ax,x-26,107,'свет' if ru else 'light',8.4,'#885400',ha='center')
     reach(ax,'green',176,fs.GREEN,10,'Зелёные серные\nбактерии' if ru else 'Green sulfur\nbacteria')
     reach(ax,'purple',241,fs.PURPLE,11,'Пурпурные\nбактерии' if ru else 'Purple\nbacteria')
-    label(ax,272,307,'расчёт' if ru else 'model',7.9,SOFT,ha='right')
+    label(ax,272,307,'расчёт' if ru else 'calculated',7.9,SOFT,ha='right')
     reach(ax,'psii',310,blue,12,'Фотосистема II' if ru else 'Photosystem II')
     fs.save(fig, NAME, lang)
 

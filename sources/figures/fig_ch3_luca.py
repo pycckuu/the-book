@@ -29,7 +29,7 @@ def draw(ru):
         if k=="water":
             crystal(ax,c,h,9,.34)
             drop(ax,c+8,h+5,1.96)
-            label(ax,116,132,"След воды" if ru else "Water signal",BODY,BLUE,weight="bold")
+            label(ax,116,132,"След воды" if ru else "Trace of water",BODY,BLUE,weight="bold")
             label(ax,116,121,"≈ 4.3",BODY,BLUE)
         if k=="isua":
             line(ax,[(c,139),(c,151)],SOFT,.65,z=2)

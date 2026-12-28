@@ -97,16 +97,16 @@ def main():
         text = re.sub(r'^(#{2,6}) (.+)$',
                       r'\1 `\\texorpdfstring{\\protect\\phantomsection}{}`{=latex}\2 {.unnumbered}', text, flags=re.MULTILINE)
         text = re.sub(r'(\{#[^}\n]+)\} \{\.unnumbered\}', r'\1 .unnumbered}', text)
-        if letter == 'D':
+        if letter in ('B', 'D'):
             text = text.replace(' .unnumbered .unnumbered}', ' .unnumbered}')
             # The unnumbered appendices otherwise inherit Chapter 10's figure counter.
-            def floor_figure(match):
+            def own_number(match):
                 caption, image = match.groups()
                 return ('```{=latex}\n\\noindent\\begin{minipage}{\\linewidth}\n```\n\n'
-                        f'![{caption}]({image})  \n**Рисунок D.1.** {caption}\n\n'
+                        f'![{caption.split(". ", 2)[1]}.]({image})  \n**Рисунок {letter}.1.** {caption}\n\n'
                         '```{=latex}\n\\end{minipage}\n```')
-            text = re.sub(r'^!\[([^\n]+)\]\(([^)]+)\)\{#fig-appd-floor\}$',
-                          floor_figure, text, flags=re.MULTILINE)
+            text = re.sub(r'^!\[([^\n]+)\]\(([^)]+)\)\{#fig-app(?:b-compaction|d-floor)\}$',
+                          own_number, text, flags=re.MULTILINE)
         if letter == 'B':
             text = text.replace('{#advection-dispersion-and-parent-loss} {.unnumbered}',
                                 '{#advection-dispersion-and-parent-loss .unnumbered}')

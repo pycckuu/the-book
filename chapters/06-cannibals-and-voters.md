@@ -62,7 +62,7 @@ A cell that starts down this road too early misses the next meal. A cell that st
 
 Some cells pay with their sisters.
 
-![Schematic. The same patch of *B. subtilis* cells at three moments. Color shows how strongly each cell responds to hunger through the protein Spo0A. Cells that make the toxin and cells that are protected from it survive; their unprotected sisters burst and feed them. The number of cells and the distances are symbols.](../sources/img/ch6_cannibalism.png){#fig-cannibalism}
+![Schematic. Unprotected cells burst, and what spills out feeds the sisters that make the toxin. The same patch of *Bacillus subtilis* is shown at three moments. Color shows how strongly each cell responds to hunger through the protein Spo0A. Cells that make the toxin survive, and so do those protected from it. The number of cells and the distances are symbols.](../sources/img/ch6_cannibalism.png){#fig-cannibalism}
 
 In a starving cell a protein called Spo0A becomes active. It switches on the genes that lead to a spore, but not all at once. Some genes need a lot of active Spo0A. Others make do with little, and among those are the genes of a poison.[^spo0a_thresholds] So a cell can arm itself before it has set out on the road to a spore.
 

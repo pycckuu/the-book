@@ -20,11 +20,11 @@ from figstyle import BODY, HAIR, INK, SMALL, SOFT, label, mix
 LABELS = {
     "en": dict(
         state="Concentration, mol/m", energy="Available Gibbs energy, J", x="hours since the start",
-        total="A + B = 1 throughout", ref="dashes: independent references",
+        total="A + B = 1 throughout", ref="dashes: independent solutions",
         left="still available", used="already dissipated", start="at the start: {} J"),
     "ru": dict(
         state="Концентрация, mol/m", energy="Доступная энергия Гиббса, J", x="часы от начала расчёта",
-        total="A + B = 1 всё время", ref="штрихи: независимые эталоны",
+        total="A + B = 1 всё время", ref="штрихи: независимое решение",
         left="ещё доступно", used="уже рассеяно", start="в начале: {} J"),
 }
 

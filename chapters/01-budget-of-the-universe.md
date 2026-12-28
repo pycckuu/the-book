@@ -154,18 +154,18 @@ What if the donor is an organic molecule? The nominal oxidation state of its car
 How do the energy levels of a molecule enter thermodynamics? Follow the steps in the online note [Molecular Energy Levels](https://pycckuu.github.io/the-book/notes/molecular-energy-levels.html).
 :::
 
+Now two reactions in mud that draw on the same hydrogen.
+
 ::: {.callout-note}
 ## Sidebar: what hydrogen can tell us about marine sediments
 
-Here are the two reactions in the unprimed chemical convention, sulfate reduction first, then methane formation.
+Both are written without primes, sulfate reduction first.
 
-$$4\text{H}_2 + \text{SO}_4^{2-} + 2\text{H}^+ \longrightarrow \text{H}_2\text{S} + 4\text{H}_2\text{O}$$
-
-$$4\text{H}_2 + \text{CO}_2 \longrightarrow \text{CH}_4 + 2\text{H}_2\text{O}$$
+$$\begin{aligned}4\text{H}_2 + \text{SO}_4^{2-} + 2\text{H}^+ &\longrightarrow \text{H}_2\text{S} + 4\text{H}_2\text{O}\\ 4\text{H}_2 + \text{CO}_2 &\longrightarrow \text{CH}_4 + 2\text{H}_2\text{O}\end{aligned}$$
 
 Multiply the activities of the products together on top of $Q$ and those of the reactants underneath. Raise each activity to the power of its coefficient in the equation. For sulfate reduction the denominator therefore also includes the square of the proton activity.
 
-To find the hydrogen activity at which a cell just earns enough per reaction, we have to say how much is enough. In one marine sediment the estimated values of $\Delta G$ at that limit were about $-19$ kJ per mole of sulfate and $-11$ kJ per mole of methane.[^hoehler2001] We also need temperature, pressure, the other activities and standard data for the same substances in the same phases.
+To find the hydrogen activity at which a cell just earns enough per reaction, we have to say how much is enough. In one marine sediment the estimated values of $\Delta G$ at that limit were about $-19$ kJ per mole of sulfate and $-11$ kJ per mole of methane.[^hoehler2001] We also need temperature, pressure, the other activities and standard data.
 :::
 
 [^budget-acetate]: C. M. Bethke et al. (2011), Table 2, p. 188. Model groundwater at pH 7 and 25 °C. [@Bethke2011]
@@ -188,7 +188,7 @@ To find the hydrogen activity at which a cell just earns enough per reaction, we
 
 [^schrodinger1944]: Erwin Schrödinger, *What Is Life? The Physical Aspect of the Living Cell* (Cambridge University Press, 1944). [@Schrodinger1944]
 
-[^ch01_larowe2011]: Douglas E. LaRowe and Philippe Van Cappellen, "Degradation of Natural Organic Matter: A Thermodynamic Analysis," *Geochimica et Cosmochimica Acta* 75 (2011): 2030-2042, sections 3.1 and 3.3. The oxidation-half-reaction proxy is not a complete metabolic yield or a universal reactivity law. [@LaRowe2011]
+[^ch01_larowe2011]: Douglas E. LaRowe and Philippe Van Cappellen, "Degradation of Natural Organic Matter: A Thermodynamic Analysis," *Geochimica et Cosmochimica Acta* 75 (2011): 2030-2042, sections 3.1 and 3.3. [@LaRowe2011]
 
 [^hoehler2001]: Tori M. Hoehler et al., "Apparent Minimum Free Energy Requirements for Methanogenic Archaea and Sulfate-Reducing Bacteria in an Anoxic Marine Sediment," *FEMS Microbiology Ecology* 38 (2001): 33-41, [DOI](https://doi.org/10.1111/j.1574-6941.2001.tb00879.x). The estimates for this site were $-19.1 \pm 1.7$ kJ per mole of sulfate and $-10.6 \pm 0.7$ kJ per mole of methane. [@Hoehler2001]
 

@@ -63,7 +63,7 @@ $$
 
 На рисунке к одной и той же цели ведут две тропы. Конец пути далеко внизу. А в какую сторону придётся сделать первый шаг?
 
-![Схема. По вертикали отложена энергия Гиббса. Обе тропы ведут от одних и тех же исходных веществ к одним и тем же продуктам. С ферментом перевал ниже. Изменение энергии Гиббса $\Delta G$ на обеих тропах одинаково. Высоты условны.](../img/ch1_activation_barrier.png){#fig-activation-barrier}
+![Схема. Две тропы для одной реакции. По вертикали отложена энергия Гиббса. Обе тропы ведут от одних и тех же исходных веществ к одним и тем же продуктам. С ферментом перевал ниже. Изменение энергии Гиббса $\Delta G$ на обеих тропах одинаково. Высоты условны.](../img/ch1_activation_barrier.png){#fig-activation-barrier}
 
 Вверх. Чтобы прореагировать, молекулам нужно преодолеть **барьер активации**. Если перевал высок, ждать можно очень долго. У клетки есть способ ускорить дело. **Фермент**, катализатор живой клетки, открывает путь через более низкий перевал. При тех же исходных веществах и продуктах выигрыш в энергии останется прежним.[^atkins2010]
 
@@ -151,14 +151,14 @@ $$
 Как связаны уровни энергии молекул и термодинамика? Проследить эту связь можно в заметке [«Уровни энергии молекул»](https://pycckuu.github.io/the-book/ru/notes/molecular-energy-levels.html).
 :::
 
+А теперь две реакции в иле, которым нужен один и тот же водород.
+
 ::: {.callout-note}
 ## Врезка: что можно узнать по водороду в морских осадках
 
 Запишем обе реакции без штрихов. Сначала восстановление сульфата, затем образование метана.
 
-$$4\text{H}_2 + \text{SO}_4^{2-} + 2\text{H}^+ \longrightarrow \text{H}_2\text{S} + 4\text{H}_2\text{O}$$
-
-$$4\text{H}_2 + \text{CO}_2 \longrightarrow \text{CH}_4 + 2\text{H}_2\text{O}$$
+$$\begin{aligned}4\text{H}_2 + \text{SO}_4^{2-} + 2\text{H}^+ &\longrightarrow \text{H}_2\text{S} + 4\text{H}_2\text{O}\\ 4\text{H}_2 + \text{CO}_2 &\longrightarrow \text{CH}_4 + 2\text{H}_2\text{O}\end{aligned}$$
 
 В числителе $Q$ перемножим активности всех продуктов, в знаменателе всех исходных веществ. Каждую активность возведём в степень, равную коэффициенту перед веществом. В первой реакции в знаменатель попадёт и квадрат активности протонов.
 
@@ -185,7 +185,7 @@ $$4\text{H}_2 + \text{CO}_2 \longrightarrow \text{CH}_4 + 2\text{H}_2\text{O}$$
 
 [^schrodinger1944]: Erwin Schrödinger, *What Is Life? The Physical Aspect of the Living Cell* (Cambridge University Press, 1944). [@Schrodinger1944]
 
-[^ch01_larowe2011]: Douglas E. LaRowe and Philippe Van Cappellen, "Degradation of Natural Organic Matter: A Thermodynamic Analysis," *Geochimica et Cosmochimica Acta* 75 (2011): 2030-2042, разделы 3.1 и 3.3. Показатель на основе полуреакции окисления не является полным метаболическим выходом или универсальным законом реакционной способности. [@LaRowe2011]
+[^ch01_larowe2011]: Douglas E. LaRowe and Philippe Van Cappellen, "Degradation of Natural Organic Matter: A Thermodynamic Analysis," *Geochimica et Cosmochimica Acta* 75 (2011): 2030-2042, разделы 3.1 и 3.3. [@LaRowe2011]
 
 [^hoehler2001]: Tori M. Hoehler et al., "Apparent Minimum Free Energy Requirements for Methanogenic Archaea and Sulfate-Reducing Bacteria in an Anoxic Marine Sediment," *FEMS Microbiology Ecology* 38 (2001): 33-41, [DOI](https://doi.org/10.1111/j.1574-6941.2001.tb00879.x). Для этого участка оценки составили $-19.1 \pm 1.7$ kJ/mol сульфата и $-10.6 \pm 0.7$ kJ/mol метана. [@Hoehler2001]
 

@@ -3,6 +3,7 @@
     "type": "default"
   },
   "bibliography": "bibliograph.bib",
+  "filters": ["figure-alt.lua"],
   "author": "Igor Markelov",
   "toc": true,
   "toc-depth": 2,
