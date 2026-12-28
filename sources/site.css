@@ -16,7 +16,8 @@
 #title-block-header .description { display: none; }
 .front { display: grid; gap: 1.5rem 2rem; margin: 1rem 0 3rem; }
 .front p { margin: 0; }
-.front .btn-primary { --bs-btn-bg: #1d6699; --bs-btn-border-color: #1d6699; }
+.btn-primary { --bs-btn-bg: #1d6699; --bs-btn-border-color: #1d6699; }
+.btn-outline-primary { --bs-btn-color: #1d6699; --bs-btn-border-color: #1d6699; --bs-btn-hover-bg: #1d6699; --bs-btn-hover-border-color: #1d6699; }
 .front-text { display: grid; gap: 1.1rem; align-content: center; }
 .front-text > p:first-child { font-size: 1.3rem; line-height: 1.45; }
 img.front-cover { display: block; width: 100%; max-width: 13rem; border-radius: 0.25rem; box-shadow: 0 2px 10px rgb(0 0 0 / 25%); }
@@ -29,7 +30,7 @@ img.front-cover { display: block; width: 100%; max-width: 13rem; border-radius: 
 @media (scripting: none) { #quarto-header.fixed-top { position: static; } }
 
 /* A wide equation scrolls by itself instead of widening the page. */
-span.math.display { display: block; max-width: 100%; overflow-x: auto; overflow-y: hidden; }
+span.math.display { display: block; max-width: 100%; padding-inline: 4px; overflow-x: auto; overflow-y: hidden; }
 
 /* On a phone, links land below the fixed header. */
 @media (max-width: 991.98px) { html { scroll-padding-top: 5.5rem; } }
@@ -37,3 +38,25 @@ span.math.display { display: block; max-width: 100%; overflow-x: auto; overflow-
 /* Answers to the chapter problems open one at a time. */
 .answer { margin: 0.6rem 0; padding: 0 1rem; border: 1px solid #c9cdd0; border-radius: 0.4rem; }
 .answer > summary { padding: 0.7rem 0; color: #1d6699; font-weight: 600; cursor: pointer; }
+
+/* A long web address breaks instead of widening the page. */
+.csl-entry, section.footnotes { overflow-wrap: anywhere; }
+
+/* Captions, section numbers and links in the notes: contrast of at least 4.5. */
+.quarto-float-caption, .figure-caption, .header-section-number { color: #5b6268; }
+section.footnotes a, .csl-entry a { color: #1d6699; }
+
+/* On a phone a figure takes the whole width of the screen. */
+@media (max-width: 575.98px) { .quarto-float-fig > div[aria-describedby] { margin-inline: -1.5rem; }
+  #tbl-electron-donors :is(td, th) { padding-inline: 0.1rem; } }
+
+/* A count and a file name stay on one line. */
+#book-problem-09 tbody td:last-child, #modules td a[href$=".xlsx"] { white-space: nowrap; }
+
+/* The two icons beside the title in the phone menu: room for a finger. */
+@media (max-width: 991.98px) {
+  #quarto-sidebar .quarto-navigation-tool { display: inline-flex; min-width: 40px; min-height: 40px; align-items: center; justify-content: center; }
+}
+
+/* The phone header does not slide for readers who asked for less motion. */
+@media (prefers-reduced-motion: reduce) { #quarto-header.headroom { transition: none !important; } }

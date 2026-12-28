@@ -272,7 +272,7 @@ The exponents stay bounded on the domain and the expression for $r_-$ avoids sub
 Auxiliary tests deliberately change the problem. At $D_L=0$, characteristics give $C(x,t)=C_{\mathrm{in}}(t-x/u)e^{-kx/u}$, with zero feed before switch-on. No independent outflow gradient is imposed on this hyperbolic equation. Its time-integrated survival is $e^{-kL/u}$. A smooth periodic mode separately checks translation, dispersion and decay without the pulse boundaries. In this test $C_b$ is not an inlet value but a uniform background. On it take a wave of amplitude $a_0$, with $\beta=2\pi/L$ and $0\leq a_0<C_b$. The continuum solution is
 
 $$
-C(x,t)=e^{-kt}\left[C_b+a_0e^{-D_L\beta^2t}\cos(\beta(x-ut))\right].
+C(x,t)=e^{-kt}\cdot\left[C_b+a_0e^{-D_L\beta^2t}\cos(\beta(x-ut))\right].
 $$
 
 For cell width $h$, $\theta=\beta h$, the spatial operator has the exact mode eigenvalue

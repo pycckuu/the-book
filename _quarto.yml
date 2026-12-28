@@ -81,6 +81,12 @@ book:
     - appendices/e-dramatis-personae.md
     - references.md
 
+language:
+  search-text-placeholder: "A word: zircon"
+  search-no-results-text: "Nothing found. Try one word or part of a word."
+  search-submit-button-title: "Search"
+  search-matching-documents-text: "found"
+
 filters:
   - filters/interactive.lua
   - filters/companion-links.lua

@@ -93,7 +93,7 @@ class ChapterProblems(unittest.TestCase):
                     self.assertIn(f']({SITE}modeling-{lang}.pdf#nameddest=book-answer-{n})', body)
                     self.assertEqual(re.findall(r'\\hypertarget\{book-answer-(\d+)\}', answer), [n])
                     rows = re.findall(r'^\|.*\|$', body, re.M)[2:]
-                    printed = [values(re.findall(r'C\d+|\d+:\d+|-?\d+(?:\.\d+)?', r.replace('40 000 000', '40000000')))
+                    printed = [values(re.findall(r'C\d+|\d+:\d+|-?\d+(?:\.\d+)?', re.sub(r'(?<=\d)[,\u00a0](?=\d{3}\b)', '', r)))
                                for r in rows]
                     self.assertEqual(printed, list(map(values, expected(n, file))))
 

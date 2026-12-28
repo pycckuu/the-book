@@ -83,6 +83,7 @@ jobs:
       - name: Set up Quarto (with TinyTeX for PDF)
         uses: quarto-dev/quarto-actions/setup@v2
         with:
+          version: 1.11.10
           tinytex: true
 
       - name: Install Russian typography prerequisites
