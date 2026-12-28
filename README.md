@@ -38,7 +38,7 @@ My hope is simple: that by the last page, you will look at the ground beneath yo
 
 - Every merge to `main` publishes the site, bumps `book.version` in `_quarto.yml`, and creates a new GitHub Release with the latest **PDF/EPUB**.
 - **PDF/EPUB** are available from the repository's **Releases**.
-- The latest **PDF/EPUB** are also available as an artifact named `downloads` in the most recent GitHub Actions run.
+- The latest **PDF/EPUB** are also available for 30 days as an artifact named `downloads` in the GitHub Actions run that built them.
 
 
 
