@@ -25,6 +25,7 @@ A physics‑minded, story‑driven guide to how microbes survive on tight energy
 - **Microbes are characters**: not cartoons—real organisms with constraints, strategies, and tradeoffs.
 - **Concrete observables**: regularly return to what you would actually measure (profiles, fluxes, rates, proxies).
 - **Earn every term**: show what a term or a fact is for before naming it, or as it is named. If nothing later depends on it, cut it or move it to a note. A definition that could stand in any textbook, with no question before it and no use after it, is a fragment.
+- **Join the sentences**: each sentence follows from the one before, and the link (because, so, but, then) is on the page. A short sentence is for emphasis, not the default rhythm. Read every chapter aloud in both languages before it is done; when an edit makes the text "livelier", check that it did not cut the links.
 - **Announce every list that runs over several paragraphs**: before three places, causes or steps, say that there are three, what they have in common and what will be compared. Then number them.
 - **Say a caveat once**: put it where it changes the conclusion, in plain words. Do not answer objections nobody has raised.
 
