@@ -22,7 +22,7 @@ In 1905 the Russian botanist Konstantin Mereschkowsky proposed that the green bo
 
 So a eukaryotic cell is not one organism that grew complicated. It is at least two that became one. The lodger is known. Who was the landlord?
 
-The first good clue came in 2015 out of the mud of the Arctic Ocean, from a depth of 3,283 meters, about 15 kilometers from a field of hot vents called Loki's Castle. What the researchers recovered was not a cell but DNA. It belonged to archaea, yet among its genes were relatives of those with which our own cells move, change shape and swallow things.[^spang_loki] They named the archaea after Loki. Cousins were soon found and named after other gods of the north, Thor, Odin and Heimdall, and the whole clan after their home, Asgard.[^zaremba_asgard] In most family trees drawn since, eukaryotes are not even neighbors of this clan. They are a branch inside it.[^eme_archaea]
+The first good clue came in 2015 out of the mud of the Arctic Ocean, from a depth of 3,283 meters, about 15 kilometers from a field of hot vents called Loki's Castle. What the researchers recovered was not a cell but DNA. It belonged to archaea, yet among its genes were relatives of those with which our own cells move, change shape and swallow things.[^spang_loki] They named the archaea after Loki. Cousins were soon found and named after other gods of the north, Thor, Odin and Heimdall, and the whole clan after their home, Asgard.[^zaremba_asgard] In most of the newer family trees eukaryotes are not even neighbors of this clan. They are a branch inside it, though just where it joins is still disputed.[^eme_archaea]
 
 But DNA cannot tell you what a cell looks like. For that somebody had to grow one. Hiroyuki Imachi and his colleagues had started with mud from the sea floor off Japan, and it took them twelve years. The cell in their flask was a tiny ball, about 550 nanometers across. The microscope showed no nucleus and nothing like an organelle. But long arms reached out from it, and many of them branched.[^imachi_mka]
 
@@ -32,7 +32,7 @@ Look at the gaps between the arms. A bacterium caught there would still be outsi
 
 On the left the host swallows its prey, and the prey is not digested. But could the ancient host swallow anything? In the middle the bacterium breaks in by itself. Then how did the host survive the burglary? On the right the arms hold a neighbor for a long time, and little by little the gaps close. What would make them close? Each idea leaves one question open, and so far none has won.
 
-Nor do we know the year. The clocks that count changes in genes give a wide range, somewhere between one and two billion years ago.[^betts_timing] What we can follow better is what happened next.
+Nor do we know the year. The clocks that count changes in genes disagree: their answers run from 1.2 to more than two billion years ago.[^betts_timing] What we can follow better is what happened next.
 
 ## Genes change their address
 
@@ -76,9 +76,9 @@ What would it take to hand it down? A single cell in the sea has an answer. The 
 
 ![Schematic. The nitroplast divides before the nucleus, and each daughter cell gets one nitroplast. The order was worked out from soft X-ray images of different cells. Sizes and intervals are illustrative. Source: [Coale et al. 2024](https://doi.org/10.1126/science.adk1075) ([data](https://doi.org/10.5061/dryad.2z34tmptf)).](../sources/img/ch7_nitroplast.png){#fig-nitroplast}
 
-The guest divides on the host's timetable, and no daughter leaves empty-handed. The second clue was in its proteins. The genes for some of them are in the nucleus of the alga: like a mitochondrion, UCYN-A gets part of its machinery delivered from outside. With that, the researchers stopped calling it a guest. It is an organelle, the **nitroplast**.[^coale2024][^massana2024] The bond is still young enough to come apart: in laboratory cultures, some strains of the alga lost it and lived on without.[^suzuki_unstable]
+The guest divides on the host's timetable, and no daughter leaves empty-handed. The second clue was in its proteins. The genes for some of them are in the nucleus of the alga: like a mitochondrion, UCYN-A gets part of its machinery delivered from outside. With that, the researchers stopped calling it a guest. It is an organelle, the **nitroplast**.[^coale2024][^massana2024] Yet in the laboratory one strain of the alga lost its nitroplast and went on growing.[^suzuki_unstable]
 
-Now you see where the researchers drew the line. Living together is common, and so is losing genes. What made this lodger a part of the body is that the host supplies some of its proteins and, when it divides, hands it on to both daughters. We know of only a few cases, and the nitroplast shows that they did not all happen at the dawn of time.
+Now you see where the researchers drew the line. Living together is common, and so is losing genes. What made this lodger a part of the body is that the host supplies some of its proteins and, when it divides, hands it on to both daughters. We know of only a few cases, and they did not all happen at the dawn of time: the alga probably took in its lodger when there were already dinosaurs.[^ucyn_age]
 
 Notice what natural selection is doing here. Suppose some change in the alga's genes lets it feed its nitroplast a little better, and it leaves more descendants. They inherit both the nitroplast and the way to feed it. From then on the two rise or fall together. Competition has not gone away; it now runs between teams. In a book she wrote with Dorion Sagan, Margulis put it this way: "Life did not take over the globe by combat, but by networking."[^margulis_networking]
 
@@ -147,11 +147,11 @@ Model at 37 °C and pH 6.9. Acetate and propionate concentrations are equal. CO$
 
 [^zaremba_asgard]: The Asgard superphylum includes *Lokiarchaeota*, *Thorarchaeota*, *Odinarchaeota*, and *Heimdallarchaeota*, all named after Norse deities; see Zaremba-Niedzwiedzka et al. (2017). [@ZarembaNiedzwiedzka2017]
 
-[^eme_archaea]: Eme et al. (2017) review phylogenetic evidence placing eukaryotes within the Asgard archaea, supporting a two-domain tree of life (Bacteria and Archaea, with eukaryotes as derived archaea). [@Eme2017]
+[^eme_archaea]: In the tree of Eme et al. (2023) eukaryotes branch off within the group Heimdallarchaeia. In that of Zhang et al. (2025) the two are sister branches within Asgard. An earlier review, Eme et al. (2017), left the place open. [@Eme2023; @Zhang2025; @Eme2017]
 
-[^imachi_mka]: Imachi et al. (2020) cultured *Candidatus* Prometheoarchaeum syntrophicum, strain MK-D1, "after a 12-year study" that included more than 2,000 days of enrichment in a bioreactor. The cells measure 300 to 750 nm, 550 nm on average, and the protrusions are 80 to 100 nm wide. In the culture the archaeon lives with a methanogen, to which it passes hydrogen or formate. Engulfment was not observed; the authors propose that protrusions could have entangled and gradually enclosed the partner. [@Imachi2020]
+[^imachi_mka]: Imachi et al. (2020) cultured *Candidatus* Prometheoarchaeum syntrophicum, strain MK-D1, "after a 12-year study" that included more than 2,000 days of enrichment in a bioreactor. The cells measure 300 to 750 nm, 550 nm on average, and the protrusions are 80 to 100 nm wide. In the culture the archaeon lives with a methanogen, to which it passes hydrogen or formate. Engulfment was not observed; the authors propose that protrusions could have entangled and gradually enclosed the partner. Martin et al. (2017), Fig. 7, show partnerships between prokaryotes, among them rare cases of one living inside another. [@Imachi2020; @Martin2017Phagocytosis]
 
-[^betts_timing]: Betts et al. (2018) place the origin of mitochondria between 2.053 and 1.21 billion years ago. For the last common ancestor of living eukaryotes Parfrey et al. (2011) estimate 1.866 to 1.679 billion years. The two dates belong to different events. [@Betts2018; @Parfrey2011]
+[^betts_timing]: Betts et al. (2018) place the origin of mitochondria between 2.053 and 1.21 billion years ago. Kay et al. (2026), who dated the copying of genes of bacterial origin, find the partnership probably under way by about 2.2 billion years ago (Fig. 1d). For the last common ancestor of living eukaryotes Parfrey et al. (2011) estimate 1.866 to 1.679 billion years. Parfrey's dates belong to a different event. [@Betts2018; @Kay2026; @Parfrey2011]
 
 [^sand2018]: Sand and Jelavić (2018) review horizontal gene transfer and show how minerals can keep the DNA of dead cells usable for longer. [@SandJelavic2018]
 
@@ -161,27 +161,29 @@ Model at 37 °C and pH 6.9. Acetate and propionate concentrations are equal. CO$
 
 [^lane_power]: Michael Lynch and Georgi K. Marinov, "Membranes, energetics, and evolution across the prokaryote-eukaryote divide," *eLife* 6 (2017): e20437, sections on membrane costs and energy production, Table 1, and Discussion, argues against an abrupt volumetric energetic boost using comparative measurements and biochemical cost accounting. Its 2018 correction, *eLife* 7: e35006, corrects ribosome/cell-volume data in Appendix 1 Table 3 and Fig. 2. Paul E. Schavemaker and Sergio A. Muñoz-Gómez, "The role of mitochondrial energetics in the origin and diversification of eukaryotes," *Nature Ecology & Evolution* 6 (2022): 1307-1317, pp. 1309-1310, Eqs. 1-3 and Fig. 3, and pp. 1314-1316, varies cell shape, division time, respiratory membrane fraction, and genomic assumptions. Its modeled constraints need not prevent initially small eukaryote-like cells, while mitochondria can benefit larger, faster-dividing cells. These are competing quantitative interpretations, not direct observations of ancestral cells. [doi:10.7554/eLife.20437](https://doi.org/10.7554/eLife.20437); [correction](https://doi.org/10.7554/eLife.35006); [doi:10.1038/s41559-022-01833-9](https://doi.org/10.1038/s41559-022-01833-9). [@LynchMarinov2017; @LynchMarinovCorrection2018; @SchavemakerMunozGomez2022]
 
-[^newton_ruthia]: Newton et al. (2007) sequenced the *Candidatus* Ruthia magnifica genome (1.16 Mb) and found major chemoautotrophic pathways, including sulfur oxidation and the Calvin cycle, as well as pathways for vitamins, cofactors, and all 20 amino acids required by the clam. [@Newton2007]
+[^newton_ruthia]: Newton et al. (2007) sequenced the *Candidatus* Ruthia magnifica genome (1.16 Mb) and found major chemoautotrophic pathways, including sulfur oxidation and the Calvin cycle, as well as pathways for vitamins, cofactors, and all 20 amino acids required by the clam. In the drawing the length of the clam, about 15 cm, is from Zal et al. (2000), and the gill cell follows Fiala-Médioni and Le Pennec (1987). [@Newton2007; @Zal2000; @FialaMedioni1987]
 
 [^childress_riftia]: On *Riftia*, whose adults have neither mouth nor gut and live on the sulfur-oxidizing bacteria in an organ called the trophosome, see Childress, Felbeck, and Somero (1987). [@Childress1987]
 
 [^arp_hemoglobin]: *Riftia* hemoglobin has separate binding sites for $\mathrm{O}_{2}$ and $\mathrm{H}_{2}\mathrm{S}$, allowing simultaneous transport of both; see Arp et al. (1987). [@Arp1987]
 
-[^nakabachi_carsonella]: Nakabachi et al. (2006) sequenced *Candidatus* Carsonella ruddii strain PV from the psyllid *Pachypsylla venusta*: 159,662 letters, NC_008512.1, at the time the smallest bacterial genome known. [@Nakabachi2006]
+[^nakabachi_carsonella]: Nakabachi et al. (2006) sequenced *Candidatus* Carsonella ruddii strain PV from the psyllid *Pachypsylla venusta*: 159,662 letters, NC_008512.1, at the time the smallest bacterial genome known. The drawing follows Hall et al. (2024) and Nakabachi and Moran (2022). [@Nakabachi2006; @Hall2024Psyllid; @NakabachiMoran2022]
 
 [^sloan_last_step]: Sloan et al. (2014) compared the genes of *Carsonella* with those active in the tissue that houses it. That the partners share the synthesis is inferred from the genes; the molecules themselves were not followed. [@Sloan2014]
 
-[^nash_lichen]: Nash (2008) provides a comprehensive treatment of lichen biology, including tripartite lichens with fungal, algal, and cyanobacterial partners. [@Nash2008]
+[^nash_lichen]: For lichens with a fungus, a green alga and a cyanobacterium, see *Lichen Biology*, edited by Thomas H. Nash III (2008). The drawing follows Ignatenko et al. (2020) and Cornejo and Scheidegger (2013). [@Nash2008; @Ignatenko2020; @CornejoScheidegger2013]
 
-[^rumpho_kleptoplasty]: Rumpho et al. (2008) describe kleptoplasty in *Elysia chlorotica*, where stolen chloroplasts photosynthesize for months, and reported an algal gene in the slug. A later genome analysis of slug egg DNA found no evidence of algal genes in the germ line (Bhattacharya et al. 2013), and RNA-seq shows an active host response to the sequestered plastids (Chan et al. 2018). How the plastids stay active without the algal nucleus remains unresolved. [@Rumpho2008; @Bhattacharya2013; @Chan2018]
+[^rumpho_kleptoplasty]: Rumpho et al. (2008) describe kleptoplasty in *Elysia chlorotica*, where stolen chloroplasts photosynthesize for months, and reported an algal gene in the slug. A later genome analysis of slug egg DNA found no evidence of algal genes in the germ line (Bhattacharya et al. 2013), and RNA-seq shows an active host response to the sequestered plastids (Chan et al. 2018). How the plastids stay active without the algal nucleus remains unresolved. The drawing follows Rumpho et al. (2000) and Graves et al. (1979). [@Rumpho2008; @Bhattacharya2013; @Chan2018; @Rumpho2000; @Graves1979]
 
 [^rumpho_eggs]: Rumpho et al. (2011) review what is known of the plastids in the slug, including their absence from the eggs. [@Rumpho2011]
 
 [^coale2024]: Coale et al., "Nitrogen-fixing organelle in a marine alga," *Science* 384 (2024), 217-222, [doi:10.1126/science.adk1075](https://doi.org/10.1126/science.adk1075), Fig. 1 for the order of division; the image data are in a public archive. [@Coale2024; @Coale2024Data]
 
+[^ucyn_age]: Cornejo-Castillo et al. (2016) estimate that two lines of UCYN-A parted about 91 million years ago and think it likely that the partnership existed by the late Cretaceous. [@CornejoCastillo2016]
+
 [^massana2024]: Ramon Massana, "The nitroplast: A nitrogen-fixing organelle," *Science* 384 (2024): 160--161. A short perspective on why the nitroplast qualifies as an organelle and why it matters for understanding organellogenesis. [@Massana2024]
 
-[^suzuki_unstable]: Suzuki et al. (2021), who cultured several strains of the alga in a medium supplied with nitrogen. They also saw that UCYN-A divides in step with its host. [@Suzuki2021]
+[^suzuki_unstable]: Suzuki et al. (2021). Strain KC1-P2 lost UCYN-A early in culture and could then be kept with or without nitrate. Other bacteria in the flask may have supplied it with nitrogen. The authors also saw that UCYN-A divides in step with its host. [@Suzuki2021]
 
 [^margulis_networking]: Lynn Margulis and Dorion Sagan, *Microcosmos: Four Billion Years of Evolution from Our Microbial Ancestors* (Summit Books, 1986). The "networking, not combat" formulation recurs throughout Margulis's writing on symbiogenesis. [@MargulisSagan1986]
 
@@ -189,7 +191,7 @@ Model at 37 °C and pH 6.9. Acetate and propionate concentrations are equal. CO$
 
 [^karnkowska_loss]: Anna Karnkowska et al., "A Eukaryote without a Mitochondrial Organelle," *Current Biology* 26 (2016): 1274-1284, [doi:10.1016/j.cub.2016.03.053](https://doi.org/10.1016/j.cub.2016.03.053). The genome of the gut microbe *Monocercomonoides* lacks all hallmark mitochondrial proteins. Its place in the eukaryotic tree indicates a later loss, not a lineage that never had mitochondria. [@Karnkowska2016]
 
-[^grosberg_multicell]: Grosberg and Strathmann (2007) review the repeated evolution of multicellularity from unicellular ancestors and explain why organisms that develop clonally from a single cell show more cell differentiation than those that form by aggregation. [@Grosberg2007]
+[^grosberg_multicell]: Grosberg and Strathmann (2007) review how multicellularity evolved repeatedly and why organisms that grow from one cell tend to have more cell types than those that form by aggregation. [@Grosberg2007]
 
 [^scholten_syntrophy]: Scholten and Conrad, "Energetics of Syntrophic Propionate Oxidation in Defined Batch and Chemostat Cocultures," *Applied and Environmental Microbiology* 66 (2000), 2934-2942, [doi:10.1128/AEM.66.7.2934-2942.2000](https://doi.org/10.1128/AEM.66.7.2934-2942.2000). Some partners pass on formate instead of hydrogen, or both; see de Bok et al. (2004). [@ScholtenConrad2000; @DeBok2004]
 

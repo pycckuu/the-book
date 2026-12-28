@@ -161,7 +161,7 @@ Counts and estimates from [Lin et al. 2006, p. 482](https://doi.org/10.1126/scie
 
 [^lovley1995]: Derek R. Lovley and Francis H. Chapelle, "Deep Subsurface Microbial Processes," *Reviews of Geophysics* 33 (1995): 365-381, [doi:10.1029/95RG01305](https://doi.org/10.1029/95RG01305). Page 366 describes local flow systems (recharge 1 to 30 cm/yr, groundwater movement 1 to 100 m/yr), intermediate ones (0.01 to 1 cm/yr, 0.1 to 1 m/yr) and regional ones, often slower still. The authors reserve "deep subsurface" for the last two. These are typical ranges, not thresholds. The time for one kilometer is our division. Pores and light are on p. 367, the order of electron acceptors on pp. 367 and 370-371. [@Lovley1995]
 
-[^rotaru2014]: Alexandra-Elena Rotaru et al., "Direct interspecies electron transfer between Geobacter metallireducens and Methanosarcina barkeri," *Applied and Environmental Microbiology* 80 (2014): 4599--4605. A key experimental demonstration of DIET between a metal-reducing bacterium and a methanogen. [@Rotaru2014]
+[^rotaru2014]: Amelia-Elena Rotaru et al., "Direct interspecies electron transfer between Geobacter metallireducens and Methanosarcina barkeri," *Applied and Environmental Microbiology* 80 (2014): 4599-4605. Later the same pair, after a slow start, managed the exchange even with pili that conduct poorly (Holmes et al. 2022). [@Rotaru2014; @Holmes2022Pili]
 
 [^bethke2011]: Craig M. Bethke et al., "The thermodynamic ladder in geomicrobiology," *American Journal of Science* 311 (2011): 183-210, [doi:10.2475/03.2011.01](https://doi.org/10.2475/03.2011.01). Table 2, p. 188, gives the energies per mole of acetate. [@Bethke2011]
 

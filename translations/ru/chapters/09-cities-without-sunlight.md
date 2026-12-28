@@ -71,7 +71,7 @@ lang: ru
 
 Помните соседей из главы 7? У одного при брожении выделяется водород. Другой с его помощью вырабатывает метан. А могут ли два микроба передать друг другу электроны и вовсе без помощи водорода?
 
-В лаборатории бактерия *Geobacter metallireducens* передавала электроны прямо метаногену *Methanosarcina barkeri*. Для этого бактерии понадобились тонкие нити, которые называют пилями. У бактерий, лишённых пилей, наладить обмен с метаногеном не получалось. Стоило добавить гранулы активированного угля, который проводит ток, и обмен наладился.[^rotaru2014]
+В лаборатории бактерия *Geobacter metallireducens* передавала электроны прямо метаногену *Methanosarcina barkeri*. Бактерии, которые не могли отрастить тонкие нити, так называемые пили, наладить с ним обмен не сумели. Стоило добавить гранулы активированного угля, который проводит ток, и обмен наладился даже у них.[^rotaru2014]
 
 Выходит, сосед может тебя кормить. А если он и сам не прочь съесть то же, что и ты?
 
@@ -162,7 +162,7 @@ $$
 
 [^lovley1995]: Derek R. Lovley and Francis H. Chapelle, "Deep Subsurface Microbial Processes," *Reviews of Geophysics* 33 (1995): 365-381, [doi:10.1029/95RG01305](https://doi.org/10.1029/95RG01305). На с. 366 описаны локальные системы течения (питание от 1 до 30 cm/yr, движение воды от 1 до 100 m/yr), промежуточные (от 0.01 до 1 cm/yr и от 0.1 до 1 m/yr) и региональные, часто ещё более медленные. «Глубокими недрами» авторы предлагают называть две последние. Это типичные диапазоны, а не границы. Время на один километр получено здесь делением. О порах и свете см. с. 367, о порядке акцепторов электронов с. 367 и 370-371. [@Lovley1995]
 
-[^rotaru2014]: Alexandra-Elena Rotaru et al., "Direct interspecies electron transfer between Geobacter metallireducens and Methanosarcina barkeri," *Applied and Environmental Microbiology* 80 (2014): 4599-4605. Ключевая экспериментальная демонстрация DIET между металловосстанавливающей бактерией и метаногеном. [@Rotaru2014]
+[^rotaru2014]: Amelia-Elena Rotaru et al., "Direct interspecies electron transfer between Geobacter metallireducens and Methanosarcina barkeri," *Applied and Environmental Microbiology* 80 (2014): 4599-4605. Позже у той же пары обмен наладился, хоть и не сразу, даже когда пили плохо проводили ток (Holmes et al. 2022). [@Rotaru2014; @Holmes2022Pili]
 
 [^bethke2011]: Craig M. Bethke et al., "The thermodynamic ladder in geomicrobiology," *American Journal of Science* 311 (2011): 183-210, [doi:10.2475/03.2011.01](https://doi.org/10.2475/03.2011.01). Энергии на моль ацетата приведены в таблице 2 на с. 188. [@Bethke2011]
 

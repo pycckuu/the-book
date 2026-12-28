@@ -8,9 +8,9 @@ These cells have no eyes and no nerves. Yet bacteria hunt in packs, count votes,
 
 ## Out of the flask
 
-*Bacillus subtilis* lives in soil, and people have studied it for more than a century. For most of that time it was well fed, in flasks shaken day and night, and there it behaved like the creature in the textbook picture: it grew, it divided, it minded its own business.
+*Bacillus subtilis* lives in soil, and people have studied it for more than a century. In the laboratory it was usually well fed, in flasks on a shaker, and there it behaved like the creature in the textbook picture: it grew, it divided, it minded its own business.
 
-Now put it on the root of a plant. There is plenty of food around, but it comes in the wrong size. Starch and proteins are chains far too long to pass into a cell. So the bacterium has to send enzymes outside to cut them up. An enzyme costs material and energy to make, and once it is out in the open, any neighbor can pick up the pieces.
+Now put it on the root of a plant. There is plenty of food around, but not all of it comes in the right size. Starch and proteins are chains far too long to pass into a cell. So the bacterium has to send enzymes outside to cut them up. An enzyme costs material and energy to make, and once it is out in the open, any neighbor can pick up the pieces.
 
 Something that one pays for and everyone can use is called a public good. If the cell that pays ends up with fewer descendants, and its neighbor with more, biologists speak of altruism.[^social_evolution] Nobody has to feel generous for that. The behavior is written in the genes, and natural selection decides whether it stays there.
 
@@ -62,7 +62,7 @@ A cell that starts down this road too early misses the next meal. A cell that st
 
 Some cells pay with their sisters.
 
-![Schematic. Unprotected cells burst, and what spills out feeds the sisters that make the toxin. The same patch of *Bacillus subtilis* is shown at three moments. Color shows how strongly each cell responds to hunger through the protein Spo0A. Cells that make the toxin survive, and so do those protected from it. The number of cells and the distances are symbols.](../sources/img/ch6_cannibalism.png){#fig-cannibalism}
+![Schematic. The story as it was first told: unprotected cells burst, and what spills out feeds the sisters that make the toxin. The same patch of *Bacillus subtilis* is shown at three moments. Color shows how strongly each cell responds to hunger through the protein Spo0A. Cells that make the toxin survive, and so do those protected from it. The number of cells and the distances are symbols.](../sources/img/ch6_cannibalism.png){#fig-cannibalism}
 
 In a starving cell a protein called Spo0A becomes active. It switches on the genes that lead to a spore, but not all at once. Some genes need a lot of active Spo0A. Others make do with little, and among those are the genes of a poison.[^spo0a_thresholds] So a cell can arm itself before it has set out on the road to a spore.
 
@@ -70,11 +70,11 @@ It releases the poison, a small protein known as SDP. Sisters without enough pro
 
 The killers eat the dead.
 
-With this meal they can put off making spores. If food returns while the way back is still open, they simply go on growing.
+The poison buys them time before they have to make spores. Whether it is the meal that buys it is now in doubt.[^friebel2026] If food returns while the way back is still open, they simply go on growing.
 
 But the poison spreads in all directions. Why does it not kill the cell that made it? A protein in the cell's own membrane protects it. And what prompts the cell to make more of that protein? The poison itself. Normally a second protein sits on the DNA and keeps production down. Experiments suggest that when the poison arrives, the protective protein catches this watchman and holds it at the membrane, away from the DNA. Now the cell can step up its defense, provided one more brake has been released, and it is Spo0A that releases it.[^sdp_immunity] A sister next door, where Spo0A has barely stirred, meets the same poison with the brake still on.
 
-For the killer, distance matters twice. First the poison has to reach the victim. Then the food has to find its way back.
+For the killer, distance matters twice. First the poison has to reach the victim. Then, if there is to be a meal, the food has to find its way back.
 
 ## What survives a wash?
 
@@ -96,7 +96,7 @@ Perhaps the mixture is even an advantage. When nobody can tell whether food will
 
 Watch a single hunter. It glides up to a cell of *E. coli*, touches it, and the prey is dead. No pack is needed for that. But then something odd happens. In one study about 72 percent of lone hunters moved on before the dead cell had been properly broken down.[^zhang_solitary] They killed and left the table.
 
-In nature *Myxococcus* rarely hunts alone. It comes in swarms, thousands of cells gliding side by side and releasing antibiotics and enzymes that dissolve the prey.[^berleman_predation] What one hunter leaves behind, a neighbor can pick up. A single cell can kill. A swarm can clear the plate.
+But *Myxococcus* also hunts as a swarm: cells glide side by side and release enzymes that digest the prey and antibiotics that may help to kill it.[^berleman_predation] What one hunter leaves behind, a neighbor can pick up. A single cell can kill. A swarm can clear the plate.
 
 And when there is no one left to hunt? Watch which way they go. Streams of cells turn toward one another, and where they meet, the rods climb over each other into a mound.[^kaiser_fruiting] It is the beginning of a fruiting body. Now cut through it, down to the ground.
 
@@ -120,7 +120,7 @@ So why have cheats not taken over the world? Kinship is one answer. If your neig
 
 Who owns the meal? The hunter that killed the prey may already be far away when its neighbors arrive. Next time an enzyme from one of those neighbors will help to break down the catch, and our hunter will eat too. Nobody signed this contract, and it has a loophole: you can come to the table with empty hands. It holds as long as those who pay leave, on the whole, no fewer descendants than those who do not.
 
-Signals, poisons with their antidotes, death that feeds the neighbors, all this is found in bacteria whose lines parted very long ago.[^nadell_biofilm] Either it is ancient, or it was invented many times over. In both cases bacteria had been living in company long before there was anyone to see it with the naked eye.
+Signals, poisons with their antidotes, death that feeds the neighbors, all this is found in bacteria whose lines parted very long ago.[^nadell_biofilm] Either it is ancient, or it was invented many times over. The company itself is old: if the rocks of Chapter 4 are read rightly, mats were growing billions of years before there was anyone to look at them.
 
 One bacterium kills another, and the contents of the dead cell feed the survivor. What happens when one cell ends up inside another and both stay alive?
 
@@ -130,9 +130,9 @@ What the hungry colony has shown us:
 
 - A cell can sense a shortage before its energy runs out. In *B. subtilis* a drop in GTP, not in ATP, cuts back the building of ribosomes.
 - Quorum sensing lets many cells act at once. A weak signal could mean few neighbors or fast washout. The signal alone cannot tell us which.
-- Turning into a spore is a one-way road soon after the uneven division. *B. subtilis* can put it off by killing its unprotected sisters and feeding on them.
-- Different fates do not prove that there is a switch with two stable states. For that you have to take the signal away and see whether the cells remember it.
-- Whoever feeds others can be exploited. Cooperation lasts where it helps the relatives of those who pay.
+- Turning into a spore is a one-way road soon after the uneven division. *B. subtilis* can put it off with a poison that kills its unprotected sisters.
+- Different fates do not prove that there is a switch with two stable states. For that, cells with different pasts must stay different under the same conditions.
+- Whoever feeds others can be exploited. Kinship helps cooperation to last, and competition among relatives works against it.
 
 ## Check the numbers {#book-problem-06 .unnumbered}
 
@@ -180,6 +180,8 @@ Give the cells as much room as possible. Enclose the mound in a cylinder 100 µm
 
 [^spo0a_thresholds]: Fujita, González-Pastor, and Losick, "High- and Low-Threshold Genes in the Spo0A Regulon of *Bacillus subtilis*," *Journal of Bacteriology* 187 (2005), 1357-1368, [doi:10.1128/JB.187.4.1357-1368.2005](https://doi.org/10.1128/JB.187.4.1357-1368.2005). Table 3 and Figure 5 distinguish low-threshold Sdp regulation from high-threshold sporulation genes in PY79-derived strains. Spo0A abundance, inducible expression, reporters, and binding assays constrain the interpretation; they do not directly measure every cell's Spo0A~P or prove two attractors. [@Fujita2005]
 
+[^friebel2026]: González-Pastor et al. (2003) proposed that the food delays the spores. Friebel et al. (2026) counted about 62 percent spores in colonies without the three known toxins and 29 percent with them, but found few dead cells. They suggest that the toxins help the colony spread toward fresh food. [@GonzalezPastor2003; @Friebel2026]
+
 [^ellermeier_cannibalism]: González-Pastor et al. (2003) gave cannibalism its name; Ellermeier et al., "A Three-Protein Signaling Pathway Governing Immunity to a Bacterial Cannibalism Toxin," *Cell* 124 (2006), 549-559, [doi:10.1016/j.cell.2005.11.041](https://doi.org/10.1016/j.cell.2005.11.041), worked out the defense. The toxin SDP is cut out of a longer protein, SdpC; see Pérez Morales et al. (2013). These experiments set no general limit of cell density below which cannibalism does not work, and no energy balance for it. [@GonzalezPastor2003; @Ellermeier2006; @PerezMorales2013]
 
 [^sdp_immunity]: In this model from the same work the protective protein is SdpI, the watchman is the repressor SdpR, and the second brake is the repressor AbrB, whose hold is loosened by active Spo0A. Whether SdpI and SdpR touch directly was not established. [@Ellermeier2006]
@@ -192,7 +194,7 @@ Give the cells as much room as possible. Enclose the mound in a cylinder 100 µm
 
 [^zhang_solitary]: Wenchao Zhang et al., "Dynamics of Solitary Predation by *Myxococcus xanthus* on *Escherichia coli* Observed at the Single-Cell Level," *Applied and Environmental Microbiology* 86 (2020): e02286-19, [doi:10.1128/AEM.02286-19](https://doi.org/10.1128/AEM.02286-19). The authors tracked single cells under the microscope; the percentage belongs to that experiment. [@Zhang2020Solitary]
 
-[^berleman_predation]: *Myxococcus xanthus* produces a cocktail of secondary metabolites including antibiotics, bacteriolytic enzymes, and biosurfactants that are thought to help kill and dissolve prey cells; see Berleman and Kirby (2009). [@BerlemanKirby2009]
+[^berleman_predation]: Berleman and Kirby (2009) describe how antibiotics and enzymes may help *M. xanthus* kill and digest prey. [@BerlemanKirby2009]
 
 [^kaiser_fruiting]: Kaiser (2004) reviews the signals that guide the cells; Lee et al. (2012), Introduction, give the figure of about 100,000 cells in a mound. The section in the figure follows the size reported by Hoiczyk et al. (2009), Figure 3, about 35 by 100 µm; cell sizes are from Bhat et al. (2014). [@Kaiser2004; @Lee2012CellFates; @Hoiczyk2009; @Bhat2014]
 

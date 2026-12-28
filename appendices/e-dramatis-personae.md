@@ -38,7 +38,7 @@ A field guide to the organisms that appear in this book.
 
 - **Habitat**: Soil, plant roots, biofilms
 - **Metabolism**: Aerobic heterotroph (versatile; also ferments)
-- **Claim to fame**: Communicates via quorum sensing, forms biofilms, and under starvation activates a cannibalism circuit (the SDP toxin) that kills a fraction of the population to feed the survivors, delaying sporulation.
+- **Claim to fame**: Communicates via quorum sensing, forms biofilms, and under starvation activates a cannibalism circuit (the SDP toxin): part of the population dies, the survivors feed on the dead, and sporulation is delayed.
 - **Key citation**: @Ellermeier2006, *Cell*
 - **Appears in**: Chapter 6
 
