@@ -1,0 +1,46 @@
+The Invisible Architects
+License proposal for version 1.0
+
+DRAFT FOR REVIEW ONLY. This proposal grants no permissions.
+
+Book and teaching materials
+
+Select one license before merging. The selected license would apply to the
+original text, illustrations, translations and teaching materials in Book,
+Modeling and their supplements where the release notices identify the covered
+material and the licensor has confirmed the right to license it.
+
+Option A. Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+Option B. Creative Commons Attribution-NonCommercial 4.0 International
+(CC BY-NC 4.0).
+https://creativecommons.org/licenses/by-nc/4.0/legalcode.en
+
+Software
+
+Proposed license: MIT for original source code and software documentation
+identified as MIT in their file headers or accompanying notices.
+https://opensource.org/license/mit
+
+Exclusions and separate rights
+
+The working notes sources/notes.tex and sources/notes.pdf and any assets
+included solely with those notes are outside the proposed scope. Third-party
+quotations, illustrations, adaptations, datasets, and software retain their
+own rights and license terms. See the relevant credit or upstream notice.
+Items awaiting rights clearance are outside the proposed scope.
+
+Hannah Beck and Kanchan Maiti's Sediment oxygen flux in the NGOM hypoxic
+zone datasets in the optional Oxygen Diffusion exercise retain their
+Creative Commons Attribution 4.0 International license. Their version DOIs
+are 10.5281/zenodo.12536642 and 10.5281/zenodo.15367775.
+https://creativecommons.org/licenses/by/4.0/
+
+Copies or substantial portions of third-party software, including
+PorousMediaLab if redistributed, retain the applicable upstream copyright
+and license notices. Preserve those notices with the redistributed code.
+
+Before merging, select the book license, confirm the rights and copyright
+notices for the material it covers, and replace this proposal with the final
+license notice and MIT text. Preserve item-specific credits and licenses.
