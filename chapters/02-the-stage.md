@@ -24,19 +24,19 @@ One of the last great collisions left its mark in our sky. The blow could have c
 
 ## The blow that made the Moon
 
-Near the end of Earth's accretion, a giant collision probably contributed to the formation of the Moon.
+When Earth was nearly full grown, one more blow probably helped form the Moon. In one widely studied model, a body about the size of Mars strikes the young Earth, not head-on but off center. Part of the debris goes into orbit and spreads into a disk, and out of that disk the Moon comes together.[^canup_moon] The angle of the blow, and how long the Moon took to gather, depend on the model.
 
-Not a small asteroid. In a widely studied scenario, a body roughly the size of Mars collided with the young Earth in a large, off-center impact. The debris formed an orbiting disk from which the Moon assembled.[^canup_moon] The impact geometry and subsequent assembly time depend on the model.
+Nobody saw the blow itself, so what speaks for it? It explains several things at once. The Moon's iron core is small: less than 2 percent of its mass, while Earth's is about 30.[^moon_core] It is poor in elements that evaporate easily. And Earth's spin and the Moon's orbit together hold a great deal of angular momentum, which a blow from the side could have supplied. Lunar rock is also very like Earth's, and every model has to account for that, but the likeness alone does not prove that the Moon was made only from Earth's mantle.
 
-The giant-impact hypothesis explains several important features together: the Moon's small iron core, its volatile depletion, and the angular momentum of the Earth-Moon system. Similarities between lunar and terrestrial material constrain the models; they do not, by themselves, prove that the Moon was made exclusively from Earth's mantle.
+What did all this mean for water, which needs the right warmth and enough air above it? The blow and the Moon itself could change three things: Earth's spin, its tilt and its air.
 
-What did this catastrophe give us?
+First, the spin. Earth would have had day and night without the blow, because they come from rotation itself, but the blow could change how fast it turned. And once the Moon was there, the tides it raised began to slow Earth down, so the days gradually grew longer. Life would later fall into step with that rhythm of warmth and cold, light and dark.
 
-First, a giant impact can change Earth's spin. Tidal interaction with the Moon subsequently slows that rotation. Rotation itself produces the day-night cycle: a rhythm of heating and cooling, light and dark, that would later become a fundamental environmental oscillation for biology. The impact did not create the existence of day and night.
+Second, the tilt. Because Earth's axis is tilted, first one hemisphere and then the other leans toward the Sun, and so we have seasons. The tilt itself slowly changes too. The Moon does not hold it at one value, but it helps keep the changes small. Even without a Moon, though, the tilt need not swing wildly: in calculations, much depends on how the planet starts out, for instance on how fast it spins.[^moonless_earth]
 
-Second, the Moon helps limit variations in Earth's axial tilt. It does not pin the tilt at a single value. Calculations of a hypothetical moonless Earth also show that large tilt swings are not inevitable under every set of initial conditions.[^moonless_earth] Seasons arise from axial tilt and orbital motion; the Moon modifies their long-term variability.
+Third, the air, which matters most for our water. A giant blow can melt the surface and throw part of the atmosphere into space. How large a part depends both on the blow and on what lies on the surface. Suppose an ocean had already gathered between impacts. In one model that only makes things worse for the air: a planet the size of Earth loses about 30 percent of its atmosphere with an ocean, and about 10 without one. But the ocean itself stays.[^impact_atmosphere]
 
-Third, a giant impact can rework the surface and remove atmosphere. How much atmosphere escapes depends on the impact and the state of the surface, including whether an ocean is present.[^impact_atmosphere] Later outgassing and impacts can replenish volatiles. That history cannot be reduced to a single event that necessarily removed most of the atmosphere and created the particular mixture life would later use.
+So even a blow like this did not have to cost Earth most of its air, let alone its water. Besides, part of what was lost could be replaced by gases from the interior and by what later impacts brought. But a planet can also lose its water quietly, with nothing striking it at all.
 
 ## The divergence: Venus, Earth, and Mars
 
@@ -260,9 +260,11 @@ Measurements compiled by [Ge 2026](https://doi.org/10.5281/zenodo.25382213). Man
 
 [^hurowitz2025]: Joel A. Hurowitz et al., "Redox-driven mineral and organic associations in Jezero Crater, Mars," *Nature* 645 (2025): 332--340, doi:10.1038/s41586-025-09413-0. Perseverance has begun to find iron phosphates, iron sulfides, and organics in low-temperature redox contexts that are directly relevant to biosignature interpretation. [@Hurowitz2025]
 
+[^moon_core]: NASA, "Moon Formation," NASA Science, updated July 23, 2026: the core holds about 1.6--1.8 percent of the Moon's mass and around 30 percent of Earth's. [@NASAMoonFormation]
+
 [^moonless_earth]: Jack J. Lissauer, Jason W. Barnes, and John E. Chambers, "Obliquity Variations of a Moonless Earth," *Icarus* 217 (2012): 77--87. Calculations of hypothetical moonless configurations do not establish a necessary condition for life. [@Lissauer2012Moonless]
 
-[^impact_atmosphere]: Hidenori Genda and Yutaka Abe, "Enhanced Atmospheric Loss on Protoplanets at the Giant Impact Phase in the Presence of Oceans," *Nature* 433 (2005): 842--844. Atmospheric loss is a conditional impact-model result. [@GendaAbe2005]
+[^impact_atmosphere]: Hidenori Genda and Yutaka Abe, "Enhanced Atmospheric Loss on Protoplanets at the Giant Impact Phase in the Presence of Oceans," *Nature* 433 (2005): 842--844. The percentages (p. 843) are for an Earth-sized planet struck by a Mars-sized body, with an ocean ten times as massive as the atmosphere. Other impacts and other oceans give other losses. [@GendaAbe2005]
 
 [^water_loss_models]: Robin D. Wordsworth and Raymond T. Pierrehumbert, "Water Loss from Terrestrial Planets with CO2-Rich Atmospheres," *The Astrophysical Journal* 778 (2013): 154. The cold trap and escape depend on the thermal profile and atmospheric inventory. [@Wordsworth2013Water]
 
